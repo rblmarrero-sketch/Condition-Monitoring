@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-28T17:17:44+00:00",
+  "generated": "2026-11-28T17:32:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6653,6 +6653,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023599"
     },
     {
+      "asset": "TK157",
+      "defect": "DD-00017696",
+      "raised": "2026-11-29",
+      "system": "TK157.ELS (Electrical System / Электросистема)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Ремонт электропроводки",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "CD006",
       "defect": "DD-00017686",
       "raised": "2026-11-29",
@@ -7288,19 +7301,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023524"
-    },
-    {
-      "asset": "TK027",
-      "defect": "DD-00017649",
-      "raised": "2026-11-28",
-      "system": "TK027.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Ремонт редуктора среднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023531"
     },
     {
       "asset": "EX005",
@@ -8016,6 +8016,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023491"
+    },
+    {
+      "asset": "TK027",
+      "defect": "DD-00017649",
+      "raised": "2026-11-27",
+      "system": "TK027.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт редуктора среднего моста",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023531"
     },
     {
       "asset": "TK166",
