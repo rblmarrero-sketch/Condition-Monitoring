@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-28T23:17:53+00:00",
+  "generated": "2026-11-28T23:32:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6874,6 +6874,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023607"
     },
     {
+      "asset": "DZ021",
+      "defect": "DD-00017706",
+      "raised": "2026-11-29",
+      "system": "DZ021.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварка поручней",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023619"
+    },
+    {
       "asset": "TK084",
       "defect": "DD-00017652",
       "raised": "2026-11-28",
@@ -10358,19 +10371,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK091",
-      "defect": "DD-00017426",
-      "raised": "2026-11-24",
-      "system": "TK091.OC.SE (Seat / Сиденье)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "диагностика и ремонт пневмосиденья.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "GE032",
       "defect": "DD-00017422",
       "raised": "2026-11-24",
@@ -10551,6 +10551,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023221"
+    },
+    {
+      "asset": "TK091",
+      "defect": "DD-00017426",
+      "raised": "2026-11-24",
+      "system": "TK091.OC.SE (Seat / Сиденье)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "диагностика и ремонт пневмосиденья.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023423"
     },
     {
       "asset": "TK092",
@@ -24476,19 +24489,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK091",
-      "defect": "DD-00016300",
-      "raised": "2026-11-04",
-      "system": "TK091.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "утечка топлива. ВОДИТЕЛЬ НЕ ЗНАЕТ ОТКУДА.....",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "TK031",
       "defect": "DD-00016279",
       "raised": "2026-11-04",
@@ -24552,6 +24552,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "TK091",
+      "defect": "DD-00016300",
+      "raised": "2026-11-04",
+      "system": "TK091.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "утечка топлива. ВОДИТЕЛЬ НЕ ЗНАЕТ ОТКУДА.....",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023422"
     },
     {
       "asset": "CR002",
@@ -34772,19 +34785,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022414"
     },
     {
-      "asset": "TK091",
-      "defect": "DD-00015440",
-      "raised": "2026-10-23",
-      "system": "TK091.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Периодически самопроизвольно включается межосевая блокировка.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "EX016",
       "defect": "DD-00015495",
       "raised": "2026-10-23",
@@ -34835,6 +34835,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "TK091",
+      "defect": "DD-00015440",
+      "raised": "2026-10-23",
+      "system": "TK091.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Периодически самопроизвольно включается межосевая блокировка.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023421"
     },
     {
       "asset": "EX015",
@@ -38698,19 +38711,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK091",
-      "defect": "DD-00015141",
-      "raised": "2026-10-19",
-      "system": "TK091.CH.FR (Frame / Рама)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Требуется замена бампера",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "GE012",
       "defect": "DD-00015162",
       "raised": "2026-10-19",
@@ -38904,6 +38904,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022911"
+    },
+    {
+      "asset": "TK091",
+      "defect": "DD-00015141",
+      "raised": "2026-10-19",
+      "system": "TK091.CH.FR (Frame / Рама)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется замена бампера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023420"
     },
     {
       "asset": "TK033",
