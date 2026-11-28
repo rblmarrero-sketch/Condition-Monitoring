@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-28T16:57:46+00:00",
+  "generated": "2026-11-28T17:17:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6692,6 +6692,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023604"
     },
     {
+      "asset": "CN015",
+      "defect": "DD-00017695",
+      "raised": "2026-11-29",
+      "system": "CN015.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": "Неисправность поворотников.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023610"
+    },
+    {
       "asset": "LS043",
       "defect": "DD-00017688",
       "raised": "2026-11-29",
@@ -7134,19 +7147,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK151",
-      "defect": "DD-00017647",
-      "raised": "2026-11-28",
-      "system": "TK151.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь правого суппорта",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK171",
       "defect": "DD-00017650",
       "raised": "2026-11-28",
@@ -7277,6 +7277,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023551"
     },
     {
+      "asset": "TK151",
+      "defect": "DD-00017647",
+      "raised": "2026-11-28",
+      "system": "TK151.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь правого суппорта",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023524"
+    },
+    {
+      "asset": "TK027",
+      "defect": "DD-00017649",
+      "raised": "2026-11-28",
+      "system": "TK027.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт редуктора среднего моста",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023531"
+    },
+    {
       "asset": "EX005",
       "defect": "DD-00017665",
       "raised": "2026-11-28",
@@ -7379,19 +7405,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023553"
-    },
-    {
-      "asset": "TK027",
-      "defect": "DD-00017649",
-      "raised": "2026-11-28",
-      "system": "TK027.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Ремонт редуктора среднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023531"
     },
     {
       "asset": "LV066",
