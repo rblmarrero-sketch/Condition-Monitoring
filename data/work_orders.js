@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-28T19:47:57+00:00",
+  "generated": "2026-11-28T20:02:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6627,6 +6627,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023606"
     },
     {
+      "asset": "SN004",
+      "defect": "DD-00017697",
+      "raised": "2026-11-29",
+      "system": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Отказ пускателя в цепи запуска бокового конвейера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-023612"
+    },
+    {
       "asset": "TK161",
       "defect": "DD-00017689",
       "raised": "2026-11-29",
@@ -6690,6 +6703,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-023600"
+    },
+    {
+      "asset": "DZ011",
+      "defect": "DD-00017698",
+      "raised": "2026-11-29",
+      "system": "DZ011.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена угловых ножей",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023611"
     },
     {
       "asset": "BS015",
