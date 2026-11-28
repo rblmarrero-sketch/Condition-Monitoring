@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T20:17:41+00:00",
+  "generated": "2026-11-28T20:37:55+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -774,7 +774,7 @@
           "LUBE",
           "MP"
         ],
-        "plan": "2026-12-08",
+        "plan": "2026-12-21",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1000,6 +1000,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-022142",
+      "equip": "TK149",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "3000 Hours service Planned",
+      "hours": 3000,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023184",
       "equip": "GR013",
       "cls": "GRD",
@@ -1189,24 +1207,6 @@
       "raised": "2026-12-08",
       "type": "500 Hours service Planned",
       "hours": 500,
-      "plan": "2026-12-08",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-022142",
-      "equip": "TK149",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-08",
-      "type": "3000 Hours service Planned",
-      "hours": 3000,
       "plan": "2026-12-08",
       "status": "Elimination scheduled",
       "request": "",
@@ -35512,6 +35512,14 @@
       "x": "Критический износ футеровочных пластин кузова."
     },
     {
+      "d": "DD-00015662",
+      "u": "TK149",
+      "s": "TK149.OC (Operator Cab / Кабина оператора)",
+      "p": "P4",
+      "r": "2026-10-26",
+      "x": "Плохо закрывается дверь"
+    },
+    {
       "d": "DD-00015699",
       "u": "TK118",
       "s": "TK118.CH.FR (Frame / Рама)",
@@ -35630,14 +35638,6 @@
       "p": "P4",
       "r": "2026-10-26",
       "x": "Посторонний стук в передней подвеске"
-    },
-    {
-      "d": "DD-00015662",
-      "u": "TK149",
-      "s": "TK149.OC (Operator Cab / Кабина оператора)",
-      "p": "P4",
-      "r": "2026-10-26",
-      "x": "Плохо закрывается дверь"
     },
     {
       "d": "DD-00015632",

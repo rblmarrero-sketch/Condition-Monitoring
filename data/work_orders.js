@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-28T20:17:41+00:00",
+  "generated": "2026-11-28T20:37:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -20836,19 +20836,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022739"
     },
     {
-      "asset": "DZ014",
-      "defect": "DD-00016572",
-      "raised": "2026-11-09",
-      "system": "DZ014.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла гидравлического",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-022109"
-    },
-    {
       "asset": "GE109",
       "defect": "DD-00016586",
       "raised": "2026-11-09",
@@ -20951,6 +20938,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023405"
+    },
+    {
+      "asset": "DZ014",
+      "defect": "DD-00016572",
+      "raised": "2026-11-09",
+      "system": "DZ014.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла гидравлического",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-022109"
     },
     {
       "asset": "CR002",
@@ -30872,6 +30872,19 @@ window.CM_WO_DATA = {
       "wo": "WO-020918"
     },
     {
+      "asset": "TK149",
+      "defect": "DD-00015662",
+      "raised": "2026-10-26",
+      "system": "TK149.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Плохо закрывается дверь",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-020990"
+    },
+    {
       "asset": "EX021",
       "defect": "DD-00015663",
       "raised": "2026-10-26",
@@ -31858,19 +31871,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022915"
-    },
-    {
-      "asset": "TK149",
-      "defect": "DD-00015662",
-      "raised": "2026-10-26",
-      "system": "TK149.OC (Operator Cab / Кабина оператора)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Плохо закрывается дверь",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-020990"
     },
     {
       "asset": "EX022",
@@ -193236,9 +193236,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-08",
-      "planStartDt": "2026-12-08T00:00:00",
-      "planEnd": "2026-12-08",
+      "planStart": "2026-12-21",
+      "planStartDt": "2026-12-21T00:00:00",
+      "planEnd": "2026-12-21",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
