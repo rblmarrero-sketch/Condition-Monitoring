@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-28T18:22:44+00:00",
+  "generated": "2026-11-28T18:42:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6653,6 +6653,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023599"
     },
     {
+      "asset": "TK014",
+      "defect": "DD-00017691",
+      "raised": "2026-11-29",
+      "system": "TK014.OC.HE (Heating / Отопление)",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "descr": "Слабый поток воздуха отопителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-023604"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00017696",
       "raised": "2026-11-29",
@@ -6690,19 +6703,6 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023605"
-    },
-    {
-      "asset": "TK014",
-      "defect": "DD-00017691",
-      "raised": "2026-11-29",
-      "system": "TK014.OC.HE (Heating / Отопление)",
-      "defectType": "5.07 Dust ingress / Попадание пыли",
-      "descr": "Слабый поток воздуха отопителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-023604"
     },
     {
       "asset": "CN015",
@@ -7108,6 +7108,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023591"
     },
     {
+      "asset": "WE004",
+      "defect": "DD-00017632",
+      "raised": "2026-11-28",
+      "system": "WE004.AU.CS (Control System / Система управления)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Нестабильная работа системы регулирования оборотов. Обороты плавают. Глохнет.",
+      "status": "Completed",
+      "priority": "P1 Breakdown",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023511"
+    },
+    {
       "asset": "DZ002",
       "defect": "DD-00017625",
       "raised": "2026-11-28",
@@ -7457,19 +7470,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023534"
-    },
-    {
-      "asset": "WE004",
-      "defect": "DD-00017632",
-      "raised": "2026-11-28",
-      "system": "WE004.AU.CS (Control System / Система управления)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Нестабильная работа системы регулирования оборотов. Обороты плавают. Глохнет.",
-      "status": "Elimination scheduled",
-      "priority": "P1 Breakdown",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023511"
     },
     {
       "asset": "LV005",
