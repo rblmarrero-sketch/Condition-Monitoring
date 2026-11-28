@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-28T21:57:50+00:00",
+  "generated": "2026-11-28T22:12:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -19224,19 +19224,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK092",
-      "defect": "DD-00016697",
-      "raised": "2026-11-11",
-      "system": "TK092.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "каплевидная утечка по лобовине ДВС, замена уплотнения",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "TK061",
       "defect": "DD-00016683",
       "raised": "2026-11-11",
@@ -19352,6 +19339,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00016697",
+      "raised": "2026-11-11",
+      "system": "TK092.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "каплевидная утечка по лобовине ДВС, замена уплотнения",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023412"
     },
     {
       "asset": "TR015",
@@ -20147,6 +20147,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022192"
     },
     {
+      "asset": "DZ014",
+      "defect": "DD-00016572",
+      "raised": "2026-11-09",
+      "system": "DZ014.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла гидравлического",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-022109"
+    },
+    {
       "asset": "DZ002",
       "defect": "DD-00016544",
       "raised": "2026-11-09",
@@ -20938,19 +20951,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023405"
-    },
-    {
-      "asset": "DZ014",
-      "defect": "DD-00016572",
-      "raised": "2026-11-09",
-      "system": "DZ014.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла гидравлического",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-022109"
     },
     {
       "asset": "CR002",
@@ -22864,32 +22864,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK092",
-      "defect": "DD-00016430",
-      "raised": "2026-11-06",
-      "system": "TK092.BS.BPC (Brake Packs / Тормозные пакеты)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Проверка-регулировка или замена тормозных колодок переднего правого колеса",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK092",
-      "defect": "DD-00016431",
-      "raised": "2026-11-06",
-      "system": "TK092.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Выхлопные газы попадают в кабину",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "TK032",
       "defect": "DD-00016439",
       "raised": "2026-11-06",
@@ -22966,6 +22940,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00016431",
+      "raised": "2026-11-06",
+      "system": "TK092.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Выхлопные газы попадают в кабину",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023411"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00016430",
+      "raised": "2026-11-06",
+      "system": "TK092.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Проверка-регулировка или замена тормозных колодок переднего правого колеса",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023410"
     },
     {
       "asset": "CR007",
@@ -25802,6 +25802,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022402"
     },
     {
+      "asset": "SN003",
+      "defect": "DD-00016193",
+      "raised": "2026-11-02",
+      "system": "SN003.ELS.PLC (PLC & Control Panel / ПЛК и шкаф управления)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Монтаж и подключение розетки 220 В",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Nazmutdinov",
+      "regBy": "Назмутдинов Сергей Зуфарович",
+      "wo": "WO-021566"
+    },
+    {
       "asset": "TK001",
       "defect": "DD-00016191",
       "raised": "2026-11-02",
@@ -26034,19 +26047,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023401"
-    },
-    {
-      "asset": "SN003",
-      "defect": "DD-00016193",
-      "raised": "2026-11-02",
-      "system": "SN003.ELS.PLC (PLC & Control Panel / ПЛК и шкаф управления)",
-      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
-      "descr": "Монтаж и подключение розетки 220 В",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Nazmutdinov",
-      "regBy": "Назмутдинов Сергей Зуфарович",
-      "wo": "WO-021566"
     },
     {
       "asset": "LV081",
@@ -26686,6 +26686,32 @@ window.CM_WO_DATA = {
       "wo": "WO-022198"
     },
     {
+      "asset": "LD001",
+      "defect": "DD-00016125",
+      "raised": "2026-11-01",
+      "system": "LD001.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Разбиты пальцы на центральной втулке",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-022660"
+    },
+    {
+      "asset": "LD001",
+      "defect": "DD-00016124",
+      "raised": "2026-11-01",
+      "system": "LD001.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Требуется закачка азота",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-022658"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00016117",
       "raised": "2026-11-01",
@@ -26738,19 +26764,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LD001",
-      "defect": "DD-00016125",
-      "raised": "2026-11-01",
-      "system": "LD001.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Разбиты пальцы на центральной втулке",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-022660"
-    },
-    {
       "asset": "TK158",
       "defect": "DD-00016090",
       "raised": "2026-11-01",
@@ -26762,19 +26775,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-021420"
-    },
-    {
-      "asset": "LD001",
-      "defect": "DD-00016124",
-      "raised": "2026-11-01",
-      "system": "LD001.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Требуется закачка азота",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-022658"
     },
     {
       "asset": "EX023",
@@ -137493,15 +137493,15 @@ window.CM_WO_DATA = {
       "cmLabel": "4000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-26",
       "planStartDt": "2026-11-26T00:00:00",
       "planEnd": "2026-11-26",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-26",
+      "actualStartDt": "2026-11-26T03:00:00",
+      "actualEnd": "2026-11-26"
     },
     {
       "equip": "LD002",
@@ -165422,15 +165422,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-01",
-      "planStartDt": "2026-12-01T00:00:00",
-      "planEnd": "2026-12-01",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-23",
+      "planStartDt": "2026-11-23T00:00:00",
+      "planEnd": "2026-11-23",
+      "actualStart": "2026-11-23",
+      "actualStartDt": "2026-11-23T19:30:00",
+      "actualEnd": "2026-11-23"
     },
     {
       "equip": "TK105",
