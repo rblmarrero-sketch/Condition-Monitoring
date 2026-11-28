@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-28T22:27:40+00:00",
+  "generated": "2026-11-28T22:47:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6692,6 +6692,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ018",
+      "defect": "DD-00017703",
+      "raised": "2026-11-29",
+      "system": "DZ018.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "DZ018/Перепускает ГЦ угла атаки рыхлителя",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "LV068",
+      "defect": "DD-00017702",
+      "raised": "2026-11-29",
+      "system": "LV068.OC.GL (Glass / Стекла)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Износ дворников стеклоочистителя",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
       "asset": "CD006",
       "defect": "DD-00017686",
       "raised": "2026-11-29",
@@ -6718,6 +6744,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023611"
     },
     {
+      "asset": "LV021",
+      "defect": "DD-00017701",
+      "raised": "2026-11-29",
+      "system": "LV021.OC.GL (Glass / Стекла)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Абразивный износ щеток дворников",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-023616"
+    },
+    {
       "asset": "BS015",
       "defect": "DD-00017690",
       "raised": "2026-11-29",
@@ -6729,6 +6768,32 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023605"
+    },
+    {
+      "asset": "LD005",
+      "defect": "DD-00017700",
+      "raised": "2026-11-29",
+      "system": "LD005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД/ГЦ поворота",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023615"
+    },
+    {
+      "asset": "TK007",
+      "defect": "DD-00017699",
+      "raised": "2026-11-29",
+      "system": "TK007.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечек по двигателю масла и антифриза",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-023614"
     },
     {
       "asset": "CN015",
@@ -58303,11 +58368,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "BS005",
-      "defect": "DD-00011309",
+      "defect": "DD-00011308",
       "raised": "2026-08-21",
-      "system": "BS005.BS.CV (Control Valve / Управляющий клапан)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Выдавило резинку на фильтре осушителя (забит)",
+      "system": "BS005.DRS.ENG (Engine / Двигатель)",
+      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
+      "descr": "Не корректные показатели О.Ж.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -58316,11 +58381,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "BS005",
-      "defect": "DD-00011308",
+      "defect": "DD-00011309",
       "raised": "2026-08-21",
-      "system": "BS005.DRS.ENG (Engine / Двигатель)",
-      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
-      "descr": "Не корректные показатели О.Ж.",
+      "system": "BS005.BS.CV (Control Valve / Управляющий клапан)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Выдавило резинку на фильтре осушителя (забит)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -102568,9 +102633,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-11-26",
-      "planStartDt": "2026-11-26T00:00:00",
-      "planEnd": "2026-11-26",
+      "planStart": "2026-11-27",
+      "planStartDt": "2026-11-27T00:00:00",
+      "planEnd": "2026-11-27",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -103568,15 +103633,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-09",
-      "planStartDt": "2026-12-09T00:00:00",
-      "planEnd": "2026-12-09",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-27",
+      "planStartDt": "2026-11-27T00:00:00",
+      "planEnd": "2026-11-27",
+      "actualStart": "2026-11-27",
+      "actualStartDt": "2026-11-27T14:00:00",
+      "actualEnd": "2026-11-27"
     },
     {
       "equip": "DZ020",
@@ -117753,15 +117818,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-11-26",
-      "planStartDt": "2026-11-26T00:00:00",
-      "planEnd": "2026-11-26",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-27",
+      "planStartDt": "2026-11-27T00:00:00",
+      "planEnd": "2026-11-27",
+      "actualStart": "2026-11-27",
+      "actualStartDt": "2026-11-27T09:00:00",
+      "actualEnd": "2026-11-27"
     },
     {
       "equip": "FL001",
@@ -179109,15 +179174,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-27",
       "planStartDt": "2026-11-27T00:00:00",
       "planEnd": "2026-11-27",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-27",
+      "actualStartDt": "2026-11-27T20:45:00",
+      "actualEnd": "2026-11-28"
     },
     {
       "equip": "TK119",
@@ -192395,15 +192460,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-11-27",
-      "planStartDt": "2026-11-27T00:00:00",
-      "planEnd": "2026-11-27",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-22",
+      "planStartDt": "2026-11-22T00:00:00",
+      "planEnd": "2026-11-22",
+      "actualStart": "2026-11-22",
+      "actualStartDt": "2026-11-22T11:10:00",
+      "actualEnd": "2026-11-22"
     },
     {
       "equip": "TK146",
@@ -193482,15 +193547,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-11-26",
-      "planStartDt": "2026-11-26T00:00:00",
-      "planEnd": "2026-11-26",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-25",
+      "planStartDt": "2026-11-25T00:00:00",
+      "planEnd": "2026-11-25",
+      "actualStart": "2026-11-25",
+      "actualStartDt": "2026-11-25T20:00:00",
+      "actualEnd": "2026-11-26"
     },
     {
       "equip": "TK151",
@@ -194571,15 +194636,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-11-25",
-      "planStartDt": "2026-11-25T00:00:00",
-      "planEnd": "2026-11-25",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-26",
+      "planStartDt": "2026-11-26T00:00:00",
+      "planEnd": "2026-11-26",
+      "actualStart": "2026-11-26",
+      "actualStartDt": "2026-11-26T19:15:00",
+      "actualEnd": "2026-11-27"
     },
     {
       "equip": "TK154",
