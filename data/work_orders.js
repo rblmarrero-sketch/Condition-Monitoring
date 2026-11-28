@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-28T22:47:56+00:00",
+  "generated": "2026-11-28T23:02:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -1819,7 +1819,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-03",
       "detected": "2026-11-03",
-      "planStart": null,
+      "planStart": "2026-12-03",
       "closed": null,
       "asset": "EX007",
       "defect": "DD-00016247",
@@ -1831,13 +1831,13 @@ window.CM_WO_DATA = {
       "cause": "Износ уплотнения",
       "causeFrom": "wo",
       "descr": "Утечка рабочей жидкости в месте фланцевого соединения основного гидравлического насоса.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Zhomart",
       "byFull": "Zhomart Khasenov",
       "regBy": "Хасенов Жомарт",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-023418",
+      "maintType": "Mining Unplanned",
       "planned": false
     },
     {
@@ -6692,30 +6692,17 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ018",
-      "defect": "DD-00017703",
-      "raised": "2026-11-29",
-      "system": "DZ018.HS.CV (Control Valves / Гидрораспределители)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "DZ018/Перепускает ГЦ угла атаки рыхлителя",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "LV068",
       "defect": "DD-00017702",
       "raised": "2026-11-29",
       "system": "LV068.OC.GL (Glass / Стекла)",
       "defectType": "2.06 Abrasive wear / Абразивный износ",
       "descr": "Износ дворников стеклоочистителя",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
-      "wo": null
+      "wo": "WO-023617"
     },
     {
       "asset": "CD006",
@@ -6846,6 +6833,19 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023608"
+    },
+    {
+      "asset": "DZ018",
+      "defect": "DD-00017703",
+      "raised": "2026-11-29",
+      "system": "DZ018.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "DZ018/Перепускает ГЦ угла атаки рыхлителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023618"
     },
     {
       "asset": "TK171",
@@ -9565,6 +9565,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023287"
     },
     {
+      "asset": "DZ002",
+      "defect": "DD-00017447",
+      "raised": "2026-11-25",
+      "system": "DZ002.CH.CRW (Crawler Chassis / Гусеничное шасси)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Шиповка гусеничных лент",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023247"
+    },
+    {
       "asset": "EX021",
       "defect": "DD-00017455",
       "raised": "2026-11-25",
@@ -9760,19 +9773,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX007",
-      "defect": "DD-00017479",
-      "raised": "2026-11-25",
-      "system": "EX007.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ ножей ковша",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Kiselev",
-      "regBy": "Киселев Алексей Александрович",
-      "wo": null
-    },
-    {
       "asset": "LV062",
       "defect": "DD-00017474",
       "raised": "2026-11-25",
@@ -9825,17 +9825,17 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ002",
-      "defect": "DD-00017447",
+      "asset": "EX007",
+      "defect": "DD-00017479",
       "raised": "2026-11-25",
-      "system": "DZ002.CH.CRW (Crawler Chassis / Гусеничное шасси)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Шиповка гусеничных лент",
+      "system": "EX007.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ ножей ковша",
       "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023247"
+      "by": "Aleksey Kiselev",
+      "regBy": "Киселев Алексей Александрович",
+      "wo": "WO-023417"
     },
     {
       "asset": "TK153",
@@ -10371,19 +10371,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK092",
-      "defect": "DD-00017420",
-      "raised": "2026-11-24",
-      "system": "TK092.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка воздуха",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "GE032",
       "defect": "DD-00017422",
       "raised": "2026-11-24",
@@ -10564,6 +10551,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023221"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00017420",
+      "raised": "2026-11-24",
+      "system": "TK092.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023416"
     },
     {
       "asset": "CR006",
@@ -12139,6 +12139,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023180"
     },
     {
+      "asset": "TK119",
+      "defect": "DD-00017253",
+      "raised": "2026-11-21",
+      "system": "TK119.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика перетока масла в ДВС (2 уровня)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023049"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017278",
       "raised": "2026-11-21",
@@ -12475,19 +12488,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023047"
-    },
-    {
-      "asset": "TK119",
-      "defect": "DD-00017253",
-      "raised": "2026-11-21",
-      "system": "TK119.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Диагностика перетока масла в ДВС (2 уровня)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023049"
     },
     {
       "asset": "TK002",
@@ -16442,32 +16442,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK092",
-      "defect": "DD-00016928",
-      "raised": "2026-11-15",
-      "system": "TK092.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется замена пальцев и втулок рессор",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK092",
-      "defect": "DD-00016927",
-      "raised": "2026-11-15",
-      "system": "TK092.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется замена рулевых наконечников",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "TK124",
       "defect": "DD-00016931",
       "raised": "2026-11-15",
@@ -16505,6 +16479,32 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": null
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00016928",
+      "raised": "2026-11-15",
+      "system": "TK092.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется замена пальцев и втулок рессор",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023414"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00016927",
+      "raised": "2026-11-15",
+      "system": "TK092.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется замена рулевых наконечников",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023413"
     },
     {
       "asset": "GR012",
@@ -102630,15 +102630,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-27",
       "planStartDt": "2026-11-27T00:00:00",
       "planEnd": "2026-11-27",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-27",
+      "actualStartDt": "2026-11-27T13:40:00",
+      "actualEnd": "2026-11-27"
     },
     {
       "equip": "DZ014",
@@ -111822,15 +111822,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-11-28",
-      "planStartDt": "2026-11-28T00:00:00",
-      "planEnd": "2026-11-28",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-25",
+      "planStartDt": "2026-11-25T00:00:00",
+      "planEnd": "2026-11-25",
+      "actualStart": "2026-11-25",
+      "actualStartDt": "2026-11-25T21:25:00",
+      "actualEnd": "2026-11-25"
     },
     {
       "equip": "EX012",
@@ -114015,15 +114015,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-11-27",
-      "planStartDt": "2026-11-27T00:00:00",
-      "planEnd": "2026-11-27",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-26",
+      "planStartDt": "2026-11-26T00:00:00",
+      "planEnd": "2026-11-26",
+      "actualStart": "2026-11-26",
+      "actualStartDt": "2026-11-26T01:40:00",
+      "actualEnd": "2026-11-26"
     },
     {
       "equip": "EX016",
