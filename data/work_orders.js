@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-28T21:22:47+00:00",
+  "generated": "2026-11-28T21:37:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -8668,6 +8668,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023452"
     },
     {
+      "asset": "LV133",
+      "defect": "DD-00017546",
+      "raised": "2026-11-26",
+      "system": "LV133.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "утечка тепла установка автоодеяла",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-023436"
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00017517",
       "raised": "2026-11-26",
@@ -8861,19 +8874,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": null
-    },
-    {
-      "asset": "LV133",
-      "defect": "DD-00017546",
-      "raised": "2026-11-26",
-      "system": "LV133.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "утечка тепла установка автоодеяла",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-023436"
     },
     {
       "asset": "EX007",
@@ -10150,6 +10150,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023216"
     },
     {
+      "asset": "EX015",
+      "defect": "DD-00017374",
+      "raised": "2026-11-24",
+      "system": "EX015.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ковш №35 Замена коронок",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023160"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017412",
       "raised": "2026-11-24",
@@ -10681,19 +10694,6 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-023226"
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00017374",
-      "raised": "2026-11-24",
-      "system": "EX015.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Ковш №35 Замена коронок",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023160"
     },
     {
       "asset": "TK154",
@@ -12061,6 +12061,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023020"
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00017262",
+      "raised": "2026-11-21",
+      "system": "GR004.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "открутилась гайка ступицы",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023180"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017278",
       "raised": "2026-11-21",
@@ -12449,19 +12462,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-023179"
-    },
-    {
-      "asset": "GR004",
-      "defect": "DD-00017262",
-      "raised": "2026-11-21",
-      "system": "GR004.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "открутилась гайка ступицы",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023180"
     },
     {
       "asset": "CN014",
@@ -23683,19 +23683,6 @@ window.CM_WO_DATA = {
       "wo": "WO-021888"
     },
     {
-      "asset": "TK092",
-      "defect": "DD-00016346",
-      "raised": "2026-11-05",
-      "system": "TK092.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется замена передних амортизаторов, втулок стабилизатора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "GE058",
       "defect": "DD-00016374",
       "raised": "2026-11-05",
@@ -23759,6 +23746,19 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": null
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00016346",
+      "raised": "2026-11-05",
+      "system": "TK092.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется замена передних амортизаторов, втулок стабилизатора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023409"
     },
     {
       "asset": "DZ001",
@@ -134658,15 +134658,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-27",
       "planStartDt": "2026-11-27T00:00:00",
       "planEnd": "2026-11-27",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-27",
+      "actualStartDt": "2026-11-27T01:30:00",
+      "actualEnd": "2026-11-27"
     },
     {
       "equip": "GR010",
