@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-28T20:55:22+00:00",
+  "generated": "2026-11-28T21:07:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -8824,19 +8824,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ016",
-      "defect": "DD-00017528",
-      "raised": "2026-11-26",
-      "system": "DZ016.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Замена дополнительного отопителя салона",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "LV022",
       "defect": "DD-00017533",
       "raised": "2026-11-26",
@@ -8952,6 +8939,19 @@ window.CM_WO_DATA = {
       "by": "Roman Chernienko",
       "regBy": "Черниенко Роман Юрьевич",
       "wo": "WO-023386"
+    },
+    {
+      "asset": "DZ016",
+      "defect": "DD-00017528",
+      "raised": "2026-11-26",
+      "system": "DZ016.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена дополнительного отопителя салона",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023383"
     },
     {
       "asset": "TK098",
@@ -60640,19 +60640,6 @@ window.CM_WO_DATA = {
       "by": "Rinat Musaferov",
       "regBy": "Мусаферов Ринат Искакович",
       "wo": null
-    },
-    {
-      "asset": "CN019",
-      "defect": "DD-00009527",
-      "raised": "2026-07-24",
-      "system": "CN019 TTC025G2-V SINOMACH",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Telescoping boom pulley block - Bearings",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Temir Marochko",
-      "regBy": "Марочко Темир",
-      "wo": "WO-013391"
     },
     {
       "asset": "CN007",
