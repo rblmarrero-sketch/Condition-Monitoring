@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T03:52:58+00:00",
+  "generated": "2026-11-29T04:07:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6718,6 +6718,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK035",
+      "defect": "DD-00017713",
+      "raised": "2026-11-29",
+      "system": "TK035.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с крышки клапанов.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "TK108",
       "defect": "DD-00017712",
       "raised": "2026-11-29",
@@ -6809,19 +6822,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023611"
     },
     {
-      "asset": "LV021",
-      "defect": "DD-00017701",
-      "raised": "2026-11-29",
-      "system": "LV021.OC.GL (Glass / Стекла)",
-      "defectType": "2.06 Abrasive wear / Абразивный износ",
-      "descr": "Абразивный износ щеток дворников",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-023616"
-    },
-    {
       "asset": "BS015",
       "defect": "DD-00017690",
       "raised": "2026-11-29",
@@ -6833,6 +6833,19 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023605"
+    },
+    {
+      "asset": "LV021",
+      "defect": "DD-00017701",
+      "raised": "2026-11-29",
+      "system": "LV021.OC.GL (Glass / Стекла)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Абразивный износ щеток дворников",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-023616"
     },
     {
       "asset": "LD005",
@@ -7355,6 +7368,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023546"
     },
     {
+      "asset": "LV073",
+      "defect": "DD-00017659",
+      "raised": "2026-11-28",
+      "system": "LV073.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
+      "descr": "Замена генератора зарядки АКБ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023552"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017631",
       "raised": "2026-11-28",
@@ -7483,19 +7509,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
-    },
-    {
-      "asset": "LV073",
-      "defect": "DD-00017659",
-      "raised": "2026-11-28",
-      "system": "LV073.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
-      "descr": "Замена генератора зарядки АКБ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023552"
     },
     {
       "asset": "TK150",
@@ -7717,19 +7730,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023502"
-    },
-    {
-      "asset": "DZ014",
-      "defect": "DD-00017604",
-      "raised": "2026-11-27",
-      "system": "DZ014 SD32 SHANTUI",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Не запускается ДВС",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023487"
     },
     {
       "asset": "TK113",
@@ -8304,6 +8304,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ014",
+      "defect": "DD-00017604",
+      "raised": "2026-11-27",
+      "system": "DZ014.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Не запускается ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023487"
+    },
+    {
       "asset": "CD001",
       "defect": "DD-00017602",
       "raised": "2026-11-27",
@@ -8328,19 +8341,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023478"
-    },
-    {
-      "asset": "GR004",
-      "defect": "DD-00017561",
-      "raised": "2026-11-26",
-      "system": "GR004 SG18-3 SHANTUI",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ стопорного кольца вала",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023451"
     },
     {
       "asset": "TK108",
@@ -8952,6 +8952,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": null
+    },
+    {
+      "asset": "GR004",
+      "defect": "DD-00017561",
+      "raised": "2026-11-26",
+      "system": "GR004.DRS.AXL (Axles / Мосты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ стопорного кольца вала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023451"
     },
     {
       "asset": "DR008",
@@ -27882,6 +27895,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ004",
+      "defect": "DD-00015944",
+      "raised": "2026-10-30",
+      "system": "DZ004.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "6.06 Foundation / anchor bolt issue / Проблема фундамента / анкерных болтов",
+      "descr": "Требуется шиповка гусениц",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Besedovskiy",
+      "regBy": "Беседовский Роман Иванович",
+      "wo": null
+    },
+    {
       "asset": "CD001",
       "defect": "DD-00015959",
       "raised": "2026-10-30",
@@ -28802,19 +28828,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ004",
-      "defect": "DD-00015944",
-      "raised": "2026-10-30",
-      "system": "DZ004.CH.TRK (Tracks / Гусеницы)",
-      "defectType": "6.06 Foundation / anchor bolt issue / Проблема фундамента / анкерных болтов",
-      "descr": "Требуется шиповка гусениц",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Besedovskiy",
-      "regBy": "Беседовский Роман Иванович",
       "wo": null
     },
     {
@@ -58055,6 +58068,19 @@ window.CM_WO_DATA = {
       "wo": "WO-015155"
     },
     {
+      "asset": "DZ004",
+      "defect": "DD-00011095",
+      "raised": "2026-08-18",
+      "system": "DZ004.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла через уплотнение штока цилиндра перекоса отвала",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": null
+    },
+    {
       "asset": "DR007",
       "defect": "DD-00011107",
       "raised": "2026-08-18",
@@ -58143,19 +58169,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ004",
-      "defect": "DD-00011095",
-      "raised": "2026-08-18",
-      "system": "DZ004.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла через уплотнение штока цилиндра перекоса отвала",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
       "wo": null
     },
     {
