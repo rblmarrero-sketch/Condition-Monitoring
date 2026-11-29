@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T18:47:41+00:00",
+  "generated": "2026-11-29T19:03:24+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -13452,6 +13452,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023023"
     },
     {
+      "asset": "TK088",
+      "defect": "DD-00017209",
+      "raised": "2026-11-20",
+      "system": "TK088.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла по коренному сальнику ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022999"
+    },
+    {
       "asset": "TK035",
       "defect": "DD-00017211",
       "raised": "2026-11-20",
@@ -13515,19 +13528,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023003"
-    },
-    {
-      "asset": "TK088",
-      "defect": "DD-00017209",
-      "raised": "2026-11-20",
-      "system": "TK088.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла по коренному сальнику ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022999"
     },
     {
       "asset": "CN001",
