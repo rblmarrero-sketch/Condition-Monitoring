@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T21:52:43+00:00",
+  "generated": "2026-11-29T22:07:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7914,32 +7914,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CR005",
-      "defect": "DD-00017741",
-      "raised": "2026-11-28",
-      "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
-      "defectType": "7.12 Wear of the side liners in the crushing chamber / Износ боковых футеровок камеры дробления",
-      "descr": "Предельный износ нижних боковых футеровок камеры дробления",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": null
-    },
-    {
-      "asset": "CR005",
-      "defect": "DD-00017740",
-      "raised": "2026-11-28",
-      "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
-      "defectType": "7.05 Jaw crusher jaw die wear / Износ щеки щековой дробилки",
-      "descr": "Предельный износ рабочей части неподвижной дробящей щеки",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": null
-    },
-    {
       "asset": "GR004",
       "defect": "DD-00017646",
       "raised": "2026-11-28",
@@ -7977,6 +7951,32 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00017741",
+      "raised": "2026-11-28",
+      "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "7.12 Wear of the side liners in the crushing chamber / Износ боковых футеровок камеры дробления",
+      "descr": "Предельный износ нижних боковых футеровок камеры дробления",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023691"
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00017740",
+      "raised": "2026-11-28",
+      "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "7.05 Jaw crusher jaw die wear / Износ щеки щековой дробилки",
+      "descr": "Предельный износ рабочей части неподвижной дробящей щеки",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023690"
     },
     {
       "asset": "TK150",
@@ -21375,7 +21375,7 @@ window.CM_WO_DATA = {
       "system": "DZ014.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла гидравлического",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
@@ -56092,6 +56092,19 @@ window.CM_WO_DATA = {
       "wo": "WO-018414"
     },
     {
+      "asset": "TK027",
+      "defect": "DD-00013737",
+      "raised": "2026-09-30",
+      "system": "TK027.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется замена оперения",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-022908"
+    },
+    {
       "asset": "GE031",
       "defect": "DD-00013704",
       "raised": "2026-09-30",
@@ -56155,19 +56168,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": null
-    },
-    {
-      "asset": "TK027",
-      "defect": "DD-00013737",
-      "raised": "2026-09-30",
-      "system": "TK027.OC (Operator Cab / Кабина оператора)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Требуется замена оперения",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-022908"
     },
     {
       "asset": "EX002",
