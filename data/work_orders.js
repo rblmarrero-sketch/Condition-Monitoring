@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T13:47:41+00:00",
+  "generated": "2026-11-29T14:02:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6601,6 +6601,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "BS007",
+      "defect": "DD-00017739",
+      "raised": "2026-11-30",
+      "system": "BS007.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Неисправность комбинированных фонарей головного света",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023670"
+    },
+    {
       "asset": "HX048",
       "defect": "DD-00017724",
       "raised": "2026-11-29",
@@ -7043,6 +7056,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV069",
+      "defect": "DD-00017731",
+      "raised": "2026-11-29",
+      "system": "LV069.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Необходимо установить световой прожектор.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023662"
+    },
+    {
       "asset": "CR002",
       "defect": "DD-00017738",
       "raised": "2026-11-29",
@@ -7106,19 +7132,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023668"
-    },
-    {
-      "asset": "LV069",
-      "defect": "DD-00017731",
-      "raised": "2026-11-29",
-      "system": "LV069.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Необходимо установить световой прожектор.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023662"
     },
     {
       "asset": "EX009",
@@ -7820,6 +7833,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00017740",
+      "raised": "2026-11-28",
+      "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "7.05 Jaw crusher jaw die wear / Износ щеки щековой дробилки",
+      "descr": "Предельный износ рабочей части неподвижной дробящей щеки",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
       "wo": null
     },
     {
