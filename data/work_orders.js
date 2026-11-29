@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T00:22:49+00:00",
+  "generated": "2026-11-29T00:37:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 476,
+  "duplicateRowsCollapsed": 477,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -19328,19 +19328,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK006",
-      "defect": "DD-00016696",
-      "raised": "2026-11-11",
-      "system": "TK006.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена сцепления (буксует)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "TK037",
       "defect": "DD-00016699",
       "raised": "2026-11-11",
@@ -19430,6 +19417,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023412"
+    },
+    {
+      "asset": "TK006",
+      "defect": "DD-00016696",
+      "raised": "2026-11-11",
+      "system": "TK006.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена сцепления (буксует)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022399"
     },
     {
       "asset": "TR015",
@@ -38984,6 +38984,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022930"
     },
     {
+      "asset": "CN017",
+      "defect": "DD-00015170",
+      "raised": "2026-10-19",
+      "system": "CN017.CH.BOO (Boom / Стрела)",
+      "defectType": "1.10 Rupture / Burst / Разрыв",
+      "descr": "Обрыв каната задвижения 5-й секции стрелы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Temir Marochko",
+      "regBy": "Марочко Темир",
+      "wo": "WO-020800"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00015020",
       "raised": "2026-10-18",
@@ -57718,11 +57731,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "BS005",
-      "defect": "DD-00011308",
+      "defect": "DD-00011309",
       "raised": "2026-08-21",
-      "system": "BS005.DRS.ENG (Engine / Двигатель)",
-      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
-      "descr": "Не корректные показатели О.Ж.",
+      "system": "BS005.BS.CV (Control Valve / Управляющий клапан)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Выдавило резинку на фильтре осушителя (забит)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -57731,11 +57744,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "BS005",
-      "defect": "DD-00011309",
+      "defect": "DD-00011308",
       "raised": "2026-08-21",
-      "system": "BS005.BS.CV (Control Valve / Управляющий клапан)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Выдавило резинку на фильтре осушителя (забит)",
+      "system": "BS005.DRS.ENG (Engine / Двигатель)",
+      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
+      "descr": "Не корректные показатели О.Ж.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
