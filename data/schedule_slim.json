@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T22:23:05+00:00",
+  "generated": "2026-11-29T22:37:54+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -244,19 +244,6 @@
           "TB"
         ],
         "plan": "2026-11-28",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK035": [
-      {
-        "wo": "WO-022807",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-11-26",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -2339,6 +2326,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-022822",
+      "equip": "GE101",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-11-29",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-11-29",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-11-29"
+    },
+    {
       "wo": "WO-022828",
       "equip": "LS054",
       "cls": "GEN",
@@ -2997,12 +3002,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-11-26",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-27"
     },
     {
       "wo": "WO-022147",

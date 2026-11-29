@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T22:23:05+00:00",
+  "generated": "2026-11-29T22:37:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -128804,6 +128804,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-11-17"
     },
     {
+      "equip": "GE101",
+      "cls": "GEN",
+      "woNumber": "WO-022822",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-29",
+      "planStartDt": "2026-11-29T04:00:00",
+      "planEnd": "2026-11-29",
+      "actualStart": "2026-11-29",
+      "actualStartDt": "2026-11-29T04:00:00",
+      "actualEnd": "2026-11-29"
+    },
+    {
       "equip": "GE102",
       "cls": "GEN",
       "woNumber": "GD-025863",
@@ -153804,15 +153823,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-26",
       "planStartDt": "2026-11-26T00:00:00",
       "planEnd": "2026-11-26",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-27",
+      "actualStartDt": "2026-11-27T01:00:00",
+      "actualEnd": "2026-11-27"
     },
     {
       "equip": "TK036",
