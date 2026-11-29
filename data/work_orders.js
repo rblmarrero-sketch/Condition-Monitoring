@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T10:47:36+00:00",
+  "generated": "2026-11-29T11:02:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6861,6 +6861,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023663"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00017733",
+      "raised": "2026-11-29",
+      "system": "EX005.CH.TEN (Track Tension System / Натяжение гусениц)",
+      "defectType": "8.10 Take-up / tensioner fault / Отказ натяжного устройства",
+      "descr": "Натяжение гусеничной ленты (износ уплотнений натяжителя)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023664"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00017734",
+      "raised": "2026-11-29",
+      "system": "TK037.SS.SP (Steering Pump / Насос рулевого управления)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Рулевое управление ГУР утечка масла",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023665"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -7001,19 +7027,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00017733",
-      "raised": "2026-11-29",
-      "system": "EX005.CH.TEN (Track Tension System / Натяжение гусениц)",
-      "defectType": "8.10 Take-up / tensioner fault / Отказ натяжного устройства",
-      "descr": "Натяжение гусеничной ленты (износ уплотнений натяжителя)",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
