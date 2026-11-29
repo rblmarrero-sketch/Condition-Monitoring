@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T04:42:43+00:00",
+  "generated": "2026-11-29T05:17:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -448,8 +448,8 @@ window.CM_WO_DATA = {
     "planStart": 0
   },
   "cmCauseFrom": {
-    "wo": 140,
-    "wr": 96,
+    "wo": 142,
+    "wr": 94,
     "cert": 0,
     "none": 0
   },
@@ -727,7 +727,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-27",
       "detected": "2026-11-27",
-      "planStart": null,
+      "planStart": "2026-12-08",
       "closed": null,
       "asset": "DZ008",
       "defect": "DD-00017587",
@@ -737,15 +737,15 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "cause": "Отсутствует крепеж",
-      "causeFrom": "wr",
+      "causeFrom": "wo",
       "descr": "Патрубок системы впуска соскочил с посадочного места; ослаблен хомут крепления.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-023634",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -1897,7 +1897,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-31",
       "detected": "2026-10-31",
-      "planStart": null,
+      "planStart": "2026-12-16",
       "closed": null,
       "asset": "DZ011",
       "defect": "DD-00016046",
@@ -1907,15 +1907,15 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "cause": "Фитинг/штуцер ослаб",
-      "causeFrom": "wr",
+      "causeFrom": "wo",
       "descr": "течь масла с гидролиний.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-023638",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -6796,6 +6796,58 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BS006",
+      "defect": "DD-00017717",
+      "raised": "2026-11-29",
+      "system": "BS006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с ТКР",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "BS008",
+      "defect": "DD-00017714",
+      "raised": "2026-11-29",
+      "system": "BS008.OC.DO (Doors / Двери)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Излом газлифта двери",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX009",
+      "defect": "DD-00017716",
+      "raised": "2026-11-29",
+      "system": "EX009.OC.HE (Heating / Отопление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь антифриза со шланга ПЖД",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK146",
+      "defect": "DD-00017715",
+      "raised": "2026-11-29",
+      "system": "TK146.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сломан селектор переключения передач",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023636"
+    },
+    {
       "asset": "TK108",
       "defect": "DD-00017712",
       "raised": "2026-11-29",
@@ -7693,45 +7745,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023489"
     },
     {
-      "asset": "TK478",
-      "defect": "DD-00017568",
-      "raised": "2026-11-27",
-      "system": "TK478 43441C-10 URAL",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Ремонт топливной системы и ПЖД",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023457"
-    },
-    {
-      "asset": "CD010",
-      "defect": "DD-00017583",
-      "raised": "2026-11-27",
-      "system": "CD010.OC.AC (Air Conditioning / Кондиционирование)",
-      "defectType": "6.05 Loose/missing structural fasteners / Ослабленные/отсутствующие крепежи конструкции",
-      "descr": "ДВС посторонний шум. Установка болта крепления кондиционера",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023472"
-    },
-    {
-      "asset": "DZ003",
-      "defect": "DD-00017622",
-      "raised": "2026-11-27",
-      "system": "DZ003 D275.5D KOMATSU",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Выкручивание залома бугельного болта катка",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023502"
-    },
-    {
       "asset": "TK113",
       "defect": "DD-00017574",
       "raised": "2026-11-27",
@@ -7834,6 +7847,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023467"
+    },
+    {
+      "asset": "TK478",
+      "defect": "DD-00017568",
+      "raised": "2026-11-27",
+      "system": "TK478 43441C-10 URAL",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Ремонт топливной системы и ПЖД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023457"
     },
     {
       "asset": "EX016",
@@ -8018,6 +8044,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023479"
     },
     {
+      "asset": "DZ003",
+      "defect": "DD-00017622",
+      "raised": "2026-11-27",
+      "system": "DZ003.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Выкручивание залома бугельного болта катка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023502"
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00017620",
       "raised": "2026-11-27",
@@ -8159,6 +8198,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023468"
+    },
+    {
+      "asset": "CD010",
+      "defect": "DD-00017583",
+      "raised": "2026-11-27",
+      "system": "CD010.OC.AC (Air Conditioning / Кондиционирование)",
+      "defectType": "6.05 Loose/missing structural fasteners / Ослабленные/отсутствующие крепежи конструкции",
+      "descr": "ДВС посторонний шум. Установка болта крепления кондиционера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023472"
     },
     {
       "asset": "DZ002",
@@ -9253,19 +9305,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023281"
     },
     {
-      "asset": "GE019",
-      "defect": "DD-00017513",
-      "raised": "2026-11-25",
-      "system": "GE019 J165 KOHLER",
-      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
-      "descr": "Отогрев и запуск холодного ДВС",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023307"
-    },
-    {
       "asset": "DZ018",
       "defect": "DD-00017438",
       "raised": "2026-11-25",
@@ -9524,6 +9563,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023280"
+    },
+    {
+      "asset": "GE019",
+      "defect": "DD-00017513",
+      "raised": "2026-11-25",
+      "system": "GE019.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Отогрев и запуск холодного ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023307"
     },
     {
       "asset": "TK098",
@@ -18021,11 +18073,11 @@ window.CM_WO_DATA = {
       "system": "DZ008.OC.HE (Heating / Отопление)",
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Не исправен отопитель кабины",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
-      "wo": null
+      "wo": "WO-023635"
     },
     {
       "asset": "SN002",
@@ -46251,6 +46303,19 @@ window.CM_WO_DATA = {
       "wo": "WO-019689"
     },
     {
+      "asset": "DZ008",
+      "defect": "DD-00014418",
+      "raised": "2026-10-09",
+      "system": "DZ008.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Провести осмотр и инспекцию ходовой части (износ гусеничной ленты)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": null
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00014420",
       "raised": "2026-10-09",
@@ -46940,19 +47005,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022370"
     },
     {
-      "asset": "DZ008",
-      "defect": "DD-00014418",
-      "raised": "2026-10-09",
-      "system": "DZ008.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Провести осмотр и инспекцию ходовой части (износ гусеничной ленты)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
       "asset": "GR009",
       "defect": "DD-00014449",
       "raised": "2026-10-09",
@@ -47055,6 +47107,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-022699"
+    },
+    {
+      "asset": "DZ008",
+      "defect": "DD-00011832",
+      "raised": "2026-10-08",
+      "system": "DZ008.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Диагностика/ремонт натяжителя гусеницы",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": null
     },
     {
       "asset": "EX011",
@@ -48497,19 +48562,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "DZ008",
-      "defect": "DD-00011832",
-      "raised": "2026-10-08",
-      "system": "DZ008.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Диагностика/ремонт натяжителя гусеницы",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
       "wo": null
     },
     {
@@ -57795,6 +57847,19 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -57896,19 +57961,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58641,19 +58693,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -58663,6 +58702,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -59251,8 +59303,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59264,8 +59316,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
