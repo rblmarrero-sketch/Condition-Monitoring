@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T10:17:48+00:00",
+  "generated": "2026-11-29T10:32:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6835,6 +6835,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023640"
     },
     {
+      "asset": "LS043",
+      "defect": "DD-00017688",
+      "raised": "2026-11-29",
+      "system": "LS043.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка ДТ с соленойда",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-023602"
+    },
+    {
+      "asset": "DZ020",
+      "defect": "DD-00017732",
+      "raised": "2026-11-29",
+      "system": "DZ020.CH.TEN (Track Tension System / Натяжение гусениц)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Защита натяжителя гусеничной ленты сварочные работы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023663"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -6975,6 +7001,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00017733",
+      "raised": "2026-11-29",
+      "system": "EX005.CH.TEN (Track Tension System / Натяжение гусениц)",
+      "defectType": "8.10 Take-up / tensioner fault / Отказ натяжного устройства",
+      "descr": "Натяжение гусеничной ленты (износ уплотнений натяжителя)",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -7158,19 +7197,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023615"
-    },
-    {
-      "asset": "LS043",
-      "defect": "DD-00017688",
-      "raised": "2026-11-29",
-      "system": "LS043.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка ДТ с соленойда",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-023602"
     },
     {
       "asset": "DZ018",
@@ -59498,8 +59524,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59511,8 +59537,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
