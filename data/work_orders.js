@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T06:57:43+00:00",
+  "generated": "2026-11-29T07:12:38+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -8980,6 +8980,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023452"
     },
     {
+      "asset": "LD007",
+      "defect": "DD-00017492",
+      "raised": "2026-11-26",
+      "system": "Bucket / Ковш",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронок",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023288"
+    },
+    {
       "asset": "LV133",
       "defect": "DD-00017546",
       "raised": "2026-11-26",
@@ -9082,6 +9095,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": null
+    },
+    {
+      "asset": "DZ016",
+      "defect": "DD-00017528",
+      "raised": "2026-11-26",
+      "system": "DZ016.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена дополнительного отопителя салона",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023383"
     },
     {
       "asset": "DZ005",
@@ -9227,19 +9253,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023386"
     },
     {
-      "asset": "DZ016",
-      "defect": "DD-00017528",
-      "raised": "2026-11-26",
-      "system": "DZ016.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Замена дополнительного отопителя салона",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023383"
-    },
-    {
       "asset": "TK098",
       "defect": "DD-00017510",
       "raised": "2026-11-26",
@@ -9264,19 +9277,6 @@ window.CM_WO_DATA = {
       "by": "Ilshat Sabitov",
       "regBy": "Сабитов Ильшат Рашидович",
       "wo": "WO-023400"
-    },
-    {
-      "asset": "LD007",
-      "defect": "DD-00017492",
-      "raised": "2026-11-26",
-      "system": "Bucket / Ковш",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена коронок",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-023288"
     },
     {
       "asset": "GE025",
@@ -10774,6 +10774,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ016",
+      "defect": "DD-00017383",
+      "raised": "2026-11-24",
+      "system": "DZ016.DRS.ENG (Engine / Двигатель)",
+      "defectType": "4.01 Short circuiting / Короткое замыкание",
+      "descr": "Отопитель салона не работает",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023173"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00017430",
       "raised": "2026-11-24",
@@ -10954,19 +10967,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023168"
-    },
-    {
-      "asset": "DZ016",
-      "defect": "DD-00017383",
-      "raised": "2026-11-24",
-      "system": "DZ016.DRS.ENG (Engine / Двигатель)",
-      "defectType": "4.01 Short circuiting / Короткое замыкание",
-      "descr": "Отопитель салона не работает",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023173"
     },
     {
       "asset": "EX022",
@@ -102679,9 +102679,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-11",
-      "planStartDt": "2026-12-11T00:00:00",
-      "planEnd": "2026-12-11",
+      "planStart": "2026-12-12",
+      "planStartDt": "2026-12-12T00:00:00",
+      "planEnd": "2026-12-12",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
