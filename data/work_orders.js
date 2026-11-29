@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T09:42:45+00:00",
+  "generated": "2026-11-29T10:02:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6822,6 +6822,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023661"
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00017718",
+      "raised": "2026-11-29",
+      "system": "GR004.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы рулевой тяги",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023640"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -6978,19 +6991,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV069",
-      "defect": "DD-00017731",
-      "raised": "2026-11-29",
-      "system": "LV069.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Необходимо установить световой прожектор.",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": null
-    },
-    {
       "asset": "LV019",
       "defect": "DD-00017728",
       "raised": "2026-11-29",
@@ -7002,6 +7002,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023660"
+    },
+    {
+      "asset": "LV069",
+      "defect": "DD-00017731",
+      "raised": "2026-11-29",
+      "system": "LV069.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Необходимо установить световой прожектор.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023662"
     },
     {
       "asset": "EX009",
@@ -7028,19 +7041,6 @@ window.CM_WO_DATA = {
       "by": "Maksat Shakhmurat",
       "regBy": "Maksat Shakhmurat",
       "wo": "WO-023642"
-    },
-    {
-      "asset": "GR004",
-      "defect": "DD-00017718",
-      "raised": "2026-11-29",
-      "system": "GR004.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы рулевой тяги",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023640"
     },
     {
       "asset": "TK146",
