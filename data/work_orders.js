@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T19:52:58+00:00",
+  "generated": "2026-11-29T20:12:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -701,7 +701,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-27",
       "detected": "2026-11-27",
-      "planStart": "2026-12-08",
+      "planStart": "2026-12-09",
       "closed": null,
       "asset": "DZ008",
       "defect": "DD-00017589",
@@ -727,7 +727,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-27",
       "detected": "2026-11-27",
-      "planStart": "2026-12-08",
+      "planStart": "2026-12-09",
       "closed": null,
       "asset": "DZ008",
       "defect": "DD-00017587",
@@ -12542,19 +12542,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023020"
     },
     {
-      "asset": "GR004",
-      "defect": "DD-00017262",
-      "raised": "2026-11-21",
-      "system": "GR004.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "открутилась гайка ступицы",
-      "status": "Completed",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023180"
-    },
-    {
       "asset": "TK119",
       "defect": "DD-00017253",
       "raised": "2026-11-21",
@@ -12852,6 +12839,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023433"
+    },
+    {
+      "asset": "GR004",
+      "defect": "DD-00017262",
+      "raised": "2026-11-21",
+      "system": "GR004.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "открутилась гайка ступицы",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023180"
     },
     {
       "asset": "TK010",
@@ -45071,7 +45071,7 @@ window.CM_WO_DATA = {
       "asset": "DZ021",
       "defect": "DD-00014588",
       "raised": "2026-10-12",
-      "system": "Бульдозер гусеничный SHANTUI SD60-C5 VIN CHSDA60AKSC000312/Dozer track Shantui SD60-C5",
+      "system": "DZ021 SD60-C5 SHANTUI",
       "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
       "descr": "Не исправность автономного отопителя",
       "status": "Registered",
