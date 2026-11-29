@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T14:52:44+00:00",
+  "generated": "2026-11-29T15:07:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6601,17 +6601,56 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "TK148",
+      "defect": "DD-00017743",
+      "raised": "2026-11-30",
+      "system": "TK148.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Обрыв подножки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023673"
+    },
+    {
+      "asset": "DZ016",
+      "defect": "DD-00017744",
+      "raised": "2026-11-30",
+      "system": "DZ016.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка ОЖ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023674"
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00017745",
+      "raised": "2026-11-30",
+      "system": "EX019.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт ковша с заменой изношенных элементов",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
       "asset": "TK005",
       "defect": "DD-00017742",
       "raised": "2026-11-30",
       "system": "TK005.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Замена рулевой продольной тяги. Шпильки на колесе излом 2 шт.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
+      "wo": "WO-023672"
     },
     {
       "asset": "BS007",
@@ -9266,6 +9305,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023316"
     },
     {
+      "asset": "DZ006",
+      "defect": "DD-00017553",
+      "raised": "2026-11-26",
+      "system": "DZ006.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ ножей отвала",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023443"
+    },
+    {
       "asset": "TK150",
       "defect": "DD-00017542",
       "raised": "2026-11-26",
@@ -9576,19 +9628,6 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023299"
-    },
-    {
-      "asset": "DZ006",
-      "defect": "DD-00017553",
-      "raised": "2026-11-26",
-      "system": "DZ006.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ ножей отвала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-023443"
     },
     {
       "asset": "TK004",
