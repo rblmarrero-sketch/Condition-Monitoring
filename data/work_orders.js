@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T12:27:38+00:00",
+  "generated": "2026-11-29T12:42:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7043,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00017738",
+      "raised": "2026-11-29",
+      "system": "CR002.HS.HOS (Hoses & Piping / Шланги и трубки)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Разрыв корда РВД дополнительного гидравлического насоса",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023669"
+    },
+    {
       "asset": "LV038",
       "defect": "DD-00017736",
       "raised": "2026-11-29",
@@ -7706,6 +7719,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023552"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00017671",
+      "raised": "2026-11-28",
+      "system": "CR002.HS.HOS (Hoses & Piping / Шланги и трубки)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Нарушение герметичности РВД гидравлического распределителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023586"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017633",
       "raised": "2026-11-28",
@@ -7912,19 +7938,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023554"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00017671",
-      "raised": "2026-11-28",
-      "system": "CR002.HS.HOS (Hoses & Piping / Шланги и трубки)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Нарушение герметичности РВД гидравлического распределителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-023586"
     },
     {
       "asset": "TK038",
