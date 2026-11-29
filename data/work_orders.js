@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T11:57:46+00:00",
+  "generated": "2026-11-29T12:12:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7043,19 +7043,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV050",
-      "defect": "DD-00017737",
-      "raised": "2026-11-29",
-      "system": "LV050.DRS.ENG (Engine / Двигатель)",
-      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
-      "descr": "Утепление моторного отсека",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
       "asset": "LV038",
       "defect": "DD-00017736",
       "raised": "2026-11-29",
@@ -7093,6 +7080,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023660"
+    },
+    {
+      "asset": "LV050",
+      "defect": "DD-00017737",
+      "raised": "2026-11-29",
+      "system": "LV050.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Утепление моторного отсека",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023668"
     },
     {
       "asset": "LV069",
