@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T16:57:39+00:00",
+  "generated": "2026-11-29T17:17:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6666,6 +6666,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BS020",
+      "defect": "DD-00017751",
+      "raised": "2026-11-30",
+      "system": "BS020.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает автономный отопитель в пассажирском салоне.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023680"
+    },
+    {
       "asset": "TK005",
       "defect": "DD-00017742",
       "raised": "2026-11-30",
@@ -6677,6 +6690,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023672"
+    },
+    {
+      "asset": "CN005",
+      "defect": "DD-00017750",
+      "raised": "2026-11-30",
+      "system": "CN005.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает отопитель в кабине водителя.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023678"
     },
     {
       "asset": "BS007",
@@ -7004,6 +7030,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023637"
     },
     {
+      "asset": "DZ020",
+      "defect": "DD-00017708",
+      "raised": "2026-11-29",
+      "system": "DZ020.CH.TEN (Track Tension System / Натяжение гусениц)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Натяжка гусянки /Диагностика натяжителя гусеничной ленты",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023625"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -7082,19 +7121,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK033",
-      "defect": "DD-00017749",
-      "raised": "2026-11-29",
-      "system": "TK033.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Корпус редуктора заднего моста, кронштейн глушителя, задний бампер сварочные работы",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
       "asset": "TK035",
       "defect": "DD-00017713",
       "raised": "2026-11-29",
@@ -7158,6 +7184,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00017749",
+      "raised": "2026-11-29",
+      "system": "TK033.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Корпус редуктора заднего моста, кронштейн глушителя, задний бампер сварочные работы",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023679"
     },
     {
       "asset": "LV069",
@@ -7288,19 +7327,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023631"
-    },
-    {
-      "asset": "DZ020",
-      "defect": "DD-00017708",
-      "raised": "2026-11-29",
-      "system": "DZ020.CH.TEN (Track Tension System / Натяжение гусениц)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Натяжка гусянки /Диагностика натяжителя гусеничной ленты",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023625"
     },
     {
       "asset": "CD006",
