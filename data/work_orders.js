@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T06:27:57+00:00",
+  "generated": "2026-11-29T06:42:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 477,
+  "duplicateRowsCollapsed": 478,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6793,6 +6793,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "CN015",
+      "defect": "DD-00017722",
+      "raised": "2026-11-29",
+      "system": "CN015.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "лом листа рессоры.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "CN015",
+      "defect": "DD-00017723",
+      "raised": "2026-11-29",
+      "system": "CN015.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки с гидросистемы",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -37853,19 +37879,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ012",
-      "defect": "DD-00015220",
-      "raised": "2026-10-20",
-      "system": "DZ012.DRS.FUE.LIN (Fuel Lines / Топливопроводы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь из РВД обратной линии топливной системы",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
       "asset": "EX002",
       "defect": "DD-00015214",
       "raised": "2026-10-20",
@@ -37916,6 +37929,19 @@ window.CM_WO_DATA = {
       "by": "Roman Besedovskiy",
       "regBy": "Беседовский Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "DZ012",
+      "defect": "DD-00015220",
+      "raised": "2026-10-20",
+      "system": "DZ012.DRS.FUE.LIN (Fuel Lines / Топливопроводы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь из РВД обратной линии топливной системы",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-023656"
     },
     {
       "asset": "DZ012",
@@ -57288,19 +57314,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK172",
-      "defect": "DD-00012135",
-      "raised": "2026-09-05",
-      "system": "TRUCK, ROAD UTILITY VEHICLE, URAL 4320-6952-72, TK172",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Саморазряд АКБ ¶",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Сабитов Ильшат Рашидович",
-      "wo": null
-    },
-    {
       "asset": "DZ012",
       "defect": "DD-00012125",
       "raised": "2026-09-05",
@@ -57311,6 +57324,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
+      "wo": null
+    },
+    {
+      "asset": "TK172",
+      "defect": "DD-00012135",
+      "raised": "2026-09-05",
+      "system": "TRUCK, ROAD UTILITY VEHICLE, URAL 4320-6952-72, TK172",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Саморазряд АКБ ¶",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
       "wo": null
     },
     {
@@ -57489,11 +57515,11 @@ window.CM_WO_DATA = {
       "system": "DZ012.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла с клапанных крышек ДВС",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
-      "wo": null
+      "wo": "WO-023655"
     },
     {
       "asset": "TK104",
@@ -57809,19 +57835,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ012",
-      "defect": "DD-00011362",
-      "raised": "2026-08-22",
-      "system": "DZ012.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Растрескивание воздушного патрубка турбокомпрессора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "DZ012",
       "defect": "DD-00011371",
       "raised": "2026-08-22",
       "system": "DZ012.DRS.FD (Final Drives / Конечные передачи)",
@@ -57871,6 +57884,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": null
+    },
+    {
+      "asset": "DZ012",
+      "defect": "DD-00011362",
+      "raised": "2026-08-22",
+      "system": "DZ012.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Растрескивание воздушного патрубка турбокомпрессора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-023654"
     },
     {
       "asset": "DZ012",
@@ -59096,19 +59122,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK010",
-      "defect": "DD-00010485",
-      "raised": "2026-08-09",
-      "system": "TK010.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь радиатора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "TK010",
       "defect": "DD-00010489",
       "raised": "2026-08-09",
       "system": "TK010.CH.HS (Hydraulic System / Гидравлическая система)",
@@ -59127,6 +59140,19 @@ window.CM_WO_DATA = {
       "system": "TK010.CH.SU (Suspension / Подвеска)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Износ передних амортизаторов",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "TK010",
+      "defect": "DD-00010485",
+      "raised": "2026-08-09",
+      "system": "TK010.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь радиатора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -102273,7 +102299,7 @@ window.CM_WO_DATA = {
       ],
       "priority": "P3 Planned (PM)",
       "woStatus": null,
-      "cmmsStatus": null,
+      "cmmsStatus": "Registered",
       "open": true,
       "planStart": null,
       "planStartDt": null,
@@ -107036,15 +107062,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-26",
       "planStartDt": "2026-11-26T00:00:00",
       "planEnd": "2026-11-26",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-26",
+      "actualStartDt": "2026-11-26T00:00:00",
+      "actualEnd": "2026-11-26"
     },
     {
       "equip": "EX007",
@@ -129992,15 +130018,15 @@ window.CM_WO_DATA = {
       "cmLabel": "2000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-24",
       "planStartDt": "2026-11-24T00:00:00",
       "planEnd": "2026-11-24",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-24",
+      "actualStartDt": "2026-11-24T07:00:00",
+      "actualEnd": "2026-11-24"
     },
     {
       "equip": "GE109",
@@ -145096,7 +145122,7 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
+      "woStatus": "CNF",
       "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-11-26",
@@ -150095,15 +150121,15 @@ window.CM_WO_DATA = {
         "TB"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-24",
       "planStartDt": "2026-11-24T00:00:00",
       "planEnd": "2026-11-24",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-24",
+      "actualStartDt": "2026-11-24T07:00:00",
+      "actualEnd": "2026-11-25"
     },
     {
       "equip": "TK003",
@@ -152210,15 +152236,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-25",
       "planStartDt": "2026-11-25T00:00:00",
       "planEnd": "2026-11-25",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-27",
+      "actualStartDt": "2026-11-27T07:00:00",
+      "actualEnd": "2026-11-27"
     },
     {
       "equip": "TK029",
@@ -155538,15 +155564,15 @@ window.CM_WO_DATA = {
         "TB"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-27",
       "planStartDt": "2026-11-27T00:00:00",
       "planEnd": "2026-11-27",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-24",
+      "actualStartDt": "2026-11-24T19:00:00",
+      "actualEnd": "2026-11-25"
     },
     {
       "equip": "TK039",
@@ -196779,15 +196805,15 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-25",
       "planStartDt": "2026-11-25T00:00:00",
       "planEnd": "2026-11-25",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-26",
+      "actualStartDt": "2026-11-26T07:00:00",
+      "actualEnd": "2026-11-26"
     },
     {
       "equip": "TK167",

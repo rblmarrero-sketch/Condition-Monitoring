@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T06:27:57+00:00",
+  "generated": "2026-11-29T06:42:57+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -179,20 +179,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "TK002": [
-      {
-        "wo": "WO-022806",
-        "hours": 4000,
-        "types": [
-          "FC",
-          "INSP",
-          "MP",
-          "TB"
-        ],
-        "plan": "2026-11-24",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "TK003": [
       {
         "wo": "WO-018002",
@@ -247,17 +233,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "TK027": [
-      {
-        "wo": "WO-022804",
-        "hours": 500,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-11-25",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "TK033": [
       {
         "wo": "WO-022803",
@@ -282,20 +257,6 @@
           "MP"
         ],
         "plan": "2026-11-26",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK038": [
-      {
-        "wo": "WO-022801",
-        "hours": 4000,
-        "types": [
-          "FC",
-          "INSP",
-          "MP",
-          "TB"
-        ],
-        "plan": "2026-11-27",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -2889,12 +2850,12 @@
       "type": "4000 Hours service Planned",
       "hours": 4000,
       "plan": "2026-11-27",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-25"
     },
     {
       "wo": "WO-021946",
@@ -3051,12 +3012,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-11-26",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-26"
     },
     {
       "wo": "WO-022063",
@@ -3285,12 +3246,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-11-25",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-27"
     },
     {
       "wo": "WO-021953",
@@ -3357,12 +3318,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-11-25",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-26"
     },
     {
       "wo": "WO-021985",
@@ -3447,12 +3408,12 @@
       "type": "2000 Hours service Planned",
       "hours": 2000,
       "plan": "2026-11-24",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-24"
     },
     {
       "wo": "WO-022815",
@@ -3519,12 +3480,12 @@
       "type": "4000 Hours service Planned",
       "hours": 4000,
       "plan": "2026-11-24",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-25"
     },
     {
       "wo": "WO-022802",
@@ -29853,6 +29814,22 @@
       "x": "Ремонт электропроводки"
     },
     {
+      "d": "DD-00017722",
+      "u": "CN015",
+      "s": "CN015.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-11-29",
+      "x": "лом листа рессоры."
+    },
+    {
+      "d": "DD-00017723",
+      "u": "CN015",
+      "s": "CN015.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P4",
+      "r": "2026-11-29",
+      "x": "Устранение утечки с гидросистемы"
+    },
+    {
       "d": "DD-00017719",
       "u": "GE052",
       "s": "GE052.DRS.ENG (Engine / Двигатель)",
@@ -36941,14 +36918,6 @@
       "x": "замена РВД с бачка на насос ГУР"
     },
     {
-      "d": "DD-00015220",
-      "u": "DZ012",
-      "s": "DZ012.DRS.FUE.LIN (Fuel Lines / Топливопроводы)",
-      "p": "P4",
-      "r": "2026-10-20",
-      "x": "Течь из РВД обратной линии топливной системы"
-    },
-    {
       "d": "DD-00015214",
       "u": "EX002",
       "s": "EX002.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -36979,6 +36948,14 @@
       "p": "P4",
       "r": "2026-10-20",
       "x": "Была проведенна дефектовка АКПП, по результатам данной инспекции АКПП нуждается "
+    },
+    {
+      "d": "DD-00015220",
+      "u": "DZ012",
+      "s": "DZ012.DRS.FUE.LIN (Fuel Lines / Топливопроводы)",
+      "p": "P4",
+      "r": "2026-10-20",
+      "x": "Течь из РВД обратной линии топливной системы"
     },
     {
       "d": "DD-00011373",
