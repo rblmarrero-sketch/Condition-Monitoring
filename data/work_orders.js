@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T17:17:44+00:00",
+  "generated": "2026-11-29T17:32:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6653,6 +6653,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023677"
     },
     {
+      "asset": "CN013",
+      "defect": "DD-00017755",
+      "raised": "2026-11-30",
+      "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Самопроизвольное подруливание задней оси",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "CN013",
+      "defect": "DD-00017753",
+      "raised": "2026-11-30",
+      "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь сальника аутригера",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "EX019",
       "defect": "DD-00017745",
       "raised": "2026-11-30",
@@ -6664,6 +6690,45 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": null
+    },
+    {
+      "asset": "TK036",
+      "defect": "DD-00017754",
+      "raised": "2026-11-30",
+      "system": "TK036.DRS.CLU (Clutch / Сцепление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Сцепление отсутствует. Нет свободного хода педали",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023682"
+    },
+    {
+      "asset": "TK096",
+      "defect": "DD-00017752",
+      "raised": "2026-11-30",
+      "system": "TK096.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает освещение в насосном отсеке. Не работает фен в кабине.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023681"
+    },
+    {
+      "asset": "TR002",
+      "defect": "DD-00017756",
+      "raised": "2026-11-30",
+      "system": "TR002.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
+      "descr": "Неисправность в работе задних фонарей",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023683"
     },
     {
       "asset": "BS020",
@@ -7043,6 +7108,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023625"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00017738",
+      "raised": "2026-11-29",
+      "system": "CR002.HS.HOS (Hoses & Piping / Шланги и трубки)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Разрыв корда РВД дополнительного гидравлического насоса",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023669"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00017749",
+      "raised": "2026-11-29",
+      "system": "TK033.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Корпус редуктора заднего моста, кронштейн глушителя, задний бампер сварочные работы",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023679"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -7186,19 +7277,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK033",
-      "defect": "DD-00017749",
-      "raised": "2026-11-29",
-      "system": "TK033.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Корпус редуктора заднего моста, кронштейн глушителя, задний бампер сварочные работы",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023679"
-    },
-    {
       "asset": "LV069",
       "defect": "DD-00017731",
       "raised": "2026-11-29",
@@ -7210,19 +7288,6 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023662"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00017738",
-      "raised": "2026-11-29",
-      "system": "CR002.HS.HOS (Hoses & Piping / Шланги и трубки)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Разрыв корда РВД дополнительного гидравлического насоса",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-023669"
     },
     {
       "asset": "LV038",
@@ -58289,19 +58354,6 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -58390,6 +58442,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -59473,6 +59538,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK010",
+      "defect": "DD-00010485",
+      "raised": "2026-08-09",
+      "system": "TK010.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь радиатора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "TK010",
       "defect": "DD-00010489",
       "raised": "2026-08-09",
       "system": "TK010.CH.HS (Hydraulic System / Гидравлическая система)",
@@ -59491,19 +59569,6 @@ window.CM_WO_DATA = {
       "system": "TK010.CH.SU (Suspension / Подвеска)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Износ передних амортизаторов",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "TK010",
-      "defect": "DD-00010485",
-      "raised": "2026-08-09",
-      "system": "TK010.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь радиатора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -59745,8 +59810,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59758,8 +59823,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
