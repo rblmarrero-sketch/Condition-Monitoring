@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T04:27:48+00:00",
+  "generated": "2026-11-29T04:42:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -448,8 +448,8 @@ window.CM_WO_DATA = {
     "planStart": 0
   },
   "cmCauseFrom": {
-    "wo": 138,
-    "wr": 98,
+    "wo": 140,
+    "wr": 96,
     "cert": 0,
     "none": 0
   },
@@ -701,7 +701,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-27",
       "detected": "2026-11-27",
-      "planStart": null,
+      "planStart": "2026-12-08",
       "closed": null,
       "asset": "DZ008",
       "defect": "DD-00017589",
@@ -711,15 +711,15 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "cause": "Фитинг/штуцер ослаб",
-      "causeFrom": "wr",
+      "causeFrom": "wo",
       "descr": "Течь РВД рыхлителя.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-023633",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -857,7 +857,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-26",
       "detected": "2026-11-26",
-      "planStart": null,
+      "planStart": "2026-12-09",
       "closed": null,
       "asset": "DZ006",
       "defect": "DD-00017518",
@@ -867,15 +867,15 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "cause": "Поврежден шланга/линии",
-      "causeFrom": "wr",
+      "causeFrom": "wo",
       "descr": "Течь РВД гидроцилиндра рыхлителя.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-023632",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -6692,6 +6692,71 @@ window.CM_WO_DATA = {
       "wo": "WO-023624"
     },
     {
+      "asset": "BS015",
+      "defect": "DD-00017690",
+      "raised": "2026-11-29",
+      "system": "BS015.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает отопитель в пассажирском салоне.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023605"
+    },
+    {
+      "asset": "CN019",
+      "defect": "DD-00017694",
+      "raised": "2026-11-29",
+      "system": "CN019.OC.GL (Glass / Стекла)",
+      "defectType": "4.22 Wiper/washer circuit fault / Неисправность стеклоочистителя/омывателя",
+      "descr": "Не работает стеклоочиститель.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023609"
+    },
+    {
+      "asset": "LV078",
+      "defect": "DD-00017693",
+      "raised": "2026-11-29",
+      "system": "LV078.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Не работают фары - ближний свет.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023608"
+    },
+    {
+      "asset": "BS019",
+      "defect": "DD-00017692",
+      "raised": "2026-11-29",
+      "system": "BS019.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Неисправность наружного освещения.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023607"
+    },
+    {
+      "asset": "CN015",
+      "defect": "DD-00017695",
+      "raised": "2026-11-29",
+      "system": "CN015.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": "Неисправность поворотников.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023610"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -6822,19 +6887,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023611"
     },
     {
-      "asset": "BS015",
-      "defect": "DD-00017690",
-      "raised": "2026-11-29",
-      "system": "BS015.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не работает отопитель в пассажирском салоне.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023605"
-    },
-    {
       "asset": "LV021",
       "defect": "DD-00017701",
       "raised": "2026-11-29",
@@ -6861,19 +6913,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023615"
     },
     {
-      "asset": "CN015",
-      "defect": "DD-00017695",
-      "raised": "2026-11-29",
-      "system": "CN015.ELS.AS (Alarm System / Система сигнализации)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": "Неисправность поворотников.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023610"
-    },
-    {
       "asset": "LS043",
       "defect": "DD-00017688",
       "raised": "2026-11-29",
@@ -6885,32 +6924,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-023602"
-    },
-    {
-      "asset": "CN019",
-      "defect": "DD-00017694",
-      "raised": "2026-11-29",
-      "system": "CN019.OC.GL (Glass / Стекла)",
-      "defectType": "4.22 Wiper/washer circuit fault / Неисправность стеклоочистителя/омывателя",
-      "descr": "Не работает стеклоочиститель.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023609"
-    },
-    {
-      "asset": "LV078",
-      "defect": "DD-00017693",
-      "raised": "2026-11-29",
-      "system": "LV078.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Не работают фары - ближний свет.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023608"
     },
     {
       "asset": "DZ018",
@@ -6937,19 +6950,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023601"
-    },
-    {
-      "asset": "BS019",
-      "defect": "DD-00017692",
-      "raised": "2026-11-29",
-      "system": "BS019.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Неисправность наружного освещения.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023607"
     },
     {
       "asset": "DZ006",
@@ -7992,6 +7992,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023499"
     },
     {
+      "asset": "DZ014",
+      "defect": "DD-00017604",
+      "raised": "2026-11-27",
+      "system": "DZ014.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Не запускается ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023487"
+    },
+    {
       "asset": "TK103",
       "defect": "DD-00017596",
       "raised": "2026-11-27",
@@ -8302,19 +8315,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
-    },
-    {
-      "asset": "DZ014",
-      "defect": "DD-00017604",
-      "raised": "2026-11-27",
-      "system": "DZ014.ELS.STM (Starter Motor / Стартер)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Не запускается ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023487"
     },
     {
       "asset": "CD001",
@@ -8759,6 +8759,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023466"
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00017561",
+      "raised": "2026-11-26",
+      "system": "GR004.DRS.AXL (Axles / Мосты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ стопорного кольца вала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023451"
+    },
+    {
       "asset": "LV050",
       "defect": "DD-00017557",
       "raised": "2026-11-26",
@@ -8889,32 +8902,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ005",
-      "defect": "DD-00017547",
-      "raised": "2026-11-26",
-      "system": "DZ005.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Большие люфты в балансирной балке",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "DZ005",
-      "defect": "DD-00017548",
-      "raised": "2026-11-26",
-      "system": "DZ005.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Утранить люфты в гидроцилиндрах отвала",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "LV022",
       "defect": "DD-00017533",
       "raised": "2026-11-26",
@@ -8954,17 +8941,17 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GR004",
-      "defect": "DD-00017561",
+      "asset": "DZ005",
+      "defect": "DD-00017548",
       "raised": "2026-11-26",
-      "system": "GR004.DRS.AXL (Axles / Мосты)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ стопорного кольца вала",
+      "system": "DZ005.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Утранить люфты в гидроцилиндрах отвала",
       "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023451"
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023438"
     },
     {
       "asset": "DR008",
@@ -9017,6 +9004,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023426"
+    },
+    {
+      "asset": "DZ005",
+      "defect": "DD-00017547",
+      "raised": "2026-11-26",
+      "system": "DZ005.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Большие люфты в балансирной балке",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023437"
     },
     {
       "asset": "EX007",
@@ -57345,19 +57345,6 @@ window.CM_WO_DATA = {
       "raised": "2026-08-31",
       "system": "DZ008.CH.TEN (Track Tension System / Натяжение гусениц)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Диагностика/ремонт натяжителя гусеницы",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
-      "asset": "DZ008",
-      "defect": "DD-00011831",
-      "raised": "2026-08-31",
-      "system": "DZ008.ELS (Electrical System / Электросистема)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
       "descr": "Диагностика/ремонт натяжителя гусеницы",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
