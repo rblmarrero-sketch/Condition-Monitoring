@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T20:57:42+00:00",
+  "generated": "2026-11-29T21:17:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6575,6 +6575,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK004",
+      "defect": "DD-00017758",
+      "raised": "2026-11-30",
+      "system": "TK004.DRS.ENG (Engine / Двигатель)",
+      "defectType": "3.07 Actuator / control valve fault / Отказ исполнительного механизма / регулирующего клапана",
+      "descr": "Замена клапана турбокомпрессора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023686"
+    },
+    {
       "asset": "TK096",
       "defect": "DD-00017752",
       "raised": "2026-11-30",
@@ -10059,19 +10072,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GR014",
-      "defect": "DD-00017487",
-      "raised": "2026-11-25",
-      "system": "GR014.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена ножей отвала и 1 сохи рыхлителя",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
       "asset": "TK016",
       "defect": "DD-00017473",
       "raised": "2026-11-25",
@@ -10278,6 +10278,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "GR014",
+      "defect": "DD-00017487",
+      "raised": "2026-11-25",
+      "system": "GR014.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется замена ножей отвала и 1 сохи рыхлителя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023685"
     },
     {
       "asset": "GE025",
@@ -17495,6 +17508,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022917"
     },
     {
+      "asset": "LV017",
+      "defect": "DD-00016877",
+      "raised": "2026-11-14",
+      "system": "LV017.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "диагностика и ремонт актуаторов РКП\\переднего дифференциала.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022919"
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00016883",
       "raised": "2026-11-14",
@@ -17688,19 +17714,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022932"
-    },
-    {
-      "asset": "LV017",
-      "defect": "DD-00016877",
-      "raised": "2026-11-14",
-      "system": "LV017.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "диагностика и ремонт актуаторов РКП\\переднего дифференциала.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022919"
     },
     {
       "asset": "DZ022",
@@ -18990,6 +19003,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022460"
     },
     {
+      "asset": "LD010",
+      "defect": "DD-00016755",
+      "raised": "2026-11-12",
+      "system": "LD010.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Инспекция при передаче техники от ХСК в ГДК",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022920"
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00016773",
       "raised": "2026-11-12",
@@ -19183,19 +19209,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022921"
-    },
-    {
-      "asset": "LD010",
-      "defect": "DD-00016755",
-      "raised": "2026-11-12",
-      "system": "LD010.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Инспекция при передаче техники от ХСК в ГДК",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022920"
     },
     {
       "asset": "LS066",
