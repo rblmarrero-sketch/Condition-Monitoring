@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T19:23:06+00:00",
+  "generated": "2026-11-29T19:37:56+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -3032,7 +3032,7 @@
       "raised": "2026-11-26",
       "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "hours": null,
-      "plan": "2026-12-09",
+      "plan": "2026-12-08",
       "status": "Elimination scheduled",
       "request": "DD-00017518",
       "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
