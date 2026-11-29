@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T08:27:39+00:00",
+  "generated": "2026-11-29T08:42:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6770,6 +6770,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023630"
     },
     {
+      "asset": "HX048",
+      "defect": "DD-00017724",
+      "raised": "2026-11-29",
+      "system": "HX048.DRS.EM (Electric Motor / Электродвигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Не воспламеняется. Активирован индикатор неисправности горелки.",
+      "status": "Registered",
+      "priority": "P1 Breakdown",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": null
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -7525,11 +7538,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK167",
-      "defect": "DD-00017631",
+      "defect": "DD-00017633",
       "raised": "2026-11-28",
-      "system": "TK167.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь сальника ступицы",
+      "system": "TK167.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Не работает донный клапан",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -7538,11 +7551,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK167",
-      "defect": "DD-00017633",
+      "defect": "DD-00017631",
       "raised": "2026-11-28",
-      "system": "TK167.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Не работает донный клапан",
+      "system": "TK167.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь сальника ступицы",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
