@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T16:27:45+00:00",
+  "generated": "2026-11-29T16:42:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6640,6 +6640,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023676"
     },
     {
+      "asset": "TK150",
+      "defect": "DD-00017748",
+      "raised": "2026-11-30",
+      "system": "TK150.ELS (Electrical System / Электросистема)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Ремонт камеры заднего вида",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023677"
+    },
+    {
       "asset": "EX019",
       "defect": "DD-00017745",
       "raised": "2026-11-30",
@@ -6978,6 +6991,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023671"
     },
     {
+      "asset": "EX009",
+      "defect": "DD-00017716",
+      "raised": "2026-11-29",
+      "system": "EX009.OC.HE (Heating / Отопление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь антифриза со шланга ПЖД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023637"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -7053,6 +7079,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00017749",
+      "raised": "2026-11-29",
+      "system": "TK033.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Корпус редуктора заднего моста, кронштейн глушителя, задний бампер сварочные работы",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -7197,19 +7236,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023668"
-    },
-    {
-      "asset": "EX009",
-      "defect": "DD-00017716",
-      "raised": "2026-11-29",
-      "system": "EX009.OC.HE (Heating / Отопление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь антифриза со шланга ПЖД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023637"
     },
     {
       "asset": "CN024.SS",
