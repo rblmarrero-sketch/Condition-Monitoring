@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-29T02:47:47+00:00",
+  "generated": "2026-11-29T03:02:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6692,6 +6692,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023624"
     },
     {
+      "asset": "TK151",
+      "defect": "DD-00017710",
+      "raised": "2026-11-29",
+      "system": "TK151.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00017696",
       "raised": "2026-11-29",
@@ -8174,6 +8187,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023531"
     },
     {
+      "asset": "TK034",
+      "defect": "DD-00017599",
+      "raised": "2026-11-27",
+      "system": "TK034.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "Регулировка сцепления",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023482"
+    },
+    {
       "asset": "TK166",
       "defect": "DD-00017585",
       "raised": "2026-11-27",
@@ -8263,19 +8289,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023485"
-    },
-    {
-      "asset": "TK034",
-      "defect": "DD-00017599",
-      "raised": "2026-11-27",
-      "system": "TK034.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
-      "descr": "Регулировка сцепления",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023482"
     },
     {
       "asset": "LV081",
@@ -8798,25 +8811,25 @@ window.CM_WO_DATA = {
       "wo": "WO-023436"
     },
     {
-      "asset": "TK150",
-      "defect": "DD-00017542",
-      "raised": "2026-11-26",
-      "system": "TK150.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется замена радиатора",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK156",
       "defect": "DD-00017526",
       "raised": "2026-11-26",
       "system": "TK156.DRS (Drive System / Система передачи)",
       "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
       "descr": "Отказ КПП/Отсутсвует переключение передач",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023316"
+    },
+    {
+      "asset": "TK150",
+      "defect": "DD-00017542",
+      "raised": "2026-11-26",
+      "system": "TK150.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена радиатора",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
@@ -13075,6 +13088,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022991"
     },
     {
+      "asset": "DZ003",
+      "defect": "DD-00017187",
+      "raised": "2026-11-20",
+      "system": "DZ003.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Лопнулс стекла",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-023023"
+    },
+    {
       "asset": "TK035",
       "defect": "DD-00017211",
       "raised": "2026-11-20",
@@ -13151,19 +13177,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022999"
-    },
-    {
-      "asset": "DZ003",
-      "defect": "DD-00017187",
-      "raised": "2026-11-20",
-      "system": "DZ003.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Лопнулс стекла",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-023023"
     },
     {
       "asset": "CN001",
@@ -30183,6 +30196,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022378"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00015814",
+      "raised": "2026-10-28",
+      "system": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена ДВС, гидромотора",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022376"
+    },
+    {
       "asset": "TK029",
       "defect": "DD-00015812",
       "raised": "2026-10-28",
@@ -30298,19 +30324,6 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-021552"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00015814",
-      "raised": "2026-10-28",
-      "system": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена ДВС, гидромотора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022376"
     },
     {
       "asset": "EX009",
@@ -34824,6 +34837,32 @@ window.CM_WO_DATA = {
       "wo": "WO-022414"
     },
     {
+      "asset": "EX015",
+      "defect": "DD-00015460",
+      "raised": "2026-10-23",
+      "system": "EX015.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Запотевание РВД на правом гидрораспределителе",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-020949"
+    },
+    {
+      "asset": "EX015",
+      "defect": "DD-00015458",
+      "raised": "2026-10-23",
+      "system": "EX015.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Запотевание РВД на пилотном фильтре",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-020948"
+    },
+    {
       "asset": "EX016",
       "defect": "DD-00015495",
       "raised": "2026-10-23",
@@ -34887,32 +34926,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023421"
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00015460",
-      "raised": "2026-10-23",
-      "system": "EX015.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Запотевание РВД на правом гидрораспределителе",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-020949"
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00015458",
-      "raised": "2026-10-23",
-      "system": "EX015.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Запотевание РВД на пилотном фильтре",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-020948"
     },
     {
       "asset": "TK112",
@@ -37619,6 +37632,19 @@ window.CM_WO_DATA = {
       "wo": "WO-021488"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00015211",
+      "raised": "2026-10-20",
+      "system": "EX005.CH.BOO (Boom / Стрела)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Зашимить палец стрела-рукоять",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022375"
+    },
+    {
       "asset": "TK007",
       "defect": "DD-00015230",
       "raised": "2026-10-20",
@@ -37747,19 +37773,6 @@ window.CM_WO_DATA = {
       "by": "Roman Besedovskiy",
       "regBy": "Беседовский Роман Иванович",
       "wo": null
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00015211",
-      "raised": "2026-10-20",
-      "system": "EX005.CH.BOO (Boom / Стрела)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Зашимить палец стрела-рукоять",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022375"
     },
     {
       "asset": "CN013",
@@ -94075,15 +94088,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-27",
       "planStartDt": "2026-11-27T00:00:00",
       "planEnd": "2026-11-27",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-27",
+      "actualStartDt": "2026-11-27T20:20:00",
+      "actualEnd": "2026-11-27"
     },
     {
       "equip": "DZ004",
@@ -99269,15 +99282,15 @@ window.CM_WO_DATA = {
         "UC"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-11-29",
-      "planStartDt": "2026-11-29T00:00:00",
-      "planEnd": "2026-11-29",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-28",
+      "planStartDt": "2026-11-28T00:00:00",
+      "planEnd": "2026-11-28",
+      "actualStart": "2026-11-28",
+      "actualStartDt": "2026-11-28T19:50:00",
+      "actualEnd": "2026-11-29"
     },
     {
       "equip": "DZ009",
@@ -184408,15 +184421,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-11-26",
-      "planStartDt": "2026-11-26T00:00:00",
-      "planEnd": "2026-11-26",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-28",
+      "planStartDt": "2026-11-28T00:00:00",
+      "planEnd": "2026-11-28",
+      "actualStart": "2026-11-28",
+      "actualStartDt": "2026-11-28T13:00:00",
+      "actualEnd": "2026-11-28"
     },
     {
       "equip": "TK124",
