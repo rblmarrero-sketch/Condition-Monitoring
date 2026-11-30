@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T03:19:39+00:00",
+  "generated": "2026-11-30T03:32:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6601,6 +6601,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK036",
+      "defect": "DD-00017766",
+      "raised": "2026-11-30",
+      "system": "TK036.DRS.CLU (Clutch / Сцепление)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "Не эффективная работа сцепления",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-023697"
+    },
+    {
       "asset": "BS001",
       "defect": "DD-00017765",
       "raised": "2026-11-30",
@@ -7095,6 +7108,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023602"
     },
     {
+      "asset": "LV019",
+      "defect": "DD-00017728",
+      "raised": "2026-11-29",
+      "system": "LV019.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Датчик давления масла ДВС замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023660"
+    },
+    {
       "asset": "HX048",
       "defect": "DD-00017724",
       "raised": "2026-11-29",
@@ -7288,19 +7314,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023666"
-    },
-    {
-      "asset": "LV019",
-      "defect": "DD-00017728",
-      "raised": "2026-11-29",
-      "system": "LV019.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Датчик давления масла ДВС замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023660"
     },
     {
       "asset": "LV050",
@@ -7914,6 +7927,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023555"
     },
     {
+      "asset": "LV005",
+      "defect": "DD-00017651",
+      "raised": "2026-11-28",
+      "system": "LV005.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Разрушение подшипника подвесного",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-023533"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017633",
       "raised": "2026-11-28",
@@ -8159,19 +8185,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023534"
-    },
-    {
-      "asset": "LV005",
-      "defect": "DD-00017651",
-      "raised": "2026-11-28",
-      "system": "LV005.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Разрушение подшипника подвесного",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-023533"
     },
     {
       "asset": "TK113",
@@ -13575,7 +13588,7 @@ window.CM_WO_DATA = {
       "system": "TK088.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла по коренному сальнику ДВС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
