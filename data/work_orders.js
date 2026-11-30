@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T06:28:06+00:00",
+  "generated": "2026-11-30T06:44:28+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -448,8 +448,8 @@ window.CM_WO_DATA = {
     "planStart": 0
   },
   "cmCauseFrom": {
-    "wo": 143,
-    "wr": 89,
+    "wo": 145,
+    "wr": 87,
     "cert": 0,
     "none": 0
   },
@@ -1195,7 +1195,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-18",
       "detected": "2026-11-18",
-      "planStart": null,
+      "planStart": "2026-12-14",
       "closed": null,
       "asset": "TK113",
       "defect": "DD-00017069",
@@ -1205,15 +1205,15 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "cause": "Износ уплотнения",
-      "causeFrom": "wr",
+      "causeFrom": "wo",
       "descr": "Течь масла соединительной муфты под двигателем правой стороны",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-023709",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -1221,7 +1221,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-18",
       "detected": "2026-11-18",
-      "planStart": null,
+      "planStart": "2026-12-14",
       "closed": null,
       "asset": "TK113",
       "defect": "DD-00017068",
@@ -1231,15 +1231,15 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "cause": "Поврежден шланга/линии",
-      "causeFrom": "wr",
+      "causeFrom": "wo",
       "descr": "Обнаружена течь технической жидкости под кабиной",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-023708",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -6653,19 +6653,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "BS011",
-      "defect": "DD-00017757",
-      "raised": "2026-11-30",
-      "system": "BS011.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Ремонт сцепления",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "EX019",
       "defect": "DD-00017745",
       "raised": "2026-11-30",
@@ -6680,29 +6667,29 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "SN003",
-      "defect": "DD-00017773",
-      "raised": "2026-11-30",
-      "system": "SN003.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Проверка регулировка и ремонт конвейерных лент",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": null
-    },
-    {
-      "asset": "SN003",
       "defect": "DD-00017772",
       "raised": "2026-11-30",
       "system": "SN003.CH.SCN (Screen / Грохот)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Сварочные работы разгрузочных лотков",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
-      "wo": null
+      "wo": "WO-023706"
+    },
+    {
+      "asset": "SN003",
+      "defect": "DD-00017773",
+      "raised": "2026-11-30",
+      "system": "SN003.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Проверка регулировка и ремонт конвейерных лент",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-023705"
     },
     {
       "asset": "TK042",
@@ -6770,6 +6757,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023692"
     },
     {
+      "asset": "BS011",
+      "defect": "DD-00017757",
+      "raised": "2026-11-30",
+      "system": "BS011.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Ремонт сцепления",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023684"
+    },
+    {
       "asset": "TK034",
       "defect": "DD-00017759",
       "raised": "2026-11-30",
@@ -6807,6 +6807,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-023689"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00017774",
+      "raised": "2026-11-30",
+      "system": "EX008.OC.SE (Seat / Сиденье)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт сиденья оператора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023710"
     },
     {
       "asset": "TK096",
@@ -56313,19 +56326,6 @@ window.CM_WO_DATA = {
       "wo": "WO-016679"
     },
     {
-      "asset": "TK114",
-      "defect": "DD-00011898",
-      "raised": "2026-09-01",
-      "system": "TK114.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Изготовление и замена РВД охлаждения тормозов",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
       "asset": "DZ017",
       "defect": "DD-00011892",
       "raised": "2026-09-01",
@@ -56337,6 +56337,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": null
+    },
+    {
+      "asset": "TK114",
+      "defect": "DD-00011898",
+      "raised": "2026-09-01",
+      "system": "TK114.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Изготовление и замена РВД охлаждения тормозов",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023711"
     },
     {
       "asset": "TK116",
