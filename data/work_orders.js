@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T13:42:42+00:00",
+  "generated": "2026-11-30T14:02:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6496,6 +6496,19 @@ window.CM_WO_DATA = {
     }
   ],
   "otherDefects": [
+    {
+      "asset": "TK169",
+      "defect": "DD-00017786",
+      "raised": "2026-12-01",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK169 HEATING",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает автономный отопитель в насосном осеке.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023723"
+    },
     {
       "asset": "TK148",
       "defect": "DD-00017743",
@@ -21811,6 +21824,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "FL002",
+      "defect": "DD-00016599",
+      "raised": "2026-11-09",
+      "system": "FL002.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт переднего моста люфт шкворней, рулевых наконечников",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022913"
+    },
+    {
       "asset": "SN002",
       "defect": "DD-00016565",
       "raised": "2026-11-09",
@@ -21887,19 +21913,6 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-022386"
-    },
-    {
-      "asset": "FL002",
-      "defect": "DD-00016599",
-      "raised": "2026-11-09",
-      "system": "FL002.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Ремонт переднего моста люфт шкворней, рулевых наконечников",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022913"
     },
     {
       "asset": "EX005",
