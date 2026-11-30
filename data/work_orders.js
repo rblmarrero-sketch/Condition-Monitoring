@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T13:27:41+00:00",
+  "generated": "2026-11-30T13:42:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6588,6 +6588,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023693"
     },
     {
+      "asset": "EX015",
+      "defect": "DD-00017780",
+      "raised": "2026-11-30",
+      "system": "EX015.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена 2 фар",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023717"
+    },
+    {
       "asset": "CN001",
       "defect": "DD-00017767",
       "raised": "2026-11-30",
@@ -6716,19 +6729,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00017780",
-      "raised": "2026-11-30",
-      "system": "EX015.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Замена 2 фар",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-023717"
     },
     {
       "asset": "EX008",
