@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T06:58:23+00:00",
+  "generated": "2026-11-30T07:12:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -29468,6 +29468,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK123",
+      "defect": "DD-00015948",
+      "raised": "2026-10-30",
+      "system": "TK123.OC.SE (Seat / Сиденье)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Не фиксируется спинка сиденья оператора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-021491"
+    },
+    {
       "asset": "CR002",
       "defect": "DD-00015987",
       "raised": "2026-10-30",
@@ -29544,19 +29557,6 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-021271"
-    },
-    {
-      "asset": "TK123",
-      "defect": "DD-00015948",
-      "raised": "2026-10-30",
-      "system": "TK123.OC.SE (Seat / Сиденье)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Не фиксируется спинка сиденья оператора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-021491"
     },
     {
       "asset": "EX021",
