@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T23:27:53+00:00",
+  "generated": "2026-11-30T23:47:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -14167,6 +14167,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022999"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00017214",
+      "raised": "2026-11-20",
+      "system": "CR003.CRS.JAW (Jaw Crusher / Щековая дробилка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещины на корпусе питмана",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-023024"
+    },
+    {
       "asset": "TK035",
       "defect": "DD-00017211",
       "raised": "2026-11-20",
@@ -14191,19 +14204,6 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-023026"
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00017214",
-      "raised": "2026-11-20",
-      "system": "CR003.CRS.JAW (Jaw Crusher / Щековая дробилка)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещины на корпусе питмана",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-023024"
     },
     {
       "asset": "TK004",
@@ -19029,6 +19029,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022662"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00016822",
+      "raised": "2026-11-13",
+      "system": "CR003.CRS.JAW (Jaw Crusher / Щековая дробилка)",
+      "defectType": "7.05 Jaw crusher jaw die wear / Износ щеки щековой дробилки",
+      "descr": "Износ дробящих плит",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-022657"
+    },
+    {
       "asset": "SN002",
       "defect": "DD-00016824",
       "raised": "2026-11-13",
@@ -19066,19 +19079,6 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-022697"
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00016822",
-      "raised": "2026-11-13",
-      "system": "CR003.CRS.JAW (Jaw Crusher / Щековая дробилка)",
-      "defectType": "7.05 Jaw crusher jaw die wear / Износ щеки щековой дробилки",
-      "descr": "Износ дробящих плит",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-022657"
     },
     {
       "asset": "LD004",
@@ -22032,6 +22032,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022404"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00016567",
+      "raised": "2026-11-09",
+      "system": "CR003.CRS.JAW (Jaw Crusher / Щековая дробилка)",
+      "defectType": "7.12 Wear of the side liners in the crushing chamber / Износ боковых футеровок камеры дробления",
+      "descr": "Износ боковых нижних футеровок камеры дробления",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-022386"
+    },
+    {
       "asset": "GE109",
       "defect": "DD-00016586",
       "raised": "2026-11-09",
@@ -22173,19 +22186,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-022192"
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00016567",
-      "raised": "2026-11-09",
-      "system": "CR003.CRS.JAW (Jaw Crusher / Щековая дробилка)",
-      "defectType": "7.12 Wear of the side liners in the crushing chamber / Износ боковых футеровок камеры дробления",
-      "descr": "Износ боковых нижних футеровок камеры дробления",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-022386"
     },
     {
       "asset": "EX005",
@@ -29767,6 +29767,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022904"
     },
     {
+      "asset": "SN003",
+      "defect": "DD-00015978",
+      "raised": "2026-10-30",
+      "system": "SN003.CH.CV (Conveyor / Конвейер)",
+      "defectType": "8.02 Conveyor belt mistracking / Смещение / увод конвейерной ленты",
+      "descr": "Ленты правого и левого конвейера смещены, нужна регулировка",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-021271"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00015945",
       "raised": "2026-10-30",
@@ -29986,19 +29999,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Murashko",
       "regBy": "Мурашко Сергей Борисович",
       "wo": "WO-021292"
-    },
-    {
-      "asset": "SN003",
-      "defect": "DD-00015978",
-      "raised": "2026-10-30",
-      "system": "SN003.CH.CV (Conveyor / Конвейер)",
-      "defectType": "8.02 Conveyor belt mistracking / Смещение / увод конвейерной ленты",
-      "descr": "Ленты правого и левого конвейера смещены, нужна регулировка",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-021271"
     },
     {
       "asset": "EX021",
@@ -134310,15 +134310,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-11-24",
-      "planStartDt": "2026-11-24T00:00:00",
-      "planEnd": "2026-11-24",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-23",
+      "planStartDt": "2026-11-23T00:00:00",
+      "planEnd": "2026-11-23",
+      "actualStart": "2026-11-23",
+      "actualStartDt": "2026-11-23T20:20:00",
+      "actualEnd": "2026-11-24"
     },
     {
       "equip": "GR014",
