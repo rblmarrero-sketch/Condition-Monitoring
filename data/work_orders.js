@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T16:57:45+00:00",
+  "generated": "2026-11-30T17:17:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6549,6 +6549,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023734"
     },
     {
+      "asset": "EX009",
+      "defect": "DD-00017794",
+      "raised": "2026-12-01",
+      "system": "EX009.CH.BUC (Bucket / Ковш)",
+      "defectType": "6.03 Structural crack / Трещина конструкции",
+      "descr": "Адаптеры ковша (трещины, сварочные работы). Футеровка ковша (частичная замена). Бокорезы ковша замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023730"
+    },
+    {
       "asset": "TK004",
       "defect": "DD-00017801",
       "raised": "2026-12-01",
@@ -6559,19 +6572,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "EX020",
-      "defect": "DD-00017802",
-      "raised": "2026-12-01",
-      "system": "EX020.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Коронки ковша №26, пальцы замена",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -6599,6 +6599,19 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
+    },
+    {
+      "asset": "EX020",
+      "defect": "DD-00017802",
+      "raised": "2026-12-01",
+      "system": "EX020.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Коронки ковша №26, пальцы замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023736"
     },
     {
       "asset": "TK035",
@@ -6638,19 +6651,6 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023731"
-    },
-    {
-      "asset": "EX009",
-      "defect": "DD-00017794",
-      "raised": "2026-12-01",
-      "system": "EX009.CH.BUC (Bucket / Ковш)",
-      "defectType": "6.03 Structural crack / Трещина конструкции",
-      "descr": "Адаптеры ковша (трещины, сварочные работы). Футеровка ковша (частичная замена). Бокорезы ковша замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023730"
     },
     {
       "asset": "BS018",
