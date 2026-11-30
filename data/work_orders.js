@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T11:12:58+00:00",
+  "generated": "2026-11-30T11:30:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6614,6 +6614,71 @@ window.CM_WO_DATA = {
       "wo": "WO-023715"
     },
     {
+      "asset": "BS020",
+      "defect": "DD-00017751",
+      "raised": "2026-11-30",
+      "system": "BS020.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает автономный отопитель в пассажирском салоне.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023680"
+    },
+    {
+      "asset": "BS007",
+      "defect": "DD-00017739",
+      "raised": "2026-11-30",
+      "system": "BS007.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Неисправность комбинированных фонарей головного света",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023670"
+    },
+    {
+      "asset": "CN005",
+      "defect": "DD-00017750",
+      "raised": "2026-11-30",
+      "system": "CN005.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает отопитель в кабине водителя.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023678"
+    },
+    {
+      "asset": "TK096",
+      "defect": "DD-00017752",
+      "raised": "2026-11-30",
+      "system": "TK096.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает освещение в насосном отсеке. Не работает фен в кабине.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023681"
+    },
+    {
+      "asset": "TR002",
+      "defect": "DD-00017756",
+      "raised": "2026-11-30",
+      "system": "TR002.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
+      "descr": "Неисправность в работе задних фонарей",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023683"
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00017775",
       "raised": "2026-11-30",
@@ -6653,6 +6718,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX015",
+      "defect": "DD-00017780",
+      "raised": "2026-11-30",
+      "system": "EX015.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена 2 фар",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023717"
+    },
+    {
       "asset": "EX008",
       "defect": "DD-00017785",
       "raised": "2026-11-30",
@@ -6690,19 +6768,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023720"
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00017780",
-      "raised": "2026-11-30",
-      "system": "EX015.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Замена 2 фар",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-023717"
     },
     {
       "asset": "GR012",
@@ -6952,32 +7017,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023710"
     },
     {
-      "asset": "TK096",
-      "defect": "DD-00017752",
-      "raised": "2026-11-30",
-      "system": "TK096.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не работает освещение в насосном отсеке. Не работает фен в кабине.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023681"
-    },
-    {
-      "asset": "TR002",
-      "defect": "DD-00017756",
-      "raised": "2026-11-30",
-      "system": "TR002.ELS.WH (Wiring Harness / Жгут проводов)",
-      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
-      "descr": "Неисправность в работе задних фонарей",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023683"
-    },
-    {
       "asset": "EX019",
       "defect": "DD-00017745",
       "raised": "2026-11-30",
@@ -6989,45 +7028,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023675"
-    },
-    {
-      "asset": "BS020",
-      "defect": "DD-00017751",
-      "raised": "2026-11-30",
-      "system": "BS020.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не работает автономный отопитель в пассажирском салоне.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023680"
-    },
-    {
-      "asset": "CN005",
-      "defect": "DD-00017750",
-      "raised": "2026-11-30",
-      "system": "CN005.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не работает отопитель в кабине водителя.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023678"
-    },
-    {
-      "asset": "BS007",
-      "defect": "DD-00017739",
-      "raised": "2026-11-30",
-      "system": "BS007.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Неисправность комбинированных фонарей головного света",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023670"
     },
     {
       "asset": "HX048",
@@ -7433,6 +7433,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023615"
     },
     {
+      "asset": "LV069",
+      "defect": "DD-00017731",
+      "raised": "2026-11-29",
+      "system": "LV069.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Необходимо установить световой прожектор.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023662"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -7574,19 +7587,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
-    },
-    {
-      "asset": "LV069",
-      "defect": "DD-00017731",
-      "raised": "2026-11-29",
-      "system": "LV069.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Необходимо установить световой прожектор.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023662"
     },
     {
       "asset": "LV038",
