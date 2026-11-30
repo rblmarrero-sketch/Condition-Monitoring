@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T05:57:46+00:00",
+  "generated": "2026-11-30T06:12:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6588,6 +6588,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023693"
     },
     {
+      "asset": "CN001",
+      "defect": "DD-00017767",
+      "raised": "2026-11-30",
+      "system": "CN001.CH.STR (Superstructure / Надстройка)",
+      "defectType": "7.09 Screen media tear / breakage / Разрыв / поломка ситовой панели",
+      "descr": "нет зарядки",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
+      "wo": "WO-023698"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00017755",
       "raised": "2026-11-30",
@@ -6794,19 +6807,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-023689"
-    },
-    {
-      "asset": "CN001",
-      "defect": "DD-00017767",
-      "raised": "2026-11-30",
-      "system": "CN001.CH.STR (Superstructure / Надстройка)",
-      "defectType": "7.09 Screen media tear / breakage / Разрыв / поломка ситовой панели",
-      "descr": "нет зарядки",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Сабитов Ильшат Рашидович",
-      "wo": "WO-023698"
     },
     {
       "asset": "TK096",
@@ -8889,19 +8889,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK109",
-      "defect": "DD-00017582",
-      "raised": "2026-11-27",
-      "system": "TK109.OC.HE (Heating / Отопление)",
-      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
-      "descr": "Замена основного отопителя",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "LD006",
       "defect": "DD-00017598",
       "raised": "2026-11-27",
@@ -8926,6 +8913,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "TK109",
+      "defect": "DD-00017582",
+      "raised": "2026-11-27",
+      "system": "TK109.OC.HE (Heating / Отопление)",
+      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
+      "descr": "Замена основного отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023471"
     },
     {
       "asset": "CD001",
@@ -27453,19 +27453,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK107",
-      "defect": "DD-00016132",
-      "raised": "2026-11-01",
-      "system": "TK107.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка с конечной передачи (передняя с права)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": null
-    },
-    {
       "asset": "LD001",
       "defect": "DD-00016123",
       "raised": "2026-11-01",
@@ -27490,6 +27477,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "TK107",
+      "defect": "DD-00016132",
+      "raised": "2026-11-01",
+      "system": "TK107.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка с конечной передачи (передняя с права)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-023707"
     },
     {
       "asset": "TK158",
@@ -30261,19 +30261,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK111",
-      "defect": "DD-00015880",
-      "raised": "2026-10-29",
-      "system": "TK111.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Диагностика течи масла с сальника коренного",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": null
-    },
-    {
       "asset": "DZ014",
       "defect": "DD-00015884",
       "raised": "2026-10-29",
@@ -30324,6 +30311,19 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": null
+    },
+    {
+      "asset": "TK111",
+      "defect": "DD-00015880",
+      "raised": "2026-10-29",
+      "system": "TK111.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика течи масла с сальника коренного",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-022190"
     },
     {
       "asset": "CR006",
