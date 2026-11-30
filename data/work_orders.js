@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T02:27:55+00:00",
+  "generated": "2026-11-30T02:47:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6523,6 +6523,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023672"
     },
     {
+      "asset": "GR003",
+      "defect": "DD-00017763",
+      "raised": "2026-11-30",
+      "system": "GR003.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Ремонт освещения",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023693"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00017755",
       "raised": "2026-11-30",
@@ -6586,19 +6599,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": null
-    },
-    {
-      "asset": "GR003",
-      "defect": "DD-00017763",
-      "raised": "2026-11-30",
-      "system": "GR003.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Ремонт освещения",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023693"
     },
     {
       "asset": "GR003",
