@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T05:28:21+00:00",
+  "generated": "2026-11-30T05:43:10+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6679,6 +6679,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "SN003",
+      "defect": "DD-00017772",
+      "raised": "2026-11-30",
+      "system": "SN003.CH.SCN (Screen / Грохот)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Сварочные работы разгрузочных лотков",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": null
+    },
+    {
       "asset": "TK042",
       "defect": "DD-00017768",
       "raised": "2026-11-30",
@@ -6744,6 +6757,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023692"
     },
     {
+      "asset": "TK034",
+      "defect": "DD-00017759",
+      "raised": "2026-11-30",
+      "system": "TK034.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Обрыв ремня генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-023687"
+    },
+    {
       "asset": "TK004",
       "defect": "DD-00017758",
       "raised": "2026-11-30",
@@ -6768,19 +6794,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-023689"
-    },
-    {
-      "asset": "TK034",
-      "defect": "DD-00017759",
-      "raised": "2026-11-30",
-      "system": "TK034.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
-      "descr": "Обрыв ремня генератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-023687"
     },
     {
       "asset": "CN001",
@@ -10254,6 +10267,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023247"
     },
     {
+      "asset": "EX007",
+      "defect": "DD-00017479",
+      "raised": "2026-11-25",
+      "system": "EX007.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ ножей ковша",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Kiselev",
+      "regBy": "Киселев Алексей Александрович",
+      "wo": "WO-023417"
+    },
+    {
       "asset": "EX021",
       "defect": "DD-00017455",
       "raised": "2026-11-25",
@@ -10512,19 +10538,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Kiselev",
       "regBy": "Киселев Алексей Александрович",
       "wo": "WO-023429"
-    },
-    {
-      "asset": "EX007",
-      "defect": "DD-00017479",
-      "raised": "2026-11-25",
-      "system": "EX007.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ ножей ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Kiselev",
-      "regBy": "Киселев Алексей Александрович",
-      "wo": "WO-023417"
     },
     {
       "asset": "TK153",
@@ -26543,6 +26556,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022916"
     },
     {
+      "asset": "TK035",
+      "defect": "DD-00016180",
+      "raised": "2026-11-02",
+      "system": "TK035.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает ПЖД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022918"
+    },
+    {
       "asset": "TK001",
       "defect": "DD-00016191",
       "raised": "2026-11-02",
@@ -26788,19 +26814,6 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-021472"
-    },
-    {
-      "asset": "TK035",
-      "defect": "DD-00016180",
-      "raised": "2026-11-02",
-      "system": "TK035.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не работает ПЖД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022918"
     },
     {
       "asset": "DZ010",
@@ -39296,6 +39309,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022928"
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00015150",
+      "raised": "2026-10-19",
+      "system": "TK033.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Клинит переднее левое колесо",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022930"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00015114",
       "raised": "2026-10-19",
@@ -39554,19 +39580,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": "WO-023186"
-    },
-    {
-      "asset": "TK033",
-      "defect": "DD-00015150",
-      "raised": "2026-10-19",
-      "system": "TK033.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Клинит переднее левое колесо",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022930"
     },
     {
       "asset": "CN017",
@@ -54090,6 +54103,19 @@ window.CM_WO_DATA = {
       "wo": "WO-020074"
     },
     {
+      "asset": "CN012",
+      "defect": "DD-00013914",
+      "raised": "2026-10-02",
+      "system": "CN012 TTC025G2-V SINOMACH",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "EKT Inspection",
+      "status": "In progress",
+      "priority": "P4 Planned (Repair)",
+      "by": "Temir Marochko",
+      "regBy": "Марочко Темир",
+      "wo": "WO-018815"
+    },
+    {
       "asset": "CR003",
       "defect": "DD-00013890",
       "raised": "2026-10-02",
@@ -54153,19 +54179,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": null
-    },
-    {
-      "asset": "CN012",
-      "defect": "DD-00013914",
-      "raised": "2026-10-02",
-      "system": "CN012 TTC025G2-V SINOMACH",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "EKT Inspection",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Temir Marochko",
-      "regBy": "Марочко Темир",
-      "wo": "WO-018815"
     },
     {
       "asset": "EX023",
@@ -56898,19 +56911,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ022",
-      "defect": "DD-00011314",
-      "raised": "2026-08-21",
-      "system": "DZ022.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Повреждение (трещина) трубки подачи гидравлического масла (# 1186 – 73 – 04000 ).",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Andrey Shipelov",
-      "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
       "asset": "H04",
       "defect": "EB-00000082",
       "raised": "2026-08-21",
@@ -56921,6 +56921,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "DZ022",
+      "defect": "DD-00011314",
+      "raised": "2026-08-21",
+      "system": "DZ022.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Повреждение (трещина) трубки подачи гидравлического масла (# 1186 – 73 – 04000 ).",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Andrey Shipelov",
+      "regBy": "Шипелов Андрей Анатольевич",
       "wo": null
     },
     {
@@ -57640,19 +57653,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -57662,6 +57662,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58250,8 +58263,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58263,8 +58276,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
