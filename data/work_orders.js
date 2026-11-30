@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T07:12:41+00:00",
+  "generated": "2026-11-30T07:33:06+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6601,6 +6601,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023698"
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00017775",
+      "raised": "2026-11-30",
+      "system": "DZ019.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка гидравлики под броней",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00017755",
       "raised": "2026-11-30",
@@ -6650,19 +6663,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX019",
-      "defect": "DD-00017745",
-      "raised": "2026-11-30",
-      "system": "EX019.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Ремонт ковша с заменой изношенных элементов",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -6846,6 +6846,19 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023683"
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00017745",
+      "raised": "2026-11-30",
+      "system": "EX019.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт ковша с заменой изношенных элементов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023675"
     },
     {
       "asset": "BS020",
@@ -17118,19 +17131,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK124",
-      "defect": "DD-00016931",
-      "raised": "2026-11-15",
-      "system": "TK124.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "лопнула решетка защиты вентиллятора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": null
-    },
-    {
       "asset": "LV069",
       "defect": "DD-00016929",
       "raised": "2026-11-15",
@@ -17142,6 +17142,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "TK124",
+      "defect": "DD-00016931",
+      "raised": "2026-11-15",
+      "system": "TK124.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "лопнула решетка защиты вентиллятора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023712"
     },
     {
       "asset": "SN003",
