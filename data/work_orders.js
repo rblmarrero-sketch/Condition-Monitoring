@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T00:22:41+00:00",
+  "generated": "2026-11-30T00:37:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -12230,6 +12230,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023068"
     },
     {
+      "asset": "TK105",
+      "defect": "DD-00017249",
+      "raised": "2026-11-21",
+      "system": "TK105.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика топливной системы",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023047"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00017225",
       "raised": "2026-11-21",
@@ -12995,19 +13008,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023052"
-    },
-    {
-      "asset": "TK105",
-      "defect": "DD-00017249",
-      "raised": "2026-11-21",
-      "system": "TK105.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Диагностика топливной системы",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023047"
     },
     {
       "asset": "TK002",
