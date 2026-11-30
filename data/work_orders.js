@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T22:58:02+00:00",
+  "generated": "2026-11-30T23:13:11+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7043,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023700"
     },
     {
+      "asset": "TK042",
+      "defect": "DD-00017768",
+      "raised": "2026-11-30",
+      "system": "TK042.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена прокладки крышки клапанов",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023699"
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00017775",
       "raised": "2026-11-30",
@@ -7158,19 +7171,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-023705"
-    },
-    {
-      "asset": "TK042",
-      "defect": "DD-00017768",
-      "raised": "2026-11-30",
-      "system": "TK042.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена прокладки крышки клапанов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023699"
     },
     {
       "asset": "BS001",
@@ -17547,6 +17547,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022897"
     },
     {
+      "asset": "CR007",
+      "defect": "DD-00016944",
+      "raised": "2026-11-15",
+      "system": "CR007.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
+      "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
+      "descr": "поломка дефлекторных роликов 4шт с кронштейнами",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-022783"
+    },
+    {
       "asset": "TK148",
       "defect": "DD-00016956",
       "raised": "2026-11-15",
@@ -17636,19 +17649,6 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-022651"
-    },
-    {
-      "asset": "CR007",
-      "defect": "DD-00016944",
-      "raised": "2026-11-15",
-      "system": "CR007.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
-      "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
-      "descr": "поломка дефлекторных роликов 4шт с кронштейнами",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-022783"
     },
     {
       "asset": "TK122",
@@ -22025,7 +22025,7 @@ window.CM_WO_DATA = {
       "system": "SN002.CH.SCN (Screen / Грохот)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "просели пружины грохота",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
@@ -24021,6 +24021,32 @@ window.CM_WO_DATA = {
       "wo": "WO-022905"
     },
     {
+      "asset": "CR007",
+      "defect": "DD-00016386",
+      "raised": "2026-11-06",
+      "system": "CR007.CH.CV (Conveyor / Конвейер)",
+      "defectType": "8.09 Scraper / cleaner failure / Отказ / износ скребка / очистителя",
+      "descr": "износ скребка очистителя главного конвейера",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Murashko",
+      "regBy": "Мурашко Сергей Борисович",
+      "wo": "WO-022782"
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00016385",
+      "raised": "2026-11-06",
+      "system": "CR007.CH.CV (Conveyor / Конвейер)",
+      "defectType": "8.03 Conveyor belt splice failure / Разрушение стыка конвейерной ленты",
+      "descr": "абразивный износ механических соеденителей",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Murashko",
+      "regBy": "Мурашко Сергей Борисович",
+      "wo": "WO-022781"
+    },
+    {
       "asset": "EX021",
       "defect": "DD-00016417",
       "raised": "2026-11-06",
@@ -24149,32 +24175,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023410"
-    },
-    {
-      "asset": "CR007",
-      "defect": "DD-00016386",
-      "raised": "2026-11-06",
-      "system": "CR007.CH.CV (Conveyor / Конвейер)",
-      "defectType": "8.09 Scraper / cleaner failure / Отказ / износ скребка / очистителя",
-      "descr": "износ скребка очистителя главного конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Murashko",
-      "regBy": "Мурашко Сергей Борисович",
-      "wo": "WO-022782"
-    },
-    {
-      "asset": "CR007",
-      "defect": "DD-00016385",
-      "raised": "2026-11-06",
-      "system": "CR007.CH.CV (Conveyor / Конвейер)",
-      "defectType": "8.03 Conveyor belt splice failure / Разрушение стыка конвейерной ленты",
-      "descr": "абразивный износ механических соеденителей",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Murashko",
-      "regBy": "Мурашко Сергей Борисович",
-      "wo": "WO-022781"
     },
     {
       "asset": "GE108",
@@ -32874,6 +32874,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022915"
     },
     {
+      "asset": "TK092",
+      "defect": "DD-00015689",
+      "raised": "2026-10-26",
+      "system": "TK092.OC.SE (Seat / Сиденье)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "нужен ремонт сидения (не работает амортизатор)",
+      "status": "In progress",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023408"
+    },
+    {
       "asset": "LV078",
       "defect": "DD-00015728",
       "raised": "2026-10-26",
@@ -33002,19 +33015,6 @@ window.CM_WO_DATA = {
       "by": "Vladimir Melnikov",
       "regBy": "Мельников Владимир Викторович",
       "wo": null
-    },
-    {
-      "asset": "TK092",
-      "defect": "DD-00015689",
-      "raised": "2026-10-26",
-      "system": "TK092.OC.SE (Seat / Сиденье)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "нужен ремонт сидения (не работает амортизатор)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-023408"
     },
     {
       "asset": "SN002",
@@ -178231,9 +178231,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-10",
-      "planStartDt": "2026-12-10T00:00:00",
-      "planEnd": "2026-12-10",
+      "planStart": "2026-12-07",
+      "planStartDt": "2026-12-07T00:00:00",
+      "planEnd": "2026-12-07",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
