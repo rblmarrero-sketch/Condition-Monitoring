@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T04:58:02+00:00",
+  "generated": "2026-11-30T05:12:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -443,13 +443,13 @@ window.CM_WO_DATA = {
     "regBy": "Contact person initiator WR"
   },
   "cmDateFrom": {
-    "raised": 230,
+    "raised": 232,
     "detected": 0,
     "planStart": 0
   },
   "cmCauseFrom": {
     "wo": 143,
-    "wr": 87,
+    "wr": 89,
     "cert": 0,
     "none": 0
   },
@@ -462,6 +462,58 @@ window.CM_WO_DATA = {
     "Bekzhan"
   ],
   "cmWorkOrders": [
+    {
+      "date": "2026-11-30",
+      "dateFrom": "raised",
+      "raised": "2026-11-30",
+      "detected": "2026-11-30",
+      "planStart": null,
+      "closed": null,
+      "asset": "EX007",
+      "defect": "DD-00017771",
+      "requestNo": "DD-00017771",
+      "eqType": "EXCAVATOR, BUCKET",
+      "system": "EX007.DRS.ENG (Engine / Двигатель)",
+      "priority": "P4 Planned (Repair)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "cause": "Износ уплотнения",
+      "causeFrom": "wr",
+      "descr": "Течь тех. жидкостей в зоне топливной трубки четвертого цилиндра.",
+      "status": "Registered",
+      "by": "Slam",
+      "byFull": "Slam Taganov",
+      "regBy": "Таганов Слам Джумамуратович",
+      "raisedBy": "ГДК Баимская",
+      "woNumber": null,
+      "maintType": null,
+      "planned": false
+    },
+    {
+      "date": "2026-11-30",
+      "dateFrom": "raised",
+      "raised": "2026-11-30",
+      "detected": "2026-11-30",
+      "planStart": null,
+      "closed": null,
+      "asset": "EX007",
+      "defect": "DD-00017769",
+      "requestNo": "DD-00017769",
+      "eqType": "EXCAVATOR, BUCKET",
+      "system": "EX007.HS.MP (Hydraulic Pumps / Гидронасосы)",
+      "priority": "P4 Planned (Repair)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "cause": "Поврежден прокладки",
+      "causeFrom": "wr",
+      "descr": "Течь из‑под заглушки насоса",
+      "status": "Registered",
+      "by": "Slam",
+      "byFull": "Slam Taganov",
+      "regBy": "Таганов Слам Джумамуратович",
+      "raisedBy": "ГДК Баимская",
+      "woNumber": null,
+      "maintType": null,
+      "planned": false
+    },
     {
       "date": "2026-11-28",
       "dateFrom": "raised",
@@ -6575,16 +6627,16 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX019",
-      "defect": "DD-00017745",
+      "asset": "TK114",
+      "defect": "DD-00017770",
       "raised": "2026-11-30",
-      "system": "EX019.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Ремонт ковша с заменой изношенных элементов",
+      "system": "TK114.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности ДВС/L03",
       "status": "Registered",
       "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -6598,6 +6650,32 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00017745",
+      "raised": "2026-11-30",
+      "system": "EX019.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт ковша с заменой изношенных элементов",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "SN003",
+      "defect": "DD-00017773",
+      "raised": "2026-11-30",
+      "system": "SN003.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Проверка регулировка и ремонт конвейерных лент",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
       "wo": null
     },
     {
@@ -17046,11 +17124,11 @@ window.CM_WO_DATA = {
       "system": "SN003.SCN.BRG (Bearings / Подшипники)",
       "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
       "descr": "не прокачивается смазка через тавотницы",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": null
+      "wo": "WO-023704"
     },
     {
       "asset": "TK092",
