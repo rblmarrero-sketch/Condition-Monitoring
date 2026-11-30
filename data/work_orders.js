@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T12:22:46+00:00",
+  "generated": "2026-11-30T12:37:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -1689,7 +1689,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-08",
       "detected": "2026-11-08",
-      "planStart": null,
+      "planStart": "2026-12-05",
       "closed": null,
       "asset": "DZ004",
       "defect": "DD-00016521",
@@ -1701,12 +1701,12 @@ window.CM_WO_DATA = {
       "cause": "Прерывистый сигнал",
       "causeFrom": "wo",
       "descr": "Некорректная работа задних фонарей (слабое освещение)",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
+      "woNumber": "WO-022597",
       "maintType": "P4 Planned Repair",
       "planned": false
     },
@@ -2157,7 +2157,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-26",
       "detected": "2026-10-26",
-      "planStart": null,
+      "planStart": "2026-12-04",
       "closed": null,
       "asset": "TK107",
       "defect": "DD-00015727",
@@ -2169,12 +2169,12 @@ window.CM_WO_DATA = {
       "cause": "Износ брони",
       "causeFrom": "wo",
       "descr": "Критический износ футеровочных пластин кузова.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
+      "woNumber": "WO-022704",
       "maintType": "P4 Planned Repair",
       "planned": false
     },
@@ -4445,7 +4445,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-09-28",
       "detected": "2026-09-28",
-      "planStart": null,
+      "planStart": "2026-12-07",
       "closed": null,
       "asset": "DZ018",
       "defect": "DD-00013585",
@@ -4457,12 +4457,12 @@ window.CM_WO_DATA = {
       "cause": "Поврежден шланга/линии",
       "causeFrom": "wo",
       "descr": "Зафиксирована утечка охлаждающей жидкости в месте штуцерного соединения гибкого шланга контура охлаждения (просачивание антифриза из-под червячного хомута с образованием потёков на несущих конструкциях).",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
+      "woNumber": "WO-020911",
       "maintType": "P4 Planned Repair",
       "planned": false
     },
@@ -5823,7 +5823,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-09-11",
       "detected": "2026-09-11",
-      "planStart": null,
+      "planStart": "2026-12-08",
       "closed": null,
       "asset": "DR007",
       "defect": "DD-00012421",
@@ -5835,12 +5835,12 @@ window.CM_WO_DATA = {
       "cause": "Усталостная трещина",
       "causeFrom": "wo",
       "descr": "Трешина по шву на передвижной раме мачты.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
+      "woNumber": "WO-016854",
       "maintType": "P4 Planned Repair",
       "planned": false
     },
@@ -19562,19 +19562,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ001",
-      "defect": "DD-00016760",
-      "raised": "2026-11-12",
-      "system": "DZ001.ELS.AS (Alarm System / Система сигнализации)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Требуется замена сигнала( плохо слышно)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": null
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00016751",
       "raised": "2026-11-12",
@@ -19612,6 +19599,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "DZ001",
+      "defect": "DD-00016760",
+      "raised": "2026-11-12",
+      "system": "DZ001.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Требуется замена сигнала( плохо слышно)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-022593"
     },
     {
       "asset": "DZ019",
@@ -20914,19 +20914,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ016",
-      "defect": "DD-00016613",
-      "raised": "2026-11-10",
-      "system": "DZ016.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Критичный износ защиты бортовых",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Kiselev",
-      "regBy": "Киселев Алексей Александрович",
-      "wo": null
-    },
-    {
       "asset": "LV021",
       "defect": "DD-00016644",
       "raised": "2026-11-10",
@@ -21016,6 +21003,19 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-022652"
+    },
+    {
+      "asset": "DZ016",
+      "defect": "DD-00016613",
+      "raised": "2026-11-10",
+      "system": "DZ016.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Критичный износ защиты бортовых",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Kiselev",
+      "regBy": "Киселев Алексей Александрович",
+      "wo": "WO-022603"
     },
     {
       "asset": "DZ014",
@@ -21759,19 +21759,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK111",
-      "defect": "DD-00016591",
-      "raised": "2026-11-09",
-      "system": "TK111.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла c тривода генератора",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": null
-    },
-    {
       "asset": "TK113",
       "defect": "DD-00016568",
       "raised": "2026-11-09",
@@ -21874,6 +21861,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022912"
+    },
+    {
+      "asset": "TK111",
+      "defect": "DD-00016591",
+      "raised": "2026-11-09",
+      "system": "TK111.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла c тривода генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-022192"
     },
     {
       "asset": "CR003",
@@ -30443,19 +30443,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX009",
-      "defect": "DD-00015866",
-      "raised": "2026-10-29",
-      "system": "EX009.OC.FS (Fire Suppression / Система пожаротушения)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "КТХ-5",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": null
-    },
-    {
       "asset": "EX006",
       "defect": "DD-00015893",
       "raised": "2026-10-29",
@@ -30493,6 +30480,19 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-022190"
+    },
+    {
+      "asset": "EX009",
+      "defect": "DD-00015866",
+      "raised": "2026-10-29",
+      "system": "EX009.OC.FS (Fire Suppression / Система пожаротушения)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "КТХ-5",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-022631"
     },
     {
       "asset": "CR006",
@@ -39530,19 +39530,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK105",
-      "defect": "DD-00015135",
-      "raised": "2026-10-19",
-      "system": "TK105.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт внешней крестовины приводного вала передней оси",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
       "asset": "EX015",
       "defect": "DD-00015129",
       "raised": "2026-10-19",
@@ -39762,6 +39749,19 @@ window.CM_WO_DATA = {
       "by": "Temir Marochko",
       "regBy": "Марочко Темир",
       "wo": "WO-020800"
+    },
+    {
+      "asset": "TK105",
+      "defect": "DD-00015135",
+      "raised": "2026-10-19",
+      "system": "TK105.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт внешней крестовины приводного вала передней оси",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-022700"
     },
     {
       "asset": "TK152",
@@ -40544,19 +40544,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022204"
     },
     {
-      "asset": "TK152",
-      "defect": "DD-00015019",
-      "raised": "2026-10-18",
-      "system": "TK152.DRS.TRA Transmission / Трансмиссия",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла через переднее уплотнение коробки передач",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
       "asset": "EX016",
       "defect": "DD-00015021",
       "raised": "2026-10-18",
@@ -40567,19 +40554,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ016",
-      "defect": "DD-00015025",
-      "raised": "2026-10-18",
-      "system": "DZ016.OC.HE (Heating / Отопление)",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "Не работает датчик темпиратуры ДВС",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
       "wo": null
     },
     {
@@ -40620,6 +40594,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "DZ016",
+      "defect": "DD-00015025",
+      "raised": "2026-10-18",
+      "system": "DZ016.OC.HE (Heating / Отопление)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Не работает датчик темпиратуры ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-020904"
+    },
+    {
+      "asset": "TK152",
+      "defect": "DD-00015019",
+      "raised": "2026-10-18",
+      "system": "TK152.DRS.TRA Transmission / Трансмиссия",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла через переднее уплотнение коробки передач",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-020354"
     },
     {
       "asset": "DZ001",
@@ -42221,19 +42221,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ020",
-      "defect": "DD-00014908",
-      "raised": "2026-10-16",
-      "system": "DZ020 SD34-B3 SHANTUI",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена гусеничных лент RH,LH",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Vladimir Melnikov",
-      "regBy": "Мельников Владимир Викторович",
-      "wo": null
-    },
-    {
       "asset": "TK120",
       "defect": "DD-00014859",
       "raised": "2026-10-16",
@@ -42362,6 +42349,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "DZ020",
+      "defect": "DD-00014908",
+      "raised": "2026-10-16",
+      "system": "DZ020 SD34-B3 SHANTUI",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется замена гусеничных лент RH,LH",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Vladimir Melnikov",
+      "regBy": "Мельников Владимир Викторович",
+      "wo": "WO-020073"
     },
     {
       "asset": "TK092",
@@ -49059,19 +49059,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK105",
-      "defect": "DD-00014403",
-      "raised": "2026-10-08",
-      "system": "TK105.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Осмотр на утечки, замена сальника хвостовика среднего моста",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
       "asset": "EX018",
       "defect": "DD-00014286",
       "raised": "2026-10-08",
@@ -49137,19 +49124,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ016",
-      "defect": "DD-00014374",
-      "raised": "2026-10-08",
-      "system": "DZ016.CH.BL (Blade / Отвал)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Износ ножей отвала .Остаток 20%",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": null
-    },
-    {
       "asset": "PU007",
       "defect": "DD-00014384",
       "raised": "2026-10-08",
@@ -49163,6 +49137,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ016",
+      "defect": "DD-00014374",
+      "raised": "2026-10-08",
+      "system": "DZ016.CH.BL (Blade / Отвал)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Износ ножей отвала .Остаток 20%",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-022604"
+    },
+    {
       "asset": "LS023",
       "defect": "DD-00014323",
       "raised": "2026-10-08",
@@ -49174,6 +49161,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-019225"
+    },
+    {
+      "asset": "TK105",
+      "defect": "DD-00014403",
+      "raised": "2026-10-08",
+      "system": "TK105.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Осмотр на утечки, замена сальника хвостовика среднего моста",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-022699"
     },
     {
       "asset": "EX007",
@@ -49839,19 +49839,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK105",
-      "defect": "DD-00014400",
-      "raised": "2026-10-07",
-      "system": "TK105.CH.FR (Frame / Рама)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Заменить сайлентблоки реактивной штанги",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
       "asset": "TK110",
       "defect": "DD-00014262",
       "raised": "2026-10-07",
@@ -49915,6 +49902,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "TK105",
+      "defect": "DD-00014400",
+      "raised": "2026-10-07",
+      "system": "TK105.CH.FR (Frame / Рама)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Заменить сайлентблоки реактивной штанги",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-021478"
     },
     {
       "asset": "EX002",
@@ -53550,11 +53550,11 @@ window.CM_WO_DATA = {
       "system": "DZ014.DRS.COO (Cooling System / Система охлаждения)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь жидкости из патрубка системы охлаждения ДВС",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
-      "wo": null
+      "wo": "WO-019029"
     },
     {
       "asset": "TK047",
@@ -55689,19 +55689,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK152",
-      "defect": "DD-00013243",
-      "raised": "2026-09-24",
-      "system": "TK152.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка ОЖ с теплообменника ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
       "asset": "EX004",
       "defect": "DD-00013287",
       "raised": "2026-09-24",
@@ -55713,6 +55700,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": null
+    },
+    {
+      "asset": "TK152",
+      "defect": "DD-00013243",
+      "raised": "2026-09-24",
+      "system": "TK152.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка ОЖ с теплообменника ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-017839"
     },
     {
       "asset": "LS058",
@@ -55794,19 +55794,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ014",
-      "defect": "DD-00013073",
-      "raised": "2026-09-21",
-      "system": "DZ014.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Отсутсвуют болты на защитных кожухах",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
-      "asset": "DZ014",
       "defect": "DD-00013071",
       "raised": "2026-09-21",
       "system": "DZ014.ELS (Electrical System / Электросистема)",
@@ -55833,16 +55820,29 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ014",
+      "defect": "DD-00013073",
+      "raised": "2026-09-21",
+      "system": "DZ014.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Отсутсвуют болты на защитных кожухах",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-019031"
+    },
+    {
+      "asset": "DZ014",
       "defect": "DD-00013074",
       "raised": "2026-09-21",
       "system": "DZ014.OC.GL (Glass / Стекла)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Требуется замена заднего стекла",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
-      "wo": null
+      "wo": "WO-019636"
     },
     {
       "asset": "GR012",
@@ -56124,11 +56124,11 @@ window.CM_WO_DATA = {
       "system": "EX011.HS.CV (Control Valves / Гидрораспределители)",
       "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
       "descr": "Требуется замена/установка крышки расширительного бачка 14X-03-11140",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
-      "wo": null
+      "wo": "WO-019039"
     },
     {
       "asset": "GR016",
@@ -56261,19 +56261,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX022",
-      "defect": "DD-00007524",
-      "raised": "2026-09-11",
-      "system": "EX022.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена насоса ЦСС, система ЦСС не работает",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
       "asset": "DZ019",
       "defect": "DD-00012446",
       "raised": "2026-09-11",
@@ -56363,6 +56350,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "EX022",
+      "defect": "DD-00007524",
+      "raised": "2026-09-11",
+      "system": "EX022.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена насоса ЦСС, система ЦСС не работает",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-022644"
     },
     {
       "asset": "EX023",
@@ -56756,19 +56756,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ004",
-      "defect": "DD-00011543",
-      "raised": "2026-08-25",
-      "system": "DZ004.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
-      "descr": "Перегревается трансмиссионное масло и масло гидросистемы при работе",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "DZ004",
       "defect": "DD-00011542",
       "raised": "2026-08-25",
       "system": "DZ004.HS.CYL (Cylinders / Гидроцилиндры)",
@@ -56792,6 +56779,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "DZ004",
+      "defect": "DD-00011543",
+      "raised": "2026-08-25",
+      "system": "DZ004.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
+      "descr": "Перегревается трансмиссионное масло и масло гидросистемы при работе",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-022598"
     },
     {
       "asset": "LD001",
@@ -60570,11 +60570,11 @@ window.CM_WO_DATA = {
       "system": "EX024.CH.AL (Central Lubrication System / Централизованная система смазки)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Требуется ремонт системы централизованной смазки (не работает насос)",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
-      "wo": null
+      "wo": "WO-022210"
     },
     {
       "asset": "DR003",
@@ -61948,11 +61948,11 @@ window.CM_WO_DATA = {
       "system": "EX025.CH.AL (Central Lubrication System / Централизованная система смазки)",
       "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
       "descr": "Централизованная система смазки не работает",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
-      "wo": null
+      "wo": "WO-021547"
     },
     {
       "asset": "EX016",
@@ -101031,7 +101031,7 @@ window.CM_WO_DATA = {
       ],
       "priority": "P3 Planned (PM)",
       "woStatus": null,
-      "cmmsStatus": null,
+      "cmmsStatus": "Registered",
       "open": true,
       "planStart": null,
       "planStartDt": null,
@@ -101207,6 +101207,29 @@ window.CM_WO_DATA = {
       "actualStart": "2026-09-24",
       "actualStartDt": "2026-09-24T09:00:00",
       "actualEnd": "2026-09-24"
+    },
+    {
+      "equip": "DZ014",
+      "cls": "DOZ",
+      "woNumber": "WO-019358",
+      "maintType": "2000 Hours service Planned",
+      "hours": 2000,
+      "cmLabel": "Filter Cut / General Inspection / Undercarriage",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "UC"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-09",
+      "planStartDt": "2026-12-09T00:00:00",
+      "planEnd": "2026-12-09",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "DZ016",
