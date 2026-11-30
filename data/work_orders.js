@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T14:17:47+00:00",
+  "generated": "2026-11-30T14:32:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6497,6 +6497,32 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "DZ008",
+      "defect": "DD-00017788",
+      "raised": "2026-12-01",
+      "system": "DZ008.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка масла в КПП",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK162",
+      "defect": "DD-00017787",
+      "raised": "2026-12-01",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK162 ENGINE OldNumber (UT162)",
+      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
+      "descr": "Регулярно активируются индикаторы неисправности двигателя и системы ABS",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023724"
+    },
+    {
       "asset": "TK169",
       "defect": "DD-00017786",
       "raised": "2026-12-01",
@@ -6705,6 +6731,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023683"
     },
     {
+      "asset": "TK004",
+      "defect": "DD-00017758",
+      "raised": "2026-11-30",
+      "system": "TK004.DRS.ENG (Engine / Двигатель)",
+      "defectType": "3.07 Actuator / control valve fault / Отказ исполнительного механизма / регулирующего клапана",
+      "descr": "Замена клапана турбокомпрессора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023686"
+    },
+    {
+      "asset": "CR002",
+      "defect": "DD-00017777",
+      "raised": "2026-11-30",
+      "system": "CR002.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Нарушение герметичности масляного фильтра ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023714"
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00017775",
       "raised": "2026-11-30",
@@ -6794,19 +6846,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023716"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00017777",
-      "raised": "2026-11-30",
-      "system": "CR002.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Нарушение герметичности масляного фильтра ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-023714"
     },
     {
       "asset": "DR008",
@@ -6989,19 +7028,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023718"
-    },
-    {
-      "asset": "TK004",
-      "defect": "DD-00017758",
-      "raised": "2026-11-30",
-      "system": "TK004.DRS.ENG (Engine / Двигатель)",
-      "defectType": "3.07 Actuator / control valve fault / Отказ исполнительного механизма / регулирующего клапана",
-      "descr": "Замена клапана турбокомпрессора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023686"
     },
     {
       "asset": "LV059",
@@ -7218,7 +7244,7 @@ window.CM_WO_DATA = {
       "system": "GE038.ELS.ALT (Alternator / Генератор)",
       "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "descr": "Заклинивание генератора обрыв ремня",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
