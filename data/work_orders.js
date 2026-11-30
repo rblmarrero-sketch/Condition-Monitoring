@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T22:22:52+00:00",
+  "generated": "2026-11-30T22:37:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -19029,6 +19029,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022662"
     },
     {
+      "asset": "SN002",
+      "defect": "DD-00016824",
+      "raised": "2026-11-13",
+      "system": "SN002.SCN.SBX (Screen Box / Короб грохота)",
+      "defectType": "6.08 Guarding / cover damage / Повреждение ограждений / кожухов",
+      "descr": "Отсутствуют блокирубщие дверки площадок обслуживания короба грохота",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-023271"
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00016792",
       "raised": "2026-11-13",
@@ -19040,19 +19053,6 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-023635"
-    },
-    {
-      "asset": "SN002",
-      "defect": "DD-00016824",
-      "raised": "2026-11-13",
-      "system": "SN002.SCN.SBX (Screen Box / Короб грохота)",
-      "defectType": "6.08 Guarding / cover damage / Повреждение ограждений / кожухов",
-      "descr": "Отсутствуют блокирубщие дверки площадок обслуживания короба грохота",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-023271"
     },
     {
       "asset": "TK104",
@@ -22019,6 +22019,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022109"
     },
     {
+      "asset": "SN002",
+      "defect": "DD-00016565",
+      "raised": "2026-11-09",
+      "system": "SN002.CH.SCN (Screen / Грохот)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "просели пружины грохота",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-022404"
+    },
+    {
       "asset": "GE109",
       "defect": "DD-00016586",
       "raised": "2026-11-09",
@@ -22108,19 +22121,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022913"
-    },
-    {
-      "asset": "SN002",
-      "defect": "DD-00016565",
-      "raised": "2026-11-09",
-      "system": "SN002.CH.SCN (Screen / Грохот)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "просели пружины грохота",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-022404"
     },
     {
       "asset": "EX003",
@@ -22773,6 +22773,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022898"
     },
     {
+      "asset": "SN002",
+      "defect": "DD-00016529",
+      "raised": "2026-11-08",
+      "system": "SN002.FEED.FBX (Feed Box / Питающий короб)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "частичный износ футеровки",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-022400"
+    },
+    {
       "asset": "TK148",
       "defect": "DD-00016545",
       "raised": "2026-11-08",
@@ -22836,19 +22849,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-021964"
-    },
-    {
-      "asset": "SN002",
-      "defect": "DD-00016529",
-      "raised": "2026-11-08",
-      "system": "SN002.FEED.FBX (Feed Box / Питающий короб)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "частичный износ футеровки",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-022400"
     },
     {
       "asset": "SN002",
