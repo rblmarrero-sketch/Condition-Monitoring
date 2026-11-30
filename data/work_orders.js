@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T03:47:59+00:00",
+  "generated": "2026-11-30T04:07:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6692,6 +6692,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023687"
     },
     {
+      "asset": "CN001",
+      "defect": "DD-00017767",
+      "raised": "2026-11-30",
+      "system": "CN001.CH.STR (Superstructure / Надстройка)",
+      "defectType": "7.09 Screen media tear / breakage / Разрыв / поломка ситовой панели",
+      "descr": "нет зарядки",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
+      "wo": "WO-023698"
+    },
+    {
       "asset": "TK096",
       "defect": "DD-00017752",
       "raised": "2026-11-30",
@@ -9396,6 +9409,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023308"
     },
     {
+      "asset": "LV067",
+      "defect": "DD-00017538",
+      "raised": "2026-11-26",
+      "system": "LV067.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Двигатель не тянет.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023407"
+    },
+    {
+      "asset": "EX007",
+      "defect": "DD-00017540",
+      "raised": "2026-11-26",
+      "system": "EX007.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ ножей ковша",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Kiselev",
+      "regBy": "Киселев Алексей Александрович",
+      "wo": "WO-023419"
+    },
+    {
       "asset": "TK150",
       "defect": "DD-00017542",
       "raised": "2026-11-26",
@@ -9565,19 +9604,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023437"
     },
     {
-      "asset": "EX007",
-      "defect": "DD-00017540",
-      "raised": "2026-11-26",
-      "system": "EX007.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ ножей ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Kiselev",
-      "regBy": "Киселев Алексей Александрович",
-      "wo": "WO-023419"
-    },
-    {
       "asset": "CN001",
       "defect": "DD-00017541",
       "raised": "2026-11-26",
@@ -9589,19 +9615,6 @@ window.CM_WO_DATA = {
       "by": "Ilshat Sabitov",
       "regBy": "Сабитов Ильшат Рашидович",
       "wo": "WO-023424"
-    },
-    {
-      "asset": "LV067",
-      "defect": "DD-00017538",
-      "raised": "2026-11-26",
-      "system": "LV067.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Двигатель не тянет.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-023407"
     },
     {
       "asset": "FL001",
@@ -32263,6 +32276,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022424"
     },
     {
+      "asset": "TK035",
+      "defect": "DD-00015693",
+      "raised": "2026-10-26",
+      "system": "TK035.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Посторонний стук в передней подвеске",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022915"
+    },
+    {
       "asset": "LV078",
       "defect": "DD-00015728",
       "raised": "2026-10-26",
@@ -32430,19 +32456,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023408"
-    },
-    {
-      "asset": "TK035",
-      "defect": "DD-00015693",
-      "raised": "2026-10-26",
-      "system": "TK035.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Посторонний стук в передней подвеске",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022915"
     },
     {
       "asset": "SN002",
@@ -39153,6 +39166,32 @@ window.CM_WO_DATA = {
       "wo": "WO-022396"
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00015145",
+      "raised": "2026-10-19",
+      "system": "TK033.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Необходим осмотр вентилятора.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022931"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00015148",
+      "raised": "2026-10-19",
+      "system": "TK033.SS.HOS (Hoses and Piping / Шланги и трубопроводы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь шланга ГУР",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022927"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00015114",
       "raised": "2026-10-19",
@@ -39400,19 +39439,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023420"
     },
     {
-      "asset": "TK033",
-      "defect": "DD-00015148",
-      "raised": "2026-10-19",
-      "system": "TK033.SS.HOS (Hoses and Piping / Шланги и трубопроводы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь шланга ГУР",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022927"
-    },
-    {
       "asset": "GR013",
       "defect": "DD-00015124",
       "raised": "2026-10-19",
@@ -39437,19 +39463,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022928"
-    },
-    {
-      "asset": "TK033",
-      "defect": "DD-00015145",
-      "raised": "2026-10-19",
-      "system": "TK033.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Необходим осмотр вентилятора.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022931"
     },
     {
       "asset": "TK033",
@@ -51347,6 +51360,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022895"
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00014074",
+      "raised": "2026-10-05",
+      "system": "TK033.OC (Operator Cab / Кабина оператора)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Сломаны замки капота",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-022929"
+    },
+    {
       "asset": "LV094",
       "defect": "DD-00014100",
       "raised": "2026-10-05",
@@ -51722,19 +51748,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": null
-    },
-    {
-      "asset": "TK033",
-      "defect": "DD-00014074",
-      "raised": "2026-10-05",
-      "system": "TK033.OC (Operator Cab / Кабина оператора)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Сломаны замки капота",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-022929"
     },
     {
       "asset": "GR013",
