@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T07:47:49+00:00",
+  "generated": "2026-11-30T08:02:41+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -382,6 +382,17 @@
           "MP"
         ],
         "plan": "2026-12-01",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK110": [
+      {
+        "wo": "WO-021937",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-11-28",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -2551,6 +2562,24 @@
       "raised": "2026-11-28",
       "type": "1000 Hours service Planned",
       "hours": 1000,
+      "plan": "2026-11-28",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-021937",
+      "equip": "TK110",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-11-28",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-11-28",
       "status": "Elimination scheduled",
       "request": "",
@@ -8444,6 +8473,24 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-10-31"
+    },
+    {
+      "wo": "WO-022703",
+      "equip": "TK110",
+      "cls": "",
+      "comp": "TK110.ELS.ALT (Alternator / Генератор)",
+      "desc": "Износ и поперечные трещины на ремне генератора.",
+      "priority": "P4 Planned (Repair)",
+      "raised": "2026-10-30",
+      "type": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "hours": null,
+      "plan": "2026-11-24",
+      "status": "Elimination scheduled",
+      "request": "DD-00015979",
+      "defType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "cause": "Усталостная трещина",
+      "pmStatus": "open",
+      "completed": ""
     },
     {
       "wo": "WO-022223",
@@ -29440,6 +29487,14 @@
       "p": "P4",
       "r": "2026-11-30",
       "x": "Течь сальника аутригера"
+    },
+    {
+      "d": "DD-00017776",
+      "u": "DR008",
+      "s": "DR008.OC.HE (Heating / Отопление)",
+      "p": "P4",
+      "r": "2026-11-30",
+      "x": "Не работает фен в кабине"
     },
     {
       "d": "DD-00017772",

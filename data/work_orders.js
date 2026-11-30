@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T07:47:49+00:00",
+  "generated": "2026-11-30T08:02:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -1949,7 +1949,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-30",
       "detected": "2026-10-30",
-      "planStart": null,
+      "planStart": "2026-11-24",
       "closed": null,
       "asset": "TK110",
       "defect": "DD-00015979",
@@ -1961,13 +1961,13 @@ window.CM_WO_DATA = {
       "cause": "Усталостная трещина",
       "causeFrom": "wo",
       "descr": "Износ и поперечные трещины на ремне генератора.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-022703",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -6664,6 +6664,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "DR008",
+      "defect": "DD-00017776",
+      "raised": "2026-11-30",
+      "system": "DR008.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает фен в кабине",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023713"
     },
     {
       "asset": "SN003",
@@ -168652,6 +168665,27 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-11",
       "actualStartDt": "2026-11-11T19:00:00",
       "actualEnd": "2026-11-11"
+    },
+    {
+      "equip": "TK110",
+      "cls": "AT",
+      "woNumber": "WO-021937",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-11-28",
+      "planStartDt": "2026-11-28T00:00:00",
+      "planEnd": "2026-11-28",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK111",
