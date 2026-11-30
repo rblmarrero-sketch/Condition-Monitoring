@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T04:22:46+00:00",
+  "generated": "2026-11-30T04:42:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6599,6 +6599,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": null
+    },
+    {
+      "asset": "TK042",
+      "defect": "DD-00017768",
+      "raised": "2026-11-30",
+      "system": "TK042.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена прокладки крышки клапанов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023699"
     },
     {
       "asset": "TK036",
@@ -19172,6 +19185,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022922"
     },
     {
+      "asset": "GS003",
+      "defect": "DD-00016756",
+      "raised": "2026-11-12",
+      "system": "GS003.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Инспекция при передаче техники от ХСК в ГДК",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022921"
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00016773",
       "raised": "2026-11-12",
@@ -19326,19 +19352,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "GS003",
-      "defect": "DD-00016756",
-      "raised": "2026-11-12",
-      "system": "GS003.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Инспекция при передаче техники от ХСК в ГДК",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022921"
     },
     {
       "asset": "DZ019",
@@ -26439,6 +26452,19 @@ window.CM_WO_DATA = {
       "wo": "WO-021566"
     },
     {
+      "asset": "TK035",
+      "defect": "DD-00016181",
+      "raised": "2026-11-02",
+      "system": "TK035.BS.SHO (Brake Shoes / Тормозные колодки)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ревизия тормозных колодок",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022916"
+    },
+    {
       "asset": "TK001",
       "defect": "DD-00016191",
       "raised": "2026-11-02",
@@ -26632,19 +26658,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "TK035",
-      "defect": "DD-00016181",
-      "raised": "2026-11-02",
-      "system": "TK035.BS.SHO (Brake Shoes / Тормозные колодки)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Ревизия тормозных колодок",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022916"
     },
     {
       "asset": "TK010",
@@ -39192,6 +39205,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022927"
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00015146",
+      "raised": "2026-10-19",
+      "system": "TK033.OC.GL (Glass / Стекла)",
+      "defectType": "4.01 Short circuiting / Короткое замыкание",
+      "descr": "Не работает подогрев зеркала",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022928"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00015114",
       "raised": "2026-10-19",
@@ -39450,19 +39476,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": "WO-023186"
-    },
-    {
-      "asset": "TK033",
-      "defect": "DD-00015146",
-      "raised": "2026-10-19",
-      "system": "TK033.OC.GL (Glass / Стекла)",
-      "defectType": "4.01 Short circuiting / Короткое замыкание",
-      "descr": "Не работает подогрев зеркала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022928"
     },
     {
       "asset": "TK033",
@@ -57549,19 +57562,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000078",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Sergey Gulin",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000079",
       "raised": "2026-08-13",
       "system": null,
@@ -57571,6 +57571,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000078",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Sergey Gulin",
       "wo": null
     },
     {
