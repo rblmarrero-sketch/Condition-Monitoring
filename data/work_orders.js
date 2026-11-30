@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-11-30T20:47:56+00:00",
+  "generated": "2026-11-30T21:17:34+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -15857,6 +15857,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022784"
     },
     {
+      "asset": "TK158",
+      "defect": "DD-00017043",
+      "raised": "2026-11-17",
+      "system": "TK158.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Установка АКПП после ремонта, обвязка, тест",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-022742"
+    },
+    {
       "asset": "EX005",
       "defect": "DD-00017021",
       "raised": "2026-11-17",
@@ -16349,19 +16362,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023403"
-    },
-    {
-      "asset": "TK158",
-      "defect": "DD-00017043",
-      "raised": "2026-11-17",
-      "system": "TK158.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Установка АКПП после ремонта, обвязка, тест",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-022742"
     },
     {
       "asset": "TK101",
@@ -27271,6 +27271,19 @@ window.CM_WO_DATA = {
       "wo": "WO-021472"
     },
     {
+      "asset": "TK158",
+      "defect": "DD-00016090",
+      "raised": "2026-11-01",
+      "system": "TK158.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Ошибка КПП, поиск неисправности",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-021420"
+    },
+    {
       "asset": "DZ010",
       "defect": "DD-00016100",
       "raised": "2026-11-01",
@@ -27945,19 +27958,6 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-023707"
-    },
-    {
-      "asset": "TK158",
-      "defect": "DD-00016090",
-      "raised": "2026-11-01",
-      "system": "TK158.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Ошибка КПП, поиск неисправности",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-021420"
     },
     {
       "asset": "EX023",
@@ -32016,6 +32016,32 @@ window.CM_WO_DATA = {
       "wo": "WO-020918"
     },
     {
+      "asset": "TK158",
+      "defect": "DD-00015695",
+      "raised": "2026-10-26",
+      "system": "TK158.DRS.FD.RLF Rear-Left Final Drive / Левая конечная передача",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Значительная течь масла из редуктора левой конечной передачи",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-021001"
+    },
+    {
+      "asset": "TK158",
+      "defect": "DD-00015697",
+      "raised": "2026-10-26",
+      "system": "TK158.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла из РВД цилиндров подъёма кузова",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-021002"
+    },
+    {
       "asset": "EX021",
       "defect": "DD-00015663",
       "raised": "2026-10-26",
@@ -32976,32 +33002,6 @@ window.CM_WO_DATA = {
       "by": "Vladimir Melnikov",
       "regBy": "Мельников Владимир Викторович",
       "wo": null
-    },
-    {
-      "asset": "TK158",
-      "defect": "DD-00015695",
-      "raised": "2026-10-26",
-      "system": "TK158.DRS.FD.RLF Rear-Left Final Drive / Левая конечная передача",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Значительная течь масла из редуктора левой конечной передачи",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-021001"
-    },
-    {
-      "asset": "TK158",
-      "defect": "DD-00015697",
-      "raised": "2026-10-26",
-      "system": "TK158.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла из РВД цилиндров подъёма кузова",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-021002"
     },
     {
       "asset": "TK092",
