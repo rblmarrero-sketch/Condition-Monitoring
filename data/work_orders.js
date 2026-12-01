@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T00:22:47+00:00",
+  "generated": "2026-12-01T00:37:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -13660,6 +13660,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023041"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00017214",
+      "raised": "2026-11-20",
+      "system": "CR003.CRS.JAW (Jaw Crusher / Щековая дробилка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещины на корпусе питмана",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-023024"
+    },
+    {
       "asset": "DZ001",
       "defect": "DD-00017208",
       "raised": "2026-11-20",
@@ -14178,19 +14191,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023004"
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00017214",
-      "raised": "2026-11-20",
-      "system": "CR003.CRS.JAW (Jaw Crusher / Щековая дробилка)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещины на корпусе питмана",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-023024"
     },
     {
       "asset": "CR007",
