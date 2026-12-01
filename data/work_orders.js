@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T18:22:43+00:00",
+  "generated": "2026-12-01T18:37:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6809,6 +6809,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023732"
     },
     {
+      "asset": "EX020",
+      "defect": "DD-00017802",
+      "raised": "2026-12-01",
+      "system": "EX020.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Коронки ковша №26, пальцы замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023736"
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00017797",
       "raised": "2026-12-01",
@@ -6833,19 +6846,6 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023731"
-    },
-    {
-      "asset": "EX020",
-      "defect": "DD-00017802",
-      "raised": "2026-12-01",
-      "system": "EX020.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Коронки ковша №26, пальцы замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023736"
     },
     {
       "asset": "BS008",
@@ -8375,7 +8375,7 @@ window.CM_WO_DATA = {
       "system": "LV050.DRS.ENG (Engine / Двигатель)",
       "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
       "descr": "Утепление моторного отсека",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -8427,7 +8427,7 @@ window.CM_WO_DATA = {
       "system": "LV038.DRS.ENG (Engine / Двигатель)",
       "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
       "descr": "Утепление моторного отсека",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
