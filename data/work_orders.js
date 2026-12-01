@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T09:57:48+00:00",
+  "generated": "2026-12-01T10:12:39+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -1793,7 +1793,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-03",
       "detected": "2026-11-03",
-      "planStart": "2026-12-03",
+      "planStart": "2026-12-01",
       "closed": null,
       "asset": "EX007",
       "defect": "DD-00016247",
@@ -6731,6 +6731,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023753"
     },
     {
+      "asset": "EX009",
+      "defect": "DD-00017830",
+      "raised": "2026-12-01",
+      "system": "EX009.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Заполнение ЦСС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023754"
+    },
+    {
+      "asset": "DZ003",
+      "defect": "DD-00017826",
+      "raised": "2026-12-01",
+      "system": "DZ003.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "2.10 Scoring / scratches / Задиры / царапины",
+      "descr": "Задир ГЦ подъема отвала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023752"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00017816",
       "raised": "2026-12-01",
@@ -6861,6 +6887,71 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00017831",
+      "raised": "2026-12-01",
+      "system": "EX005.CH.BOO (Boom / Стрела)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Рабочее оборудование (стрела) люфты. Необходима проверка на допуск люфтов РО, при превышении замена втулок, воостановление отверстий сочлене",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00017832",
+      "raised": "2026-12-01",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Коронки ковша износ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00017834",
+      "raised": "2026-12-01",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "6.03 Structural crack / Трещина конструкции",
+      "descr": "Усталостные трещины на ковше (не критические)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00017828",
+      "raised": "2026-12-01",
+      "system": "EX005.OC.SE (Seat / Сиденье)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Излом сиденья оператора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LS037",
+      "defect": "DD-00017833",
+      "raised": "2026-12-01",
+      "system": "LS037.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Нестабильный свет от световых прожекторов.",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": null
+    },
+    {
       "asset": "LV006",
       "defect": "DD-00017823",
       "raised": "2026-12-01",
@@ -6913,17 +7004,17 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ003",
-      "defect": "DD-00017826",
+      "asset": "FL007",
+      "defect": "DD-00017829",
       "raised": "2026-12-01",
-      "system": "DZ003.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "2.10 Scoring / scratches / Задиры / царапины",
-      "descr": "Задир ГЦ подъема отвала",
+      "system": "FL007.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает автономный отопитель",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-023752"
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023755"
     },
     {
       "asset": "EX001",
@@ -52440,11 +52531,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV062",
-      "defect": "DD-00014104",
+      "defect": "DD-00014103",
       "raised": "2026-10-05",
-      "system": "LV062.BS (Braking System / Тормозная система)",
+      "system": "LV062.CH.SU (Suspension / Подвеска)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
+      "descr": "Требуется замена левой стойки амортизатора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -52453,11 +52544,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV062",
-      "defect": "DD-00014103",
+      "defect": "DD-00014104",
       "raised": "2026-10-05",
-      "system": "LV062.CH.SU (Suspension / Подвеска)",
+      "system": "LV062.BS (Braking System / Тормозная система)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена левой стойки амортизатора",
+      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -56794,6 +56885,19 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -56895,19 +56999,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
