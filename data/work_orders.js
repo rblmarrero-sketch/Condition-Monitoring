@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T02:58:03+00:00",
+  "generated": "2026-12-01T03:13:06+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6718,6 +6718,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK162",
+      "defect": "DD-00017812",
+      "raised": "2026-12-01",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK162 BRAKE PACKS OldNumber (UT162)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена тормозных колодок",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023743"
+    },
+    {
       "asset": "EX020",
       "defect": "DD-00017802",
       "raised": "2026-12-01",
@@ -7836,6 +7849,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023628"
     },
     {
+      "asset": "DZ021",
+      "defect": "DD-00017706",
+      "raised": "2026-11-29",
+      "system": "DZ021.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварка поручней",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023619"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -8081,19 +8107,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023601"
-    },
-    {
-      "asset": "DZ021",
-      "defect": "DD-00017706",
-      "raised": "2026-11-29",
-      "system": "DZ021.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварка поручней",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023619"
     },
     {
       "asset": "DZ011",
@@ -12347,6 +12360,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023145"
     },
     {
+      "asset": "TK127",
+      "defect": "DD-00017330",
+      "raised": "2026-11-23",
+      "system": "TK127.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт бортового редуктора",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023100"
+    },
+    {
       "asset": "CN018",
       "defect": "DD-00017352",
       "raised": "2026-11-23",
@@ -12397,19 +12423,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023101"
-    },
-    {
-      "asset": "TK127",
-      "defect": "DD-00017330",
-      "raised": "2026-11-23",
-      "system": "TK127.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Ремонт бортового редуктора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023100"
     },
     {
       "asset": "DZ018",
@@ -12776,6 +12789,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023074"
     },
     {
+      "asset": "TK104",
+      "defect": "DD-00017291",
+      "raised": "2026-11-22",
+      "system": "TK104.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт кузова",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023068"
+    },
+    {
       "asset": "CN010",
       "defect": "DD-00017298",
       "raised": "2026-11-22",
@@ -12865,19 +12891,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-023083"
-    },
-    {
-      "asset": "TK104",
-      "defect": "DD-00017291",
-      "raised": "2026-11-22",
-      "system": "TK104.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Ремонт кузова",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023068"
     },
     {
       "asset": "TK105",
@@ -28792,6 +28805,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022896"
     },
     {
+      "asset": "EX025",
+      "defect": "DD-00016012",
+      "raised": "2026-10-31",
+      "system": "EX025.CH.BUC (Bucket / Ковш)",
+      "defectType": "6.03 Structural crack / Трещина конструкции",
+      "descr": "Износ межзубовой защиты и угловых пяток",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Besedovskiy",
+      "regBy": "Беседовский Роман Иванович",
+      "wo": "WO-021545"
+    },
+    {
       "asset": "EX021",
       "defect": "DD-00016020",
       "raised": "2026-10-31",
@@ -28933,19 +28959,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-021510"
-    },
-    {
-      "asset": "EX025",
-      "defect": "DD-00016012",
-      "raised": "2026-10-31",
-      "system": "EX025.CH.BUC (Bucket / Ковш)",
-      "defectType": "6.03 Structural crack / Трещина конструкции",
-      "descr": "Износ межзубовой защиты и угловых пяток",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Besedovskiy",
-      "regBy": "Беседовский Роман Иванович",
-      "wo": "WO-021545"
     },
     {
       "asset": "CD001",
@@ -82318,15 +82331,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-29",
       "planStartDt": "2026-11-29T00:00:00",
       "planEnd": "2026-11-29",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-29",
+      "actualStartDt": "2026-11-29T07:00:00",
+      "actualEnd": "2026-11-29"
     },
     {
       "equip": "CD009",
@@ -100821,9 +100834,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-09",
-      "planStartDt": "2026-12-09T00:00:00",
-      "planEnd": "2026-12-09",
+      "planStart": "2026-12-11",
+      "planStartDt": "2026-12-11T00:00:00",
+      "planEnd": "2026-12-11",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
