@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T19:10:25+00:00",
+  "generated": "2026-12-01T19:42:36+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7511,6 +7511,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023680"
     },
     {
+      "asset": "EX008",
+      "defect": "DD-00017774",
+      "raised": "2026-11-30",
+      "system": "EX008.OC.SE (Seat / Сиденье)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт сиденья оператора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023710"
+    },
+    {
       "asset": "DZ016",
       "defect": "DD-00017747",
       "raised": "2026-11-30",
@@ -7574,19 +7587,6 @@ window.CM_WO_DATA = {
       "by": "Ilshat Sabitov",
       "regBy": "Сабитов Ильшат Рашидович",
       "wo": "WO-023698"
-    },
-    {
-      "asset": "EX008",
-      "defect": "DD-00017774",
-      "raised": "2026-11-30",
-      "system": "EX008.OC.SE (Seat / Сиденье)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Ремонт сиденья оператора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023710"
     },
     {
       "asset": "TK034",
