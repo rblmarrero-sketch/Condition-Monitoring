@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T11:47:50+00:00",
+  "generated": "2026-12-01T12:02:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -8291,6 +8291,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "HX048",
+      "defect": "DD-00017724",
+      "raised": "2026-11-29",
+      "system": "HX048.DRS (Drive System / Система передачи)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Не воспламеняется. Активирован индикатор неисправности горелки.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023659"
+    },
+    {
       "asset": "LV038",
       "defect": "DD-00017736",
       "raised": "2026-11-29",
@@ -8315,19 +8328,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023666"
-    },
-    {
-      "asset": "HX048",
-      "defect": "DD-00017724",
-      "raised": "2026-11-29",
-      "system": "HX048.DRS (Drive System / Система передачи)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Не воспламеняется. Активирован индикатор неисправности горелки.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023659"
     },
     {
       "asset": "LV050",
