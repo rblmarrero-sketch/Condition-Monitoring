@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T20:22:45+00:00",
+  "generated": "2026-12-01T20:42:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6497,19 +6497,6 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
-      "asset": "CR003",
-      "defect": "DD-00017841",
-      "raised": "2026-12-02",
-      "system": "CR003.HS.CV (Control Valves / Гидрораспределители)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Отсутствует давление гидравлической жидкости на выходе из гидроблока на гидромотор привода щеки и гидромоторы привода гусениц",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-023761"
-    },
-    {
       "asset": "TK031",
       "defect": "DD-00017844",
       "raised": "2026-12-02",
@@ -6664,6 +6651,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023773"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00017841",
+      "raised": "2026-12-02",
+      "system": "CR003.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Отсутствует давление гидравлической жидкости на выходе из гидроблока на гидромотор привода щеки и гидромоторы привода гусениц",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023761"
     },
     {
       "asset": "GE097",
@@ -6978,19 +6978,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023735"
     },
     {
-      "asset": "DZ001",
-      "defect": "DD-00017818",
-      "raised": "2026-12-01",
-      "system": "DZ001.OC.SE (Seat / Сиденье)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена сиденья оператора 198-57-65590",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023747"
-    },
-    {
       "asset": "EX009",
       "defect": "DD-00017819",
       "raised": "2026-12-01",
@@ -7132,6 +7119,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023759"
+    },
+    {
+      "asset": "DZ001",
+      "defect": "DD-00017818",
+      "raised": "2026-12-01",
+      "system": "DZ001.OC.SE (Seat / Сиденье)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена сиденья оператора 198-57-65590",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023747"
     },
     {
       "asset": "LV129",
@@ -11411,6 +11411,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023685"
     },
     {
+      "asset": "EX021",
+      "defect": "DD-00017455",
+      "raised": "2026-11-25",
+      "system": "EX021.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт натяжного ролика",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023266"
+    },
+    {
+      "asset": "EX021",
+      "defect": "DD-00017456",
+      "raised": "2026-11-25",
+      "system": "EX021.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла со стрелового РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023267"
+    },
+    {
       "asset": "LV067",
       "defect": "DD-00017462",
       "raised": "2026-11-25",
@@ -11616,32 +11642,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "EX021",
-      "defect": "DD-00017456",
-      "raised": "2026-11-25",
-      "system": "EX021.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла со стрелового РВД",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX021",
-      "defect": "DD-00017455",
-      "raised": "2026-11-25",
-      "system": "EX021.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт натяжного ролика",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -83524,15 +83524,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-30",
       "planStartDt": "2026-11-30T00:00:00",
       "planEnd": "2026-11-30",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-30",
+      "actualStartDt": "2026-11-30T01:00:00",
+      "actualEnd": "2026-11-30"
     },
     {
       "equip": "CN001",
