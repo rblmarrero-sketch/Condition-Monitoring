@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T16:22:51+00:00",
+  "generated": "2026-12-01T16:37:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6536,6 +6536,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023763"
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00017847",
+      "raised": "2026-12-02",
+      "system": "DZ001.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена фары",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023767"
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00017845",
       "raised": "2026-12-02",
@@ -6547,6 +6560,32 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023764"
+    },
+    {
+      "asset": "TK034",
+      "defect": "DD-00017846",
+      "raised": "2026-12-02",
+      "system": "TK034.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Патрубок утечка, крепежные работы хомута",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023765"
+    },
+    {
+      "asset": "TK091",
+      "defect": "DD-00017848",
+      "raised": "2026-12-02",
+      "system": "TK091.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.05 Misalignment / incorrect adjustment / Несоосность / неправильная регулировка",
+      "descr": "КПП кулиса установка в посадочное место",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023766"
     },
     {
       "asset": "BS015",
@@ -6781,6 +6820,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023742"
+    },
+    {
+      "asset": "GR016",
+      "defect": "DD-00017816",
+      "raised": "2026-12-01",
+      "system": "GR016.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023745"
     },
     {
       "asset": "TK124",
@@ -7248,19 +7300,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "GR016",
-      "defect": "DD-00017816",
-      "raised": "2026-12-01",
-      "system": "GR016.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка топлива",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -52531,11 +52570,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV062",
-      "defect": "DD-00014104",
+      "defect": "DD-00014103",
       "raised": "2026-10-05",
-      "system": "LV062.BS (Braking System / Тормозная система)",
+      "system": "LV062.CH.SU (Suspension / Подвеска)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
+      "descr": "Требуется замена левой стойки амортизатора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -52544,11 +52583,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV062",
-      "defect": "DD-00014103",
+      "defect": "DD-00014104",
       "raised": "2026-10-05",
-      "system": "LV062.CH.SU (Suspension / Подвеска)",
+      "system": "LV062.BS (Braking System / Тормозная система)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена левой стойки амортизатора",
+      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -57054,6 +57093,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57142,19 +57194,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
