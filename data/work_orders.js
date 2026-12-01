@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T05:52:55+00:00",
+  "generated": "2026-12-01T06:07:38+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6900,6 +6900,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX001",
+      "defect": "DD-00017825",
+      "raised": "2026-12-01",
+      "system": "EX001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки гидросистемы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023751"
+    },
+    {
+      "asset": "GE054",
+      "defect": "DD-00017824",
+      "raised": "2026-12-01",
+      "system": "GE054.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Диагностика отказа пуска ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023750"
+    },
+    {
       "asset": "EX009",
       "defect": "DD-00017821",
       "raised": "2026-12-01",
@@ -8864,19 +8890,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR005",
-      "defect": "DD-00017741",
-      "raised": "2026-11-28",
-      "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
-      "defectType": "7.12 Wear of the side liners in the crushing chamber / Износ боковых футеровок камеры дробления",
-      "descr": "Предельный износ нижних боковых футеровок камеры дробления",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-023691"
-    },
-    {
-      "asset": "CR005",
       "defect": "DD-00017740",
       "raised": "2026-11-28",
       "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
@@ -8887,6 +8900,19 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-023690"
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00017741",
+      "raised": "2026-11-28",
+      "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "7.12 Wear of the side liners in the crushing chamber / Износ боковых футеровок камеры дробления",
+      "descr": "Предельный износ нижних боковых футеровок камеры дробления",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023691"
     },
     {
       "asset": "EX005",
@@ -12113,6 +12139,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023157"
     },
     {
+      "asset": "GR013",
+      "defect": "DD-00017343",
+      "raised": "2026-11-23",
+      "system": "GR013.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с бортовых редукторов",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023187"
+    },
+    {
       "asset": "TK092",
       "defect": "DD-00017338",
       "raised": "2026-11-23",
@@ -12566,19 +12605,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-023124"
-    },
-    {
-      "asset": "GR013",
-      "defect": "DD-00017343",
-      "raised": "2026-11-23",
-      "system": "GR013.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с бортовых редукторов",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023187"
     },
     {
       "asset": "GE066",
@@ -20823,6 +20849,32 @@ window.CM_WO_DATA = {
       "wo": "WO-022383"
     },
     {
+      "asset": "GR013",
+      "defect": "DD-00016652",
+      "raised": "2026-11-10",
+      "system": "GR013.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка с гидроцелиндра поворота",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-022653"
+    },
+    {
+      "asset": "GR013",
+      "defect": "DD-00016651",
+      "raised": "2026-11-10",
+      "system": "GR013.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отрегулировать подачу смазки",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-022652"
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00016627",
       "raised": "2026-11-10",
@@ -21471,32 +21523,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "GR013",
-      "defect": "DD-00016652",
-      "raised": "2026-11-10",
-      "system": "GR013.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка с гидроцелиндра поворота",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-022653"
-    },
-    {
-      "asset": "GR013",
-      "defect": "DD-00016651",
-      "raised": "2026-11-10",
-      "system": "GR013.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Отрегулировать подачу смазки",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-022652"
     },
     {
       "asset": "DZ016",
@@ -39010,6 +39036,19 @@ window.CM_WO_DATA = {
       "wo": "WO-020321"
     },
     {
+      "asset": "GR013",
+      "defect": "DD-00015124",
+      "raised": "2026-10-19",
+      "system": "GR013.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Износ шарнирных соединений переднего моста",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-023186"
+    },
+    {
       "asset": "TK119",
       "defect": "DD-00015089",
       "raised": "2026-10-19",
@@ -40217,19 +40256,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023420"
-    },
-    {
-      "asset": "GR013",
-      "defect": "DD-00015124",
-      "raised": "2026-10-19",
-      "system": "GR013.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Износ шарнирных соединений переднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-023186"
     },
     {
       "asset": "CN017",
@@ -57575,19 +57601,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000078",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Sergey Gulin",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000079",
       "raised": "2026-08-13",
       "system": null,
@@ -57597,6 +57610,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000078",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Sergey Gulin",
       "wo": null
     },
     {
@@ -93837,6 +93863,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-23",
       "actualStartDt": "2026-11-23T20:20:00",
       "actualEnd": "2026-11-23"
+    },
+    {
+      "equip": "DZ004",
+      "cls": "DOZ",
+      "woNumber": "WO-023000",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-05",
+      "planStartDt": "2026-12-05T00:00:00",
+      "planEnd": "2026-12-05",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "DZ005",
