@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T01:22:55+00:00",
+  "generated": "2026-12-01T01:37:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -753,7 +753,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-27",
       "detected": "2026-11-27",
-      "planStart": "2026-12-09",
+      "planStart": "2026-12-07",
       "closed": null,
       "asset": "DZ008",
       "defect": "DD-00017589",
@@ -779,7 +779,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-27",
       "detected": "2026-11-27",
-      "planStart": "2026-12-09",
+      "planStart": "2026-12-07",
       "closed": null,
       "asset": "DZ008",
       "defect": "DD-00017587",
@@ -6588,6 +6588,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023737"
     },
     {
+      "asset": "TK115",
+      "defect": "DD-00017809",
+      "raised": "2026-12-01",
+      "system": "TK115.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Боковое освещение не работает/Диагностика ошибки L03",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023740"
+    },
+    {
       "asset": "TK091",
       "defect": "DD-00017807",
       "raised": "2026-12-01",
@@ -6874,19 +6887,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023672"
     },
     {
-      "asset": "GR003",
-      "defect": "DD-00017763",
-      "raised": "2026-11-30",
-      "system": "GR003.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Ремонт освещения",
-      "status": "In progress",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023693"
-    },
-    {
       "asset": "EX015",
       "defect": "DD-00017780",
       "raised": "2026-11-30",
@@ -7069,6 +7069,45 @@ window.CM_WO_DATA = {
       "wo": "WO-023699"
     },
     {
+      "asset": "TK106",
+      "defect": "DD-00017760",
+      "raised": "2026-11-30",
+      "system": "TK106.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Сильная вибрация ДВС/Постороний шум",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023688"
+    },
+    {
+      "asset": "GR003",
+      "defect": "DD-00017763",
+      "raised": "2026-11-30",
+      "system": "GR003.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Ремонт освещения",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023693"
+    },
+    {
+      "asset": "GR003",
+      "defect": "DD-00017764",
+      "raised": "2026-11-30",
+      "system": "GR003.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена ножей отвала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023694"
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00017775",
       "raised": "2026-11-30",
@@ -7199,19 +7238,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023695"
     },
     {
-      "asset": "GR003",
-      "defect": "DD-00017764",
-      "raised": "2026-11-30",
-      "system": "GR003.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена ножей отвала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023694"
-    },
-    {
       "asset": "FL013",
       "defect": "DD-00017762",
       "raised": "2026-11-30",
@@ -7223,19 +7249,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023692"
-    },
-    {
-      "asset": "TK106",
-      "defect": "DD-00017760",
-      "raised": "2026-11-30",
-      "system": "TK106.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Сильная вибрация ДВС/Постороний шум",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023688"
     },
     {
       "asset": "TK034",
@@ -7576,6 +7589,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023663"
     },
     {
+      "asset": "TK108",
+      "defect": "DD-00017712",
+      "raised": "2026-11-29",
+      "system": "TK108.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "датчик атмосферного давления неисправен",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023631"
+    },
+    {
       "asset": "EX005",
       "defect": "DD-00017733",
       "raised": "2026-11-29",
@@ -7756,6 +7782,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023618"
+    },
+    {
+      "asset": "TK146",
+      "defect": "DD-00017715",
+      "raised": "2026-11-29",
+      "system": "TK146.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сломан селектор переключения передач",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023636"
     },
     {
       "asset": "TK151",
@@ -7953,19 +7992,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023642"
     },
     {
-      "asset": "TK146",
-      "defect": "DD-00017715",
-      "raised": "2026-11-29",
-      "system": "TK146.OC (Operator Cab / Кабина оператора)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сломан селектор переключения передач",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023636"
-    },
-    {
       "asset": "TK007",
       "defect": "DD-00017699",
       "raised": "2026-11-29",
@@ -7977,19 +8003,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-023614"
-    },
-    {
-      "asset": "TK108",
-      "defect": "DD-00017712",
-      "raised": "2026-11-29",
-      "system": "TK108.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "3.06 Sensor failure / Отказ датчика",
-      "descr": "датчик атмосферного давления неисправен",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023631"
     },
     {
       "asset": "LV068",
@@ -52049,19 +52062,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK162",
-      "defect": "DD-00014083",
-      "raised": "2026-10-05",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с РК",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "GR001",
       "defect": "DD-00014145",
       "raised": "2026-10-05",
@@ -52315,6 +52315,19 @@ window.CM_WO_DATA = {
       "system": "LV158.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Требуется замена нижних и верхних шаровых опор, замена втулок и стоек стабилизатора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "TK162",
+      "defect": "DD-00014083",
+      "raised": "2026-10-05",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с РК",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -57380,19 +57393,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000078",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Sergey Gulin",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000079",
       "raised": "2026-08-13",
       "system": null,
@@ -57402,6 +57402,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000078",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Sergey Gulin",
       "wo": null
     },
     {
@@ -59381,12 +59394,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE101",
-      "defect": "DD-00008847",
+      "asset": "GE100",
+      "defect": "DD-00008841",
       "raised": "2026-07-14",
-      "system": "GE101.DRS.ENG (Engine / Двигатель)",
+      "system": "GE100.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Запотевание лобовины ДВС",
+      "descr": "замена уплотнений лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -59394,12 +59407,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE100",
-      "defect": "DD-00008841",
+      "asset": "GE101",
+      "defect": "DD-00008847",
       "raised": "2026-07-14",
-      "system": "GE100.DRS.ENG (Engine / Двигатель)",
+      "system": "GE101.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена уплотнений лобовины ДВС",
+      "descr": "Запотевание лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
