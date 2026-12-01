@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T21:17:52+00:00",
+  "generated": "2026-12-01T21:47:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6679,6 +6679,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023775"
     },
     {
+      "asset": "TK111",
+      "defect": "DD-00017859",
+      "raised": "2026-12-02",
+      "system": "TK111.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "замена лампочек бокового освещения",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023776"
+    },
+    {
+      "asset": "GR009",
+      "defect": "DD-00017860",
+      "raised": "2026-12-02",
+      "system": "GR009.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "доливка масла в кпп ( нижний уровень)доливка гидравлики ( нижний уровень ) доливка масла в двс ( нижний уровень )",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023777"
+    },
+    {
       "asset": "GE097",
       "defect": "DD-00017856",
       "raised": "2026-12-02",
@@ -6692,16 +6718,16 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK111",
-      "defect": "DD-00017859",
+      "asset": "LV067",
+      "defect": "DD-00017861",
       "raised": "2026-12-02",
-      "system": "TK111.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "замена лампочек бокового освещения",
+      "system": "LV067.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Диагностика и ремонт ходовой части",
       "status": "Registered",
       "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -7147,6 +7173,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023759"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00017842",
+      "raised": "2026-12-01",
+      "system": "CR002.CRS.LNR (Liners (Mantle & Concaves) / Футеровка (броня)",
+      "defectType": "7.01 Cone crusher liner wear / Износ брони конусной дробилки",
+      "descr": "Неравномерный износ футеровок камеры дробления - овальность, предельный износ гайки подвижного конуса",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023774"
+    },
+    {
       "asset": "DZ001",
       "defect": "DD-00017818",
       "raised": "2026-12-01",
@@ -7361,19 +7400,6 @@ window.CM_WO_DATA = {
       "system": "CR003.FEED.PNF (Pan Feeder / Вибропитатель)",
       "defectType": "7.11 Screen exciter / vibration drive fault / Отказ возбудителя / вибропривода грохота",
       "descr": "Диагностика гидравлической линии, привода стола питателя (некорректная работа)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": null
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00017842",
-      "raised": "2026-12-01",
-      "system": "CR002.CRS.LNR (Liners (Mantle & Concaves) / Футеровка (броня)",
-      "defectType": "7.01 Cone crusher liner wear / Износ брони конусной дробилки",
-      "descr": "Неравномерный износ футеровок камеры дробления - овальность, предельный износ гайки подвижного конуса",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Aydar Akhmetzyanov",
@@ -7784,19 +7810,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023705"
     },
     {
-      "asset": "SN003",
-      "defect": "DD-00017772",
-      "raised": "2026-11-30",
-      "system": "SN003.CH.SCN (Screen / Грохот)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Сварочные работы разгрузочных лотков",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-023706"
-    },
-    {
       "asset": "TK114",
       "defect": "DD-00017770",
       "raised": "2026-11-30",
@@ -7821,6 +7834,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023699"
+    },
+    {
+      "asset": "SN003",
+      "defect": "DD-00017772",
+      "raised": "2026-11-30",
+      "system": "SN003.CH.SCN (Screen / Грохот)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Сварочные работы разгрузочных лотков",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-023706"
     },
     {
       "asset": "DR008",
@@ -10059,19 +10085,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK033",
-      "defect": "DD-00017551",
-      "raised": "2026-11-26",
-      "system": "TK033.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Замена патрубка интеркулера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023441"
-    },
-    {
       "asset": "TK004",
       "defect": "DD-00017552",
       "raised": "2026-11-26",
@@ -10863,6 +10876,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023383"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00017551",
+      "raised": "2026-11-26",
+      "system": "TK033.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Замена патрубка интеркулера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023441"
     },
     {
       "asset": "LV022",
@@ -59940,12 +59966,12 @@ window.CM_WO_DATA = {
       "wo": "WO-012880"
     },
     {
-      "asset": "GE101",
-      "defect": "DD-00008847",
+      "asset": "GE100",
+      "defect": "DD-00008841",
       "raised": "2026-07-14",
-      "system": "GE101.DRS.ENG (Engine / Двигатель)",
+      "system": "GE100.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Запотевание лобовины ДВС",
+      "descr": "замена уплотнений лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -59953,12 +59979,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE100",
-      "defect": "DD-00008841",
+      "asset": "GE101",
+      "defect": "DD-00008847",
       "raised": "2026-07-14",
-      "system": "GE100.DRS.ENG (Engine / Двигатель)",
+      "system": "GE101.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена уплотнений лобовины ДВС",
+      "descr": "Запотевание лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
