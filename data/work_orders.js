@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T13:28:28+00:00",
+  "generated": "2026-12-01T13:42:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6497,6 +6497,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "CR003",
+      "defect": "DD-00017841",
+      "raised": "2026-12-02",
+      "system": "CR003.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Отсутствует давление гидравлической жидкости на выходе из гидроблока на гидромотор привода щеки и гидромоторы привода гусениц",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023761"
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00017788",
       "raised": "2026-12-01",
@@ -6845,6 +6858,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00017840",
+      "raised": "2026-12-01",
+      "system": "CR003.FEED.PNF (Pan Feeder / Вибропитатель)",
+      "defectType": "7.11 Screen exciter / vibration drive fault / Отказ возбудителя / вибропривода грохота",
+      "descr": "Диагностика гидравлической линии, привода стола питателя (некорректная работа)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
       "wo": null
     },
     {
