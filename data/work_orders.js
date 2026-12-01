@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T05:22:59+00:00",
+  "generated": "2026-12-01T05:38:21+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6679,6 +6679,45 @@ window.CM_WO_DATA = {
       "wo": "WO-023733"
     },
     {
+      "asset": "BS015",
+      "defect": "DD-00017789",
+      "raised": "2026-12-01",
+      "system": "BS015.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Неисправность автономного отопителя в пассажирском салоне.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023726"
+    },
+    {
+      "asset": "BS018",
+      "defect": "DD-00017792",
+      "raised": "2026-12-01",
+      "system": "BS018.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Неисправность автономного отопителя в пассажирском салоне.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023729"
+    },
+    {
+      "asset": "TK124",
+      "defect": "DD-00017817",
+      "raised": "2026-12-01",
+      "system": "TK124.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Низкий уровень ОЖ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023746"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00017816",
       "raised": "2026-12-01",
@@ -6900,19 +6939,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023747"
     },
     {
-      "asset": "TK124",
-      "defect": "DD-00017817",
-      "raised": "2026-12-01",
-      "system": "TK124.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Низкий уровень ОЖ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023746"
-    },
-    {
       "asset": "TK162",
       "defect": "DD-00017812",
       "raised": "2026-12-01",
@@ -6937,32 +6963,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023736"
-    },
-    {
-      "asset": "BS018",
-      "defect": "DD-00017792",
-      "raised": "2026-12-01",
-      "system": "BS018.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Неисправность автономного отопителя в пассажирском салоне.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023729"
-    },
-    {
-      "asset": "BS015",
-      "defect": "DD-00017789",
-      "raised": "2026-12-01",
-      "system": "BS015.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Неисправность автономного отопителя в пассажирском салоне.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023726"
     },
     {
       "asset": "TK162",
@@ -7316,6 +7316,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023721"
     },
     {
+      "asset": "EX001",
+      "defect": "DD-00017784",
+      "raised": "2026-11-30",
+      "system": "EX001.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Коронка ковша №18 потеря пальца",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023720"
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00017775",
       "raised": "2026-11-30",
@@ -7353,19 +7366,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
-    },
-    {
-      "asset": "EX001",
-      "defect": "DD-00017784",
-      "raised": "2026-11-30",
-      "system": "EX001.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Коронка ковша №18 потеря пальца",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023720"
     },
     {
       "asset": "GR012",
@@ -13855,19 +13855,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023041"
     },
     {
-      "asset": "CR003",
-      "defect": "DD-00017214",
-      "raised": "2026-11-20",
-      "system": "CR003.CRS.JAW (Jaw Crusher / Щековая дробилка)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещины на корпусе питмана",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-023024"
-    },
-    {
       "asset": "DZ001",
       "defect": "DD-00017208",
       "raised": "2026-11-20",
@@ -14373,6 +14360,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022999"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00017214",
+      "raised": "2026-11-20",
+      "system": "CR003.CRS.JAW (Jaw Crusher / Щековая дробилка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещины на корпусе питмана",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-023024"
     },
     {
       "asset": "TK035",
@@ -19248,6 +19248,19 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-023271"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00016823",
+      "raised": "2026-11-13",
+      "system": "CR003.CH.CV (Conveyor / Конвейер)",
+      "defectType": "8.11 Repair of the damping table / Ремонт демпферного стола",
+      "descr": "износ слайдеров депферного стола",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": null
     },
     {
       "asset": "DZ008",
@@ -27219,6 +27232,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022918"
     },
     {
+      "asset": "LV081",
+      "defect": "DD-00016190",
+      "raised": "2026-11-02",
+      "system": "LV081.OC.GL (Glass / Стекла)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена щеток стеклоочистителя",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-021710"
+    },
+    {
       "asset": "TK001",
       "defect": "DD-00016191",
       "raised": "2026-11-02",
@@ -27438,19 +27464,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023402"
-    },
-    {
-      "asset": "LV081",
-      "defect": "DD-00016190",
-      "raised": "2026-11-02",
-      "system": "LV081.OC.GL (Glass / Стекла)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена щеток стеклоочистителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-021710"
     },
     {
       "asset": "CR007",
@@ -56729,19 +56742,6 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -56843,6 +56843,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -133318,6 +133331,25 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-03",
       "planStartDt": "2026-12-03T00:00:00",
       "planEnd": "2026-12-03",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "GR013",
+      "cls": "GRD",
+      "woNumber": null,
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": null,
+      "cmmsStatus": "Registered",
+      "open": true,
+      "planStart": null,
+      "planStartDt": null,
+      "planEnd": null,
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
