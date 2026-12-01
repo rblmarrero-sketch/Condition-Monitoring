@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T03:28:22+00:00",
+  "generated": "2026-12-01T03:48:41+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -906,10 +906,10 @@
       "comp": "",
       "desc": "500h service",
       "priority": "P3 Planned (PM)",
-      "raised": "2026-12-12",
+      "raised": "2026-12-13",
       "type": "500 Hours service Planned",
       "hours": 500,
-      "plan": "2026-12-12",
+      "plan": "2026-12-13",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -2512,12 +2512,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-11-28",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-30"
     },
     {
       "wo": "WO-022833",
@@ -8307,7 +8307,7 @@
       "raised": "2026-10-31",
       "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "hours": null,
-      "plan": "2026-12-16",
+      "plan": "2026-12-20",
       "status": "Elimination scheduled",
       "request": "DD-00016046",
       "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
@@ -29270,6 +29270,14 @@
       "x": "Трщина бампера"
     },
     {
+      "d": "DD-00017814",
+      "u": "TK061",
+      "s": "TK061.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "p": "P4",
+      "r": "2026-12-01",
+      "x": "Утечка воздуха."
+    },
+    {
       "d": "DD-00017801",
       "u": "TK004",
       "s": "TK004.DRS.FD (Final Drives / Конечные передачи)",
@@ -38446,6 +38454,14 @@
       "x": "Утечка с уплотнения уголка гидронасоса."
     },
     {
+      "d": "DD-00014445",
+      "u": "PU008",
+      "s": "PU008.DRS.PD (Pump Drive / Привод насоса)",
+      "p": "P4",
+      "r": "2026-10-09",
+      "x": "Сломан Вал привода насоса"
+    },
+    {
       "d": "DD-00014449",
       "u": "GR009",
       "s": "GR009 GD825A-2 KOMATSU",
@@ -38476,14 +38492,6 @@
       "p": "P4",
       "r": "2026-10-09",
       "x": "Увеличеный зазоро рулевого пальца."
-    },
-    {
-      "d": "DD-00014445",
-      "u": "PU008",
-      "s": "PU008.DRS.PD (Pump Drive / Привод насоса)",
-      "p": "P4",
-      "r": "2026-10-09",
-      "x": "Сломан Вал привода насоса"
     },
     {
       "d": "DD-00014438",
