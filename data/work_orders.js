@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T18:52:44+00:00",
+  "generated": "2026-12-01T19:07:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6666,6 +6666,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LD015",
+      "defect": "DD-00017857",
+      "raised": "2026-12-02",
+      "system": "LD015.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена лобого стекла",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "FL002",
       "defect": "DD-00017855",
       "raised": "2026-12-02",
@@ -7498,19 +7511,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023680"
     },
     {
-      "asset": "EX019",
-      "defect": "DD-00017745",
-      "raised": "2026-11-30",
-      "system": "EX019.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Ремонт ковша с заменой изношенных элементов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023675"
-    },
-    {
       "asset": "DZ016",
       "defect": "DD-00017747",
       "raised": "2026-11-30",
@@ -7899,6 +7899,19 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023721"
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00017745",
+      "raised": "2026-11-30",
+      "system": "EX019.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт ковша с заменой изношенных элементов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023675"
     },
     {
       "asset": "CN013",
