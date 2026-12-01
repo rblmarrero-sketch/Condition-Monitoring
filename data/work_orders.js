@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T04:23:17+00:00",
+  "generated": "2026-12-01T04:37:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7199,6 +7199,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023694"
     },
     {
+      "asset": "TK034",
+      "defect": "DD-00017759",
+      "raised": "2026-11-30",
+      "system": "TK034.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Обрыв ремня генератора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-023687"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00017785",
+      "raised": "2026-11-30",
+      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Уплотнение РВД ГЦ ковша утечка замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023722"
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00017775",
       "raised": "2026-11-30",
@@ -7236,19 +7262,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
-    },
-    {
-      "asset": "EX008",
-      "defect": "DD-00017785",
-      "raised": "2026-11-30",
-      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Уплотнение РВД ГЦ ковша утечка замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023722"
     },
     {
       "asset": "FL003",
@@ -7340,19 +7353,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023692"
-    },
-    {
-      "asset": "TK034",
-      "defect": "DD-00017759",
-      "raised": "2026-11-30",
-      "system": "TK034.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
-      "descr": "Обрыв ремня генератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-023687"
     },
     {
       "asset": "TK158",
