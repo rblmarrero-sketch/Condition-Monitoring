@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-01T04:52:43+00:00",
+  "generated": "2026-12-01T05:08:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6614,6 +6614,71 @@ window.CM_WO_DATA = {
       "wo": "WO-023740"
     },
     {
+      "asset": "TK035",
+      "defect": "DD-00017798",
+      "raised": "2026-12-01",
+      "system": "TK035.DRS.FUE.INJ Injectors / Форсунки",
+      "defectType": "3.07 Actuator / control valve fault / Отказ исполнительного механизма / регулирующего клапана",
+      "descr": "Форсунки ДВС замена (1, 2 цилиндр) отказ катушки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023735"
+    },
+    {
+      "asset": "LV064",
+      "defect": "DD-00017793",
+      "raised": "2026-12-01",
+      "system": "LV064.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
+      "descr": "Дефект жгута фаркопа дл подключения прицепа.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023731"
+    },
+    {
+      "asset": "TK169",
+      "defect": "DD-00017786",
+      "raised": "2026-12-01",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK169 HEATING",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает автономный отопитель в насосном осеке.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023723"
+    },
+    {
+      "asset": "BS016",
+      "defect": "DD-00017791",
+      "raised": "2026-12-01",
+      "system": "BS016.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не регулируется мощность работы автономного отопителя в кабине водителя.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023728"
+    },
+    {
+      "asset": "FL007",
+      "defect": "DD-00017795",
+      "raised": "2026-12-01",
+      "system": "FL007.ELS.TC (Transmission Control / Управление трансмиссией)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Не включается режим полного привода. Неисправность головного света.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023733"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00017816",
       "raised": "2026-12-01",
@@ -6692,6 +6757,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX002",
+      "defect": "DD-00017820",
+      "raised": "2026-12-01",
+      "system": "EX002.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка смазки.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00017811",
       "raised": "2026-12-01",
@@ -6731,6 +6809,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV006",
+      "defect": "DD-00017823",
+      "raised": "2026-12-01",
+      "system": "LV006.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Пробуксовка сцепления",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV036",
+      "defect": "DD-00017822",
+      "raised": "2026-12-01",
+      "system": "LV036.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "LV066",
       "defect": "DD-00017804",
       "raised": "2026-12-01",
@@ -6755,6 +6859,45 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "EX009",
+      "defect": "DD-00017821",
+      "raised": "2026-12-01",
+      "system": "EX009.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Востановление ковша (сварочные работы)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023749"
+    },
+    {
+      "asset": "EX009",
+      "defect": "DD-00017819",
+      "raised": "2026-12-01",
+      "system": "EX009.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Демонтаж/монтаж оборотного ковша",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023748"
+    },
+    {
+      "asset": "DZ001",
+      "defect": "DD-00017818",
+      "raised": "2026-12-01",
+      "system": "DZ001.OC.SE (Seat / Сиденье)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена сиденья оператора 198-57-65590",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023747"
     },
     {
       "asset": "TK124",
@@ -6796,45 +6939,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023736"
     },
     {
-      "asset": "TK035",
-      "defect": "DD-00017798",
-      "raised": "2026-12-01",
-      "system": "TK035.DRS.FUE.INJ Injectors / Форсунки",
-      "defectType": "3.07 Actuator / control valve fault / Отказ исполнительного механизма / регулирующего клапана",
-      "descr": "Форсунки ДВС замена (1, 2 цилиндр) отказ катушки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023735"
-    },
-    {
-      "asset": "FL007",
-      "defect": "DD-00017795",
-      "raised": "2026-12-01",
-      "system": "FL007.ELS.TC (Transmission Control / Управление трансмиссией)",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "Не включается режим полного привода. Неисправность головного света.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023733"
-    },
-    {
-      "asset": "LV064",
-      "defect": "DD-00017793",
-      "raised": "2026-12-01",
-      "system": "LV064.ELS.WH (Wiring Harness / Жгут проводов)",
-      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
-      "descr": "Дефект жгута фаркопа дл подключения прицепа.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023731"
-    },
-    {
       "asset": "BS018",
       "defect": "DD-00017792",
       "raised": "2026-12-01",
@@ -6872,32 +6976,6 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023724"
-    },
-    {
-      "asset": "BS016",
-      "defect": "DD-00017791",
-      "raised": "2026-12-01",
-      "system": "BS016.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не регулируется мощность работы автономного отопителя в кабине водителя.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023728"
-    },
-    {
-      "asset": "TK169",
-      "defect": "DD-00017786",
-      "raised": "2026-12-01",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK169 HEATING",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не работает автономный отопитель в насосном осеке.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023723"
     },
     {
       "asset": "TK148",
@@ -7225,6 +7303,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023722"
     },
     {
+      "asset": "FL003",
+      "defect": "DD-00017783",
+      "raised": "2026-11-30",
+      "system": "FL003.ELS (Electrical System / Электросистема)",
+      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
+      "descr": "По заявке: - \"Перезарядка аккумуляторной батареи\" ©",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023721"
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00017775",
       "raised": "2026-11-30",
@@ -7262,19 +7353,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
-    },
-    {
-      "asset": "FL003",
-      "defect": "DD-00017783",
-      "raised": "2026-11-30",
-      "system": "FL003.ELS (Electrical System / Электросистема)",
-      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
-      "descr": "По заявке: - \"Перезарядка аккумуляторной батареи\" ©",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023721"
     },
     {
       "asset": "EX001",
@@ -59485,12 +59563,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE101",
-      "defect": "DD-00008847",
+      "asset": "GE100",
+      "defect": "DD-00008841",
       "raised": "2026-07-14",
-      "system": "GE101.DRS.ENG (Engine / Двигатель)",
+      "system": "GE100.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Запотевание лобовины ДВС",
+      "descr": "замена уплотнений лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -59498,12 +59576,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE100",
-      "defect": "DD-00008841",
+      "asset": "GE101",
+      "defect": "DD-00008847",
       "raised": "2026-07-14",
-      "system": "GE100.DRS.ENG (Engine / Двигатель)",
+      "system": "GE101.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена уплотнений лобовины ДВС",
+      "descr": "Запотевание лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -81493,9 +81571,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-11-26",
-      "planStartDt": "2026-11-26T00:00:00",
-      "planEnd": "2026-11-26",
+      "planStart": "2026-12-10",
+      "planStartDt": "2026-12-10T00:00:00",
+      "planEnd": "2026-12-10",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -187235,6 +187313,28 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-14",
       "actualStartDt": "2026-11-14T01:00:00",
       "actualEnd": "2026-11-14"
+    },
+    {
+      "equip": "TK127",
+      "cls": "AT",
+      "woNumber": "WO-021961",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "General Inspection / Magnetic Plug",
+      "cmTypes": [
+        "INSP",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-02",
+      "planStartDt": "2026-12-02T00:00:00",
+      "planEnd": "2026-12-02",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK127",
