@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T00:32:44+00:00",
+  "generated": "2026-12-02T00:35:51+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -460,6 +460,35 @@
         ],
         "plan": "2026-12-02",
         "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-023859",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-12",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK104": [
+      {
+        "wo": "WO-023867",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-08",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-023863",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-19",
+        "priority": "P3 Planned (PM)"
       }
     ],
     "TK105": [
@@ -485,6 +514,15 @@
         ],
         "plan": "2026-11-28",
         "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-023857",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-11",
+        "priority": "P3 Planned (PM)"
       }
     ],
     "TK107": [
@@ -495,6 +533,16 @@
           "MP"
         ],
         "plan": "2026-12-04",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-023856",
+        "hours": 1000,
+        "types": [
+          "INSP",
+          "MP"
+        ],
+        "plan": "2026-12-15",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1112,6 +1160,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023863",
+      "equip": "TK104",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-19",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-19",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023836",
       "equip": "DZ003",
       "cls": "DOZ",
@@ -1400,6 +1466,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023856",
+      "equip": "TK107",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-15",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-15",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023815",
       "equip": "DZ021",
       "cls": "DOZ",
@@ -1526,6 +1610,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023859",
+      "equip": "TK103",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-12",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-12",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-020999",
       "equip": "TK158",
       "cls": "HT",
@@ -1603,6 +1705,24 @@
       "cls": "LDR",
       "comp": "",
       "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-11",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-11",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023857",
+      "equip": "TK106",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-11",
       "type": "250 Hours service Planned",
@@ -1859,6 +1979,24 @@
       "raised": "2026-12-08",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-08",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023867",
+      "equip": "TK104",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-08",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2026-12-08",
       "status": "Elimination scheduled",
       "request": "",
