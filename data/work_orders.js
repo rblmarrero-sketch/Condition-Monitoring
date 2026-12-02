@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T23:23:01+00:00",
+  "generated": "2026-12-02T23:37:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -9422,6 +9422,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023875"
     },
     {
+      "asset": "TK123",
+      "defect": "DD-00017704",
+      "raised": "2026-11-29",
+      "system": "TK123.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена дополнительного отопителя кабины",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023920"
+    },
+    {
       "asset": "GR004",
       "defect": "DD-00017721",
       "raised": "2026-11-29",
@@ -9471,19 +9484,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "TK123",
-      "defect": "DD-00017704",
-      "raised": "2026-11-29",
-      "system": "TK123.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Замена дополнительного отопителя кабины",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -10819,7 +10819,7 @@ window.CM_WO_DATA = {
       "system": "TK109.OC.HE (Heating / Отопление)",
       "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
       "descr": "Замена основного отопителя",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -11983,19 +11983,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023245"
     },
     {
-      "asset": "CD001",
-      "defect": "DD-00017435",
-      "raised": "2026-11-25",
-      "system": "CD001.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Обрыв ремня генератора",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Viktor Bernikov",
-      "regBy": "Берников Виктор Викторович",
-      "wo": "WO-023234"
-    },
-    {
       "asset": "TK153",
       "defect": "DD-00017475",
       "raised": "2026-11-25",
@@ -12007,6 +11994,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023278"
+    },
+    {
+      "asset": "CD001",
+      "defect": "DD-00017435",
+      "raised": "2026-11-25",
+      "system": "CD001.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Обрыв ремня генератора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Bernikov",
+      "regBy": "Берников Виктор Викторович",
+      "wo": "WO-023234"
     },
     {
       "asset": "DR008",
@@ -142089,15 +142089,15 @@ window.CM_WO_DATA = {
       "cmLabel": "8000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-28",
       "planStartDt": "2026-11-28T00:00:00",
       "planEnd": "2026-11-28",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-29",
+      "actualStartDt": "2026-11-29T07:00:00",
+      "actualEnd": "2026-12-01"
     },
     {
       "equip": "LD007",
