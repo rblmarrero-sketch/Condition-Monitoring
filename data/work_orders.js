@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T12:42:49+00:00",
+  "generated": "2026-12-02T13:02:59+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -13283,6 +13283,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023102"
     },
     {
+      "asset": "TK125",
+      "defect": "DD-00017333",
+      "raised": "2026-11-23",
+      "system": "TK125.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт бортового редуктора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023103"
+    },
+    {
       "asset": "TK124",
       "defect": "DD-00017334",
       "raised": "2026-11-23",
@@ -13644,19 +13657,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Vladimir Ladik",
       "regBy": "Ладик Владимир Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK125",
-      "defect": "DD-00017333",
-      "raised": "2026-11-23",
-      "system": "TK125.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Ремонт бортового редуктора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
       "wo": null
     },
     {
