@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T22:52:59+00:00",
+  "generated": "2026-12-02T23:08:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -2001,8 +2001,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-30",
       "detected": "2026-10-30",
-      "planStart": "2026-11-24",
-      "closed": null,
+      "planStart": "2026-12-01",
+      "closed": "2026-12-01",
       "asset": "TK110",
       "defect": "DD-00015979",
       "requestNo": "DD-00015979",
@@ -2013,7 +2013,7 @@ window.CM_WO_DATA = {
       "cause": "Усталостная трещина",
       "causeFrom": "wo",
       "descr": "Износ и поперечные трещины на ремне генератора.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
@@ -6716,6 +6716,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-023921"
+    },
+    {
+      "asset": "DR011",
+      "defect": "DD-00017920",
+      "raised": "2026-12-03",
+      "system": "DR011.OC.FS (Fire Suppression / Система пожаротушения)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Установка системы пожаротушения",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023929"
     },
     {
       "asset": "TK112",
@@ -11651,7 +11664,7 @@ window.CM_WO_DATA = {
       "system": "DZ016.OC.HE (Heating / Отопление)",
       "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
       "descr": "Замена дополнительного отопителя салона",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -24242,19 +24255,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022189"
     },
     {
-      "asset": "LD007",
-      "defect": "DD-00016504",
-      "raised": "2026-11-08",
-      "system": "LD007.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД гидроцилиндра поворота",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-022217"
-    },
-    {
       "asset": "LD008",
       "defect": "DD-00016505",
       "raised": "2026-11-08",
@@ -24357,6 +24357,19 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-021964"
+    },
+    {
+      "asset": "LD007",
+      "defect": "DD-00016504",
+      "raised": "2026-11-08",
+      "system": "LD007.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД гидроцилиндра поворота",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-022217"
     },
     {
       "asset": "DZ014",
@@ -27810,7 +27823,7 @@ window.CM_WO_DATA = {
       "system": "EX025.CH.BUC (Bucket / Ковш)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Износ футеровок ковша",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
@@ -33069,19 +33082,6 @@ window.CM_WO_DATA = {
       "wo": "WO-020940"
     },
     {
-      "asset": "TK106",
-      "defect": "DD-00015745",
-      "raised": "2026-10-27",
-      "system": "TK106.OC (Operator Cab / Кабина оператора)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Не работает побогрев зеркала заднего вида",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-022701"
-    },
-    {
       "asset": "EX022",
       "defect": "DD-00015774",
       "raised": "2026-10-27",
@@ -33470,6 +33470,19 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-023222"
+    },
+    {
+      "asset": "TK106",
+      "defect": "DD-00015745",
+      "raised": "2026-10-27",
+      "system": "TK106.OC (Operator Cab / Кабина оператора)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Не работает побогрев зеркала заднего вида",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-022701"
     },
     {
       "asset": "CR003",
@@ -102968,15 +102981,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-01",
       "planStartDt": "2026-12-01T00:00:00",
       "planEnd": "2026-12-01",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-01",
+      "actualStartDt": "2026-12-01T14:25:00",
+      "actualEnd": "2026-12-01"
     },
     {
       "equip": "DZ021",
@@ -197180,15 +197193,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-30",
       "planStartDt": "2026-11-30T00:00:00",
       "planEnd": "2026-11-30",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-30",
+      "actualStartDt": "2026-11-30T10:30:00",
+      "actualEnd": "2026-12-01"
     },
     {
       "equip": "TK159",
