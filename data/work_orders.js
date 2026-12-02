@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T15:12:46+00:00",
+  "generated": "2026-12-02T15:33:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6555,11 +6555,11 @@ window.CM_WO_DATA = {
       "system": "TK122.DRS.FUE (Fuel System / Топливная система)",
       "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
       "descr": "Диагностика топливной системы",
-      "status": "Registered",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
+      "wo": "WO-023912"
     },
     {
       "asset": "TK112",
@@ -7030,19 +7030,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023908"
     },
     {
-      "asset": "TK153",
-      "defect": "DD-00017883",
-      "raised": "2026-12-02",
-      "system": "TK153.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Требуется прокачка стоек",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-023902"
-    },
-    {
       "asset": "TK033",
       "defect": "DD-00017869",
       "raised": "2026-12-02",
@@ -7095,17 +7082,17 @@ window.CM_WO_DATA = {
       "wo": "WO-023906"
     },
     {
-      "asset": "GE106",
-      "defect": "DD-00017899",
+      "asset": "TK153",
+      "defect": "DD-00017883",
       "raised": "2026-12-02",
-      "system": "GE106.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Подготовка к эксплуатации",
-      "status": "Elimination scheduled",
+      "system": "TK153.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Требуется прокачка стоек",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023910"
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-023902"
     },
     {
       "asset": "DZ008",
@@ -7119,6 +7106,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023909"
+    },
+    {
+      "asset": "GE106",
+      "defect": "DD-00017899",
+      "raised": "2026-12-02",
+      "system": "GE106.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Подготовка к эксплуатации",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023910"
     },
     {
       "asset": "GE097",
@@ -7797,6 +7797,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023870"
     },
     {
+      "asset": "TK038",
+      "defect": "DD-00017903",
+      "raised": "2026-12-01",
+      "system": "TK038.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "ДВС капитальный ремонт (демонтаж, разборка, дефектовка). Неисправность ГБЦ (седло клапана выпало из посадочного места)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023913"
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00017900",
       "raised": "2026-12-01",
@@ -8232,7 +8245,7 @@ window.CM_WO_DATA = {
       "system": "TK160.OC.HE (Heating / Отопление)",
       "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
       "descr": "Замена мотора вентилятора отопителя",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -8271,7 +8284,7 @@ window.CM_WO_DATA = {
       "system": "TK158.OC.HE (Heating / Отопление)",
       "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
       "descr": "Замена мотора вентилятора отопителя",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -53298,11 +53311,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV062",
-      "defect": "DD-00014104",
+      "defect": "DD-00014103",
       "raised": "2026-10-05",
-      "system": "LV062.BS (Braking System / Тормозная система)",
+      "system": "LV062.CH.SU (Suspension / Подвеска)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
+      "descr": "Требуется замена левой стойки амортизатора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -53311,11 +53324,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV062",
-      "defect": "DD-00014103",
+      "defect": "DD-00014104",
       "raised": "2026-10-05",
-      "system": "LV062.CH.SU (Suspension / Подвеска)",
+      "system": "LV062.BS (Braking System / Тормозная система)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена левой стойки амортизатора",
+      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -57106,6 +57119,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57194,19 +57220,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
