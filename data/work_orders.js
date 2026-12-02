@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T16:22:52+00:00",
+  "generated": "2026-12-02T16:37:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6978,17 +6978,17 @@ window.CM_WO_DATA = {
       "wo": "WO-023900"
     },
     {
-      "asset": "SN003",
-      "defect": "DD-00017885",
+      "asset": "TK035",
+      "defect": "DD-00017893",
       "raised": "2026-12-02",
-      "system": "SN003.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
-      "defectType": "8.05 Conveyor belt wear / Износ конвейерной ленты",
-      "descr": "Предельный износ рабочей поверхности ленты правого конвейера",
+      "system": "TK035.DRS.FUE.INJ Injectors / Форсунки",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Отказ, замыкание коннекторов форсунок",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-023898"
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023907"
     },
     {
       "asset": "HX003",
@@ -7056,17 +7056,17 @@ window.CM_WO_DATA = {
       "wo": "WO-023908"
     },
     {
-      "asset": "TK033",
-      "defect": "DD-00017869",
+      "asset": "SN003",
+      "defect": "DD-00017885",
       "raised": "2026-12-02",
-      "system": "TK033.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Диагностика и ремонт сцепления",
-      "status": "Elimination scheduled",
+      "system": "SN003.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
+      "defectType": "8.05 Conveyor belt wear / Износ конвейерной ленты",
+      "descr": "Предельный износ рабочей поверхности ленты правого конвейера",
+      "status": "Completed",
       "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023877"
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023898"
     },
     {
       "asset": "LS013",
@@ -7082,17 +7082,17 @@ window.CM_WO_DATA = {
       "wo": "WO-023905"
     },
     {
-      "asset": "TK035",
-      "defect": "DD-00017893",
+      "asset": "TK033",
+      "defect": "DD-00017869",
       "raised": "2026-12-02",
-      "system": "TK035.DRS.FUE.INJ Injectors / Форсунки",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "Отказ, замыкание коннекторов форсунок",
+      "system": "TK033.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика и ремонт сцепления",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023907"
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023877"
     },
     {
       "asset": "TK043",
@@ -7145,6 +7145,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023910"
+    },
+    {
+      "asset": "TK088",
+      "defect": "DD-00017908",
+      "raised": "2026-12-02",
+      "system": "TK088.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023916"
     },
     {
       "asset": "GE097",
@@ -7326,6 +7339,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "LV078",
+      "defect": "DD-00017906",
+      "raised": "2026-12-02",
+      "system": "LV078.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Выжимной подшипник посторонний шум",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV078",
+      "defect": "DD-00017907",
+      "raised": "2026-12-02",
+      "system": "LV078.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Передний правый привод посторонний шум. Утечка сальника с правого привода",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -8045,11 +8084,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK091",
-      "defect": "DD-00017807",
+      "defect": "DD-00017806",
       "raised": "2026-12-01",
-      "system": "TK091.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Протяжка балансиров",
+      "system": "TK091.OC.CR (Cab ROPS / Защитный каркас ROPS)",
+      "defectType": "6.03 Structural crack / Трещина конструкции",
+      "descr": "Трщина бампера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -8058,11 +8097,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK091",
-      "defect": "DD-00017806",
+      "defect": "DD-00017807",
       "raised": "2026-12-01",
-      "system": "TK091.OC.CR (Cab ROPS / Защитный каркас ROPS)",
-      "defectType": "6.03 Structural crack / Трещина конструкции",
-      "descr": "Трщина бампера",
+      "system": "TK091.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Протяжка балансиров",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -34266,6 +34305,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV.C006",
+      "defect": "DD-00015711",
+      "raised": "2026-10-26",
+      "system": "LIGHT VEHICLE, TOYOTA HILUX P813PK",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Вибрация ДВС",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "LV.C006",
       "defect": "DD-00015714",
       "raised": "2026-10-26",
       "system": "LIGHT VEHICLE, TOYOTA HILUX P813PK",
@@ -34299,19 +34351,6 @@ window.CM_WO_DATA = {
       "descr": "замена левого переднего рулевого наконечника",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "LV.C006",
-      "defect": "DD-00015711",
-      "raised": "2026-10-26",
-      "system": "LIGHT VEHICLE, TOYOTA HILUX P813PK",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Вибрация ДВС",
-      "status": "Registered",
-      "priority": "P2 Urgent",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
@@ -53337,11 +53376,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV062",
-      "defect": "DD-00014103",
+      "defect": "DD-00014104",
       "raised": "2026-10-05",
-      "system": "LV062.CH.SU (Suspension / Подвеска)",
+      "system": "LV062.BS (Braking System / Тормозная система)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена левой стойки амортизатора",
+      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -53350,11 +53389,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV062",
-      "defect": "DD-00014104",
+      "defect": "DD-00014103",
       "raised": "2026-10-05",
-      "system": "LV062.BS (Braking System / Тормозная система)",
+      "system": "LV062.CH.SU (Suspension / Подвеска)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
+      "descr": "Требуется замена левой стойки амортизатора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -58562,8 +58601,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58575,8 +58614,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
