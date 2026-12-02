@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T22:22:50+00:00",
+  "generated": "2026-12-02T22:38:19+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -915,18 +915,6 @@
       }
     ],
     "TK147": [
-      {
-        "wo": "WO-022141",
-        "hours": 3000,
-        "types": [
-          "FC",
-          "INSP",
-          "LUBE",
-          "MP"
-        ],
-        "plan": "2026-11-24",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-023254",
         "hours": 250,
@@ -3730,12 +3718,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-02",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-02"
     },
     {
       "wo": "WO-023169",
@@ -4450,12 +4438,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-11-28",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-28"
     },
     {
       "wo": "WO-021982",
@@ -5440,12 +5428,12 @@
       "type": "3000 Hours service Planned",
       "hours": 3000,
       "plan": "2026-11-24",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-25"
     },
     {
       "wo": "WO-020989",
@@ -11942,14 +11930,6 @@
       "x": "Утечка РВД перекоса отвала"
     },
     {
-      "d": "DD-00017912",
-      "u": "HX002",
-      "s": "HX002.AU.CS (Control System / Система управления)",
-      "p": "P2",
-      "r": "2026-12-03",
-      "x": "отказ тепловых реле"
-    },
-    {
       "d": "DD-00017913",
       "u": "GR008",
       "s": "GR008.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
@@ -11996,6 +11976,14 @@
       "p": "P2",
       "r": "2026-12-03",
       "x": "Отказ подъема кузова, диагностика и ремонт"
+    },
+    {
+      "d": "DD-00017912",
+      "u": "HX002",
+      "s": "HX002.AU.CS (Control System / Система управления)",
+      "p": "P2",
+      "r": "2026-12-03",
+      "x": "отказ тепловых реле"
     },
     {
       "d": "DD-00017881",

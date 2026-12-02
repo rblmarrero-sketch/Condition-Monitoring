@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T22:22:50+00:00",
+  "generated": "2026-12-02T22:38:19+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6627,19 +6627,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023918"
     },
     {
-      "asset": "HX002",
-      "defect": "DD-00017912",
-      "raised": "2026-12-03",
-      "system": "HX002.AU.CS (Control System / Система управления)",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "отказ тепловых реле",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-023921"
-    },
-    {
       "asset": "GR008",
       "defect": "DD-00017913",
       "raised": "2026-12-03",
@@ -6716,6 +6703,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023927"
+    },
+    {
+      "asset": "HX002",
+      "defect": "DD-00017912",
+      "raised": "2026-12-03",
+      "system": "HX002.AU.CS (Control System / Система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "отказ тепловых реле",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-023921"
     },
     {
       "asset": "TK112",
@@ -14433,7 +14433,7 @@ window.CM_WO_DATA = {
       "system": "GR004.HS.CYL (Cylinders / Гидроцилиндры)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь масла гидроцилиндра выдвижения отвала по штоку",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
@@ -14446,7 +14446,7 @@ window.CM_WO_DATA = {
       "system": "GR004.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь масла ДВС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
@@ -85513,7 +85513,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-10-27T00:00:00",
       "planEnd": "2026-10-27",
       "actualStart": "2026-10-27",
-      "actualStartDt": "2026-10-27T00:00:00",
+      "actualStartDt": "2026-10-27T07:00:00",
       "actualEnd": "2026-10-27"
     },
     {
@@ -92274,15 +92274,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-02",
-      "planStartDt": "2026-12-02T00:00:00",
+      "planStartDt": "2026-12-02T09:45:00",
       "planEnd": "2026-12-02",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-02",
+      "actualStartDt": "2026-12-02T09:45:00",
+      "actualEnd": "2026-12-02"
     },
     {
       "equip": "DZ002",
@@ -97620,15 +97620,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-28",
       "planStartDt": "2026-11-28T00:00:00",
       "planEnd": "2026-11-28",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-28",
+      "actualStartDt": "2026-11-28T19:00:00",
+      "actualEnd": "2026-11-28"
     },
     {
       "equip": "DZ007",
@@ -193536,15 +193536,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-24",
       "planStartDt": "2026-11-24T00:00:00",
       "planEnd": "2026-11-24",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-24",
+      "actualStartDt": "2026-11-24T10:00:00",
+      "actualEnd": "2026-11-25"
     },
     {
       "equip": "TK147",
