@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T18:47:43+00:00",
+  "generated": "2026-12-02T19:03:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7056,19 +7056,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023901"
     },
     {
-      "asset": "CR003",
-      "defect": "DD-00017894",
-      "raised": "2026-12-02",
-      "system": "CR003.ELS (Electrical System / Электросистема)",
-      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
-      "descr": "Замыкание банок аккумуляторных батарей, не держат заряд",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-023908"
-    },
-    {
       "asset": "SN003",
       "defect": "DD-00017885",
       "raised": "2026-12-02",
@@ -7093,6 +7080,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023905"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00017894",
+      "raised": "2026-12-02",
+      "system": "CR003.ELS (Electrical System / Электросистема)",
+      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
+      "descr": "Замыкание банок аккумуляторных батарей, не держат заряд",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023908"
     },
     {
       "asset": "TK033",
