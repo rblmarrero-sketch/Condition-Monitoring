@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T01:53:22+00:00",
+  "generated": "2026-12-02T02:52:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6770,6 +6770,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023874"
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00017869",
+      "raised": "2026-12-02",
+      "system": "TK033.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика и ремонт сцепления",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023877"
+    },
+    {
+      "asset": "TK036",
+      "defect": "DD-00017871",
+      "raised": "2026-12-02",
+      "system": "TK036.HS.TIP (Tipping System / Система подъема кузова)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Отказ подъема кузова, диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023879"
+    },
+    {
       "asset": "GE097",
       "defect": "DD-00017856",
       "raised": "2026-12-02",
@@ -6783,16 +6809,16 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK033",
-      "defect": "DD-00017869",
+      "asset": "TK115",
+      "defect": "DD-00017870",
       "raised": "2026-12-02",
-      "system": "TK033.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Диагностика и ремонт сцепления",
+      "system": "TK115.DRS.AXL (Axles / Мосты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Передний дифференциал сильная утечка масла",
       "status": "Registered",
       "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
