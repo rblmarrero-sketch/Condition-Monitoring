@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T20:02:54+00:00",
+  "generated": "2026-12-02T20:32:48+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -174,18 +174,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "EX009": [
-      {
-        "wo": "WO-022034",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-11-25",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "EX010": [
       {
         "wo": "WO-022986",
@@ -244,18 +232,6 @@
           "INSP"
         ],
         "plan": "2026-12-05",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "EX023": [
-      {
-        "wo": "WO-023200",
-        "hours": 2000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-11-30",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -531,15 +507,6 @@
       }
     ],
     "TK103": [
-      {
-        "wo": "WO-021930",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-11-29",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-023859",
         "hours": 500,
@@ -1014,16 +981,6 @@
     ],
     "TK148": [
       {
-        "wo": "WO-021275",
-        "hours": 500,
-        "types": [
-          "LUBE",
-          "MP"
-        ],
-        "plan": "2026-11-27",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-020987",
         "hours": 250,
         "types": [
@@ -1068,15 +1025,6 @@
       }
     ],
     "TK151": [
-      {
-        "wo": "WO-022144",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-11-28",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-023801",
         "hours": 4000,
@@ -4193,24 +4141,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-022988",
-      "equip": "DZ001",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-30",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-11-30",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-021977",
       "equip": "DZ005",
       "cls": "DOZ",
@@ -4221,12 +4151,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-11-30",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-30"
     },
     {
       "wo": "WO-023033",
@@ -4293,12 +4223,12 @@
       "type": "2000 Hours service Planned",
       "hours": 2000,
       "plan": "2026-11-30",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-01"
     },
     {
       "wo": "WO-022819",
@@ -4463,6 +4393,24 @@
       "completed": "2026-11-29"
     },
     {
+      "wo": "WO-022988",
+      "equip": "DZ001",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-11-29",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-11-29",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-11-29"
+    },
+    {
       "wo": "WO-022822",
       "equip": "GE101",
       "cls": "GEN",
@@ -4509,12 +4457,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-11-29",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-29"
     },
     {
       "wo": "WO-023126",
@@ -4623,6 +4571,24 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-11-29"
+    },
+    {
+      "wo": "WO-022034",
+      "equip": "EX009",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-11-28",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-11-28",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-11-28"
     },
     {
       "wo": "WO-022135",
@@ -4779,12 +4745,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-11-28",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-29"
     },
     {
       "wo": "WO-021972",
@@ -4985,24 +4951,6 @@
       "completed": "2026-11-27"
     },
     {
-      "wo": "WO-021275",
-      "equip": "TK148",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Lubrication / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-27",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-11-27",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023633",
       "equip": "DZ008",
       "cls": "",
@@ -5197,24 +5145,6 @@
       "request": "DD-00017518",
       "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "cause": "Поврежден шланга/линии",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-022034",
-      "equip": "EX009",
-      "cls": "EXC",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-25",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
-      "plan": "2026-11-25",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
       "pmStatus": "open",
       "completed": ""
     },
@@ -12047,6 +11977,14 @@
       "x": "Утечка РВД перекоса отвала"
     },
     {
+      "d": "DD-00017912",
+      "u": "HX002",
+      "s": "HX002.AU.CS (Control System / Система управления)",
+      "p": "P2",
+      "r": "2026-12-03",
+      "x": "отказ тепловых реле"
+    },
+    {
       "d": "DD-00017911",
       "u": "LD007",
       "s": "LD007.WE.BUC (Bucket / Ковш)",
@@ -13823,14 +13761,6 @@
       "x": "Течь пилотного РВД"
     },
     {
-      "d": "DD-00017552",
-      "u": "TK004",
-      "s": "TK004.BS (Braking System / Тормозная система)",
-      "p": "P2",
-      "r": "2026-11-26",
-      "x": "Устранение утечки пневмосистемы"
-    },
-    {
       "d": "DD-00017539",
       "u": "DZ008",
       "s": "DZ008.CH.UC (Undercarriage / Ходовая часть)",
@@ -14197,6 +14127,14 @@
       "p": "P2",
       "r": "2026-11-26",
       "x": "Замена патрубка интеркулера"
+    },
+    {
+      "d": "DD-00017552",
+      "u": "TK004",
+      "s": "TK004.BS (Braking System / Тормозная система)",
+      "p": "P2",
+      "r": "2026-11-26",
+      "x": "Устранение утечки пневмосистемы"
     },
     {
       "d": "DD-00017525",
