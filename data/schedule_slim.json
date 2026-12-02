@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T04:23:03+00:00",
+  "generated": "2026-12-02T04:38:22+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -385,6 +385,58 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "TK030": [
+      {
+        "wo": "WO-023894",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-13",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK031": [
+      {
+        "wo": "WO-023888",
+        "hours": 4000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP",
+          "TB"
+        ],
+        "plan": "2026-12-12",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK034": [
+      {
+        "wo": "WO-023891",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP"
+        ],
+        "plan": "2026-12-09",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK037": [
+      {
+        "wo": "WO-023893",
+        "hours": 4000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP",
+          "TB"
+        ],
+        "plan": "2026-12-07",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "TK039": [
       {
         "wo": "WO-016283",
@@ -404,6 +456,33 @@
           "MP"
         ],
         "plan": "2026-11-30",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK043": [
+      {
+        "wo": "WO-023892",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP"
+        ],
+        "plan": "2026-12-13",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK047": [
+      {
+        "wo": "WO-023890",
+        "hours": 2000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP",
+          "TB"
+        ],
+        "plan": "2026-12-13",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -2208,6 +2287,60 @@
       "completed": ""
     },
     {
+      "wo": "WO-023894",
+      "equip": "TK030",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-13",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-13",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023892",
+      "equip": "TK043",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-13",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-13",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023890",
+      "equip": "TK047",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-13",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
+      "plan": "2026-12-13",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023854",
       "equip": "TK108",
       "cls": "AT",
@@ -2271,6 +2404,24 @@
       "raised": "2026-12-12",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-12",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023888",
+      "equip": "TK031",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-12",
+      "type": "4000 Hours service Planned",
+      "hours": 4000,
       "plan": "2026-12-12",
       "status": "Elimination scheduled",
       "request": "",
@@ -2748,6 +2899,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023891",
+      "equip": "TK034",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-09",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-09",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023135",
       "equip": "TK105",
       "cls": "AT",
@@ -2991,6 +3160,24 @@
       "raised": "2026-12-07",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-07",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023893",
+      "equip": "TK037",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-07",
+      "type": "4000 Hours service Planned",
+      "hours": 4000,
       "plan": "2026-12-07",
       "status": "Elimination scheduled",
       "request": "",
@@ -13118,20 +13305,20 @@
       "x": "Низкое давление топлива /Ошибка L03"
     },
     {
-      "d": "DD-00017665",
-      "u": "EX005",
-      "s": "EX005.DRS.ENG (Engine / Двигатель)",
-      "p": "P2",
-      "r": "2026-11-28",
-      "x": "Дефетовка компонентов ДВС"
-    },
-    {
       "d": "DD-00017677",
       "u": "TK047",
       "s": "TK047.DRS.ENG (Engine / Двигатель)",
       "p": "P2",
       "r": "2026-11-28",
       "x": "Ремонт маслянного щупа (нарушение геометрии)"
+    },
+    {
+      "d": "DD-00017665",
+      "u": "EX005",
+      "s": "EX005.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-11-28",
+      "x": "Дефетовка компонентов ДВС"
     },
     {
       "d": "DD-00017647",
@@ -31158,6 +31345,14 @@
       "x": "Неисправность поворотников."
     },
     {
+      "d": "DD-00017877",
+      "u": "GR005",
+      "s": "GR005.DRS.FD (Final Drives / Конечные передачи)",
+      "p": "P4",
+      "r": "2026-12-02",
+      "x": "Ремонт тандема (замена чулка)"
+    },
+    {
       "d": "DD-00017856",
       "u": "GE097",
       "s": "GE097.DRS.ENG (Engine / Двигатель)",
@@ -36390,6 +36585,14 @@
       "x": "Износ и поперечные трещины на ремне генератора."
     },
     {
+      "d": "DD-00015948",
+      "u": "TK123",
+      "s": "TK123.OC.SE (Seat / Сиденье)",
+      "p": "P4",
+      "r": "2026-10-30",
+      "x": "Не фиксируется спинка сиденья оператора"
+    },
+    {
       "d": "DD-00015957",
       "u": "CR005",
       "s": "CR005.DRS.ENG (Engine / Двигатель)",
@@ -36588,14 +36791,6 @@
       "p": "P4",
       "r": "2026-10-30",
       "x": "заклинивание ролика"
-    },
-    {
-      "d": "DD-00015948",
-      "u": "TK123",
-      "s": "TK123.OC.SE (Seat / Сиденье)",
-      "p": "P4",
-      "r": "2026-10-30",
-      "x": "Не фиксируется спинка сиденья оператора"
     },
     {
       "d": "DD-00015998",
@@ -39422,6 +39617,14 @@
       "x": "Неисправен автономный подогреватель ДВС 220В"
     },
     {
+      "d": "DD-00014908",
+      "u": "DZ020",
+      "s": "DZ020 SD34-B3 SHANTUI",
+      "p": "P4",
+      "r": "2026-10-16",
+      "x": "Требуется замена гусеничных лент RH,LH"
+    },
+    {
       "d": "DD-00014871",
       "u": "EX020",
       "s": "EX020.CH.UC (Undercarriage / Ходовая часть)",
@@ -39468,14 +39671,6 @@
       "p": "P4",
       "r": "2026-10-16",
       "x": "Требуются сварочные работы по креплению огнетушителя"
-    },
-    {
-      "d": "DD-00014908",
-      "u": "DZ020",
-      "s": "DZ020 SD34-B3 SHANTUI",
-      "p": "P4",
-      "r": "2026-10-16",
-      "x": "Требуется замена гусеничных лент RH,LH"
     },
     {
       "d": "DD-00014883",
