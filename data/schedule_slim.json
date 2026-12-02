@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T19:47:58+00:00",
+  "generated": "2026-12-02T20:02:54+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -537,7 +537,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-02",
+        "plan": "2026-11-29",
         "priority": "P3 Planned (PM)"
       },
       {
@@ -585,16 +585,6 @@
     ],
     "TK106": [
       {
-        "wo": "WO-021933",
-        "hours": 1000,
-        "types": [
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-11-28",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-023857",
         "hours": 250,
         "types": [
@@ -626,15 +616,6 @@
       }
     ],
     "TK108": [
-      {
-        "wo": "WO-023126",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-01",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-023854",
         "hours": 2000,
@@ -669,15 +650,6 @@
       }
     ],
     "TK110": [
-      {
-        "wo": "WO-021937",
-        "hours": 500,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-11-28",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-023866",
         "hours": 250,
@@ -817,15 +789,6 @@
     ],
     "TK119": [
       {
-        "wo": "WO-020872",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-11-28",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-021947",
         "hours": 500,
         "types": [
@@ -950,15 +913,6 @@
       }
     ],
     "TK126": [
-      {
-        "wo": "WO-021960",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-11-27",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-021959",
         "hours": 500,
@@ -4005,24 +3959,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-021930",
-      "equip": "TK103",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-02",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-02",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023138",
       "equip": "TK120",
       "cls": "AT",
@@ -4158,24 +4094,6 @@
       "raised": "2026-12-01",
       "type": "8000 Hours service Planned",
       "hours": 8000,
-      "plan": "2026-12-01",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023126",
-      "equip": "TK108",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-01",
-      "type": "250 Hours service Planned",
-      "hours": 250,
       "plan": "2026-12-01",
       "status": "Elimination scheduled",
       "request": "",
@@ -4455,6 +4373,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023134",
+      "equip": "TK113",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-11-30",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-11-30",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-11-30"
+    },
+    {
       "wo": "WO-022138",
       "equip": "TK146",
       "cls": "HT",
@@ -4550,6 +4486,42 @@
       "cls": "GEN",
       "comp": "",
       "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-11-29",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-11-29",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-11-29"
+    },
+    {
+      "wo": "WO-021930",
+      "equip": "TK103",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-11-29",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-11-29",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023126",
+      "equip": "TK108",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
       "raised": "2026-11-29",
       "type": "250 Hours service Planned",
@@ -4753,12 +4725,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-11-28",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-29"
     },
     {
       "wo": "WO-021937",
@@ -4771,30 +4743,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-11-28",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-020872",
-      "equip": "TK119",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-28",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-11-28",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-01"
     },
     {
       "wo": "WO-021955",
@@ -5023,12 +4977,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-11-27",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-27"
     },
     {
       "wo": "WO-021275",
@@ -6055,6 +6009,24 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-11-22"
+    },
+    {
+      "wo": "WO-020872",
+      "equip": "TK119",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-11-22",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-11-22",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-11-23"
     },
     {
       "wo": "WO-022139",
@@ -12073,6 +12045,14 @@
       "p": "P2",
       "r": "2026-12-03",
       "x": "Утечка РВД перекоса отвала"
+    },
+    {
+      "d": "DD-00017911",
+      "u": "LD007",
+      "s": "LD007.WE.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-03",
+      "x": "Требуется установить коронку"
     },
     {
       "d": "DD-00017881",
@@ -32043,6 +32023,14 @@
       "x": "Утечка масла с ТКР"
     },
     {
+      "d": "DD-00017704",
+      "u": "TK123",
+      "s": "TK123.OC.HE (Heating / Отопление)",
+      "p": "P4",
+      "r": "2026-11-29",
+      "x": "Замена дополнительного отопителя кабины"
+    },
+    {
       "d": "DD-00017713",
       "u": "TK035",
       "s": "TK035.DRS.ENG (Engine / Двигатель)",
@@ -42411,20 +42399,20 @@
       "x": "Требуется замена передних и задних тормозных колодок"
     },
     {
-      "d": "DD-00014104",
-      "u": "LV062",
-      "s": "LV062.BS (Braking System / Тормозная система)",
-      "p": "P4",
-      "r": "2026-10-05",
-      "x": "Требуется замена задних тросов ручного тормоза (вытянуты)"
-    },
-    {
       "d": "DD-00014103",
       "u": "LV062",
       "s": "LV062.CH.SU (Suspension / Подвеска)",
       "p": "P4",
       "r": "2026-10-05",
       "x": "Требуется замена левой стойки амортизатора"
+    },
+    {
+      "d": "DD-00014104",
+      "u": "LV062",
+      "s": "LV062.BS (Braking System / Тормозная система)",
+      "p": "P4",
+      "r": "2026-10-05",
+      "x": "Требуется замена задних тросов ручного тормоза (вытянуты)"
     },
     {
       "d": "DD-00014105",
