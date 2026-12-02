@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T09:18:05+00:00",
+  "generated": "2026-12-02T09:32:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6822,19 +6822,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023874"
     },
     {
-      "asset": "TK033",
-      "defect": "DD-00017869",
-      "raised": "2026-12-02",
-      "system": "TK033.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Диагностика и ремонт сцепления",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023877"
-    },
-    {
       "asset": "TK036",
       "defect": "DD-00017871",
       "raised": "2026-12-02",
@@ -6924,6 +6911,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023897"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00017869",
+      "raised": "2026-12-02",
+      "system": "TK033.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика и ремонт сцепления",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023877"
     },
     {
       "asset": "GE097",
