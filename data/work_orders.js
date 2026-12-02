@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T10:17:45+00:00",
+  "generated": "2026-12-02T10:33:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6963,6 +6963,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023899"
+    },
+    {
+      "asset": "HX059",
+      "defect": "DD-00017888",
+      "raised": "2026-12-02",
+      "system": "HEATER, MOBILE AIR, TEPLOROD С-175/DG HX059 CONSOLE",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "\"Из выхлопной трубы горелки (системы выпуска) идёт огонь и дымит\"- по заявке ©",
+      "status": "Elimination scheduled",
+      "priority": "P1 Breakdown",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023901"
     },
     {
       "asset": "GE097",
