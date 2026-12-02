@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T19:18:12+00:00",
+  "generated": "2026-12-02T19:33:02+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6599,6 +6599,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023915"
+    },
+    {
+      "asset": "DZ002",
+      "defect": "DD-00017910",
+      "raised": "2026-12-03",
+      "system": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка РВД перекоса отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023918"
     },
     {
       "asset": "TK112",
@@ -173801,13 +173814,13 @@ window.CM_WO_DATA = {
       "priority": "P3 Planned (PM)",
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "open": false,
       "planStart": "2026-11-30",
       "planStartDt": "2026-11-30T00:00:00",
       "planEnd": "2026-11-30",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-30",
+      "actualStartDt": "2026-11-30T19:55:00",
+      "actualEnd": "2026-11-30"
     },
     {
       "equip": "TK113",
@@ -178165,15 +178178,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-29",
       "planStartDt": "2026-11-29T00:00:00",
       "planEnd": "2026-11-29",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-29",
+      "actualStartDt": "2026-11-29T02:00:00",
+      "actualEnd": "2026-11-29"
     },
     {
       "equip": "TK117",
@@ -193085,15 +193098,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-30",
-      "planStartDt": "2026-11-30T00:00:00",
+      "planStartDt": "2026-11-30T08:00:00",
       "planEnd": "2026-11-30",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-30",
+      "actualStartDt": "2026-11-30T08:00:00",
+      "actualEnd": "2026-11-30"
     },
     {
       "equip": "TK146",

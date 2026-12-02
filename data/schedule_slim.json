@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T19:18:12+00:00",
+  "generated": "2026-12-02T19:33:02+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -731,15 +731,6 @@
     ],
     "TK113": [
       {
-        "wo": "WO-023134",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-11-30",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-023864",
         "hours": 500,
         "types": [
@@ -792,16 +783,6 @@
       }
     ],
     "TK117": [
-      {
-        "wo": "WO-021945",
-        "hours": 1000,
-        "types": [
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-11-29",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-023865",
         "hours": 250,
@@ -1040,15 +1021,6 @@
       }
     ],
     "TK146": [
-      {
-        "wo": "WO-022138",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-11-30",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-023830",
         "hours": 10000,
@@ -4483,24 +4455,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023134",
-      "equip": "TK113",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-30",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-11-30",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-022138",
       "equip": "TK146",
       "cls": "HT",
@@ -4511,12 +4465,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-11-30",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-30"
     },
     {
       "wo": "WO-022152",
@@ -4619,12 +4573,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-11-29",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-29"
     },
     {
       "wo": "WO-022827",
@@ -12111,6 +12065,14 @@
       "p": "P2",
       "r": "2026-12-03",
       "x": "Диагностика топливной системы"
+    },
+    {
+      "d": "DD-00017910",
+      "u": "DZ002",
+      "s": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-03",
+      "x": "Утечка РВД перекоса отвала"
     },
     {
       "d": "DD-00017881",
