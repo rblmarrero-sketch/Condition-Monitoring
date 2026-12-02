@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T21:52:47+00:00",
+  "generated": "2026-12-02T22:08:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6690,6 +6690,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023925"
+    },
+    {
+      "asset": "EX012",
+      "defect": "DD-00017918",
+      "raised": "2026-12-03",
+      "system": "EX012.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Долить масло в РПН/ Диагностика отопителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023926"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00017919",
+      "raised": "2026-12-03",
+      "system": "TK037.HS.TIP (Tipping System / Система подъема кузова)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Отказ подъема кузова, диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023927"
     },
     {
       "asset": "TK112",
@@ -85487,7 +85513,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-10-27T00:00:00",
       "planEnd": "2026-10-27",
       "actualStart": "2026-10-27",
-      "actualStartDt": "2026-10-27T07:00:00",
+      "actualStartDt": "2026-10-27T00:00:00",
       "actualEnd": "2026-10-27"
     },
     {
@@ -183137,15 +183163,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-01",
       "planStartDt": "2026-12-01T00:00:00",
       "planEnd": "2026-12-01",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-01",
+      "actualStartDt": "2026-12-01T14:00:00",
+      "actualEnd": "2026-12-01"
     },
     {
       "equip": "TK121",
@@ -190496,15 +190522,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-02",
-      "planStartDt": "2026-12-02T00:00:00",
-      "planEnd": "2026-12-02",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-01",
+      "planStartDt": "2026-12-01T00:00:00",
+      "planEnd": "2026-12-01",
+      "actualStart": "2026-12-01",
+      "actualStartDt": "2026-12-01T19:45:00",
+      "actualEnd": "2026-12-02"
     },
     {
       "equip": "TK127",
@@ -192918,15 +192944,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-01",
       "planStartDt": "2026-12-01T00:00:00",
       "planEnd": "2026-12-01",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-01",
+      "actualStartDt": "2026-12-01T10:00:00",
+      "actualEnd": "2026-12-01"
     },
     {
       "equip": "TK143",
@@ -196279,15 +196305,37 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-06",
-      "planStartDt": "2026-12-06T00:00:00",
-      "planEnd": "2026-12-06",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-24",
+      "planStartDt": "2026-11-24T00:00:00",
+      "planEnd": "2026-11-24",
+      "actualStart": "2026-11-24",
+      "actualStartDt": "2026-11-24T13:00:00",
+      "actualEnd": "2026-11-24"
+    },
+    {
+      "equip": "TK156",
+      "cls": "HT",
+      "woNumber": "WO-023265",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "Lubrication / Magnetic Plug",
+      "cmTypes": [
+        "LUBE",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-01",
+      "planStartDt": "2026-12-01T00:00:00",
+      "planEnd": "2026-12-01",
+      "actualStart": "2026-12-01",
+      "actualStartDt": "2026-12-01T02:45:00",
+      "actualEnd": "2026-12-01"
     },
     {
       "equip": "TK156",
@@ -196306,28 +196354,6 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
-    },
-    {
-      "equip": "TK156",
-      "cls": "HT",
-      "woNumber": "WO-023265",
-      "maintType": "500 Hours service Planned",
-      "hours": 500,
-      "cmLabel": "Lubrication / Magnetic Plug",
-      "cmTypes": [
-        "LUBE",
-        "MP"
-      ],
-      "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-17",
-      "planStartDt": "2026-12-17T00:00:00",
-      "planEnd": "2026-12-17",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

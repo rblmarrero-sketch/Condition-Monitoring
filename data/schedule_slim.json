@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T21:52:47+00:00",
+  "generated": "2026-12-02T22:08:09+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -783,15 +783,6 @@
     ],
     "TK121": [
       {
-        "wo": "WO-021952",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-01",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-023844",
         "hours": 500,
         "types": [
@@ -888,16 +879,6 @@
     ],
     "TK127": [
       {
-        "wo": "WO-021961",
-        "hours": 1000,
-        "types": [
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-02",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-023142",
         "hours": 250,
         "types": [
@@ -908,16 +889,6 @@
       }
     ],
     "TK143": [
-      {
-        "wo": "WO-021963",
-        "hours": 1000,
-        "types": [
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-01",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-023841",
         "hours": 250,
@@ -1107,31 +1078,12 @@
     ],
     "TK156": [
       {
-        "wo": "WO-022150",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-06",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-023808",
         "hours": 250,
         "types": [
           "MP"
         ],
         "plan": "2026-12-11",
-        "priority": "P3 Planned (PM)"
-      },
-      {
-        "wo": "WO-023265",
-        "hours": 500,
-        "types": [
-          "LUBE",
-          "MP"
-        ],
-        "plan": "2026-12-17",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1743,24 +1695,6 @@
       "raised": "2026-12-17",
       "type": "250 Hours service Planned",
       "hours": 250,
-      "plan": "2026-12-17",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023265",
-      "equip": "TK156",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Lubrication / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-17",
-      "type": "500 Hours service Planned",
-      "hours": 500,
       "plan": "2026-12-17",
       "status": "Elimination scheduled",
       "request": "",
@@ -3300,24 +3234,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-022150",
-      "equip": "TK156",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-06",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-06",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023342",
       "equip": "CD006",
       "cls": "GEN",
@@ -3912,24 +3828,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-021961",
-      "equip": "TK127",
-      "cls": "AT",
-      "comp": "",
-      "desc": "General Inspection / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-02",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
-      "plan": "2026-12-02",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023255",
       "equip": "TK152",
       "cls": "HT",
@@ -4048,12 +3946,30 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-01",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-01"
+    },
+    {
+      "wo": "WO-021961",
+      "equip": "TK127",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-01",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-01",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-02"
     },
     {
       "wo": "WO-021963",
@@ -4066,12 +3982,30 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-01",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-01"
+    },
+    {
+      "wo": "WO-023265",
+      "equip": "TK156",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Lubrication / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-01",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-01",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-01"
     },
     {
       "wo": "WO-022151",
@@ -5530,6 +5464,24 @@
       "cause": "",
       "pmStatus": "open",
       "completed": ""
+    },
+    {
+      "wo": "WO-022150",
+      "equip": "TK156",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-11-24",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-11-24",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-11-24"
     },
     {
       "wo": "WO-021974",
@@ -12028,6 +11980,22 @@
       "p": "P2",
       "r": "2026-12-03",
       "x": "Замена ролика ДВС"
+    },
+    {
+      "d": "DD-00017918",
+      "u": "EX012",
+      "s": "EX012.OC.HE (Heating / Отопление)",
+      "p": "P2",
+      "r": "2026-12-03",
+      "x": "Долить масло в РПН/ Диагностика отопителя"
+    },
+    {
+      "d": "DD-00017919",
+      "u": "TK037",
+      "s": "TK037.HS.TIP (Tipping System / Система подъема кузова)",
+      "p": "P2",
+      "r": "2026-12-03",
+      "x": "Отказ подъема кузова, диагностика и ремонт"
     },
     {
       "d": "DD-00017881",
