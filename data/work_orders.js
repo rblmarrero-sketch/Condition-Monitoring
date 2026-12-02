@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T20:53:02+00:00",
+  "generated": "2026-12-02T21:08:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6627,6 +6627,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023921"
     },
     {
+      "asset": "GR008",
+      "defect": "DD-00017913",
+      "raised": "2026-12-03",
+      "system": "GR008.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "правый задний поворотник не работает",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023922"
+    },
+    {
       "asset": "LD007",
       "defect": "DD-00017911",
       "raised": "2026-12-03",
@@ -6744,19 +6757,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023770"
     },
     {
-      "asset": "TK144",
-      "defect": "DD-00017843",
-      "raised": "2026-12-02",
-      "system": "EMERGENCY EQUIPMENT, FIRE TENDER URAL 43441C-10 AC 6.0-70, TK144 ENGINE OldNumber (ET004)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "\"Потеря мощности на подъёмах, провалы\" - по заявке ©.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023762"
-    },
-    {
       "asset": "LV078",
       "defect": "DD-00017850",
       "raised": "2026-12-02",
@@ -6783,19 +6783,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023771"
     },
     {
-      "asset": "EX016",
-      "defect": "DD-00017853",
-      "raised": "2026-12-02",
-      "system": "EX016.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Не работает фонарь освещения рабочей зоны",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023772"
-    },
-    {
       "asset": "LD015",
       "defect": "DD-00017857",
       "raised": "2026-12-02",
@@ -6820,6 +6807,19 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-023761"
+    },
+    {
+      "asset": "EX016",
+      "defect": "DD-00017853",
+      "raised": "2026-12-02",
+      "system": "EX016.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Не работает фонарь освещения рабочей зоны",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023772"
     },
     {
       "asset": "EX010",
@@ -7210,6 +7210,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023916"
+    },
+    {
+      "asset": "TK144",
+      "defect": "DD-00017843",
+      "raised": "2026-12-02",
+      "system": "EMERGENCY EQUIPMENT, FIRE TENDER URAL 43441C-10 AC 6.0-70, TK144 ENGINE OldNumber (ET004)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "\"Потеря мощности на подъёмах, провалы\" - по заявке ©.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023762"
     },
     {
       "asset": "GE097",
@@ -96584,15 +96597,15 @@ window.CM_WO_DATA = {
         "UC"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-11-28",
-      "planStartDt": "2026-11-28T00:00:00",
-      "planEnd": "2026-11-29",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-27",
+      "planStartDt": "2026-11-27T00:00:00",
+      "planEnd": "2026-11-28",
+      "actualStart": "2026-11-27",
+      "actualStartDt": "2026-11-27T07:00:00",
+      "actualEnd": "2026-11-28"
     },
     {
       "equip": "DZ006",
@@ -193727,8 +193740,8 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-11-27",
       "planStartDt": "2026-11-27T00:00:00",

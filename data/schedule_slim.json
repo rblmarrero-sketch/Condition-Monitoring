@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T20:53:02+00:00",
+  "generated": "2026-12-02T21:08:04+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -68,19 +68,6 @@
           "UC"
         ],
         "plan": "2026-12-10",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "DZ006": [
-      {
-        "wo": "WO-021979",
-        "hours": 2000,
-        "types": [
-          "FC",
-          "INSP",
-          "UC"
-        ],
-        "plan": "2026-11-28",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -4519,24 +4506,6 @@
       "completed": "2026-11-28"
     },
     {
-      "wo": "WO-021979",
-      "equip": "DZ006",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection / Undercarriage",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-28",
-      "type": "2000 Hours service Planned",
-      "hours": 2000,
-      "plan": "2026-11-28",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-022947",
       "equip": "DZ007",
       "cls": "DOZ",
@@ -4771,6 +4740,24 @@
       "completed": "2026-11-27"
     },
     {
+      "wo": "WO-021979",
+      "equip": "DZ006",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-11-27",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
+      "plan": "2026-11-27",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-11-28"
+    },
+    {
       "wo": "WO-021988",
       "equip": "DZ012",
       "cls": "DOZ",
@@ -4942,6 +4929,24 @@
       "raised": "2026-11-27",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-11-27",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-11-27"
+    },
+    {
+      "wo": "WO-021275",
+      "equip": "TK148",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Lubrication / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-11-27",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-11-27",
       "status": "Completed",
       "request": "",
@@ -11985,6 +11990,14 @@
       "x": "отказ тепловых реле"
     },
     {
+      "d": "DD-00017913",
+      "u": "GR008",
+      "s": "GR008.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "p": "P2",
+      "r": "2026-12-03",
+      "x": "правый задний поворотник не работает"
+    },
+    {
       "d": "DD-00017911",
       "u": "LD007",
       "s": "LD007.WE.BUC (Bucket / Ковш)",
@@ -12049,14 +12062,6 @@
       "x": "Изготовление и замена РВД"
     },
     {
-      "d": "DD-00017843",
-      "u": "TK144",
-      "s": "EMERGENCY EQUIPMENT, FIRE TENDER URAL 43441C-10 AC 6.0-70, TK144 ENGINE OldNumber (ET004)",
-      "p": "P2",
-      "r": "2026-12-02",
-      "x": "\"Потеря мощности на подъёмах, провалы\" - по заявке ©."
-    },
-    {
       "d": "DD-00017850",
       "u": "LV078",
       "s": "LV078.DRS.AXL (Axles / Мосты)",
@@ -12073,14 +12078,6 @@
       "x": "Активирован индикатор неисправности системы курсовой устойчивости"
     },
     {
-      "d": "DD-00017853",
-      "u": "EX016",
-      "s": "EX016.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "p": "P2",
-      "r": "2026-12-02",
-      "x": "Не работает фонарь освещения рабочей зоны"
-    },
-    {
       "d": "DD-00017857",
       "u": "LD015",
       "s": "LD015.OC (Operator Cab / Кабина оператора)",
@@ -12095,6 +12092,14 @@
       "p": "P2",
       "r": "2026-12-02",
       "x": "Отсутствует давление гидравлической жидкости на выходе из гидроблока на гидромот"
+    },
+    {
+      "d": "DD-00017853",
+      "u": "EX016",
+      "s": "EX016.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "p": "P2",
+      "r": "2026-12-02",
+      "x": "Не работает фонарь освещения рабочей зоны"
     },
     {
       "d": "DD-00017858",
@@ -12279,6 +12284,14 @@
       "p": "P2",
       "r": "2026-12-02",
       "x": "Утечка топлива"
+    },
+    {
+      "d": "DD-00017843",
+      "u": "TK144",
+      "s": "EMERGENCY EQUIPMENT, FIRE TENDER URAL 43441C-10 AC 6.0-70, TK144 ENGINE OldNumber (ET004)",
+      "p": "P2",
+      "r": "2026-12-02",
+      "x": "\"Потеря мощности на подъёмах, провалы\" - по заявке ©."
     },
     {
       "d": "DD-00017789",
