@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T21:22:51+00:00",
+  "generated": "2026-12-02T21:38:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6601,6 +6601,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023915"
     },
     {
+      "asset": "LD007",
+      "defect": "DD-00017911",
+      "raised": "2026-12-03",
+      "system": "LD007.WE.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется установить коронку",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023919"
+    },
+    {
       "asset": "DZ002",
       "defect": "DD-00017910",
       "raised": "2026-12-03",
@@ -6640,17 +6653,43 @@ window.CM_WO_DATA = {
       "wo": "WO-023922"
     },
     {
-      "asset": "LD007",
-      "defect": "DD-00017911",
+      "asset": "EX011",
+      "defect": "DD-00017915",
       "raised": "2026-12-03",
-      "system": "LD007.WE.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется установить коронку",
-      "status": "Registered",
+      "system": "EX011.DRS.CS (Cooling System / Система охлаждения)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "доливка антифриза ( нижний уровень )  доливка гидравлики ( нижний уровень )",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
+      "wo": "WO-023923"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00017916",
+      "raised": "2026-12-03",
+      "system": "EX005.CH.TEN (Track Tension System / Натяжение гусениц)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Натяжка гусеничных лент",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023924"
+    },
+    {
+      "asset": "DZ020",
+      "defect": "DD-00017917",
+      "raised": "2026-12-03",
+      "system": "DZ020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
+      "descr": "Замена ролика ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023925"
     },
     {
       "asset": "TK112",
@@ -6663,6 +6702,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "CN013",
+      "defect": "DD-00017914",
+      "raised": "2026-12-03",
+      "system": "CN013.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка бортовых редукторов",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -6815,7 +6867,7 @@ window.CM_WO_DATA = {
       "system": "EX016.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
       "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
       "descr": "Не работает фонарь освещения рабочей зоны",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
@@ -7823,19 +7875,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023754"
     },
     {
-      "asset": "FL007",
-      "defect": "DD-00017829",
-      "raised": "2026-12-01",
-      "system": "FL007.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не работает автономный отопитель",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023755"
-    },
-    {
       "asset": "LD006",
       "defect": "DD-00017835",
       "raised": "2026-12-01",
@@ -7951,6 +7990,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-023911"
+    },
+    {
+      "asset": "FL007",
+      "defect": "DD-00017829",
+      "raised": "2026-12-01",
+      "system": "FL007.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает автономный отопитель",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023755"
     },
     {
       "asset": "LV129",
