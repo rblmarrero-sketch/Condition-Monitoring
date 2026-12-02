@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-02T05:57:52+00:00",
+  "generated": "2026-12-02T06:17:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -443,13 +443,13 @@ window.CM_WO_DATA = {
     "regBy": "Contact person initiator WR"
   },
   "cmDateFrom": {
-    "raised": 233,
+    "raised": 234,
     "detected": 0,
     "planStart": 0
   },
   "cmCauseFrom": {
     "wo": 145,
-    "wr": 88,
+    "wr": 89,
     "cert": 0,
     "none": 0
   },
@@ -462,6 +462,32 @@ window.CM_WO_DATA = {
     "Bekzhan"
   ],
   "cmWorkOrders": [
+    {
+      "date": "2026-12-02",
+      "dateFrom": "raised",
+      "raised": "2026-12-02",
+      "detected": "2026-11-19",
+      "planStart": null,
+      "closed": null,
+      "asset": "TK153",
+      "defect": "DD-00017881",
+      "requestNo": "DD-00017881",
+      "eqType": "TRUCK, DUMP",
+      "system": "TK153.DRS.TRA (Transmission / Трансмиссия)",
+      "priority": "P2 Urgent",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "cause": "Отказ питания",
+      "causeFrom": "wr",
+      "descr": "Выдало код ошибки P2685.",
+      "status": "Registered",
+      "by": "Nurbol",
+      "byFull": "Nurbol Amantay",
+      "regBy": "Амантай Нурбол",
+      "raisedBy": "ГДК Баимская",
+      "woNumber": null,
+      "maintType": null,
+      "planned": false
+    },
     {
       "date": "2026-12-02",
       "dateFrom": "raised",
@@ -20875,6 +20901,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ011",
+      "defect": "DD-00016693",
+      "raised": "2026-11-11",
+      "system": "DZ011.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "на носке стойки рыхлителя палец крепления коронки не фиксируется( вылетает)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023639"
+    },
+    {
       "asset": "CR004",
       "defect": "DD-00016710",
       "raised": "2026-11-11",
@@ -21419,19 +21458,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023412"
-    },
-    {
-      "asset": "DZ011",
-      "defect": "DD-00016693",
-      "raised": "2026-11-11",
-      "system": "DZ011.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "на носке стойки рыхлителя палец крепления коронки не фиксируется( вылетает)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023639"
     },
     {
       "asset": "TK097",
@@ -29669,7 +29695,7 @@ window.CM_WO_DATA = {
       "system": "EX010.HS.PD (Hydraulic Motors / Гидромоторы)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "Отсутствуют болты защиты гидромотора бортового редуктора правая сторона",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
