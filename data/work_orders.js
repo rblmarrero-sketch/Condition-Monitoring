@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T15:22:54+00:00",
+  "generated": "2026-12-03T15:37:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6692,19 +6692,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024019"
     },
     {
-      "asset": "GR012",
-      "defect": "DD-00017943",
-      "raised": "2026-12-03",
-      "system": "GR012.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Требуется установка дополнительных фар головного освещения (плохая видимость)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024036"
-    },
-    {
       "asset": "TK170",
       "defect": "DD-00017944",
       "raised": "2026-12-03",
@@ -6833,6 +6820,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024045"
+    },
+    {
+      "asset": "GR012",
+      "defect": "DD-00017943",
+      "raised": "2026-12-03",
+      "system": "GR012.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Требуется установка дополнительных фар головного освещения (плохая видимость)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024036"
     },
     {
       "asset": "TK156",
