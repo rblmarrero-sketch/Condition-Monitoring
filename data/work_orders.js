@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T02:58:06+00:00",
+  "generated": "2026-12-03T03:17:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6562,6 +6562,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024009"
     },
     {
+      "asset": "EX012",
+      "defect": "DD-00017925",
+      "raised": "2026-12-03",
+      "system": "EX012.DRS.CS (Cooling System / Система охлаждения)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Утепление радиатора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024011"
+    },
+    {
+      "asset": "DZ002",
+      "defect": "DD-00017910",
+      "raised": "2026-12-03",
+      "system": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка РВД перекоса отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023918"
+    },
+    {
       "asset": "TK122",
       "defect": "DD-00017902",
       "raised": "2026-12-03",
@@ -6625,19 +6651,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023919"
-    },
-    {
-      "asset": "DZ002",
-      "defect": "DD-00017910",
-      "raised": "2026-12-03",
-      "system": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка РВД перекоса отвала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023918"
     },
     {
       "asset": "GR008",
@@ -6793,6 +6806,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "DZ019",
+      "defect": "DD-00017924",
+      "raised": "2026-12-03",
+      "system": "DZ019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "LV.C002",
+      "defect": "DD-00017926",
+      "raised": "2026-12-03",
+      "system": "LIGHT VEHICLE, TOYOTA HILUX A259HM",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "PM 10000",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
       "wo": null
     },
     {
@@ -6997,7 +7036,7 @@ window.CM_WO_DATA = {
       "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Перетертость шлангов атригеров передняя левая часть",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -7212,6 +7251,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023899"
     },
     {
+      "asset": "TK043",
+      "defect": "DD-00017892",
+      "raised": "2026-12-02",
+      "system": "TK043.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "отказ электроной педали акселератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-023906"
+    },
+    {
       "asset": "HX059",
       "defect": "DD-00017888",
       "raised": "2026-12-02",
@@ -7275,19 +7327,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023877"
-    },
-    {
-      "asset": "TK043",
-      "defect": "DD-00017892",
-      "raised": "2026-12-02",
-      "system": "TK043.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
-      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
-      "descr": "отказ электроной педали акселератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-023906"
     },
     {
       "asset": "TK153",
