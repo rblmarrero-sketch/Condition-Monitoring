@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T18:02:47+00:00",
+  "generated": "2026-12-03T18:06:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 515,
+  "duplicateRowsCollapsed": 516,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6627,6 +6627,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024055"
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00017976",
+      "raised": "2026-12-04",
+      "system": "GR004.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Отпала кулиса тяги распределителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024056"
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00017961",
       "raised": "2026-12-04",
@@ -6937,6 +6950,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024047"
+    },
+    {
+      "asset": "CN014",
+      "defect": "DD-00017977",
+      "raised": "2026-12-03",
+      "system": "CN014.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД утечка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024057"
     },
     {
       "asset": "TK122",
@@ -8955,11 +8981,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK091",
-      "defect": "DD-00017807",
+      "defect": "DD-00017806",
       "raised": "2026-12-01",
-      "system": "TK091.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Протяжка балансиров",
+      "system": "TK091.OC.CR (Cab ROPS / Защитный каркас ROPS)",
+      "defectType": "6.03 Structural crack / Трещина конструкции",
+      "descr": "Трщина бампера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -8968,11 +8994,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK091",
-      "defect": "DD-00017806",
+      "defect": "DD-00017807",
       "raised": "2026-12-01",
-      "system": "TK091.OC.CR (Cab ROPS / Защитный каркас ROPS)",
-      "defectType": "6.03 Structural crack / Трещина конструкции",
-      "descr": "Трщина бампера",
+      "system": "TK091.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Протяжка балансиров",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
