@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T20:08:25+00:00",
+  "generated": "2026-12-03T20:38:21+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -1742,6 +1742,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-022825",
+      "equip": "GE012",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-15",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-15",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023824",
       "equip": "GR015",
       "cls": "GRD",
@@ -3209,24 +3227,6 @@
       "raised": "2026-12-05",
       "type": "2000 Hours service Planned",
       "hours": 2000,
-      "plan": "2026-12-05",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-022825",
-      "equip": "GE012",
-      "cls": "GEN",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-05",
-      "type": "250 Hours service Planned",
-      "hours": 250,
       "plan": "2026-12-05",
       "status": "Elimination scheduled",
       "request": "",
@@ -11474,6 +11474,14 @@
       "p": "P2",
       "r": "2026-12-04",
       "x": "Отпала кулиса тяги распределителя"
+    },
+    {
+      "d": "DD-00017979",
+      "u": "LD005",
+      "s": "LD005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-04",
+      "x": "Замена РВД"
     },
     {
       "d": "DD-00017923",
