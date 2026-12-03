@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T04:18:00+00:00",
+  "generated": "2026-12-03T04:33:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -2782,7 +2782,7 @@ window.CM_WO_DATA = {
       "raised": "2026-10-18",
       "detected": "2026-10-18",
       "planStart": "2026-11-27",
-      "closed": null,
+      "closed": "2026-11-27",
       "asset": "TK148",
       "defect": "DD-00015042",
       "requestNo": "DD-00015042",
@@ -2793,7 +2793,7 @@ window.CM_WO_DATA = {
       "cause": "Усталостная трещина",
       "causeFrom": "wo",
       "descr": "Ремень генератора в трещинах, требуется замена.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
@@ -6614,6 +6614,45 @@ window.CM_WO_DATA = {
       "wo": "WO-024015"
     },
     {
+      "asset": "TK099",
+      "defect": "DD-00017935",
+      "raised": "2026-12-03",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK099 TANK OldNumber (UT099)",
+      "defectType": "5.05 Foreign object ingress / Попадание постороннего предмета",
+      "descr": "Очистка фильтра СВН",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024016"
+    },
+    {
+      "asset": "TK099",
+      "defect": "DD-00017936",
+      "raised": "2026-12-03",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK099 TANK OldNumber (UT099)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы хомута крепления цистерны",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024017"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00017938",
+      "raised": "2026-12-03",
+      "system": "TK033.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки ДТ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024019"
+    },
+    {
       "asset": "TK122",
       "defect": "DD-00017902",
       "raised": "2026-12-03",
@@ -6835,6 +6874,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV014",
+      "defect": "DD-00017934",
+      "raised": "2026-12-03",
+      "system": "LV014.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Деформацтя заднего левого крыла.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "EX007",
       "defect": "DD-00017930",
       "raised": "2026-12-03",
@@ -6845,6 +6897,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "CR001",
+      "defect": "DD-00017937",
+      "raised": "2026-12-03",
+      "system": "CR001.HS.MP (Hydraulic Pumps / Гидронасосы)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Демонтаж гидронасоса",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
       "wo": null
     },
     {
@@ -33621,7 +33686,7 @@ window.CM_WO_DATA = {
       "system": "LD007.OC.GL (Glass / Стекла)",
       "defectType": "2.13 Thermal cracking / heat damage / Термические трещины / тепловое повреждение",
       "descr": "Заменить лобовое стекло",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
@@ -39484,7 +39549,7 @@ window.CM_WO_DATA = {
       "system": "TK148.DRS.TC (Torque Converter / Гидротрансформатор)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь масла из РВД гидротрансформатора",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
