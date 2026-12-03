@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T10:22:45+00:00",
+  "generated": "2026-12-03T10:37:50+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -3534,12 +3534,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-03",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-02"
     },
     {
       "wo": "WO-023329",
@@ -3660,12 +3660,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-02",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-03"
     },
     {
       "wo": "WO-023317",
@@ -3678,12 +3678,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-02",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-02"
     },
     {
       "wo": "WO-023327",
@@ -11530,6 +11530,22 @@
       "p": "P2",
       "r": "2026-12-03",
       "x": "Освещение. Излом крепления фары на стреле"
+    },
+    {
+      "d": "DD-00017953",
+      "u": "TK119",
+      "s": "TK119.DRS.FUE (Fuel System / Топливная система)",
+      "p": "P2",
+      "r": "2026-12-03",
+      "x": "Попадание топлива в поддон"
+    },
+    {
+      "d": "DD-00017954",
+      "u": "DZ008",
+      "s": "DZ008.CH.RP (Ripper/Рыхлитель)",
+      "p": "P2",
+      "r": "2026-12-03",
+      "x": "Поломка сохи рыхлителя"
     },
     {
       "d": "DD-00017902",
