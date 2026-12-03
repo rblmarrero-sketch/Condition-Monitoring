@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T16:57:47+00:00",
+  "generated": "2026-12-03T17:12:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6555,11 +6555,37 @@ window.CM_WO_DATA = {
       "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "Срыв двух болтов крепления кронштейна пружин механизма натяжения распорной плиты",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P1 Breakdown",
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-024048"
+    },
+    {
+      "asset": "DZ020",
+      "defect": "DD-00017972",
+      "raised": "2026-12-04",
+      "system": "DZ020.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена ножей отвала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024052"
+    },
+    {
+      "asset": "LV069",
+      "defect": "DD-00017971",
+      "raised": "2026-12-04",
+      "system": "LV069.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Обрыв нижнего крепления амортизатора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024051"
     },
     {
       "asset": "EX003",
@@ -6846,6 +6872,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024046"
+    },
+    {
+      "asset": "EX002",
+      "defect": "DD-00017970",
+      "raised": "2026-12-03",
+      "system": "EX002.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ковш №5 трещина режущей кромки (не сквозная). Замена Ковша на №19",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024050"
     },
     {
       "asset": "DZ004",
