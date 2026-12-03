@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T05:18:28+00:00",
+  "generated": "2026-12-03T05:39:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6939,6 +6939,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK010",
+      "defect": "DD-00017941",
+      "raised": "2026-12-03",
+      "system": "TK010.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Инспекция. Проводится силами ООО ЕКТ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
+      "wo": null
+    },
+    {
+      "asset": "TK008",
+      "defect": "DD-00017940",
+      "raised": "2026-12-03",
+      "system": "TK008.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Инспекция КМУ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
+      "wo": null
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00017914",
       "raised": "2026-12-03",
@@ -9675,7 +9701,7 @@ window.CM_WO_DATA = {
       "system": "TK123.OC.HE (Heating / Отопление)",
       "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
       "descr": "Замена дополнительного отопителя кабины",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -12236,7 +12262,7 @@ window.CM_WO_DATA = {
       "system": "TK153.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
       "descr": "Диагностика АКПП",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
@@ -26699,19 +26725,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK106",
-      "defect": "DD-00016281",
-      "raised": "2026-11-04",
-      "system": "TK106.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Диагностика вибрации в районе демпфера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-022187"
-    },
-    {
       "asset": "TK169",
       "defect": "DD-00016258",
       "raised": "2026-11-04",
@@ -26723,6 +26736,19 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-021608"
+    },
+    {
+      "asset": "TK106",
+      "defect": "DD-00016281",
+      "raised": "2026-11-04",
+      "system": "TK106.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Диагностика вибрации в районе демпфера",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-022187"
     },
     {
       "asset": "BS019",
@@ -46291,11 +46317,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV050",
-      "defect": "DD-00014701",
+      "defect": "DD-00014699",
       "raised": "2026-10-14",
-      "system": "LV050.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка топлива",
+      "system": "LV050.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Зазор в шаровых пальцах.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -46304,11 +46330,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV050",
-      "defect": "DD-00014699",
+      "defect": "DD-00014701",
       "raised": "2026-10-14",
-      "system": "LV050.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Зазор в шаровых пальцах.",
+      "system": "LV050.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
