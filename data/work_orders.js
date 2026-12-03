@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T01:58:11+00:00",
+  "generated": "2026-12-03T02:13:19+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6737,11 +6737,24 @@ window.CM_WO_DATA = {
       "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Замена коронки",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
+      "wo": "WO-024008"
+    },
+    {
+      "asset": "TK111",
+      "defect": "DD-00017921",
+      "raised": "2026-12-03",
+      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "L03 низкое давление топливной системы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024007"
     },
     {
       "asset": "TK112",
@@ -6754,19 +6767,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "TK111",
-      "defect": "DD-00017921",
-      "raised": "2026-12-03",
-      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "L03 низкое давление топливной системы",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7095,19 +7095,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023889"
     },
     {
-      "asset": "BS016",
-      "defect": "DD-00017878",
-      "raised": "2026-12-02",
-      "system": "BS016.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Диагностика и ремонт отопителя салона",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023895"
-    },
-    {
       "asset": "EX006",
       "defect": "DD-00017882",
       "raised": "2026-12-02",
@@ -7119,6 +7106,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023896"
+    },
+    {
+      "asset": "BS016",
+      "defect": "DD-00017878",
+      "raised": "2026-12-02",
+      "system": "BS016.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Диагностика и ремонт отопителя салона",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023895"
     },
     {
       "asset": "DZ002",
@@ -7888,19 +7888,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023750"
     },
     {
-      "asset": "EX001",
-      "defect": "DD-00017825",
-      "raised": "2026-12-01",
-      "system": "EX001.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки гидросистемы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023751"
-    },
-    {
       "asset": "DZ003",
       "defect": "DD-00017826",
       "raised": "2026-12-01",
@@ -7938,6 +7925,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023754"
+    },
+    {
+      "asset": "EX001",
+      "defect": "DD-00017825",
+      "raised": "2026-12-01",
+      "system": "EX001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки гидросистемы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023751"
     },
     {
       "asset": "LD006",
