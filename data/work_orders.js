@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T11:22:58+00:00",
+  "generated": "2026-12-03T11:42:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6781,6 +6781,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024045"
+    },
+    {
+      "asset": "TK156",
+      "defect": "DD-00017956",
+      "raised": "2026-12-03",
+      "system": "TK156.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Ошибки по КПП (не переключаются скорости)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024046"
     },
     {
       "asset": "TK122",
@@ -200178,15 +200191,15 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-30",
       "planStartDt": "2026-11-30T00:00:00",
       "planEnd": "2026-11-30",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-01",
+      "actualStartDt": "2026-12-01T19:00:00",
+      "actualEnd": "2026-12-01"
     }
   ]
 };
