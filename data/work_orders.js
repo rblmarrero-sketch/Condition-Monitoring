@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T19:53:33+00:00",
+  "generated": "2026-12-03T20:08:25+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6874,19 +6874,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024049"
     },
     {
-      "asset": "TK119",
-      "defect": "DD-00017953",
-      "raised": "2026-12-03",
-      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Попадание топлива в поддон",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024043"
-    },
-    {
       "asset": "DZ008",
       "defect": "DD-00017954",
       "raised": "2026-12-03",
@@ -6976,6 +6963,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024057"
+    },
+    {
+      "asset": "TK119",
+      "defect": "DD-00017953",
+      "raised": "2026-12-03",
+      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Попадание топлива в поддон",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024043"
     },
     {
       "asset": "TK122",
@@ -14362,19 +14362,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023105"
     },
     {
-      "asset": "LD006",
-      "defect": "DD-00017341",
-      "raised": "2026-11-23",
-      "system": "LD006.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "требуется установка доп отопителя кабины",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023170"
-    },
-    {
       "asset": "TK165",
       "defect": "DD-00017325",
       "raised": "2026-11-23",
@@ -14464,6 +14451,19 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Kuznetsov",
       "regBy": "Кузнецов Александр Андреевич",
       "wo": "WO-023093"
+    },
+    {
+      "asset": "LD006",
+      "defect": "DD-00017341",
+      "raised": "2026-11-23",
+      "system": "LD006.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "требуется установка доп отопителя кабины",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023170"
     },
     {
       "asset": "CN005",
@@ -56389,6 +56389,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-018386"
+    },
+    {
+      "asset": "GR008",
+      "defect": "DD-00012940",
+      "raised": "2026-09-19",
+      "system": "GR008.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется заменить пыльник левого рулевого наконечника.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": null
     },
     {
       "asset": "DZ009",
