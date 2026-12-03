@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T10:52:49+00:00",
+  "generated": "2026-12-03T11:07:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6768,6 +6768,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024044"
+    },
+    {
+      "asset": "EX021",
+      "defect": "DD-00017955",
+      "raised": "2026-12-03",
+      "system": "EX021.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "descr": "Смазка рабочего оборудования",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024045"
     },
     {
       "asset": "TK122",
@@ -14011,19 +14024,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023099"
     },
     {
-      "asset": "TK124",
-      "defect": "DD-00017334",
-      "raised": "2026-11-23",
-      "system": "TK124.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Ремонт бортового редуктора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023104"
-    },
-    {
       "asset": "TK151",
       "defect": "DD-00017331",
       "raised": "2026-11-23",
@@ -14087,6 +14087,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023095"
+    },
+    {
+      "asset": "TK124",
+      "defect": "DD-00017334",
+      "raised": "2026-11-23",
+      "system": "TK124.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт бортового редуктора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023104"
     },
     {
       "asset": "TK092",
