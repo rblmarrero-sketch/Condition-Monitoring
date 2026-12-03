@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T02:28:11+00:00",
+  "generated": "2026-12-03T02:43:05+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6549,6 +6549,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "LV014",
+      "defect": "DD-00017923",
+      "raised": "2026-12-03",
+      "system": "LV014.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена ступичных подшипников",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024009"
+    },
+    {
       "asset": "TK122",
       "defect": "DD-00017902",
       "raised": "2026-12-03",
@@ -7043,19 +7056,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023874"
     },
     {
-      "asset": "TK036",
-      "defect": "DD-00017871",
-      "raised": "2026-12-02",
-      "system": "TK036.HS.TIP (Tipping System / Система подъема кузова)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Отказ подъема кузова, диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023879"
-    },
-    {
       "asset": "DZ019",
       "defect": "DD-00017876",
       "raised": "2026-12-02",
@@ -7093,6 +7093,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023889"
+    },
+    {
+      "asset": "TK036",
+      "defect": "DD-00017871",
+      "raised": "2026-12-02",
+      "system": "TK036.HS.TIP (Tipping System / Система подъема кузова)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Отказ подъема кузова, диагностика и ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023879"
     },
     {
       "asset": "EX006",
@@ -8648,7 +8661,7 @@ window.CM_WO_DATA = {
       "system": "TK042.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Замена прокладки крышки клапанов",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -58198,8 +58211,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58211,8 +58224,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
