@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T03:48:15+00:00",
+  "generated": "2026-12-03T04:03:07+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -1559,8 +1559,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-13",
       "detected": "2026-11-13",
-      "planStart": "2026-11-30",
-      "closed": null,
+      "planStart": "2026-12-02",
+      "closed": "2026-12-02",
       "asset": "TK159",
       "defect": "DD-00016819",
       "requestNo": "DD-00016819",
@@ -1571,7 +1571,7 @@ window.CM_WO_DATA = {
       "cause": "Поврежден шланга/линии",
       "causeFrom": "wo",
       "descr": "Обильное запотевание РВД",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
@@ -1585,8 +1585,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-13",
       "detected": "2026-11-13",
-      "planStart": "2026-11-30",
-      "closed": null,
+      "planStart": "2026-12-01",
+      "closed": "2026-12-02",
       "asset": "TK159",
       "defect": "DD-00016817",
       "requestNo": "DD-00016817",
@@ -1597,7 +1597,7 @@ window.CM_WO_DATA = {
       "cause": "Поврежден прокладки",
       "causeFrom": "wo",
       "descr": "Течь ОЖ с теплообменника ДВС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
@@ -6588,6 +6588,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023918"
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00017932",
+      "raised": "2026-12-03",
+      "system": "DZ001.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Установка кабеля 3D системы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024014"
+    },
+    {
+      "asset": "DZ008",
+      "defect": "DD-00017933",
+      "raised": "2026-12-03",
+      "system": "DZ008.CH.BL (Blade / Отвал)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Резка болтов крепления ножей отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024015"
+    },
+    {
       "asset": "TK122",
       "defect": "DD-00017902",
       "raised": "2026-12-03",
@@ -6809,6 +6835,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX007",
+      "defect": "DD-00017930",
+      "raised": "2026-12-03",
+      "system": "EX007.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Проверка/замена опорных катков",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "TK112",
       "defect": "DD-00017901",
       "raised": "2026-12-03",
@@ -6871,6 +6910,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK159",
+      "defect": "DD-00017931",
+      "raised": "2026-12-03",
+      "system": "TK159.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Заменить прокладки теплообменника ДВС - устранить утечку ОЖ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
       "wo": null
     },
     {
@@ -21941,6 +21993,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022250"
     },
     {
+      "asset": "TK149",
+      "defect": "DD-00016685",
+      "raised": "2026-11-11",
+      "system": "TK149.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Трансмиссия в аварийном режиме передачи не переключаются",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-022262"
+    },
+    {
       "asset": "EX006",
       "defect": "DD-00016687",
       "raised": "2026-11-11",
@@ -21952,19 +22017,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022265"
-    },
-    {
-      "asset": "TK149",
-      "defect": "DD-00016685",
-      "raised": "2026-11-11",
-      "system": "TK149.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Трансмиссия в аварийном режиме передачи не переключаются",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-022262"
     },
     {
       "asset": "TK104",
@@ -43202,7 +43254,7 @@ window.CM_WO_DATA = {
       "system": "TK157.DRS.FD (Final Drives / Конечные передачи)",
       "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
       "descr": "Ремонт жалюзи радиатора",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
@@ -56872,19 +56924,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -56973,6 +57012,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
