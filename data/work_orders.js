@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T14:52:42+00:00",
+  "generated": "2026-12-03T15:07:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6776,11 +6776,24 @@ window.CM_WO_DATA = {
       "system": "EX019.ELS.LIG (Head Lighting System / Система головного освещения)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "Освещение. Излом крепления фары на стреле",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024038"
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00017969",
+      "raised": "2026-12-03",
+      "system": "EX003.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
+      "descr": "Сигнализация. Замена лампы светового сигнала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024049"
     },
     {
       "asset": "TK119",
@@ -7764,7 +7777,7 @@ window.CM_WO_DATA = {
       "system": "HX003.AU.CS (Control System / Система управления)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Блок электродов розжига выгорание электродов",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -7894,7 +7907,7 @@ window.CM_WO_DATA = {
       "system": "DZ008.CH.BL (Blade / Отвал)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Требуется замена (переворот) ножей отвала",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
