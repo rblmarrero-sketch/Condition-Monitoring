@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-03T16:22:50+00:00",
+  "generated": "2026-12-03T16:42:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7394,6 +7394,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV067",
+      "defect": "DD-00017861",
+      "raised": "2026-12-02",
+      "system": "LV067.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Диагностика и ремонт ходовой части",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023871"
+    },
+    {
       "asset": "TK031",
       "defect": "DD-00017844",
       "raised": "2026-12-02",
@@ -7602,19 +7615,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023779"
     },
     {
-      "asset": "LV067",
-      "defect": "DD-00017861",
-      "raised": "2026-12-02",
-      "system": "LV067.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Диагностика и ремонт ходовой части",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023871"
-    },
-    {
       "asset": "CR008",
       "defect": "DD-00017863",
       "raised": "2026-12-02",
@@ -7764,7 +7764,7 @@ window.CM_WO_DATA = {
       "system": "TK035.DRS.FUE.INJ Injectors / Форсунки",
       "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
       "descr": "Отказ, замыкание коннекторов форсунок",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
