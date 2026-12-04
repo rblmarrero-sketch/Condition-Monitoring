@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T03:34:02+00:00",
+  "generated": "2026-12-04T03:53:18+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7303,6 +7303,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024009"
     },
     {
+      "asset": "TK037",
+      "defect": "DD-00017919",
+      "raised": "2026-12-03",
+      "system": "TK037.HS.TIP (Tipping System / Система подъема кузова)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Отказ подъема кузова, диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023927"
+    },
+    {
       "asset": "TK122",
       "defect": "DD-00017902",
       "raised": "2026-12-03",
@@ -7431,19 +7444,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023926"
-    },
-    {
-      "asset": "TK037",
-      "defect": "DD-00017919",
-      "raised": "2026-12-03",
-      "system": "TK037.HS.TIP (Tipping System / Система подъема кузова)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Отказ подъема кузова, диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023927"
     },
     {
       "asset": "DZ020",
@@ -8603,6 +8603,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LS037",
+      "defect": "DD-00017833",
+      "raised": "2026-12-01",
+      "system": "LS037.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Нестабильный свет от световых прожекторов.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023756"
+    },
+    {
       "asset": "BS015",
       "defect": "DD-00017789",
       "raised": "2026-12-01",
@@ -8900,19 +8913,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023749"
-    },
-    {
-      "asset": "LS037",
-      "defect": "DD-00017833",
-      "raised": "2026-12-01",
-      "system": "LS037.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Нестабильный свет от световых прожекторов.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023756"
     },
     {
       "asset": "LD006",
