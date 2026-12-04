@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T14:35:09+00:00",
+  "generated": "2026-12-04T14:47:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7004,6 +7004,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024089"
     },
     {
+      "asset": "BS005",
+      "defect": "DD-00018021",
+      "raised": "2026-12-04",
+      "system": "BS005.SS (Steering System / Рулевая система)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Рулевое управление люфт, посторонние звуки. ГУР закусывает, утечки. Клапанная крышка 8 цилиндра утечка. Люфт фланцев хвостовиков РК и СМ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024094"
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00017995",
       "raised": "2026-12-04",
@@ -7569,7 +7582,7 @@ window.CM_WO_DATA = {
       "system": "CR007.ELS.WH (Wiring Harness / Жгут проводов)",
       "defectType": "4.02 Open circuit / Разрыв цепи",
       "descr": "Необходимо произвести подключение ДВС модуля новой модификации.",
-      "status": "Completed",
+      "status": "Elimination scheduled",
       "priority": "P1 Breakdown",
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
@@ -7927,6 +7940,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "TK085",
       "defect": "DD-00017942",
       "raised": "2026-12-03",
@@ -8002,19 +8028,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -54753,6 +54766,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK162",
+      "defect": "DD-00014083",
+      "raised": "2026-10-05",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с РК",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "LV073",
       "defect": "DD-00014119",
       "raised": "2026-10-05",
@@ -55010,19 +55036,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK162",
-      "defect": "DD-00014083",
-      "raised": "2026-10-05",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с РК",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
