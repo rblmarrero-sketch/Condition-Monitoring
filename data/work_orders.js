@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T18:57:46+00:00",
+  "generated": "2026-12-04T19:00:31+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6997,7 +6997,7 @@ window.CM_WO_DATA = {
       "system": "LV080.ELS (Electrical System / Электросистема)",
       "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
       "descr": "Сульфатация пластин, замена АКБ",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -7023,7 +7023,7 @@ window.CM_WO_DATA = {
       "system": "TK069.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Замена фары, разрушение корпуса",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -17813,7 +17813,7 @@ window.CM_WO_DATA = {
       "system": "TK032.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Cильная течь моторного масла сальника лобовины",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
