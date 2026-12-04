@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T18:27:46+00:00",
+  "generated": "2026-12-04T18:42:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6620,7 +6620,7 @@ window.CM_WO_DATA = {
       "system": "EX004.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "РВД утечка с уплотнения гидроцилиндра ковша, замена РВД. Устранение долив",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -6820,6 +6820,19 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-024048"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00018038",
+      "raised": "2026-12-04",
+      "system": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Гидронасос утечка масла замена уплотнения. РВД поворотного редуктора изготовление и замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024107"
     },
     {
       "asset": "LV069",
@@ -7075,7 +7088,7 @@ window.CM_WO_DATA = {
       "system": "TK023.CH.TK (Tank / бак)",
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Ремонт автономного отопителя цистерны",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
