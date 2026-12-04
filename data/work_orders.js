@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T08:58:47+00:00",
+  "generated": "2026-12-04T09:08:10+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 516,
+  "duplicateRowsCollapsed": 517,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -48503,7 +48503,7 @@ window.CM_WO_DATA = {
       "asset": "DR010",
       "defect": "DD-00014596",
       "raised": "2026-10-12",
-      "system": "Установка буровая SUNWARD SWDE165A VIN SWDE165AS00282/Drilling rig",
+      "system": "DR010 SWDE165A SUNWARD",
       "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
       "descr": "Не исправна система пылеподавления",
       "status": "Registered",
