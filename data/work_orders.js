@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T05:28:59+00:00",
+  "generated": "2026-12-04T05:44:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6874,6 +6874,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024082"
     },
     {
+      "asset": "CR006",
+      "defect": "DD-00018010",
+      "raised": "2026-12-04",
+      "system": "CR006.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Периодические отказы пусковой апаратуры",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-024083"
+    },
+    {
+      "asset": "SN004",
+      "defect": "DD-00018011",
+      "raised": "2026-12-04",
+      "system": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Частые сбои в цепи запуска агрегатов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-024084"
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00017995",
       "raised": "2026-12-04",
@@ -6936,19 +6962,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "CR006",
-      "defect": "DD-00018010",
-      "raised": "2026-12-04",
-      "system": "CR006.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
-      "descr": "Периодические отказы пусковой апаратуры",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
       "wo": null
     },
     {
