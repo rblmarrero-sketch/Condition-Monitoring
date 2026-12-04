@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T20:32:46+00:00",
+  "generated": "2026-12-04T20:53:15+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 517,
+  "duplicateRowsCollapsed": 518,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6692,6 +6692,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024093"
     },
     {
+      "asset": "BS015",
+      "defect": "DD-00018039",
+      "raised": "2026-12-05",
+      "system": "BS015.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.15 Abnormal smoke / abnormal exhaust / Дымность / ненормальный выхлоп",
+      "descr": "Отказ форсунок замена форсунок",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
       "asset": "LV070",
       "defect": "DD-00018030",
       "raised": "2026-12-05",
@@ -6887,6 +6900,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024055"
     },
     {
+      "asset": "TK027",
+      "defect": "DD-00018006",
+      "raised": "2026-12-04",
+      "system": "TK027.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт кронштейна крепления генератора зарядки АКБ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024078"
+    },
+    {
       "asset": "GR004",
       "defect": "DD-00017976",
       "raised": "2026-12-04",
@@ -7069,19 +7095,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024077"
     },
     {
-      "asset": "TK027",
-      "defect": "DD-00018006",
-      "raised": "2026-12-04",
-      "system": "TK027.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт кронштейна крепления генератора зарядки АКБ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024078"
-    },
-    {
       "asset": "TK023",
       "defect": "DD-00018007",
       "raised": "2026-12-04",
@@ -7114,7 +7127,7 @@ window.CM_WO_DATA = {
       "system": "LS041.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
       "descr": "Диагностика и ремонт",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -7803,7 +7816,7 @@ window.CM_WO_DATA = {
       "system": "CR007.ELS.WH (Wiring Harness / Жгут проводов)",
       "defectType": "4.02 Open circuit / Разрыв цепи",
       "descr": "Необходимо произвести подключение ДВС модуля новой модификации.",
-      "status": "Elimination scheduled",
+      "status": "In progress",
       "priority": "P1 Breakdown",
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
@@ -14050,6 +14063,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023172"
     },
     {
+      "asset": "TK154",
+      "defect": "DD-00017371",
+      "raised": "2026-11-24",
+      "system": "TK154.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Прокачка подвесок",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023157"
+    },
+    {
       "asset": "LV021",
       "defect": "DD-00017400",
       "raised": "2026-11-24",
@@ -14204,19 +14230,6 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023156"
-    },
-    {
-      "asset": "TK154",
-      "defect": "DD-00017371",
-      "raised": "2026-11-24",
-      "system": "TK154.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Прокачка подвесок",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023157"
     },
     {
       "asset": "DZ008",
@@ -196218,6 +196231,28 @@ window.CM_WO_DATA = {
       "hours": 250,
       "cmLabel": "Magnetic Plug",
       "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": null,
+      "cmmsStatus": "Registered",
+      "open": true,
+      "planStart": null,
+      "planStartDt": null,
+      "planEnd": null,
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK154",
+      "cls": "HT",
+      "woNumber": null,
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "Lubrication / Magnetic Plug",
+      "cmTypes": [
+        "LUBE",
         "MP"
       ],
       "priority": "P3 Planned (PM)",
