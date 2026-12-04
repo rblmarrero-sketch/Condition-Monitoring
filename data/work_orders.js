@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T23:22:44+00:00",
+  "generated": "2026-12-04T23:37:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6601,6 +6601,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024099"
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00018047",
+      "raised": "2026-12-05",
+      "system": "DZ001.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена фары",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024173"
+    },
+    {
       "asset": "EX004",
       "defect": "DD-00018033",
       "raised": "2026-12-05",
@@ -6861,6 +6874,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024095"
     },
     {
+      "asset": "TK084",
+      "defect": "DD-00017982",
+      "raised": "2026-12-04",
+      "system": "TK084.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Разборка / дефектовка ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024063"
+    },
+    {
       "asset": "TK134",
       "defect": "DD-00018027",
       "raised": "2026-12-04",
@@ -7017,13 +7043,26 @@ window.CM_WO_DATA = {
       "wo": "WO-024061"
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00017984",
+      "raised": "2026-12-04",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена футеровки, ремонт челюсти ковша, замена ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024064"
+    },
+    {
       "asset": "EX004",
       "defect": "DD-00017985",
       "raised": "2026-12-04",
       "system": "EX004.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла протирание РВД. Замена РВД подема стрелы",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -7257,7 +7296,7 @@ window.CM_WO_DATA = {
       "system": "TK091.DRS.FUE (Fuel System / Топливная система)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Устранение утечки ДТ",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -7335,7 +7374,7 @@ window.CM_WO_DATA = {
       "system": "BS005.SS (Steering System / Рулевая система)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Рулевое управление люфт, посторонние звуки. ГУР закусывает, утечки. Клапанная крышка 8 цилиндра утечка. Люфт фланцев хвостовиков РК и СМ",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -7378,19 +7417,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00017984",
-      "raised": "2026-12-04",
-      "system": "EX003.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена футеровки, ремонт челюсти ковша, замена ковша",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -7478,19 +7504,6 @@ window.CM_WO_DATA = {
       "system": "TK015.ELS (Electrical System / Электросистема)",
       "defectType": "4.03 No power/voltage / Нет напряжения в сети",
       "descr": "Диагностика и ремонт электрооборудования",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "TK084",
-      "defect": "DD-00017982",
-      "raised": "2026-12-04",
-      "system": "TK084.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Разборка / дефектовка ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -8057,6 +8070,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023929"
     },
     {
+      "asset": "CN008",
+      "defect": "DD-00017939",
+      "raised": "2026-12-03",
+      "system": "CN008.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "3.03 Out of adjustment / Неверная настройка",
+      "descr": "EKT inspection",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Попов Иван Сергеевич",
+      "wo": "WO-024022"
+    },
+    {
       "asset": "DZ009",
       "defect": "DD-00017922",
       "raised": "2026-12-03",
@@ -8291,6 +8317,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK008",
+      "defect": "DD-00017940",
+      "raised": "2026-12-03",
+      "system": "TK008.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Инспекция КМУ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
+      "wo": null
+    },
+    {
       "asset": "FL001",
       "defect": "DD-00017967",
       "raised": "2026-12-03",
@@ -8327,19 +8366,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "TK008",
-      "defect": "DD-00017940",
-      "raised": "2026-12-03",
-      "system": "TK008.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Инспекция КМУ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Сабитов Ильшат Рашидович",
       "wo": null
     },
     {
@@ -54064,6 +54090,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023269"
     },
     {
+      "asset": "GE064",
+      "defect": "DD-00014224",
+      "raised": "2026-10-06",
+      "system": "GE064.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "ДВС не проворачивается.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024021"
+    },
+    {
       "asset": "TK143",
       "defect": "DD-00014158",
       "raised": "2026-10-06",
@@ -54139,19 +54178,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "GE064",
-      "defect": "DD-00014224",
-      "raised": "2026-10-06",
-      "system": "GE064.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "ДВС не проворачивается.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -58940,6 +58966,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK010",
+      "defect": "DD-00010485",
+      "raised": "2026-08-09",
+      "system": "TK010.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь радиатора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "TK010",
       "defect": "DD-00010486",
       "raised": "2026-08-09",
       "system": "TK010.CH.SU (Suspension / Подвеска)",
@@ -58958,19 +58997,6 @@ window.CM_WO_DATA = {
       "system": "TK010.CH.HS (Hydraulic System / Гидравлическая система)",
       "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
       "descr": "Общая потеря мощности КМУ, некорректная работа аутригеров (подклинивание)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "TK010",
-      "defect": "DD-00010485",
-      "raised": "2026-08-09",
-      "system": "TK010.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь радиатора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -83510,6 +83536,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-11-29"
     },
     {
+      "equip": "CD008",
+      "cls": "GEN",
+      "woNumber": "WO-024003",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-08",
+      "planStartDt": "2026-12-08T00:00:00",
+      "planEnd": "2026-12-08",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "CD009",
       "cls": "GEN",
       "woNumber": null,
@@ -84436,6 +84481,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-16",
       "actualStartDt": "2026-11-16T13:00:00",
       "actualEnd": "2026-11-16"
+    },
+    {
+      "equip": "CN002",
+      "cls": "CRN",
+      "woNumber": "WO-023991",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-08",
+      "planStartDt": "2026-12-08T00:00:00",
+      "planEnd": "2026-12-08",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "CN005",
@@ -123068,6 +123132,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-09-25",
       "actualStartDt": "2026-09-25T07:00:00",
       "actualEnd": "2026-09-25"
+    },
+    {
+      "equip": "GE031",
+      "cls": "GEN",
+      "woNumber": "WO-023974",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-08",
+      "planStartDt": "2026-12-08T00:00:00",
+      "planEnd": "2026-12-08",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "GE032",
