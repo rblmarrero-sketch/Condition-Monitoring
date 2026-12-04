@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T03:53:18+00:00",
+  "generated": "2026-12-04T04:08:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6796,6 +6796,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024075"
     },
     {
+      "asset": "TK037",
+      "defect": "DD-00018005",
+      "raised": "2026-12-04",
+      "system": "TK037.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Диагностика и ремонт отказа блокировок моста",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024077"
+    },
+    {
+      "asset": "TK027",
+      "defect": "DD-00018006",
+      "raised": "2026-12-04",
+      "system": "TK027.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт кронштейна крепления генератора зарядки АКБ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024078"
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00017995",
       "raised": "2026-12-04",
@@ -7316,6 +7342,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023927"
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00017924",
+      "raised": "2026-12-03",
+      "system": "DZ019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024010"
+    },
+    {
       "asset": "TK122",
       "defect": "DD-00017902",
       "raised": "2026-12-03",
@@ -7797,19 +7836,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ019",
-      "defect": "DD-00017924",
-      "raised": "2026-12-03",
-      "system": "DZ019.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK159",
       "defect": "DD-00017931",
       "raised": "2026-12-03",
@@ -7847,6 +7873,32 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023871"
+    },
+    {
+      "asset": "CN009",
+      "defect": "DD-00017880",
+      "raised": "2026-12-02",
+      "system": "CN009.CH.BOO (Boom / Стрела)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Выбраковка каната.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024076"
+    },
+    {
+      "asset": "CN005",
+      "defect": "DD-00017879",
+      "raised": "2026-12-02",
+      "system": "CN005.CH.BOO (Boom / Стрела)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Выбраковка троса.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024079"
     },
     {
       "asset": "TK031",
@@ -8496,32 +8548,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "CN009",
-      "defect": "DD-00017880",
-      "raised": "2026-12-02",
-      "system": "CN009.CH.BOO (Boom / Стрела)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Выбраковка каната.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "CN005",
-      "defect": "DD-00017879",
-      "raised": "2026-12-02",
-      "system": "CN005.CH.BOO (Boom / Стрела)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Выбраковка троса.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -54637,11 +54663,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV062",
-      "defect": "DD-00014104",
+      "defect": "DD-00014103",
       "raised": "2026-10-05",
-      "system": "LV062.BS (Braking System / Тормозная система)",
+      "system": "LV062.CH.SU (Suspension / Подвеска)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
+      "descr": "Требуется замена левой стойки амортизатора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -54650,11 +54676,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV062",
-      "defect": "DD-00014103",
+      "defect": "DD-00014104",
       "raised": "2026-10-05",
-      "system": "LV062.CH.SU (Suspension / Подвеска)",
+      "system": "LV062.BS (Braking System / Тормозная система)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена левой стойки амортизатора",
+      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -55729,11 +55755,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV130",
-      "defect": "DD-00013349",
+      "defect": "DD-00013348",
       "raised": "2026-09-25",
-      "system": "LV130.DRS.ENG (Engine / Двигатель)",
-      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
-      "descr": "Горит лампа \"Проверьте двигатель\"",
+      "system": "LV130.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Не работает сигнал заднего хода, не включается камера заднего хода",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -55742,11 +55768,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV130",
-      "defect": "DD-00013348",
+      "defect": "DD-00013349",
       "raised": "2026-09-25",
-      "system": "LV130.ELS (Electrical System / Электросистема)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Не работает сигнал заднего хода, не включается камера заднего хода",
+      "system": "LV130.DRS.ENG (Engine / Двигатель)",
+      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
+      "descr": "Горит лампа \"Проверьте двигатель\"",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
