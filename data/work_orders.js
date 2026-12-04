@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T04:44:59+00:00",
+  "generated": "2026-12-04T05:15:33+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6633,7 +6633,7 @@ window.CM_WO_DATA = {
       "system": "GR004.HS.CV (Control Valves / Гидрораспределители)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "Отпала кулиса тяги распределителя",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -6861,6 +6861,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024081"
     },
     {
+      "asset": "LS041",
+      "defect": "DD-00018009",
+      "raised": "2026-12-04",
+      "system": "LS041.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024082"
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00017995",
       "raised": "2026-12-04",
@@ -6923,6 +6936,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "CR006",
+      "defect": "DD-00018010",
+      "raised": "2026-12-04",
+      "system": "CR006.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Периодические отказы пусковой апаратуры",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
       "wo": null
     },
     {
@@ -13634,6 +13660,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ020",
+      "defect": "DD-00017396",
+      "raised": "2026-11-24",
+      "system": "DZ020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена линии турбокомпрессора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023229"
+    },
+    {
+      "asset": "GR003",
+      "defect": "DD-00017382",
+      "raised": "2026-11-24",
+      "system": "GR003.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь переднего сальника коленчатого вала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023172"
+    },
+    {
       "asset": "LV021",
       "defect": "DD-00017400",
       "raised": "2026-11-24",
@@ -13944,32 +13996,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Bernikov",
       "regBy": "Берников Виктор Викторович",
       "wo": "WO-023153"
-    },
-    {
-      "asset": "DZ020",
-      "defect": "DD-00017396",
-      "raised": "2026-11-24",
-      "system": "DZ020.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется замена линии турбокомпрессора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023229"
-    },
-    {
-      "asset": "GR003",
-      "defect": "DD-00017382",
-      "raised": "2026-11-24",
-      "system": "GR003.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь переднего сальника коленчатого вала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023172"
     },
     {
       "asset": "DZ009",
@@ -16871,19 +16897,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023122"
     },
     {
-      "asset": "EX021",
-      "defect": "DD-00017120",
-      "raised": "2026-11-19",
-      "system": "EX021.OC.HE (Heating / Отопление)",
-      "defectType": "3.12 Incorrect parameter / setpoint / Неверный параметр / уставка",
-      "descr": "Не исправен отопитель",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-022876"
-    },
-    {
       "asset": "TK112",
       "defect": "DD-00017155",
       "raised": "2026-11-19",
@@ -16895,6 +16908,19 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-023132"
+    },
+    {
+      "asset": "EX021",
+      "defect": "DD-00017120",
+      "raised": "2026-11-19",
+      "system": "EX021.OC.HE (Heating / Отопление)",
+      "defectType": "3.12 Incorrect parameter / setpoint / Неверный параметр / уставка",
+      "descr": "Не исправен отопитель",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-022876"
     },
     {
       "asset": "TK125",
@@ -30612,6 +30638,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "GR003",
+      "defect": "DD-00016055",
+      "raised": "2026-10-31",
+      "system": "GR003.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-022649"
+    },
+    {
       "asset": "DZ006",
       "defect": "DD-00016029",
       "raised": "2026-10-31",
@@ -31403,19 +31442,6 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-021546"
-    },
-    {
-      "asset": "GR003",
-      "defect": "DD-00016055",
-      "raised": "2026-10-31",
-      "system": "GR003.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-022649"
     },
     {
       "asset": "TK168",
@@ -37372,6 +37398,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK112",
+      "defect": "DD-00015464",
+      "raised": "2026-10-23",
+      "system": "TK112.DRS (Drive System / Система передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла через уплотнения приводных валов L и R на передней оси",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-023133"
+    },
+    {
       "asset": "CR007",
       "defect": "DD-00015511",
       "raised": "2026-10-23",
@@ -37487,19 +37526,6 @@ window.CM_WO_DATA = {
       "by": "Roman Besedovskiy",
       "regBy": "Беседовский Роман Иванович",
       "wo": "WO-020599"
-    },
-    {
-      "asset": "TK112",
-      "defect": "DD-00015464",
-      "raised": "2026-10-23",
-      "system": "TK112.DRS (Drive System / Система передачи)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла через уплотнения приводных валов L и R на передней оси",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-023133"
     },
     {
       "asset": "EX002",
@@ -173138,9 +173164,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-08",
-      "planStartDt": "2026-12-08T00:00:00",
-      "planEnd": "2026-12-08",
+      "planStart": "2026-12-06",
+      "planStartDt": "2026-12-06T00:00:00",
+      "planEnd": "2026-12-06",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
