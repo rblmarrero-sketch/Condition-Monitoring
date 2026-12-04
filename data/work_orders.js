@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T21:53:00+00:00",
+  "generated": "2026-12-04T22:08:19+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6705,6 +6705,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024111"
     },
     {
+      "asset": "TK153",
+      "defect": "DD-00018044",
+      "raised": "2026-12-05",
+      "system": "TK153.DRS.FUE.FIL Fuel Filters / Топливные фильтры",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "descr": "Очистка воздушных фильтров",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024112"
+    },
+    {
       "asset": "GR001",
       "defect": "DD-00018019",
       "raised": "2026-12-05",
@@ -8278,19 +8291,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK008",
-      "defect": "DD-00017940",
-      "raised": "2026-12-03",
-      "system": "TK008.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Инспекция КМУ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Сабитов Ильшат Рашидович",
-      "wo": null
-    },
-    {
       "asset": "CN013",
       "defect": "DD-00017914",
       "raised": "2026-12-03",
@@ -8301,6 +8301,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "TK008",
+      "defect": "DD-00017940",
+      "raised": "2026-12-03",
+      "system": "TK008.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Инспекция КМУ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
       "wo": null
     },
     {
