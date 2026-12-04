@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T09:27:17+00:00",
+  "generated": "2026-12-04T09:41:07+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6926,6 +6926,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024086"
     },
     {
+      "asset": "DZ022",
+      "defect": "DD-00018015",
+      "raised": "2026-12-04",
+      "system": "DZ022.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка масла в трансмиссию",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024088"
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00017995",
       "raised": "2026-12-04",
@@ -7836,19 +7849,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK010",
-      "defect": "DD-00017941",
-      "raised": "2026-12-03",
-      "system": "TK010.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Инспекция. Проводится силами ООО ЕКТ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Сабитов Ильшат Рашидович",
-      "wo": null
-    },
-    {
       "asset": "EX003.CH",
       "defect": "EB-00000111",
       "raised": "2026-12-03",
@@ -7859,6 +7859,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
+      "asset": "TK010",
+      "defect": "DD-00017941",
+      "raised": "2026-12-03",
+      "system": "TK010.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Инспекция. Проводится силами ООО ЕКТ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
       "wo": null
     },
     {
@@ -8135,19 +8148,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023773"
     },
     {
-      "asset": "CR003",
-      "defect": "DD-00017841",
-      "raised": "2026-12-02",
-      "system": "CR003.HS.CV (Control Valves / Гидрораспределители)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Отсутствует давление гидравлической жидкости на выходе из гидроблока на гидромотор привода щеки и гидромоторы привода гусениц",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-023761"
-    },
-    {
       "asset": "EX016",
       "defect": "DD-00017853",
       "raised": "2026-12-02",
@@ -8159,6 +8159,19 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023772"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00017841",
+      "raised": "2026-12-02",
+      "system": "CR003.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Отсутствует давление гидравлической жидкости на выходе из гидроблока на гидромотор привода щеки и гидромоторы привода гусениц",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023761"
     },
     {
       "asset": "EX010",
@@ -9227,19 +9240,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023913"
     },
     {
-      "asset": "EX003",
-      "defect": "DD-00017900",
-      "raised": "2026-12-01",
-      "system": "EX003.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Ремонт ковша №1: Износ футеровки (замена). Адаптеры (сварочные работы трещин). Угловые защиты замена",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023911"
-    },
-    {
       "asset": "FL007",
       "defect": "DD-00017829",
       "raised": "2026-12-01",
@@ -9251,6 +9251,19 @@ window.CM_WO_DATA = {
       "by": "Nikolay Khrapov",
       "regBy": "Храпов Николай Алексеевич",
       "wo": "WO-023755"
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00017900",
+      "raised": "2026-12-01",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт ковша №1: Износ футеровки (замена). Адаптеры (сварочные работы трещин). Угловые защиты замена",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023911"
     },
     {
       "asset": "LV129",
@@ -57301,19 +57314,6 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
-      "asset": "DZ022",
-      "defect": "DD-00011314",
-      "raised": "2026-08-21",
-      "system": "DZ022.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Повреждение (трещина) трубки подачи гидравлического масла (# 1186 – 73 – 04000 ).",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Andrey Shipelov",
-      "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
       "asset": "H04",
       "defect": "EB-00000082",
       "raised": "2026-08-21",
@@ -57324,6 +57324,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "DZ022",
+      "defect": "DD-00011314",
+      "raised": "2026-08-21",
+      "system": "DZ022.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Повреждение (трещина) трубки подачи гидравлического масла (# 1186 – 73 – 04000 ).",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Andrey Shipelov",
+      "regBy": "Шипелов Андрей Анатольевич",
       "wo": null
     },
     {
