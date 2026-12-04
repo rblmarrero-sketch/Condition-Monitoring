@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T22:53:00+00:00",
+  "generated": "2026-12-04T23:08:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6601,19 +6601,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024099"
     },
     {
-      "asset": "BS003",
-      "defect": "DD-00018031",
-      "raised": "2026-12-05",
-      "system": "BS003.OC.HE (Heating / Отопление)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Отказ фена в кунге",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024101"
-    },
-    {
       "asset": "EX004",
       "defect": "DD-00018033",
       "raised": "2026-12-05",
@@ -6729,6 +6716,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024113"
+    },
+    {
+      "asset": "CO009",
+      "defect": "DD-00018046",
+      "raised": "2026-12-05",
+      "system": "CO009 XAVS 650 ATLAS COPCO",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не запускается ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-024116"
+    },
+    {
+      "asset": "BS003",
+      "defect": "DD-00018031",
+      "raised": "2026-12-05",
+      "system": "BS003.OC.HE (Heating / Отопление)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Отказ фена в кунге",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024101"
     },
     {
       "asset": "GR001",
@@ -6854,7 +6867,7 @@ window.CM_WO_DATA = {
       "system": "TK134.ELS.AS (Alarm System / Система сигнализации)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Сигнализация. Ремонт проблескового маяка, габаритных огней",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -6898,19 +6911,6 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-024048"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00018038",
-      "raised": "2026-12-04",
-      "system": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Гидронасос утечка масла замена уплотнения. РВД поворотного редуктора изготовление и замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024107"
     },
     {
       "asset": "LV069",
@@ -7062,7 +7062,7 @@ window.CM_WO_DATA = {
       "system": "EX008.CH.BUC (Bucket / Ковш)",
       "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
       "descr": "Замена ножа планировочного ковша",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -7171,6 +7171,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024077"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00018038",
+      "raised": "2026-12-04",
+      "system": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Гидронасос утечка масла замена уплотнения. РВД поворотного редуктора изготовление и замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024107"
     },
     {
       "asset": "TK023",
@@ -119749,6 +119762,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-10",
       "actualStartDt": "2026-11-10T10:00:00",
       "actualEnd": "2026-11-10"
+    },
+    {
+      "equip": "GE009",
+      "cls": "GEN",
+      "woNumber": "WO-023975",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-07",
+      "planStartDt": "2026-12-07T00:00:00",
+      "planEnd": "2026-12-07",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "GE012",
