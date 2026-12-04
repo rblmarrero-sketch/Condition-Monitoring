@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T06:33:29+00:00",
+  "generated": "2026-12-04T06:49:19+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6900,6 +6900,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024084"
     },
     {
+      "asset": "TK091",
+      "defect": "DD-00018012",
+      "raised": "2026-12-04",
+      "system": "TK091.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки ДТ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024085"
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00017995",
       "raised": "2026-12-04",
@@ -7027,6 +7040,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK015",
+      "defect": "DD-00018013",
+      "raised": "2026-12-04",
+      "system": "TK015.ELS (Electrical System / Электросистема)",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Диагностика и ремонт электрооборудования",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -80479,15 +80505,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "PCNF",
+      "cmmsStatus": "In progress",
+      "open": false,
       "planStart": "2026-12-01",
       "planStartDt": "2026-12-01T00:00:00",
       "planEnd": "2026-12-01",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-01",
+      "actualStartDt": "2026-12-01T00:00:00",
+      "actualEnd": "2026-12-01"
     },
     {
       "equip": "BL015",
