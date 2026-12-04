@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T11:47:47+00:00",
+  "generated": "2026-12-04T12:02:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6926,6 +6926,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024086"
     },
     {
+      "asset": "LV160",
+      "defect": "DD-00018017",
+      "raised": "2026-12-04",
+      "system": "LV160.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Стартер излом",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024090"
+    },
+    {
       "asset": "DZ022",
       "defect": "DD-00018015",
       "raised": "2026-12-04",
@@ -6962,19 +6975,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "LV160",
-      "defect": "DD-00018017",
-      "raised": "2026-12-04",
-      "system": "LV160.ELS.STM (Starter Motor / Стартер)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Стартер излом",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
