@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T14:02:51+00:00",
+  "generated": "2026-12-04T14:17:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6549,6 +6549,32 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "GR001",
+      "defect": "DD-00018019",
+      "raised": "2026-12-05",
+      "system": "GR001.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена лампы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024092"
+    },
+    {
+      "asset": "GR004",
+      "defect": "DD-00018020",
+      "raised": "2026-12-05",
+      "system": "GR004.CH.BL (Blade / Отвал)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка масла в поворотный редуктор",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024093"
+    },
+    {
       "asset": "CR005",
       "defect": "DD-00017965",
       "raised": "2026-12-04",
@@ -6950,6 +6976,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024088"
+    },
+    {
+      "asset": "EX001",
+      "defect": "DD-00018018",
+      "raised": "2026-12-04",
+      "system": "EX001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Тавотница замена. Смазка РО. Долив ТЖ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024091"
     },
     {
       "asset": "CD008",
