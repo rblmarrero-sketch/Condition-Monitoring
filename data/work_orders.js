@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T21:22:47+00:00",
+  "generated": "2026-12-04T21:37:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6692,6 +6692,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024109"
     },
     {
+      "asset": "LD002",
+      "defect": "DD-00018043",
+      "raised": "2026-12-05",
+      "system": "LD002.OC.SE (Seat / Сиденье)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт сиденья оператора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024111"
+    },
+    {
       "asset": "GR001",
       "defect": "DD-00018019",
       "raised": "2026-12-05",
@@ -6900,19 +6913,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024051"
     },
     {
-      "asset": "BS009",
-      "defect": "DD-00017974",
-      "raised": "2026-12-04",
-      "system": "BS009.OC.HE (Heating / Отопление)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Отказ фена в кабине оператора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024053"
-    },
-    {
       "asset": "CD001",
       "defect": "DD-00017973",
       "raised": "2026-12-04",
@@ -6963,6 +6963,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024056"
+    },
+    {
+      "asset": "BS009",
+      "defect": "DD-00017974",
+      "raised": "2026-12-04",
+      "system": "BS009.OC.HE (Heating / Отопление)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Отказ фена в кабине оператора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024053"
     },
     {
       "asset": "DZ022",
@@ -7551,19 +7564,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK099",
-      "defect": "DD-00017935",
-      "raised": "2026-12-03",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK099 TANK OldNumber (UT099)",
-      "defectType": "5.05 Foreign object ingress / Попадание постороннего предмета",
-      "descr": "Очистка фильтра СВН",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024016"
-    },
-    {
-      "asset": "TK099",
       "defect": "DD-00017936",
       "raised": "2026-12-03",
       "system": "TRUCK, WATER URAL 4672M1-20, TK099 TANK OldNumber (UT099)",
@@ -7784,6 +7784,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024043"
     },
     {
+      "asset": "TK099",
+      "defect": "DD-00017935",
+      "raised": "2026-12-03",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK099 TANK OldNumber (UT099)",
+      "defectType": "5.05 Foreign object ingress / Попадание постороннего предмета",
+      "descr": "Очистка фильтра СВН",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024016"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00017919",
+      "raised": "2026-12-03",
+      "system": "TK037.HS.TIP (Tipping System / Система подъема кузова)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Отказ подъема кузова, диагностика и ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023927"
+    },
+    {
       "asset": "LV014",
       "defect": "DD-00017923",
       "raised": "2026-12-03",
@@ -7795,19 +7821,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024009"
-    },
-    {
-      "asset": "TK037",
-      "defect": "DD-00017919",
-      "raised": "2026-12-03",
-      "system": "TK037.HS.TIP (Tipping System / Система подъема кузова)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Отказ подъема кузова, диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023927"
     },
     {
       "asset": "DZ019",
@@ -86845,6 +86858,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-06-22"
     },
     {
+      "equip": "CO004",
+      "cls": "GEN",
+      "woNumber": "WO-023982",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-07",
+      "planStartDt": "2026-12-07T00:00:00",
+      "planEnd": "2026-12-07",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "CO008",
       "cls": "GEN",
       "woNumber": "GD-019203",
@@ -156254,7 +156286,7 @@ window.CM_WO_DATA = {
         "TB"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "MACH",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-07",
