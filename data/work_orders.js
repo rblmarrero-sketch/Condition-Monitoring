@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-04T02:47:47+00:00",
+  "generated": "2026-12-04T03:03:21+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6659,7 +6659,7 @@ window.CM_WO_DATA = {
       "system": "DR009.ELS.ALT (Alternator / Генератор)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Замена ремня генератора",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -6781,6 +6781,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024073"
+    },
+    {
+      "asset": "LV086",
+      "defect": "DD-00018004",
+      "raised": "2026-12-04",
+      "system": "LV086.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена топливных форсунок",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024075"
     },
     {
       "asset": "DR009",
@@ -15915,7 +15928,7 @@ window.CM_WO_DATA = {
       "system": "TK010.BS.PU (Pneumatic Control / Пневмоуправление)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка воздуха",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -18814,7 +18827,7 @@ window.CM_WO_DATA = {
       "system": "TK010.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Сломана трубка щупа, невозможно проверить уровень",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -24541,19 +24554,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022155"
     },
     {
-      "asset": "FL002",
-      "defect": "DD-00016598",
-      "raised": "2026-11-09",
-      "system": "FL002.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Нестабильная работа ДВС, потеря мощности",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022912"
-    },
-    {
       "asset": "LS038",
       "defect": "DD-00016590",
       "raised": "2026-11-09",
@@ -24643,6 +24643,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023405"
+    },
+    {
+      "asset": "FL002",
+      "defect": "DD-00016598",
+      "raised": "2026-11-09",
+      "system": "FL002.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Нестабильная работа ДВС, потеря мощности",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022912"
     },
     {
       "asset": "DZ014",
@@ -29591,7 +29604,7 @@ window.CM_WO_DATA = {
       "system": "TK010.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Стремительно уходит масло из ДВС (уровень в ноль за 2 дня)-диагностика",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -36319,19 +36332,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022387"
     },
     {
-      "asset": "FL002",
-      "defect": "DD-00015613",
-      "raised": "2026-10-25",
-      "system": "FL002.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
-      "descr": "Диагностика уровня масла",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022914"
-    },
-    {
       "asset": "TK125",
       "defect": "DD-00015604",
       "raised": "2026-10-25",
@@ -36343,6 +36343,19 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-022722"
+    },
+    {
+      "asset": "FL002",
+      "defect": "DD-00015613",
+      "raised": "2026-10-25",
+      "system": "FL002.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Диагностика уровня масла",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022914"
     },
     {
       "asset": "TK098",
@@ -42396,7 +42409,7 @@ window.CM_WO_DATA = {
       "system": "FL002.DRS.FD (Final Drives / Конечные передачи)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь сальника ступицы переднего правого колеса",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -117598,15 +117611,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-30",
-      "planStartDt": "2026-11-30T00:00:00",
-      "planEnd": "2026-11-30",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "planStartDt": "2026-11-30T19:00:00",
+      "planEnd": "2026-12-01",
+      "actualStart": "2026-11-30",
+      "actualStartDt": "2026-11-30T19:00:00",
+      "actualEnd": "2026-12-01"
     },
     {
       "equip": "FL003",
@@ -143719,7 +143732,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-07-03T00:00:00",
       "planEnd": "2026-07-03",
       "actualStart": "2026-07-03",
-      "actualStartDt": "2026-07-03T12:00:00",
+      "actualStartDt": "2026-07-03T00:00:00",
       "actualEnd": "2026-07-03"
     },
     {
