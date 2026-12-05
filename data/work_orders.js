@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T21:57:50+00:00",
+  "generated": "2026-12-05T22:17:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -9409,19 +9409,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023879"
     },
     {
-      "asset": "EX006",
-      "defect": "DD-00017882",
-      "raised": "2026-12-02",
-      "system": "EX006.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварчные работы адаптера коронки ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023896"
-    },
-    {
       "asset": "BS016",
       "defect": "DD-00017878",
       "raised": "2026-12-02",
@@ -9433,6 +9420,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023895"
+    },
+    {
+      "asset": "EX006",
+      "defect": "DD-00017882",
+      "raised": "2026-12-02",
+      "system": "EX006.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварчные работы адаптера коронки ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023896"
     },
     {
       "asset": "DZ002",
@@ -12555,6 +12555,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV043",
+      "defect": "DD-00017605",
+      "raised": "2026-11-27",
+      "system": "LV043.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.16 Burning smell / thermal odor / Запах гари / запах перегрева",
+      "descr": "Неисправность сцепления",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024219"
+    },
+    {
       "asset": "TK043",
       "defect": "DD-00017566",
       "raised": "2026-11-27",
@@ -13138,19 +13151,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023471"
-    },
-    {
-      "asset": "LV043",
-      "defect": "DD-00017605",
-      "raised": "2026-11-27",
-      "system": "LV043.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.16 Burning smell / thermal odor / Запах гари / запах перегрева",
-      "descr": "Неисправность сцепления",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
     },
     {
       "asset": "LD006",
