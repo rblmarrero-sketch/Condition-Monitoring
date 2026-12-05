@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T03:27:54+00:00",
+  "generated": "2026-12-05T03:42:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6731,26 +6731,13 @@ window.CM_WO_DATA = {
       "wo": "WO-024111"
     },
     {
-      "asset": "EX008",
-      "defect": "DD-00018050",
-      "raised": "2026-12-05",
-      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024176"
-    },
-    {
       "asset": "TK153",
       "defect": "DD-00018044",
       "raised": "2026-12-05",
       "system": "TK153.DRS.FUE.FIL Fuel Filters / Топливные фильтры",
       "defectType": "5.07 Dust ingress / Попадание пыли",
       "descr": "Очистка воздушных фильтров",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -6768,19 +6755,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024113"
-    },
-    {
-      "asset": "EX019",
-      "defect": "DD-00018052",
-      "raised": "2026-12-05",
-      "system": "EX019.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Ремонт рабочего освещения",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024178"
     },
     {
       "asset": "CO009",
@@ -6807,6 +6781,71 @@ window.CM_WO_DATA = {
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
       "wo": "WO-024177"
+    },
+    {
+      "asset": "TK042",
+      "defect": "DD-00018054",
+      "raised": "2026-12-05",
+      "system": "High Pressure Pump / ТНВД (насос высокого давления)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "ДВС отсутствует запуск",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024179"
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00018052",
+      "raised": "2026-12-05",
+      "system": "EX019.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Ремонт рабочего освещения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024178"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00018050",
+      "raised": "2026-12-05",
+      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024176"
+    },
+    {
+      "asset": "SN004",
+      "defect": "DD-00018053",
+      "raised": "2026-12-05",
+      "system": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Плохой контакт в цепи запуска главного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-024181"
+    },
+    {
+      "asset": "EX001",
+      "defect": "DD-00018055",
+      "raised": "2026-12-05",
+      "system": "EX001.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка ОЖ, замена / ремонт трубки на ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024182"
     },
     {
       "asset": "BS003",
@@ -55963,20 +56002,20 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX011",
-      "defect": "DD-00007118",
+      "defect": "DD-00012714",
       "raised": "2026-09-16",
       "system": "EX011.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
       "descr": "Требуется замена/установка крышки расширительного бачка 14X-03-11140",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
-      "wo": null
+      "wo": "WO-024180"
     },
     {
       "asset": "EX011",
-      "defect": "DD-00012714",
+      "defect": "DD-00007118",
       "raised": "2026-09-16",
       "system": "EX011.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
@@ -66830,19 +66869,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE080",
-      "defect": "GD-00000004",
-      "raised": "2026-01-01",
-      "system": "GE080 AD410 AKSA",
-      "defectType": "8.03 Conveyor belt splice failure / Разрушение стыка конвейерной ленты",
-      "descr": "Нет запуска ДВС",
-      "status": "Registered",
-      "priority": "P1 Breakdown",
-      "by": null,
-      "regBy": "Кунсбаев Ратмир Ахсанович",
-      "wo": null
-    },
-    {
       "asset": "GE052",
       "defect": "GD-00000065",
       "raised": "2026-01-01",
@@ -66893,6 +66919,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": null
+    },
+    {
+      "asset": "GE080",
+      "defect": "GD-00000004",
+      "raised": "2026-01-01",
+      "system": "GE080.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
+      "wo": "WO-024035"
     },
     {
       "asset": "GE059",
@@ -81992,13 +82031,13 @@ window.CM_WO_DATA = {
       "priority": "P3 Planned (PM)",
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "open": false,
       "planStart": "2026-12-05",
       "planStartDt": "2026-12-05T00:00:00",
       "planEnd": "2026-12-05",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-05",
+      "actualStartDt": "2026-12-05T00:00:00",
+      "actualEnd": "2026-12-05"
     },
     {
       "equip": "CD007",
@@ -154813,7 +154852,7 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-09",
