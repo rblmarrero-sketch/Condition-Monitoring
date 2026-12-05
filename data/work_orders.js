@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T00:23:01+00:00",
+  "generated": "2026-12-05T00:38:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6734,7 +6734,7 @@ window.CM_WO_DATA = {
       "asset": "CO009",
       "defect": "DD-00018046",
       "raised": "2026-12-05",
-      "system": "CO009 XAVS 650 ATLAS COPCO",
+      "system": "CO009.ELS (Electrical System / Электросистема)",
       "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
       "descr": "не запускается ДВС",
       "status": "Elimination scheduled",
@@ -7654,6 +7654,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024019"
     },
     {
+      "asset": "TK008",
+      "defect": "DD-00017940",
+      "raised": "2026-12-03",
+      "system": "TK008.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Инспекция КМУ",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
+      "wo": "WO-024025"
+    },
+    {
+      "asset": "TK010",
+      "defect": "DD-00017941",
+      "raised": "2026-12-03",
+      "system": "TK010.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Инспекция. Проводится силами ООО ЕКТ",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
+      "wo": "WO-024026"
+    },
+    {
       "asset": "TK170",
       "defect": "DD-00017944",
       "raised": "2026-12-03",
@@ -8304,19 +8330,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK010",
-      "defect": "DD-00017941",
-      "raised": "2026-12-03",
-      "system": "TK010.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Инспекция. Проводится силами ООО ЕКТ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Сабитов Ильшат Рашидович",
-      "wo": null
-    },
-    {
       "asset": "TK085",
       "defect": "DD-00017942",
       "raised": "2026-12-03",
@@ -8327,19 +8340,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilshat Sabitov",
       "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "TK008",
-      "defect": "DD-00017940",
-      "raised": "2026-12-03",
-      "system": "TK008.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Инспекция КМУ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Сабитов Ильшат Рашидович",
       "wo": null
     },
     {
@@ -63684,19 +63684,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE071",
-      "defect": "DD-00001744",
-      "raised": "2026-03-28",
-      "system": "GE071.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Поступление диз топлива в масляный картер ДВС дизельного генератора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Amanzhan Kunaev",
-      "regBy": "Кунаев Аманжан",
-      "wo": null
-    },
-    {
       "asset": "EX003",
       "defect": "DD-00001753",
       "raised": "2026-03-28",
@@ -63760,6 +63747,19 @@ window.CM_WO_DATA = {
       "by": "Amanzhan Kunaev",
       "regBy": "Кунаев Аманжан",
       "wo": null
+    },
+    {
+      "asset": "GE071",
+      "defect": "DD-00001744",
+      "raised": "2026-03-28",
+      "system": "GE071.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Поступление диз топлива в масляный картер ДВС дизельного генератора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Amanzhan Kunaev",
+      "regBy": "Кунаев Аманжан",
+      "wo": "WO-024024"
     },
     {
       "asset": "H06",
@@ -143669,6 +143669,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-10-27",
       "actualStartDt": "2026-10-27T19:00:00",
       "actualEnd": "2026-10-28"
+    },
+    {
+      "equip": "LD014",
+      "cls": "LDR",
+      "woNumber": "WO-023996",
+      "maintType": "2000 Hours service Planned",
+      "hours": 2000,
+      "cmLabel": "2000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-08",
+      "planStartDt": "2026-12-08T00:00:00",
+      "planEnd": "2026-12-08",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "LD015",

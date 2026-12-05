@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T00:23:01+00:00",
+  "generated": "2026-12-05T00:38:08+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -2795,6 +2795,24 @@
       "raised": "2026-12-08",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-08",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023996",
+      "equip": "LD014",
+      "cls": "LDR",
+      "comp": "",
+      "desc": "2000h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-08",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
       "plan": "2026-12-08",
       "status": "Elimination scheduled",
       "request": "",
@@ -11274,7 +11292,7 @@
     {
       "d": "DD-00018046",
       "u": "CO009",
-      "s": "CO009 XAVS 650 ATLAS COPCO",
+      "s": "CO009.ELS (Electrical System / Электросистема)",
       "p": "P2",
       "r": "2026-12-05",
       "x": "не запускается ДВС"
@@ -30616,6 +30634,22 @@
       "x": "Накачать стойки амортизаторы"
     },
     {
+      "d": "DD-00017940",
+      "u": "TK008",
+      "s": "TK008.CH.STR (Superstructure / Надстройка)",
+      "p": "P4",
+      "r": "2026-12-03",
+      "x": "Инспекция КМУ"
+    },
+    {
+      "d": "DD-00017941",
+      "u": "TK010",
+      "s": "TK010.CH.STR (Superstructure / Надстройка)",
+      "p": "P4",
+      "r": "2026-12-03",
+      "x": "Инспекция. Проводится силами ООО ЕКТ"
+    },
+    {
       "d": "DD-00017944",
       "u": "TK170",
       "s": "TRUCK, WATER URAL 4672M1-20, TK170 ENGINE",
@@ -30768,28 +30802,12 @@
       "x": null
     },
     {
-      "d": "DD-00017941",
-      "u": "TK010",
-      "s": "TK010.CH.STR (Superstructure / Надстройка)",
-      "p": "P4",
-      "r": "2026-12-03",
-      "x": "Инспекция. Проводится силами ООО ЕКТ"
-    },
-    {
       "d": "DD-00017942",
       "u": "TK085",
       "s": "TK085.DRS.ENG (Engine / Двигатель)",
       "p": "P4",
       "r": "2026-12-03",
       "x": "Капитальный ремонт оборотного ДВС снятого с TK085"
-    },
-    {
-      "d": "DD-00017940",
-      "u": "TK008",
-      "s": "TK008.CH.STR (Superstructure / Надстройка)",
-      "p": "P4",
-      "r": "2026-12-03",
-      "x": "Инспекция КМУ"
     },
     {
       "d": "DD-00017967",
