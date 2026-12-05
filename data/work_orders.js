@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T14:47:45+00:00",
+  "generated": "2026-12-05T15:07:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7075,7 +7075,7 @@ window.CM_WO_DATA = {
       "system": "EX010.CH.AL (Central Lubrication System / Централизованная система смазки)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Требуется замена пистолета смазки",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -61880,9 +61880,9 @@ window.CM_WO_DATA = {
       "asset": "GR002",
       "defect": "DD-00004868",
       "raised": "2026-05-11",
-      "system": "GR002.OC (Operator Cab / Кабина оператора)",
+      "system": "GR002.CH.BL (Blade / Отвал)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещина на защите под кабиной",
+      "descr": "Трещина кронштейна гидроцилиндра отвала (сварочные работы)",
       "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
