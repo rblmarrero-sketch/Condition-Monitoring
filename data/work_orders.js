@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T00:59:20+00:00",
+  "generated": "2026-12-05T01:12:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6614,6 +6614,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024173"
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00018048",
+      "raised": "2026-12-05",
+      "system": "EX011.DRS.ENG.LUB (Lubrication System / Система смазки)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Смазка техники",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024174"
+    },
+    {
       "asset": "EX004",
       "defect": "DD-00018033",
       "raised": "2026-12-05",
@@ -6819,19 +6832,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
-      "asset": "EX011",
-      "defect": "DD-00018048",
-      "raised": "2026-12-05",
-      "system": "EX011.DRS.ENG.LUB (Lubrication System / Система смазки)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "Смазка техники",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -14323,6 +14323,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023216"
     },
     {
+      "asset": "TK044",
+      "defect": "DD-00017403",
+      "raised": "2026-11-24",
+      "system": "TK044.OC.GL (Glass / Стекла)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется замена щёток стеклоочистителя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024029"
+    },
+    {
       "asset": "LV084",
       "defect": "DD-00017368",
       "raised": "2026-11-24",
@@ -14375,6 +14388,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023203"
     },
     {
+      "asset": "TK044",
+      "defect": "DD-00017401",
+      "raised": "2026-11-24",
+      "system": "TK044.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Не включаются передачи (5,6 выскакивают)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024027"
+    },
+    {
       "asset": "EX015",
       "defect": "DD-00017374",
       "raised": "2026-11-24",
@@ -14425,6 +14451,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Хасенов Жомарт",
       "wo": "WO-023206"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00017402",
+      "raised": "2026-11-24",
+      "system": "TK044.OC.GL (Glass / Стекла)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется регулировка фар (светят вверх)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024028"
     },
     {
       "asset": "CN014",
@@ -14948,32 +14987,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK044",
-      "defect": "DD-00017403",
-      "raised": "2026-11-24",
-      "system": "TK044.OC.GL (Glass / Стекла)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется замена щёток стеклоочистителя",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017402",
-      "raised": "2026-11-24",
-      "system": "TK044.OC.GL (Glass / Стекла)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется регулировка фар (светят вверх)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK044",
       "defect": "DD-00017405",
       "raised": "2026-11-24",
       "system": "TK044.OC.CO (Console / Консоль)",
@@ -14992,19 +15005,6 @@ window.CM_WO_DATA = {
       "system": "TK044.ELS.WH (Wiring Harness / Жгут проводов)",
       "defectType": "4.02 Open circuit / Разрыв цепи",
       "descr": "Требуется доп.освещения заднего хода",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017401",
-      "raised": "2026-11-24",
-      "system": "TK044.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Не включаются передачи (5,6 выскакивают)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -84426,6 +84426,27 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-09-17"
     },
     {
+      "equip": "CN010",
+      "cls": "CRN",
+      "woNumber": "WO-023990",
+      "maintType": "4000 Hours service Planned",
+      "hours": 4000,
+      "cmLabel": "General Inspection",
+      "cmTypes": [
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-09",
+      "planStartDt": "2026-12-09T00:00:00",
+      "planEnd": "2026-12-09",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "CN011",
       "cls": "CRN",
       "woNumber": "GD-013126",
@@ -113617,6 +113638,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-14",
       "actualStartDt": "2026-11-14T13:00:00",
       "actualEnd": "2026-11-14"
+    },
+    {
+      "equip": "EX016",
+      "cls": "EXC",
+      "woNumber": "WO-023978",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-09",
+      "planStartDt": "2026-12-09T00:00:00",
+      "planEnd": "2026-12-09",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "EX017",
