@@ -6935,3 +6935,44 @@ over twenty minutes (`queue-unreadable` in the trace), because only three failed
 write fails with that sentence, "The database connection is closing" or InvalidStateError; any other error keeps the
 connection. The store functions are wrappers (`dbAll` → `dbAll0`, likewise dbTeam, dbGet, dbDel, dbPutRaw); the caller
 still gets the error. `tests/idblost.cjs` fails 2 assertions on build 636. Phone only; no backend change.
+
+**THE SHARED PHOTO EDITOR'S SAVE WENT TO A FUNCTION THAT DID NOT EXIST, AND EVERY EDIT REVERTED TO THE ORIGINAL (build 640,
+PX_SHARED_SAVE_V1, reported 05.12.2026 "its not saving, it goes to original").** Both office pages open the site's
+editor (`/site/px-tools.js`, PX_TOOLS_V1, served by PECHANKA and not in this repository; the editor itself is
+`/site/px-tools.html` in a frame) from `pxOpenPanel`. Its `onSave` hands the page a rendered JPEG (`b64`) and the editor's
+own recipe (`{v, cap, rec:{rot, flip, crop, adj, cap, marks[] in pixels}, refs}`), a different format from this page's
+(`rot / straighten / crop / caption / preferred / marks`, in fractions of the frame). The first wiring (b0144c55, 24.11)
+set the lightbox picture and then called `pxPut(...)` inside `if(typeof pxPut==="function")`. `pxPut` is defined nowhere,
+so the guard skipped it for ever: nothing was stored, nothing sent, and the photograph went back to the original the next
+time anybody opened it. The same commit changed both dashboards and left BUILD at 639, so a desk with a cached page may
+not even have had the wiring (`tests/bump.cjs` fails on 639 once the history is deep enough to see 839bc28c; a shallow
+clone read a bot commit as "where BUILD was set" and passed).
+
+What stands now: `pxSaveFromTools(rk, name, res, origSrc)` uploads the rendered JPEG with `CMDrive.putMedia` as
+`<stem>.px2-<hash>.jpg` (the call a photograph added from a desk already uses; no backend change, nothing to redeploy),
+and writes the edit document with `media[name].px2 = {file, rec, cap, v}` beside the usual `by / at / fp / v / hist`.
+`PX_BLANK` carries `px2`, so `pxNorm`, `pxVisual`, `pxTouched` and `pxSig` all see it (a recipe key `pxNorm` does not
+know is dropped). `pxDerive` and `pxPaint` show that stored file (`CMDrive.fetchByName`) wherever a recipe would have
+been drawn: history, drawer, lightbox, reports (`pxDeriveAll`). Reopening hands the editor its own recipe on the ORIGINAL
+(`pxOrigSrc`), never on the derivative, or the edit would be applied twice. Three rules keep it honest:
+- The shared editor opens only when its save can be kept (`typeof pxSaveFromTools==="function"`) and not over an edit made
+  in the page's own editor (`pxVisual(pxRecipe) && !pxRecipe.px2`): that edit cannot be carried into it and would be lost.
+  Such a photograph opens the old editor, as does any browser with `localStorage px_tools = "old"`.
+- The old editor's Save sets `px2:null` (an edit made there supersedes) and keeps the old `px2` in `hist`.
+- A failed upload or save rejects `onSave`, so the editor says why, and the stored edit is untouched (the edit document is
+  rolled back as the old save always did).
+Not done: if the stored picture cannot be fetched later, `pxShown` falls back to the original without saying so. A
+failed fetch of an edited photograph in a report is the same silence; a visible warning is the follow-up.
+
+**Testing it needed the opposite of what the first test did.** The first check defined `pxPut` itself in the test page
+to read what was passed to it, which made the guard pass and reported "pxPut called" on a page where it was never
+called. `tests/pxshared.cjs` (both pages, registered in `runall.sh`) stands in for the SITE'S editor only, a stub that opens
+and calls `onSave`, and leaves every line of the page's own save, upload, store, reload and redisplay real, against
+`tests/ed-srv.cjs` (the real Apps Script logic over an in-memory Drive; the page is pointed at it with
+`cm_drive_url`, because an automated browser is refused every other host). It checks: opened on the original with no
+recipe; save uploads and stores; still there after a reload and not the original (the bytes are the saved picture's);
+reopen returns the recipe, the original and the caption; a failed upload stores nothing; a photograph edited in the
+page's own editor opens that editor. `__seed` resets the server between pages, because the first page's saved edit is
+rightly there when the second loads. It fails 12+ checks on build 639. The site's real editor was run against both pages
+in a headless browser (it opens, draws, returns a 330 kB JPEG), but one real edit, save and reopen on a desk is what
+confirms it end to end.

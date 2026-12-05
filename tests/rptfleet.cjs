@@ -36,7 +36,7 @@ const SEED = `(function(){
               { key:"4D", grade:3, defect:"Ferrous debris" } ] },
     { equip:"TK032", date:"2026-08-02", type:"FC", cls:"HT", by:"Hasenov", smu:9060,
       items:[ { key:"ENG", grade:3, defect:"Debris in filter media", action:"Plan corrective work",
-                resp:"A. Ivanov", wo:"WO-5521", target:"2026-12-01" } ] },
+                resp:"A. Ivanov", wo:"WO-5521", target:new Date(Date.now()+60*864e5).toISOString().slice(0,10) } ] },   /* relative: a fixed "future" date goes past (2026-12-01 did) */
     { equip:"EX011", date:"2026-08-11", type:"UC", cls:"EXC", by:"Hasenov", smu:7100,
       items:[ { key:"L.LINK", grade:5, defect:"At condemn", action:"Confirm repair",
                 resp:"", wo:"", target:"" } ] },

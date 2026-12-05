@@ -127,7 +127,9 @@
          against another point, kept them as general evidence, or took them off
          the record. Falling through to it.photo below undid every one of those
          decisions: a photograph re-filed to 4D went on printing under 4C. */
-      return med.filter(m => m.kind !== "video" && !m.excluded).map(m => m.src);
+      return med.filter(m => m.kind !== "video" && !m.excluded).map(m => {
+        if (m.whole && window.CMR && CMR.keepWhole) CMR.keepWhole(m.src);   // framed in the shared editor: print whole
+        return m.src; });
     }
     // a record that carries its own URL (Drive, or an import that inlined it)
     if (it.photo) {
@@ -357,7 +359,7 @@
          no single inspection point. It has no item to be printed under, so
          until now classifying one removed it from the report entirely. */
       general: wantPhotos && window.CMDash && CMDash.generalMedia
-        ? CMDash.generalMedia(rec).filter(m => m.kind !== "video" && !m.excluded).map(m => (m.cat || m.caption) ? { u: m.src, cat: m.cat || "", cap: m.caption || "" } : m.src)
+        ? CMDash.generalMedia(rec).filter(m => m.kind !== "video" && !m.excluded).map(m => { if (m.whole && window.CMR && CMR.keepWhole) CMR.keepWhole(m.src); return m; }).map(m => (m.cat || m.caption) ? { u: m.src, cat: m.cat || "", cap: m.caption || "" } : m.src)
         : [],
       /* What this inspection says it photographed, against what actually
          reached this dashboard. A report that prints four pictures where six
