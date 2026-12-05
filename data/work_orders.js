@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T20:58:03+00:00",
+  "generated": "2026-12-05T21:01:24+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 519,
+  "duplicateRowsCollapsed": 520,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6575,6 +6575,32 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "LD004",
+      "defect": "DD-00018096",
+      "raised": "2026-12-06",
+      "system": "LD004.OC.SE (Seat / Сиденье)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт сиденья оператора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024217"
+    },
+    {
+      "asset": "GE056",
+      "defect": "DD-00018097",
+      "raised": "2026-12-06",
+      "system": "GE056 ED400",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "1518512",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Amanzhan Kunaev",
+      "regBy": "Кунаев Аманжан",
+      "wo": "WO-024218"
+    },
+    {
       "asset": "EX007",
       "defect": "DD-00018085",
       "raised": "2026-12-06",
@@ -6742,19 +6768,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024214"
-    },
-    {
-      "asset": "LD004",
-      "defect": "DD-00018096",
-      "raised": "2026-12-06",
-      "system": "LD004.OC.SE (Seat / Сиденье)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Ремонт сиденья оператора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024217"
     },
     {
       "asset": "TK096",
@@ -14843,6 +14856,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023171"
     },
     {
+      "asset": "LV016",
+      "defect": "DD-00017385",
+      "raised": "2026-11-24",
+      "system": "LV016.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "ДВС термозащита",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
+      "wo": "WO-023175"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00017398",
       "raised": "2026-11-24",
@@ -15218,19 +15244,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023177"
-    },
-    {
-      "asset": "LV016",
-      "defect": "DD-00017385",
-      "raised": "2026-11-24",
-      "system": "LV016.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "ДВС термозащита",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Сабитов Ильшат Рашидович",
-      "wo": "WO-023175"
     },
     {
       "asset": "TK169",
@@ -16045,7 +16058,7 @@ window.CM_WO_DATA = {
       "system": "GE066.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.13 Fluid contamination (water/dirt) / Загрязнение жидкости (вода/пыль)",
       "descr": "New filters",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Ilshat Sabitov",
       "regBy": "Сабитов Ильшат Рашидович",
@@ -57457,19 +57470,6 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -57571,6 +57571,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58887,8 +58900,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58900,8 +58913,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -85554,15 +85567,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "PCNF",
-      "cmmsStatus": "In progress",
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-11-17",
       "planStartDt": "2026-11-17T00:00:00",
       "planEnd": "2026-11-17",
-      "actualStart": "2026-11-17",
-      "actualStartDt": "2026-11-17T00:00:00",
-      "actualEnd": "2026-11-17"
+      "actualStart": "2026-12-02",
+      "actualStartDt": "2026-12-02T19:00:00",
+      "actualEnd": "2026-12-03"
     },
     {
       "equip": "CN014",
