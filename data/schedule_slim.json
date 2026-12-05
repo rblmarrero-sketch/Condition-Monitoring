@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T19:52:54+00:00",
+  "generated": "2026-12-05T20:07:55+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -302,18 +302,6 @@
           "INSP"
         ],
         "plan": "2026-12-05",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "GR012": [
-      {
-        "wo": "WO-023183",
-        "hours": 2000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-12-03",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -881,17 +869,6 @@
           "TB"
         ],
         "plan": "2026-12-07",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK147": [
-      {
-        "wo": "WO-023254",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-05",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -3669,24 +3646,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023195",
-      "equip": "GR014",
-      "cls": "GRD",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-06",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-06",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023391",
       "equip": "TK006",
       "cls": "GEN",
@@ -3813,24 +3772,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023000",
-      "equip": "DZ004",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-05",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-05",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023218",
       "equip": "EX012",
       "cls": "EXC",
@@ -3841,12 +3782,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-05",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-05"
     },
     {
       "wo": "WO-023208",
@@ -3957,24 +3898,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023254",
-      "equip": "TK147",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-05",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-05",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023256",
       "equip": "TK161",
       "cls": "HT",
@@ -3991,6 +3914,24 @@
       "cause": "",
       "pmStatus": "open",
       "completed": ""
+    },
+    {
+      "wo": "WO-023000",
+      "equip": "DZ004",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-04",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-04",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-05"
     },
     {
       "wo": "WO-023213",
@@ -4029,6 +3970,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023195",
+      "equip": "GR014",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-04",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-04",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023196",
       "equip": "GR015",
       "cls": "GRD",
@@ -4050,6 +4009,24 @@
       "wo": "WO-023127",
       "equip": "TK107",
       "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-04",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-04",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-04"
+    },
+    {
+      "wo": "WO-023254",
+      "equip": "TK147",
+      "cls": "HT",
       "comp": "",
       "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
@@ -4129,12 +4106,12 @@
       "type": "2000 Hours service Planned",
       "hours": 2000,
       "plan": "2026-12-03",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-04"
     },
     {
       "wo": "WO-023166",
@@ -11839,6 +11816,14 @@
       "x": "ДВС замена сальника лобовой крышки двигателя"
     },
     {
+      "d": "DD-00018059",
+      "u": "EX005",
+      "s": "EX005.DRS.FUE (Fuel System / Топливная система)",
+      "p": "P2",
+      "r": "2026-12-05",
+      "x": "ТНВД, ремонт тяги акселератора + ремонт освещения"
+    },
+    {
       "d": "DD-00018033",
       "u": "EX004",
       "s": "EX004.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -11997,14 +11982,6 @@
       "p": "P2",
       "r": "2026-12-05",
       "x": "Утечка ОЖ, замена / ремонт трубки на ДВС"
-    },
-    {
-      "d": "DD-00018059",
-      "u": "EX005",
-      "s": "EX005.DRS.FUE (Fuel System / Топливная система)",
-      "p": "P2",
-      "r": "2026-12-05",
-      "x": "ТНВД, ремонт тяги акселератора + ремонт освещения"
     },
     {
       "d": "DD-00018056",
@@ -14751,14 +14728,6 @@
       "x": "Отсутсвует основное и доп. отопление"
     },
     {
-      "d": "DD-00017531",
-      "u": "FL001",
-      "s": "FL001.OC.GL (Glass / Стекла)",
-      "p": "P2",
-      "r": "2026-11-26",
-      "x": "Замена щеток стеклоочистителя"
-    },
-    {
       "d": "DD-00017544",
       "u": "DR008",
       "s": "DR008.CH.AL (Central Lubrication System / Централизованная система смазки)",
@@ -14837,6 +14806,14 @@
       "p": "P2",
       "r": "2026-11-26",
       "x": "Устранение утечки пневмосистемы"
+    },
+    {
+      "d": "DD-00017531",
+      "u": "FL001",
+      "s": "FL001.OC.GL (Glass / Стекла)",
+      "p": "P2",
+      "r": "2026-11-26",
+      "x": "Замена щеток стеклоочистителя"
     },
     {
       "d": "DD-00017525",

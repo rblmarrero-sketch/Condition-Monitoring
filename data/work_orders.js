@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T19:52:54+00:00",
+  "generated": "2026-12-05T20:07:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6965,6 +6965,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024192"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00018059",
+      "raised": "2026-12-05",
+      "system": "EX005.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "ТНВД, ремонт тяги акселератора + ремонт освещения",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024186"
+    },
+    {
       "asset": "EX004",
       "defect": "DD-00018033",
       "raised": "2026-12-05",
@@ -7249,19 +7262,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024182"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00018059",
-      "raised": "2026-12-05",
-      "system": "EX005.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "ТНВД, ремонт тяги акселератора + ремонт освещения",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024186"
     },
     {
       "asset": "TK119",
@@ -13712,19 +13712,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023310"
     },
     {
-      "asset": "FL001",
-      "defect": "DD-00017531",
-      "raised": "2026-11-26",
-      "system": "FL001.OC.GL (Glass / Стекла)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена щеток стеклоочистителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023387"
-    },
-    {
       "asset": "LV067",
       "defect": "DD-00017538",
       "raised": "2026-11-26",
@@ -13970,6 +13957,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023442"
+    },
+    {
+      "asset": "FL001",
+      "defect": "DD-00017531",
+      "raised": "2026-11-26",
+      "system": "FL001.OC.GL (Glass / Стекла)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена щеток стеклоочистителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023387"
     },
     {
       "asset": "LV022",
@@ -94900,15 +94900,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-05",
-      "planStartDt": "2026-12-05T00:00:00",
-      "planEnd": "2026-12-05",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-04",
+      "planStartDt": "2026-12-04T00:00:00",
+      "planEnd": "2026-12-04",
+      "actualStart": "2026-12-04",
+      "actualStartDt": "2026-12-04T19:00:00",
+      "actualEnd": "2026-12-05"
     },
     {
       "equip": "DZ004",
@@ -112377,15 +112377,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-05",
       "planStartDt": "2026-12-05T00:00:00",
       "planEnd": "2026-12-05",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-05",
+      "actualStartDt": "2026-12-05T01:30:00",
+      "actualEnd": "2026-12-05"
     },
     {
       "equip": "EX012",
@@ -135894,15 +135894,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-03",
       "planStartDt": "2026-12-03T00:00:00",
       "planEnd": "2026-12-03",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-03",
+      "actualStartDt": "2026-12-03T09:30:00",
+      "actualEnd": "2026-12-04"
     },
     {
       "equip": "GR013",
@@ -136428,9 +136428,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-06",
-      "planStartDt": "2026-12-06T00:00:00",
-      "planEnd": "2026-12-06",
+      "planStart": "2026-12-04",
+      "planStartDt": "2026-12-04T00:00:00",
+      "planEnd": "2026-12-04",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -194789,15 +194789,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-05",
-      "planStartDt": "2026-12-05T00:00:00",
-      "planEnd": "2026-12-05",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-04",
+      "planStartDt": "2026-12-04T00:00:00",
+      "planEnd": "2026-12-04",
+      "actualStart": "2026-12-04",
+      "actualStartDt": "2026-12-04T01:00:00",
+      "actualEnd": "2026-12-04"
     },
     {
       "equip": "TK148",
