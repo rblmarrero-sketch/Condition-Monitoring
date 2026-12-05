@@ -1592,6 +1592,13 @@
      The quality is the FIRST of the two JPEG passes a photograph takes (this
      one, then the page raster), which is why it sits above the page's. */
   CMR.PHOTO_PX = 1600; CMR.PHOTO_Q = 0.9;
+  /* PHOTOGRAPHS THE EDITOR HAS ALREADY FRAMED PRINT WHOLE. The standard tile fills its
+     square and crops what overflows; a photograph framed in the shared editor (a ring or
+     an arrow near an edge, a crop somebody chose) must not lose a strip of that frame a
+     second time on paper. The office page names such a picture here (by the address the
+     report is given) and the tile fits it inside its square instead of filling it. */
+  var WHOLE = {};
+  CMR.keepWhole = function (u) { if (u) WHOLE[u] = 1; };
   CMR.inlinePhoto = function (url) {
     if (!url) return Promise.resolve("");
     if (PHOTO[url]) return PHOTO[url];
@@ -5067,7 +5074,11 @@
          never left short and never padded. Landscape/square (ratio>=1)
          fills the tile's height and overflows width; portrait (ratio<1)
          fills the tile's width and overflows height. */
-      if (ratio >= 1) { dispH = innerH; dispW = innerH * ratio; }
+      if (WHOLE[u]) {                       // fit inside: the whole frame, padded not cropped
+        if (ratio >= 1) { dispW = innerW; dispH = innerW / ratio; }
+        else { dispH = innerH; dispW = innerH * ratio; }
+      }
+      else if (ratio >= 1) { dispH = innerH; dispW = innerH * ratio; }
       else { dispW = innerW; dispH = innerW / ratio; }
       var tx = x0 + i * (side + gap);
       var ox = (innerW - dispW) / 2, oy = (innerH - dispH) / 2;
@@ -5114,7 +5125,11 @@
   function capTile(u, side, capHtml) {
     var ratio = photoRatio(u);
     var inner = side - PH_BORDER * 2, dispW, dispH;
-    if (ratio >= 1) { dispH = inner; dispW = inner * ratio; }
+    if (WHOLE[u]) {                         // fit inside: the whole frame, padded not cropped
+      if (ratio >= 1) { dispW = inner; dispH = inner / ratio; }
+      else { dispH = inner; dispW = inner * ratio; }
+    }
+    else if (ratio >= 1) { dispH = inner; dispW = inner * ratio; }
     else { dispW = inner; dispH = inner / ratio; }
     var ox = (inner - dispW) / 2, oy = (inner - dispH) / 2;
     return '<figure style="width:' + side + 'px;margin:0;">'

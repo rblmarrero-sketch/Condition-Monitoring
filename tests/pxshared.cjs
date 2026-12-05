@@ -99,6 +99,20 @@ const STUB = `(function(){ if(window.PXTools) return;
     ok(back.bytes > 1000 && back.bytes < 640 * 480 * 3, "  and it is the picture that was saved, not the original");
     ok(back.caption === "Scored shaft", "  with its caption");
 
+    console.log("\n3b. THE REPORT IS TOLD THIS PHOTOGRAPH WAS FRAMED IN THE EDITOR");
+    const wiring = await p.evaluate(async ctx => {
+      const rec = RECS.find(x => recKey(x) === ctx.rk), it = rec.items.find(i => i.key === ctx.ik);
+      await pxDeriveAll([rec]);
+      const m = mediaOf(it, rec).find(x => x.name === ctx.name) || {};
+      const told = []; const kw = CMR.keepWhole; CMR.keepWhole = u => { told.push(u); return kw && kw(u); };
+      let built = true; try { CMReport.sectionsFor("one", ctx.rk, { lang: "en", bi: false, photos: true }); } catch (e) { built = String(e.message || e); }
+      CMR.keepWhole = kw;
+      return { whole: m.whole, shownIsOrig: m.src === m.orig, told: told.includes(m.src), n: told.length, built };
+    }, t0);
+    ok(wiring.whole === true && !wiring.shownIsOrig, "the edited photograph is marked whole once its stored picture is showing");
+    ok(wiring.built === true, "the report builds", String(wiring.built));
+    ok(wiring.told, "  and the report engine is told to print that picture whole, not cropped to the tile", "told " + wiring.n);
+
     console.log("\n4. REOPENING GIVES THE EDITOR ITS OWN RECIPE, ON THE ORIGINAL");
     await p.evaluate(() => { window.__opens = []; });
     const t2 = await openPhoto(); await p.waitForTimeout(500);
@@ -120,7 +134,52 @@ const STUB = `(function(){ if(window.PXTools) return;
     ok(/full/.test(fresh.err), "the editor is told why", fresh.err);
     ok(fresh.same, "  and the stored edit is untouched");
 
+    console.log("\n5b. THE UPLOAD AND THE SAVE OVERLAP, AND A BIG PICTURE IS CAPPED");
+    await p.evaluate(() => { window.__opens = []; });
+    await p.reload({ waitUntil: "load" }); await p.waitForTimeout(2200);
+    await p.evaluate(BUNDLED + "()"); await p.waitForTimeout(800);
+    await p.evaluate(() => { try { localStorage.setItem("cm_dash_who", "Test Editor"); } catch (e) {} });
+    await openPhoto(); await p.waitForTimeout(500);
+    await p.evaluate(() => document.querySelector("#drwBody [data-i]").click()); await p.waitForTimeout(700);
+    await p.waitForFunction(() => typeof pxOrigSrc === "string" && pxOrigSrc && lbCtx, null, { timeout: 8000 });
+    await p.evaluate(() => pxOpenPanel()); await p.waitForTimeout(300);
+    const speed = await p.evaluate(async () => {
+      const ev = {}; const now = () => performance.now();
+      const mp = CMDrive.putMedia, se = CMDrive.saveEdit;
+      CMDrive.putMedia = async (n, f) => { ev.upStart = now(); const bm = await createImageBitmap(f); ev.w = bm.width; ev.h = bm.height; ev.bytes = f.size; await new Promise(r => setTimeout(r, 400)); const r = await mp(n, f); ev.upEnd = now(); return r; };
+      CMDrive.saveEdit = async d => { ev.saveStart = now(); const r = await se(d); ev.saveEnd = now(); return r; };
+      const c = document.createElement("canvas"); c.width = 3200; c.height = 2400;
+      const g = c.getContext("2d"); const id = g.createImageData(3200, 2400);
+      for (let i = 0; i < id.data.length; i += 4) { id.data[i] = (i >> 3) & 255; id.data[i + 1] = (i >> 5) & 255; id.data[i + 2] = (i >> 7) & 255; id.data[i + 3] = 255; }
+      g.putImageData(id, 0, 0);
+      const b64 = c.toDataURL("image/jpeg", 0.95); ev.srcBytes = Math.round(b64.length * 0.75);
+      await window.__cfg.onSave({ b64, recipe: { v: 1, again: 1 }, caption: { en: "Big", ru: "" } });
+      CMDrive.putMedia = mp; CMDrive.saveEdit = se; return ev;
+    });
+    ok(speed.saveStart < speed.upEnd, "the edit is sent while the picture is still going up", `save began ${Math.round(speed.saveStart - speed.upStart)} ms after the upload began, upload took ${Math.round(speed.upEnd - speed.upStart)} ms`);
+    ok(Math.max(speed.w, speed.h) === 1600, "a 3200 px picture is stored at 1600 px", speed.w + "x" + speed.h);
+    ok(speed.bytes < speed.srcBytes, "  and is smaller than what the editor made", speed.bytes + " < " + speed.srcBytes);
+
+    console.log("\n5c. A PICTURE THAT FAILS TO LAND TAKES THE EDIT BACK OUT OF THE SERVER TOO");
+    const before5 = await p.evaluate(ctx => (pxGet(ctx.rk, ctx.name) || {}).px2 && pxGet(ctx.rk, ctx.name).px2.file, t0);
+    await p.evaluate(() => { window.__opens = []; pxOpenPanel(); });
+    await p.waitForTimeout(300);
+    const failed = await p.evaluate(async () => {
+      const mp = CMDrive.putMedia; CMDrive.putMedia = () => Promise.reject(new Error("Drive is full"));
+      let err = ""; try { await window.__cfg.onSave({ b64: document.createElement("canvas").toDataURL("image/jpeg"), recipe: { v: 1, third: 1 }, caption: { en: "Lost", ru: "" } }); } catch (e) { err = String(e.message || e); }
+      CMDrive.putMedia = mp; return err;
+    });
+    ok(/full/.test(failed), "the editor is told why", failed);
+    await p.waitForTimeout(500);
+    await p.reload({ waitUntil: "load" }); await p.waitForTimeout(2200);
+    await p.evaluate(BUNDLED + "()"); await p.waitForTimeout(800);
+    const after5 = await p.evaluate(ctx => { const r = pxGet(ctx.rk, ctx.name); return r && r.px2 && { file: r.px2.file, cap: r.caption }; }, t0);
+    ok(after5 && after5.file === before5 && after5.cap !== "Lost", "after a reload the server still holds the edit from before", JSON.stringify(after5));
+
     console.log("\n6. AN EDIT MADE IN THE PAGE'S OWN EDITOR IS NOT OVERWRITTEN BY STEALTH");
+    await p.evaluate(() => { try { localStorage.setItem("cm_dash_who", "Test Editor"); } catch (e) {} });
+    await openPhoto(); await p.waitForTimeout(500);
+    await p.evaluate(() => document.querySelector("#drwBody [data-i]").click()); await p.waitForTimeout(700);
     await p.evaluate(({ rk, name }) => {
       edits[rk] = Object.assign({}, edits[rk], { media: { [name]: { rot: 90, straighten: 0, crop: null, caption: "", preferred: 0, marks: null, src: name, by: "x", at: new Date().toISOString(), v: 1, hist: [] } } });
       window.__opens = []; pxRecipe = pxGet(rk, name); pxDraft = pxNorm(pxRecipe);
