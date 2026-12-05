@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T05:33:25+00:00",
+  "generated": "2026-12-05T06:02:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -1637,7 +1637,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-10",
       "detected": "2026-11-10",
-      "planStart": "2026-11-24",
+      "planStart": "2026-12-19",
       "closed": null,
       "asset": "EX012",
       "defect": "DD-00016647",
@@ -1663,7 +1663,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-10",
       "detected": "2026-11-10",
-      "planStart": "2026-11-24",
+      "planStart": "2026-12-19",
       "closed": null,
       "asset": "EX012",
       "defect": "DD-00016645",
@@ -1741,8 +1741,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-08",
       "detected": "2026-11-08",
-      "planStart": "2026-12-05",
-      "closed": null,
+      "planStart": "2026-12-04",
+      "closed": "2026-12-04",
       "asset": "DZ004",
       "defect": "DD-00016521",
       "requestNo": "DD-00016521",
@@ -1753,7 +1753,7 @@ window.CM_WO_DATA = {
       "cause": "Прерывистый сигнал",
       "causeFrom": "wo",
       "descr": "Некорректная работа задних фонарей (слабое освещение)",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
@@ -2210,7 +2210,7 @@ window.CM_WO_DATA = {
       "raised": "2026-10-26",
       "detected": "2026-10-26",
       "planStart": "2026-12-04",
-      "closed": null,
+      "closed": "2026-12-04",
       "asset": "TK107",
       "defect": "DD-00015727",
       "requestNo": "DD-00015727",
@@ -2221,7 +2221,7 @@ window.CM_WO_DATA = {
       "cause": "Износ брони",
       "causeFrom": "wo",
       "descr": "Критический износ футеровочных пластин кузова.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
@@ -2755,7 +2755,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-18",
       "detected": "2026-10-18",
-      "planStart": "2026-11-28",
+      "planStart": "2026-12-23",
       "closed": null,
       "asset": "TK148",
       "defect": "DD-00015045",
@@ -2807,7 +2807,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-18",
       "detected": "2026-10-18",
-      "planStart": "2026-11-27",
+      "planStart": "2026-12-23",
       "closed": null,
       "asset": "TK148",
       "defect": "DD-00015041",
@@ -3848,7 +3848,7 @@ window.CM_WO_DATA = {
       "raised": "2026-10-03",
       "detected": "2026-10-03",
       "planStart": "2026-12-01",
-      "closed": null,
+      "closed": "2026-12-01",
       "asset": "TK143",
       "defect": "DD-00013970",
       "requestNo": "DD-00013970",
@@ -3859,7 +3859,7 @@ window.CM_WO_DATA = {
       "cause": "Поврежден прокладки",
       "causeFrom": "wo",
       "descr": "Разгерметизация выпускного тракта на стыке турбокомпрессора и выхлопной трубы.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Zhomart",
       "byFull": "Zhomart Khasenov",
       "regBy": "Хасенов Жомарт",
@@ -6718,6 +6718,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024109"
     },
     {
+      "asset": "TK004",
+      "defect": "DD-00018041",
+      "raised": "2026-12-05",
+      "system": "TK004.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "потеря мощности замена турбокомпресора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-024110"
+    },
+    {
       "asset": "LD002",
       "defect": "DD-00018043",
       "raised": "2026-12-05",
@@ -6794,6 +6807,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024179"
+    },
+    {
+      "asset": "GR001",
+      "defect": "DD-00018063",
+      "raised": "2026-12-05",
+      "system": "GR001.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется ремонт ходовой части",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024190"
     },
     {
       "asset": "EX019",
@@ -6874,19 +6900,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024182"
     },
     {
-      "asset": "TK119",
-      "defect": "DD-00018056",
-      "raised": "2026-12-05",
-      "system": "TK119.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Высокий уровень масла в ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024183"
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00018059",
       "raised": "2026-12-05",
@@ -6898,6 +6911,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024186"
+    },
+    {
+      "asset": "TK119",
+      "defect": "DD-00018056",
+      "raised": "2026-12-05",
+      "system": "TK119.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Высокий уровень масла в ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024183"
     },
     {
       "asset": "BS003",
@@ -7001,19 +7027,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
-      "asset": "TK004",
-      "defect": "DD-00018041",
-      "raised": "2026-12-05",
-      "system": "TK004.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
-      "descr": "потеря мощности замена турбокомпресора",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
       "wo": null
     },
     {
@@ -7979,19 +7992,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024036"
     },
     {
-      "asset": "TK156",
-      "defect": "DD-00017956",
-      "raised": "2026-12-03",
-      "system": "TK156.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
-      "descr": "Ошибки по КПП (не переключаются скорости)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024046"
-    },
-    {
       "asset": "EX002",
       "defect": "DD-00017970",
       "raised": "2026-12-03",
@@ -8016,6 +8016,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024047"
+    },
+    {
+      "asset": "TK156",
+      "defect": "DD-00017956",
+      "raised": "2026-12-03",
+      "system": "TK156.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Ошибки по КПП (не переключаются скорости)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024046"
     },
     {
       "asset": "TK085",
@@ -15551,7 +15564,7 @@ window.CM_WO_DATA = {
       "system": "LD006.ELS.PH (Preheater / Предпусковой подогреватель)",
       "defectType": "4.02 Open circuit / Разрыв цепи",
       "descr": "требуется установка доп отопителя кабины",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
@@ -17690,19 +17703,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022883"
     },
     {
-      "asset": "EX023",
-      "defect": "DD-00017158",
-      "raised": "2026-11-19",
-      "system": "EX023.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "осевой зазор проушин ковша и рукояти",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023201"
-    },
-    {
       "asset": "GR004",
       "defect": "DD-00017128",
       "raised": "2026-11-19",
@@ -18195,6 +18195,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022945"
+    },
+    {
+      "asset": "EX023",
+      "defect": "DD-00017158",
+      "raised": "2026-11-19",
+      "system": "EX023.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "осевой зазор проушин ковша и рукояти",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023201"
     },
     {
       "asset": "TK096",
@@ -20842,7 +20855,7 @@ window.CM_WO_DATA = {
       "system": "GR012.OC.HE (Heating / Отопление)",
       "defectType": "3.12 Incorrect parameter / setpoint / Неверный параметр / уставка",
       "descr": "Не работает отопителя кабины",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
@@ -31151,7 +31164,7 @@ window.CM_WO_DATA = {
       "system": "EX023.CH.BUC (Bucket / Ковш)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Износ ковша",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
@@ -31325,6 +31338,19 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-022649"
+    },
+    {
+      "asset": "EX025",
+      "defect": "DD-00016021",
+      "raised": "2026-10-31",
+      "system": "EX025.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Отсутствует трубка на смазку ковша",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-021548"
     },
     {
       "asset": "DZ006",
@@ -32079,19 +32105,6 @@ window.CM_WO_DATA = {
       "by": "Roman Besedovskiy",
       "regBy": "Беседовский Роман Иванович",
       "wo": "WO-022211"
-    },
-    {
-      "asset": "EX025",
-      "defect": "DD-00016021",
-      "raised": "2026-10-31",
-      "system": "EX025.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Отсутствует трубка на смазку ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-021548"
     },
     {
       "asset": "TK113",
@@ -56285,19 +56298,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-020323"
-    },
-    {
-      "asset": "EX023",
-      "defect": "DD-00006492",
-      "raised": "2026-09-11",
-      "system": "EX023.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена втулок левой цепи 3 шт. (лопнули)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-022645"
     },
     {
       "asset": "EX022",
@@ -106052,6 +106052,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-11-19"
     },
     {
+      "equip": "EX005",
+      "cls": "EXC",
+      "woNumber": "WO-023988",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-13",
+      "planStartDt": "2026-12-13T00:00:00",
+      "planEnd": "2026-12-13",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "EX006",
       "cls": "EXC",
       "woNumber": null,
@@ -107763,6 +107782,28 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-20",
       "actualStartDt": "2026-11-20T00:00:00",
       "actualEnd": "2026-11-20"
+    },
+    {
+      "equip": "EX008",
+      "cls": "EXC",
+      "woNumber": "WO-024013",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection",
+      "cmTypes": [
+        "FC",
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-12",
+      "planStartDt": "2026-12-12T00:00:00",
+      "planEnd": "2026-12-12",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "EX009",
@@ -118515,6 +118556,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-10-19"
     },
     {
+      "equip": "FL008",
+      "cls": "GEN",
+      "woNumber": "WO-023977",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "1000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "MACH",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-11",
+      "planStartDt": "2026-12-11T00:00:00",
+      "planEnd": "2026-12-11",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "FL009",
       "cls": "GEN",
       "woNumber": null,
@@ -123132,6 +123192,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-10-07"
     },
     {
+      "equip": "GE032",
+      "cls": "GEN",
+      "woNumber": "WO-023987",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-12",
+      "planStartDt": "2026-12-12T00:00:00",
+      "planEnd": "2026-12-12",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GE033",
       "cls": "GEN",
       "woNumber": "GD-002551",
@@ -124574,6 +124653,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-10-15",
       "actualStartDt": "2026-10-15T00:00:00",
       "actualEnd": "2026-10-15"
+    },
+    {
+      "equip": "GE054",
+      "cls": "GEN",
+      "woNumber": "WO-023995",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "1000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-12",
+      "planStartDt": "2026-12-12T00:00:00",
+      "planEnd": "2026-12-12",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "GE055",
@@ -127255,6 +127353,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-07-15"
     },
     {
+      "equip": "GE068",
+      "cls": "GEN",
+      "woNumber": "WO-024002",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-13",
+      "planStartDt": "2026-12-13T00:00:00",
+      "planEnd": "2026-12-13",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GE069",
       "cls": "GEN",
       "woNumber": "GD-015529",
@@ -129212,6 +129329,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "GE100",
+      "cls": "GEN",
+      "woNumber": "WO-023979",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-13",
+      "planStartDt": "2026-12-13T00:00:00",
+      "planEnd": "2026-12-13",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GE101",
       "cls": "GEN",
       "woNumber": "GD-025862",
@@ -130711,6 +130847,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-24",
       "actualStartDt": "2026-11-24T19:00:00",
       "actualEnd": "2026-11-25"
+    },
+    {
+      "equip": "GE111",
+      "cls": "GEN",
+      "woNumber": "WO-023972",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "1000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-11",
+      "planStartDt": "2026-12-11T00:00:00",
+      "planEnd": "2026-12-11",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "GR001",
@@ -145845,6 +146000,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-10-21"
     },
     {
+      "equip": "LS013",
+      "cls": "GEN",
+      "woNumber": "WO-024006",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-12",
+      "planStartDt": "2026-12-12T00:00:00",
+      "planEnd": "2026-12-12",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "LS021",
       "cls": "GEN",
       "woNumber": "GD-002548",
@@ -153784,7 +153958,7 @@ window.CM_WO_DATA = {
         "TB"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-12",
@@ -198992,6 +199166,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-22",
       "actualStartDt": "2026-11-22T19:00:00",
       "actualEnd": "2026-11-23"
+    },
+    {
+      "equip": "TK165",
+      "cls": "GEN",
+      "woNumber": "WO-023994",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-12",
+      "planStartDt": "2026-12-12T00:00:00",
+      "planEnd": "2026-12-12",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK166",

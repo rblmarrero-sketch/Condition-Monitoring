@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T05:33:25+00:00",
+  "generated": "2026-12-05T06:02:41+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -181,6 +181,18 @@
           "INSP"
         ],
         "plan": "2026-11-30",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "EX008": [
+      {
+        "wo": "WO-024013",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP"
+        ],
+        "plan": "2026-12-12",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -2058,6 +2070,60 @@
       "completed": ""
     },
     {
+      "wo": "WO-023988",
+      "equip": "EX005",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-13",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-13",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024002",
+      "equip": "GE068",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-13",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-13",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023979",
+      "equip": "GE100",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-13",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-13",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023814",
       "equip": "LD002",
       "cls": "LDR",
@@ -2220,6 +2286,78 @@
       "completed": ""
     },
     {
+      "wo": "WO-024013",
+      "equip": "EX008",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-12",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-12",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023987",
+      "equip": "GE032",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-12",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-12",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023995",
+      "equip": "GE054",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "1000h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-12",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-12",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024006",
+      "equip": "LS013",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-12",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-12",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023888",
       "equip": "TK031",
       "cls": "HT",
@@ -2328,6 +2466,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023994",
+      "equip": "TK165",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-12",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-12",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023997",
       "equip": "CD007",
       "cls": "GEN",
@@ -2409,6 +2565,42 @@
       "raised": "2026-12-11",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-11",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023977",
+      "equip": "FL008",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "1000h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-11",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-11",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023972",
+      "equip": "GE111",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "1000h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-11",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
       "plan": "2026-12-11",
       "status": "Elimination scheduled",
       "request": "",
@@ -8781,7 +8973,7 @@
       "raised": "2026-11-10",
       "type": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "hours": null,
-      "plan": "2026-11-24",
+      "plan": "2026-12-19",
       "status": "Elimination scheduled",
       "request": "DD-00016647",
       "defType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
@@ -8799,7 +8991,7 @@
       "raised": "2026-11-10",
       "type": "4.19 The light bulb has burned out / Лампочка вышла из строя",
       "hours": null,
-      "plan": "2026-11-24",
+      "plan": "2026-12-19",
       "status": "Elimination scheduled",
       "request": "DD-00016645",
       "defType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
@@ -9177,13 +9369,13 @@
       "raised": "2026-11-08",
       "type": "1.21 Erratic / unstable operation / Нестабильная работа / рывки",
       "hours": null,
-      "plan": "2026-12-05",
-      "status": "Elimination scheduled",
+      "plan": "2026-12-04",
+      "status": "Completed",
       "request": "DD-00016521",
       "defType": "1.21 Erratic / unstable operation / Нестабильная работа / рывки",
       "cause": "Прерывистый сигнал",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-04"
     },
     {
       "wo": "WO-019359",
@@ -10024,12 +10216,12 @@
       "type": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
       "hours": null,
       "plan": "2026-12-04",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "DD-00015727",
       "defType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
       "cause": "Износ брони",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-04"
     },
     {
       "wo": "WO-019842",
@@ -10167,7 +10359,7 @@
       "raised": "2026-10-18",
       "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "hours": null,
-      "plan": "2026-11-28",
+      "plan": "2026-12-23",
       "status": "Elimination scheduled",
       "request": "DD-00015045",
       "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
@@ -10203,7 +10395,7 @@
       "raised": "2026-10-18",
       "type": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "hours": null,
-      "plan": "2026-11-27",
+      "plan": "2026-12-23",
       "status": "Elimination scheduled",
       "request": "DD-00015041",
       "defType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
@@ -10510,12 +10702,12 @@
       "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "hours": null,
       "plan": "2026-12-01",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "DD-00013970",
       "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "cause": "Поврежден прокладки",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-01"
     },
     {
       "wo": "WO-020884",
@@ -11588,6 +11780,14 @@
       "x": "Отказ форсунок замена форсунок"
     },
     {
+      "d": "DD-00018041",
+      "u": "TK004",
+      "s": "TK004.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-05",
+      "x": "потеря мощности замена турбокомпресора"
+    },
+    {
       "d": "DD-00018044",
       "u": "TK153",
       "s": "TK153.DRS.FUE.FIL Fuel Filters / Топливные фильтры",
@@ -11626,6 +11826,14 @@
       "p": "P2",
       "r": "2026-12-05",
       "x": "ДВС отсутствует запуск"
+    },
+    {
+      "d": "DD-00018063",
+      "u": "GR001",
+      "s": "GR001.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P2",
+      "r": "2026-12-05",
+      "x": "Требуется ремонт ходовой части"
     },
     {
       "d": "DD-00018052",
@@ -11676,20 +11884,20 @@
       "x": "Утечка ОЖ, замена / ремонт трубки на ДВС"
     },
     {
-      "d": "DD-00018056",
-      "u": "TK119",
-      "s": "TK119.DRS.ENG (Engine / Двигатель)",
-      "p": "P2",
-      "r": "2026-12-05",
-      "x": "Высокий уровень масла в ДВС"
-    },
-    {
       "d": "DD-00018059",
       "u": "EX005",
       "s": "EX005.DRS.FUE (Fuel System / Топливная система)",
       "p": "P2",
       "r": "2026-12-05",
       "x": "ТНВД, ремонт тяги акселератора + ремонт освещения"
+    },
+    {
+      "d": "DD-00018056",
+      "u": "TK119",
+      "s": "TK119.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-05",
+      "x": "Высокий уровень масла в ДВС"
     },
     {
       "d": "DD-00018031",
@@ -11730,14 +11938,6 @@
       "p": "P2",
       "r": "2026-12-05",
       "x": "Отказ блока дополнительных контактов в цепи главного конвейера"
-    },
-    {
-      "d": "DD-00018041",
-      "u": "TK004",
-      "s": "TK004.DRS.ENG (Engine / Двигатель)",
-      "p": "P2",
-      "r": "2026-12-05",
-      "x": "потеря мощности замена турбокомпресора"
     },
     {
       "d": "DD-00018022",
@@ -12156,14 +12356,6 @@
       "x": "Смазка рабочего оборудования"
     },
     {
-      "d": "DD-00017956",
-      "u": "TK156",
-      "s": "TK156.DRS.TRA (Transmission / Трансмиссия)",
-      "p": "P2",
-      "r": "2026-12-03",
-      "x": "Ошибки по КПП (не переключаются скорости)"
-    },
-    {
       "d": "DD-00017970",
       "u": "EX002",
       "s": "EX002.CH.BUC (Bucket / Ковш)",
@@ -12178,6 +12370,14 @@
       "p": "P2",
       "r": "2026-12-03",
       "x": "Замена коронки+ палец утерян"
+    },
+    {
+      "d": "DD-00017956",
+      "u": "TK156",
+      "s": "TK156.DRS.TRA (Transmission / Трансмиссия)",
+      "p": "P2",
+      "r": "2026-12-03",
+      "x": "Ошибки по КПП (не переключаются скорости)"
     },
     {
       "d": "DD-00017977",
@@ -33364,14 +33564,6 @@
       "x": null
     },
     {
-      "d": "DD-00017158",
-      "u": "EX023",
-      "s": "EX023.CH.BUC (Bucket / Ковш)",
-      "p": "P4",
-      "r": "2026-11-19",
-      "x": "осевой зазор проушин ковша и рукояти"
-    },
-    {
       "d": "DD-00017135",
       "u": "LV.C001",
       "s": "LIGHT VEHICLE, TOYOTA HILUX C395MH",
@@ -33426,6 +33618,14 @@
       "p": "P4",
       "r": "2026-11-19",
       "x": "Демонтаж стартера с нового ДВС. Консервация"
+    },
+    {
+      "d": "DD-00017158",
+      "u": "EX023",
+      "s": "EX023.CH.BUC (Bucket / Ковш)",
+      "p": "P4",
+      "r": "2026-11-19",
+      "x": "осевой зазор проушин ковша и рукояти"
     },
     {
       "d": "DD-00017153",
@@ -36460,6 +36660,14 @@
       "x": "Утечка масла"
     },
     {
+      "d": "DD-00016021",
+      "u": "EX025",
+      "s": "EX025.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "p": "P4",
+      "r": "2026-10-31",
+      "x": "Отсутствует трубка на смазку ковша"
+    },
+    {
       "d": "DD-00016039",
       "u": "DZ004",
       "s": "DZ004.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -36546,14 +36754,6 @@
       "p": "P4",
       "r": "2026-10-31",
       "x": "Износ межзубовой защиты и угловых пяток"
-    },
-    {
-      "d": "DD-00016021",
-      "u": "EX025",
-      "s": "EX025.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "p": "P4",
-      "r": "2026-10-31",
-      "x": "Отсутствует трубка на смазку ковша"
     },
     {
       "d": "DD-00016024",
