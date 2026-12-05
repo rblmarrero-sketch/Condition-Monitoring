@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T06:23:02+00:00",
+  "generated": "2026-12-05T06:38:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -2496,7 +2496,7 @@ window.CM_WO_DATA = {
       "raised": "2026-10-23",
       "detected": "2026-10-23",
       "planStart": "2026-12-04",
-      "closed": null,
+      "closed": "2026-12-04",
       "asset": "TK107",
       "defect": "DD-00015488",
       "requestNo": "DD-00015488",
@@ -2507,7 +2507,7 @@ window.CM_WO_DATA = {
       "cause": "Усталостная трещина",
       "causeFrom": "wo",
       "descr": "Tрещины зубчатого профиля ремней генератора.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
@@ -56742,19 +56742,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ004",
-      "defect": "DD-00011543",
-      "raised": "2026-08-25",
-      "system": "DZ004.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
-      "descr": "Перегревается трансмиссионное масло и масло гидросистемы при работе",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-022598"
-    },
-    {
       "asset": "LV055",
       "defect": "DD-00011523",
       "raised": "2026-08-25",
@@ -104865,15 +104852,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "PCNF",
+      "cmmsStatus": "In progress",
+      "open": false,
       "planStart": "2026-11-30",
       "planStartDt": "2026-11-30T00:00:00",
       "planEnd": "2026-11-30",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-01",
+      "actualStartDt": "2026-12-01T10:00:00",
+      "actualEnd": "2026-12-02"
     },
     {
       "equip": "EX004",
@@ -158874,7 +158861,7 @@ window.CM_WO_DATA = {
         "TB"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-13",

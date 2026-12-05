@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T06:23:02+00:00",
+  "generated": "2026-12-05T06:38:27+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -169,18 +169,6 @@
           "INSP"
         ],
         "plan": "2026-12-12",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "EX003": [
-      {
-        "wo": "WO-023346",
-        "hours": 2000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-11-30",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -4726,11 +4714,11 @@
       "type": "2000 Hours service Planned",
       "hours": 2000,
       "plan": "2026-11-30",
-      "status": "Elimination scheduled",
+      "status": "In progress",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
+      "pmStatus": "inprogress",
       "completed": ""
     },
     {
@@ -10306,12 +10294,12 @@
       "type": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "hours": null,
       "plan": "2026-12-04",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "DD-00015488",
       "defType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "cause": "Усталостная трещина",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-04"
     },
     {
       "wo": "WO-023110",
