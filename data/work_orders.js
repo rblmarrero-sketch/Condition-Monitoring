@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T15:22:41+00:00",
+  "generated": "2026-12-05T15:44:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6614,6 +6614,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024202"
     },
     {
+      "asset": "CN012",
+      "defect": "DD-00018077",
+      "raised": "2026-12-06",
+      "system": "CN012.OC.HE (Heating / Отопление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель воздушный в кабине оператора ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024203"
+    },
+    {
+      "asset": "DZ022",
+      "defect": "DD-00018078",
+      "raised": "2026-12-06",
+      "system": "DZ022.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Заблокировались тормоза",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024204"
+    },
+    {
       "asset": "HX043",
       "defect": "DD-00018071",
       "raised": "2026-12-06",
@@ -6625,6 +6651,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024198"
+    },
+    {
+      "asset": "TK043",
+      "defect": "DD-00018079",
+      "raised": "2026-12-06",
+      "system": "TK043.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт в проушинах подъёма кузова",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
     },
     {
       "asset": "DR007",
@@ -10281,11 +10320,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK091",
-      "defect": "DD-00017806",
+      "defect": "DD-00017807",
       "raised": "2026-12-01",
-      "system": "TK091.OC.CR (Cab ROPS / Защитный каркас ROPS)",
-      "defectType": "6.03 Structural crack / Трещина конструкции",
-      "descr": "Трщина бампера",
+      "system": "TK091.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Протяжка балансиров",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -10294,11 +10333,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK091",
-      "defect": "DD-00017807",
+      "defect": "DD-00017806",
       "raised": "2026-12-01",
-      "system": "TK091.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Протяжка балансиров",
+      "system": "TK091.OC.CR (Cab ROPS / Защитный каркас ROPS)",
+      "defectType": "6.03 Structural crack / Трещина конструкции",
+      "descr": "Трщина бампера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -57223,6 +57262,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57311,19 +57363,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58640,8 +58679,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58653,8 +58692,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
