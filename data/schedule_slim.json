@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T01:48:46+00:00",
+  "generated": "2026-12-05T02:03:09+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -195,6 +195,18 @@
           "INSP"
         ],
         "plan": "2026-12-18",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "EX020": [
+      {
+        "wo": "WO-023981",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP"
+        ],
+        "plan": "2026-12-10",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -2473,6 +2485,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023981",
+      "equip": "EX020",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-10",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-10",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023802",
       "equip": "EX025",
       "cls": "EXC",
@@ -3509,12 +3539,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-05",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-05"
     },
     {
       "wo": "WO-023392",
@@ -11389,6 +11419,14 @@
       "p": "P2",
       "r": "2026-12-05",
       "x": "Отказ форсунок замена форсунок"
+    },
+    {
+      "d": "DD-00018050",
+      "u": "EX008",
+      "s": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-05",
+      "x": "Замена РВД"
     },
     {
       "d": "DD-00018044",
@@ -30775,6 +30813,14 @@
       "x": "Требуется установка дополнительных фар головного освещения (плохая видимость)"
     },
     {
+      "d": "DD-00017942",
+      "u": "TK085",
+      "s": "TK085.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-12-03",
+      "x": "Капитальный ремонт оборотного ДВС снятого с TK085"
+    },
+    {
       "d": "DD-00017926",
       "u": "LV.C002",
       "s": "LIGHT VEHICLE, TOYOTA HILUX A259HM",
@@ -30909,14 +30955,6 @@
       "p": "P4",
       "r": "2026-12-03",
       "x": null
-    },
-    {
-      "d": "DD-00017942",
-      "u": "TK085",
-      "s": "TK085.DRS.ENG (Engine / Двигатель)",
-      "p": "P4",
-      "r": "2026-12-03",
-      "x": "Капитальный ремонт оборотного ДВС снятого с TK085"
     },
     {
       "d": "DD-00017967",

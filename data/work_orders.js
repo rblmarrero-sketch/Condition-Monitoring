@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T01:48:46+00:00",
+  "generated": "2026-12-05T02:03:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6731,6 +6731,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024111"
     },
     {
+      "asset": "EX008",
+      "defect": "DD-00018050",
+      "raised": "2026-12-05",
+      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024176"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00018044",
       "raised": "2026-12-05",
@@ -7862,6 +7875,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024047"
     },
     {
+      "asset": "TK085",
+      "defect": "DD-00017942",
+      "raised": "2026-12-03",
+      "system": "TK085.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Капитальный ремонт оборотного ДВС снятого с TK085",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-024034"
+    },
+    {
       "asset": "CN014",
       "defect": "DD-00017977",
       "raised": "2026-12-03",
@@ -8340,19 +8366,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Pavel Lefrank",
-      "wo": null
-    },
-    {
-      "asset": "TK085",
-      "defect": "DD-00017942",
-      "raised": "2026-12-03",
-      "system": "TK085.DRS.ENG (Engine / Двигатель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Капитальный ремонт оборотного ДВС снятого с TK085",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
@@ -114880,6 +114893,28 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-11-23"
     },
     {
+      "equip": "EX020",
+      "cls": "EXC",
+      "woNumber": "WO-023981",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection",
+      "cmTypes": [
+        "FC",
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-10",
+      "planStartDt": "2026-12-10T00:00:00",
+      "planEnd": "2026-12-10",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "EX021",
       "cls": "EXC",
       "woNumber": null,
@@ -124477,15 +124512,15 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-05",
       "planStartDt": "2026-12-05T00:00:00",
       "planEnd": "2026-12-05",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-05",
+      "actualStartDt": "2026-12-05T00:00:00",
+      "actualEnd": "2026-12-05"
     },
     {
       "equip": "GE057",
