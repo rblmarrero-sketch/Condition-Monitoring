@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T11:32:55+00:00",
+  "generated": "2026-12-05T11:47:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6770,19 +6770,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024111"
     },
     {
-      "asset": "CR004",
-      "defect": "DD-00018067",
-      "raised": "2026-12-05",
-      "system": "CR004.CH.CV (Conveyor / Конвейер)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "Износ подшипника приводного барабана конвейера-питателя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-024194"
-    },
-    {
       "asset": "TK162",
       "defect": "DD-00018066",
       "raised": "2026-12-05",
@@ -6848,6 +6835,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024179"
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00018067",
+      "raised": "2026-12-05",
+      "system": "CR004.CH.CV (Conveyor / Конвейер)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Износ подшипника приводного барабана конвейера-питателя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024194"
+    },
+    {
       "asset": "GR001",
       "defect": "DD-00018063",
       "raised": "2026-12-05",
@@ -6911,6 +6911,19 @@ window.CM_WO_DATA = {
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
       "wo": "WO-024185"
+    },
+    {
+      "asset": "LV058",
+      "defect": "DD-00018070",
+      "raised": "2026-12-05",
+      "system": "LV058.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
+      "descr": "Отказ генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024197"
     },
     {
       "asset": "SN004",
@@ -7548,6 +7561,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024195"
+    },
+    {
+      "asset": "CN001",
+      "defect": "DD-00018069",
+      "raised": "2026-12-04",
+      "system": "CN001.DRS.PG (Power Generator / Генератор)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Электрооборудование. Замена генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024196"
     },
     {
       "asset": "CR006",
@@ -50021,19 +50047,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD010",
-      "defect": "DD-00014573",
-      "raised": "2026-10-11",
-      "system": "CD010  SR26-C5 SHANTUI",
-      "defectType": "2.03 Fatigue / Усталость материала",
-      "descr": "Разрушение (разрыв) резинометаллических амортизаторов подвески вальца",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Kuznetsov",
-      "regBy": "Кузнецов Александр Андреевич",
-      "wo": null
-    },
-    {
       "asset": "HX019",
       "defect": "DD-00014530",
       "raised": "2026-10-11",
@@ -50044,6 +50057,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "CD010",
+      "defect": "DD-00014573",
+      "raised": "2026-10-11",
+      "system": "CD010  SR26-C5 SHANTUI",
+      "defectType": "2.03 Fatigue / Усталость материала",
+      "descr": "Разрушение (разрыв) резинометаллических амортизаторов подвески вальца",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Kuznetsov",
+      "regBy": "Кузнецов Александр Андреевич",
       "wo": null
     },
     {
