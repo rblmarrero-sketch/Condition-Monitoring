@@ -447,3 +447,9 @@ dashboard-next's own groups (Monitor / Act / Assets / System) are replaced by th
 share (Today · Plan the rounds · Follow up findings · Analyse · Report · Settings), at Rickie's request of 04.11 that
 both pages get the same change. Not a design difference any more.
 
+
+## Failure Analysis → Affected equipment (recorded 05.12.2026)
+A deliberate difference, not a defect: dashboard-next lists the FINDINGS (one row per finding, worst first, drawn up to
+the page's cap of 500); the classic page lists the MACHINES they belong to (one row per machine, worst finding named).
+The two must cover the same machines, and `tests/failure-next.cjs` now checks exactly that. Until build 628 both pages
+paged at 25, which made the two row counts look equal.

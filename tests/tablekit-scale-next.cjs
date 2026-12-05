@@ -61,7 +61,10 @@ for (let d = 0; d < (+process.env.DAYS || 60); d++) for (let k = 0; k < 70; k++)
   for (const [tab, id] of [['failure', 'failAffTbl'], ['wear', 'wearTbl'], ['overview', 'fleetTbl'], ['actions', 'actionTbl']]) {
     await go(tab);
     const rows = await p.evaluate(id => document.querySelectorAll('#' + id + ' tbody tr').length, id);
-    ok(id + ' draws one page, not the history', rows > 0 && rows <= 110, rows + ' rows');
+    /* Since build 628 a table opens whole up to the page's own cap (SHOW_ALL_MAX, 500) and a longer one stops there, so
+       "one page, not the history" is that cap, asked of the page and not copied here. */
+    const cap = await p.evaluate(() => (typeof SHOW_ALL_MAX === 'number' ? SHOW_ALL_MAX : 110));
+    ok(id + ' draws at most the page cap, not the history', rows > 0 && rows <= cap + 10, rows + ' rows, cap ' + cap);
     await time(id + ': filter keystroke', id => { const i = document.querySelector('#' + id + ' input.cwcf'); const t = performance.now(); i.value = 'TK0'; i.dispatchEvent(new Event('input', { bubbles: true })); return performance.now() - t; }, id, 1500);
     await time(id + ': sort click', id => { const h = document.querySelector('#' + id + ' th.sortable'); const t = performance.now(); h.click(); return performance.now() - t; }, id, 1500);
   }

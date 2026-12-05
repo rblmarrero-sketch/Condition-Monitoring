@@ -63,6 +63,12 @@ const srv = http.createServer((q, r) => {
   fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); r.end(); } else { r.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }); r.end(d); } });
 });
 const FLEET = JSON.parse(fs.readFileSync(path.join(__dirname, 'fleet-fixture.json'), 'utf8'));
+/* The fixture is a snapshot with fixed dates, and the window is counted back from TODAY: left as it is, every
+   record ages out of the 90 days and "the window narrows" reads 0 of 265. Shift every date by the same number of
+   days so the newest record is today and the spread between the records is exactly what it was. */
+{ const newest = FLEET.reduce((m, r) => (r.date > m ? r.date : m), '0000-00-00');
+  const shift = Math.round((Date.parse(new Date().toISOString().slice(0, 10)) - Date.parse(newest)) / 864e5);
+  FLEET.forEach(r => { r.date = new Date(Date.parse(r.date) + shift * 864e5).toISOString().slice(0, 10); }); }
 const dates = FLEET.map(r => r.date).sort();
 console.log(`fixture: ${FLEET.length} records, ${dates[0]} .. ${dates[dates.length - 1]}`);
 
