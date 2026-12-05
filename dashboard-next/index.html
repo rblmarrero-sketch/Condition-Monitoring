@@ -3387,7 +3387,7 @@ setTimeout(done,20000);})();</script>
 #actFlow.cmflow .cfprob button.on{background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--border)}   /* CM_ACTFLOW_V1 */   /* a 32 px target that does not make the header taller */
 :is(#kpis,#actFlow).cmflow button:focus-visible,:is(#kpis,#actFlow).cmflow .cfgo:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </style>
-<script src="/site/px-tools.js?v=639" data-m="PX_TOOLS_V1"></script>
+<script src="/site/px-tools.js?v=640" data-m="PX_TOOLS_V1"></script>
 </head>
 <body>
 <header class="app">
@@ -5218,24 +5218,24 @@ window.addEventListener("error", function (ev) { if (ev && ev.message) bad("unca
      builds, and the report it prints belongs to neither. The version tag makes
      each build a new URL, so the pair always arrives together. Bump it with
      mobile/index.html's BUILD; ver.cjs fails the sweep if they drift. -->
-<script src="../data/magnetic_plug.js?v=639"></script>
+<script src="../data/magnetic_plug.js?v=640"></script>
 <!-- 1C's planned PM service work orders (Start date plan / Start date
      actual), ingested by ingest/ingest_work_orders.py from WO.xlsx. Used
      only by the Plan vs Actual tab -- everything else on this page is
      unaffected if this file is stale or absent. -->
-<script src="../data/work_orders.js?v=639"></script>
-<script src="../mobile/hme.js?v=639"></script>
-<script src="../mobile/mp-fc.js?v=639"></script>
-<script src="../mobile/rtw.js?v=639"></script>
-<script src="../mobile/hme-cascade.js?v=639"></script>
-<script src="../mobile/temp-limits.js?v=639"></script>
+<script src="../data/work_orders.js?v=640"></script>
+<script src="../mobile/hme.js?v=640"></script>
+<script src="../mobile/mp-fc.js?v=640"></script>
+<script src="../mobile/rtw.js?v=640"></script>
+<script src="../mobile/hme-cascade.js?v=640"></script>
+<script src="../mobile/temp-limits.js?v=640"></script>
 <!-- The register and the wear reference, the same files the phones carry. A
      millimetre is judged here exactly as it was judged in the pit; the exported
      figures are a fallback for a machine this build does not know. -->
-<script src="../mobile/assets.js?v=639"></script>
-<script src="../mobile/equip1c.js?v=639"></script>
-<script src="../mobile/normalize.js?v=639"></script>
-<script src="../mobile/terms.js?v=639"></script>
+<script src="../mobile/assets.js?v=640"></script>
+<script src="../mobile/equip1c.js?v=640"></script>
+<script src="../mobile/normalize.js?v=640"></script>
+<script src="../mobile/terms.js?v=640"></script>
 <!-- BOOT-SAFE. The dictionary is a file, and a file can fail to arrive: a
      phone's very first load on a one-bar link got index.html and nothing
      else, the language table below then read TERMS.en at load, the main
@@ -5254,22 +5254,22 @@ if (!window.TERMS) {
   })();
 }
 </script>
-<script src="../mobile/grade.js?v=639"></script>
-<script src="../mobile/edits.js?v=639"></script>
-<script src="../mobile/due.js?v=639"></script>
-<script src="../dashboard/cm-flow.js?v=639"></script>
-<script src="../mobile/wear.js?v=639"></script>
-<script src="../mobile/wear-map.js?v=639"></script>
-<script src="../mobile/lube.js?v=639"></script>
-<script src="../mobile/lube-overrides.js?v=639"></script>
-<script src="../mobile/lube2027.js?v=639"></script>
-<script src="../mobile/lube-tds.js?v=639"></script>
-<script src="../dashboard/lube-master.js?v=639"></script>
-<script src="../dashboard/wear-limits.js?v=639"></script>
+<script src="../mobile/grade.js?v=640"></script>
+<script src="../mobile/edits.js?v=640"></script>
+<script src="../mobile/due.js?v=640"></script>
+<script src="../dashboard/cm-flow.js?v=640"></script>
+<script src="../mobile/wear.js?v=640"></script>
+<script src="../mobile/wear-map.js?v=640"></script>
+<script src="../mobile/lube.js?v=640"></script>
+<script src="../mobile/lube-overrides.js?v=640"></script>
+<script src="../mobile/lube2027.js?v=640"></script>
+<script src="../mobile/lube-tds.js?v=640"></script>
+<script src="../dashboard/lube-master.js?v=640"></script>
+<script src="../dashboard/wear-limits.js?v=640"></script>
 <!-- The same destinations file the phones read on first open, so one place
      configures both and a new browser needs nothing typed into it. -->
-<script src="../mobile/upload-defaults.js?v=639"></script>
-<script src="../mobile/machine-photos.js?v=639"></script>
+<script src="../mobile/upload-defaults.js?v=640"></script>
+<script src="../mobile/machine-photos.js?v=640"></script>
 <script>
 /* The artwork lives beside the app, and both modules build their URLs from
    this one base. Left as "machine/" it resolves against /dashboard/ and every
@@ -5278,17 +5278,17 @@ if (!window.TERMS) {
    on it. GET reads the same property, so this fixes both rounds. */
 if (window.MACHINE_PHOTOS) MACHINE_PHOTOS.BASE = "../mobile/machine/";
 </script>
-<script src="../mobile/machine-fig.js?v=639"></script>
-<script src="../mobile/get.js?v=639"></script>
-<script src="../mobile/points.js?v=639"></script>
-<script src="../mobile/uc-points.js?v=639"></script>
-<script src="../mobile/inspect-guide.js?v=639"></script>
-<script src="../mobile/get-figs.js?v=639"></script>
-<script src="../mobile/body-points.js?v=639"></script>
-<script src="../mobile/body-map.js?v=639"></script>
-<script src="../mobile/jspdf.umd.min.js?v=639"></script>
-<script src="../mobile/html2canvas.min.js?v=639"></script>
-<script src="../mobile/report-core.js?v=639"></script>
+<script src="../mobile/machine-fig.js?v=640"></script>
+<script src="../mobile/get.js?v=640"></script>
+<script src="../mobile/points.js?v=640"></script>
+<script src="../mobile/uc-points.js?v=640"></script>
+<script src="../mobile/inspect-guide.js?v=640"></script>
+<script src="../mobile/get-figs.js?v=640"></script>
+<script src="../mobile/body-points.js?v=640"></script>
+<script src="../mobile/body-map.js?v=640"></script>
+<script src="../mobile/jspdf.umd.min.js?v=640"></script>
+<script src="../mobile/html2canvas.min.js?v=640"></script>
+<script src="../mobile/report-core.js?v=640"></script>
 <script>
 const $=(id)=>document.getElementById(id);
 /* ---- settings handed over in the link ----
@@ -10879,7 +10879,7 @@ const PXD=new Map();                              // name -> {sig, url}
 const pxDeriving=new Map();                       // name|sig -> promise
 /* Does the recipe change the PIXELS? A caption does not, so it needs no
    derivative; a mark does, so it does. */
-function pxVisual(r){ const n=pxNorm(r); return !!(n.rot||n.straighten||n.crop||pxMarksOf(n).length); }
+function pxVisual(r){ const n=pxNorm(r); return !!(n.rot||n.straighten||n.crop||n.px2||pxMarksOf(n).length); }
 function pxSig(rk,name,orig){
   const r=pxAll(rk)[pxKey(name)];
   return (r && pxVisual(r)) ? JSON.stringify(pxNorm(r))+"|"+orig : "";
@@ -10900,6 +10900,17 @@ function pxShown(rk,name,orig){
 function pxDerive(rk,name,orig,sig){
   const key=name+"|"+sig;
   if(pxDeriving.has(key)) return pxDeriving.get(key);
+  const r2=pxAll(rk)[pxKey(name)];
+  if(r2 && r2.px2 && r2.px2.file && window.CMDrive && CMDrive.fetchByName){
+    /* An edit made in the shared editor is a stored file, not a recipe this page can draw. */
+    const p2=CMDrive.fetchByName(r2.px2.file).then(url=>{
+      if(!url) return null;
+      const old=PXD.get(name);
+      PXD.set(name,{sig,url}); pxSwap(orig,url); if(old && old.url!==url) pxSwap(old.url,url);
+      return url;
+    }).catch(()=>null).finally(()=>pxDeriving.delete(key));
+    pxDeriving.set(key,p2); return p2;
+  }
   const pr=new Promise(res=>{
     const img=new Image();
     img.onload=()=>{
@@ -15357,7 +15368,7 @@ function pxGet(rk,name){
   const r=pxAll(rk)[pxKey(name)];
   return r ? JSON.parse(JSON.stringify(r)) : null;
 }
-const PX_BLANK={rot:0, straighten:0, crop:null, caption:"", preferred:0, marks:null};
+const PX_BLANK={rot:0, straighten:0, crop:null, caption:"", preferred:0, marks:null, px2:null};
 /* How many earlier renditions of one photograph are kept beside the current
    one. Twenty is more edits than any frame in this folder has had, and it
    bounds a sidecar that is otherwise unbounded on somebody's afternoon. */
@@ -15374,7 +15385,7 @@ function pxNorm(r){
    must not create a derivative or an audit entry. */
 function pxTouched(r){
   const n=pxNorm(r);
-  return !!(n.rot || n.straighten || n.crop || n.caption || n.preferred || pxMarksOf(n).length);
+  return !!(n.rot || n.straighten || n.crop || n.caption || n.preferred || n.px2 || pxMarksOf(n).length);
 }
 /* WHAT A MARK IS.
 
@@ -15499,6 +15510,10 @@ function pxPaint(){
   const recipe = pxFraming() ? Object.assign({}, pxDraft, {crop:null}) : pxDraft;
   if(!pxTouched(recipe)){ if(pxOrigSrc) img.src=pxOrigSrc; return; }
   const want=++pxPaintSeq;
+  if(recipe.px2 && recipe.px2.file && window.CMDrive && CMDrive.fetchByName){
+    CMDrive.fetchByName(recipe.px2.file).then(u=>{ if(u && want===pxPaintSeq) img.src=u; }).catch(()=>{});
+    return;
+  }
   const probe=new Image();
   probe.onload=()=>{
     if(want!==pxPaintSeq) return;                 // a later paint has superseded this one
@@ -15598,7 +15613,10 @@ function pxSyncControls(){
 }
 function pxOpenPanel(){
   if($("pxOpen").hidden) return;
-  if(window.PXTools && PXTools.use()){
+  /* The shared editor only where its save can be kept (pxSaveFromTools), and not over an edit
+     made in this page's own editor: that one cannot be carried into it and would be lost. */
+  if(window.PXTools && PXTools.use() && typeof pxSaveFromTools==="function"
+     && !(pxRecipe && pxVisual(pxRecipe) && !pxRecipe.px2)){
     const im = $("lbimg");
     const rec = pxRecipe || pxDraft || {};
     const curName = lbCtx ? lbCtx.name : "";
@@ -15612,21 +15630,16 @@ function pxOpenPanel(){
     }));
 
     PXTools.open({
-      src: im ? im.src : "",
+      src: pxOrigSrc || (im ? im.src : ""),
       name: curName,
-      recipe: rec,
+      recipe: (rec.px2 && rec.px2.rec) || null,
       others: others,
-      caption: { en: $("pxCap") ? $("pxCap").value : "", ru: "" },
+      caption: (rec.px2 && rec.px2.cap) || { en: $("pxCap") ? $("pxCap").value : "", ru: "" },
       onSave: function(res){
-        if(res && res.b64 && im){
-          im.src = res.b64;
-          if(res.caption && $("pxCap")) $("pxCap").value = res.caption.en || res.caption.ru || "";
-          if(typeof pxPut==="function" && rk && curName){
-            pxPut(rk, curName, res.recipe || res);
-          }
-          if(typeof pxBadge==="function") pxBadge();
-        }
-        return Promise.resolve();
+        const orig=pxOrigSrc;
+        return pxSaveFromTools(rk, curName, res, orig).then(function(){
+          if(im && res && res.b64) im.src = res.b64;
+        });
       }
     });
     return;
@@ -16151,6 +16164,63 @@ function pxZoomAsCrop(){
   if(y+h>1) y=1-h;
   return {x, y, w, h, ratio:"free"};
 }
+/* PX_TOOLS_SAVE_V1 - SAVING WHAT THE SHARED EDITOR RETURNS.
+   The editor in /site/px-tools.js hands back a rendered JPEG and its own
+   recipe (a different format from this page's: rot/flip/crop/adj/marks in
+   pixels). This page can only REDRAW a recipe of its own, so the rendered
+   picture is stored as a file of its own beside the round (putMedia, the call
+   a photograph added from a desk already uses - nothing to deploy) and the
+   edit document says which file it is (media[name].px2). The original is
+   never written to. pxPut, which the first wiring called, never existed: the
+   guard around it skipped it silently and every save reverted to the original. */
+function pxHash(s){ let h=5381; for(let i=0;i<s.length;i+=7) h=((h<<5)+h+s.charCodeAt(i))|0; return (h>>>0).toString(36); }
+async function pxSaveFromTools(rk,name,res,origSrc){
+  const by=mediaWho();
+  if(!by) throw new Error(t("ed_needname"));
+  if(!res || !/^data:image\//.test(res.b64||"")) throw new Error("The editor returned no picture.");
+  if(!(window.CMDrive && CMDrive.putMedia && CMDrive.saveEdit)) throw new Error("No storage is attached.");
+  name=pxKey(name);
+  const blob=await (await fetch(res.b64)).blob();
+  if(!blob || !blob.size) throw new Error("The edited picture is empty.");
+  const stem=name.replace(/^.*\//,"").replace(/\.[A-Za-z0-9]+$/,"");
+  const fp=pxHash(res.b64);
+  const file=new File([blob], stem+".px2-"+fp+".jpg", {type:"image/jpeg"});
+  const put=await CMDrive.putMedia(file.name, file);
+  const prior=pxAll(rk), media={};
+  Object.keys(prior).forEach(k=>media[k]=Object.assign({},prior[k]));
+  const priorOne=prior[name];
+  const hist=(priorOne&&Array.isArray(priorOne.hist)?priorOne.hist.slice():[]);
+  if(priorOne && pxTouched(priorOne)){
+    const h=pxNorm(priorOne);
+    hist.push({ rot:h.rot, straighten:h.straighten, crop:h.crop, marks:h.marks, caption:h.caption,
+                preferred:h.preferred, px2:h.px2, by:priorOne.by||"", at:priorOne.at||"", fp:priorOne.fp||"" });
+    while(hist.length>PX_HIST_MAX) hist.shift();
+  }
+  const cap=res.caption||{};
+  const at=new Date().toISOString();
+  media[name]=Object.assign({}, PX_BLANK, {
+    caption:String(cap.en||cap.ru||"").trim(),
+    px2:{ file:put.name, rec:res.recipe||null, cap:{en:String(cap.en||""),ru:String(cap.ru||"")}, v:1 },
+    src:name, by, at, fp, v:hist.length+1, hist });
+  const keep=edits[rk]||{};
+  const before=edits[rk] ? JSON.parse(JSON.stringify(edits[rk])) : null;
+  const doc={ key:rk, by, at, void:!!keep.void, reason:keep.reason||"", note:keep.note||"",
+              items:keep.items||{}, media, fields:keep.fields||{}, [ASSIGN_KEY]:keep[ASSIGN_KEY]||{} };
+  window.CMDash.setEdits([doc]);
+  saveEdits(); rebuild(); refreshControls(); renderAll();
+  try{
+    await window.CMDrive.saveEdit({ key:rk, by, void:!!keep.void, reason:keep.reason||"", note:keep.note||"",
+      items:keep.items||{}, media, fields:keep.fields||{}, [ASSIGN_KEY]:keep[ASSIGN_KEY]||{} });
+  }catch(err){
+    if(before) edits[rk]=before; else delete edits[rk];
+    saveEdits(); rebuild(); refreshControls(); renderAll();
+    throw new Error(t("ed_undone",{e:edErr(err)}));
+  }
+  const sig=pxSig(rk,name,origSrc||"");
+  if(sig && put.url){ PXD.set(name,{sig,url:put.url}); pxSwap(origSrc,put.url); }
+  pxRecipe=pxGet(rk,name); pxDraft=pxNorm(pxRecipe); pxWipe=false;
+  pxBadge();
+}
 $("pxSave").onclick=()=>{
   if(!lbCtx) return;
   if(pxPending()){ $("pxMsg").textContent=t("px_pending"); return; }
@@ -16202,12 +16272,12 @@ $("pxSave").onclick=()=>{
     if(priorOne && pxTouched(priorOne)){
       const h=pxNorm(priorOne);
       hist.push({ rot:h.rot, straighten:h.straighten, crop:h.crop, marks:h.marks,
-                  caption:h.caption, preferred:h.preferred,
+                  caption:h.caption, preferred:h.preferred, px2:h.px2,
                   by:priorOne.by||"", at:priorOne.at||"", fp:priorOne.fp||"" });
       while(hist.length>PX_HIST_MAX) hist.shift();
     }
     media[name]=Object.assign({}, pxNorm(pxDraft), {
-      src:name, by, at:new Date().toISOString(), fp, v:hist.length+1, hist });
+      px2:null, src:name, by, at:new Date().toISOString(), fp, v:hist.length+1, hist });
   }
   const keep=edits[rk]||{};
   const before=edits[rk] ? JSON.parse(JSON.stringify(edits[rk])) : null;
@@ -22106,11 +22176,11 @@ document.querySelector(".lang").addEventListener("click",e=>{
   setTimeout(()=>{ if(!RECS.length && !drvOn()) openData(); }, 300);
 })();
 </script>
-<script src="../dashboard/drive.js?v=639"></script>
-<script src="../dashboard/sync-adapter.js?v=639"></script>
-<script src="../dashboard/report.js?v=639"></script>
-<script src="../dashboard/reliability.js?v=639"></script>
-<script src="../dashboard/day-summary.js?v=639"></script>
+<script src="../dashboard/drive.js?v=640"></script>
+<script src="../dashboard/sync-adapter.js?v=640"></script>
+<script src="../dashboard/report.js?v=640"></script>
+<script src="../dashboard/reliability.js?v=640"></script>
+<script src="../dashboard/day-summary.js?v=640"></script>
 <script>
 /* THE CLOSED FILTER SAYS WHAT IS CHOSEN. A dropdown narrower than its option
    text ellipsises ("All t…", audit of 2026-10-01). Between 1331 and 1500 px
