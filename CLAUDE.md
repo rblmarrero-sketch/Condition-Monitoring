@@ -6937,7 +6937,7 @@ connection. The store functions are wrappers (`dbAll` → `dbAll0`, likewise dbT
 still gets the error. `tests/idblost.cjs` fails 2 assertions on build 636. Phone only; no backend change.
 
 **THE SHARED PHOTO EDITOR'S SAVE WENT TO A FUNCTION THAT DID NOT EXIST, AND EVERY EDIT REVERTED TO THE ORIGINAL (build 640,
-PX_SHARED_SAVE_V1, Rickie's desk 05.12.2026 "its not saving, it goes to original").** Both office pages open the site's
+PX_SHARED_SAVE_V1, reported 05.12.2026 "its not saving, it goes to original").** Both office pages open the site's
 editor (`/site/px-tools.js`, PX_TOOLS_V1, served by PECHANKA and not in this repository; the editor itself is
 `/site/px-tools.html` in a frame) from `pxOpenPanel`. Its `onSave` hands the page a rendered JPEG (`b64`) and the editor's
 own recipe (`{v, cap, rec:{rot, flip, crop, adj, cap, marks[] in pixels}, refs}`), a different format from this page's
