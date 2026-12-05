@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T03:57:58+00:00",
+  "generated": "2026-12-05T04:12:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6786,8 +6786,8 @@ window.CM_WO_DATA = {
       "asset": "TK042",
       "defect": "DD-00018054",
       "raised": "2026-12-05",
-      "system": "High Pressure Pump / ТНВД (насос высокого давления)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "system": "TK042.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
       "descr": "ДВС отсутствует запуск",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
@@ -6822,13 +6822,39 @@ window.CM_WO_DATA = {
       "wo": "WO-024176"
     },
     {
+      "asset": "LD005",
+      "defect": "DD-00018057",
+      "raised": "2026-12-05",
+      "system": "LD005.OC.DO (Doors / Двери)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт ручки двери кабины",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024184"
+    },
+    {
+      "asset": "CR006",
+      "defect": "DD-00018058",
+      "raised": "2026-12-05",
+      "system": "CR006.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Сработало тепловое реле в цепи главного конвейера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-024185"
+    },
+    {
       "asset": "SN004",
       "defect": "DD-00018053",
       "raised": "2026-12-05",
       "system": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
       "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
       "descr": "Плохой контакт в цепи запуска главного конвейера",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
@@ -6848,6 +6874,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024182"
     },
     {
+      "asset": "TK119",
+      "defect": "DD-00018056",
+      "raised": "2026-12-05",
+      "system": "TK119.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Высокий уровень масла в ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024183"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00018059",
+      "raised": "2026-12-05",
+      "system": "EX005.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "ТНВД, ремонт тяги акселератора + ремонт освещения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024186"
+    },
+    {
       "asset": "BS003",
       "defect": "DD-00018031",
       "raised": "2026-12-05",
@@ -6859,6 +6911,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024101"
+    },
+    {
+      "asset": "GR016",
+      "defect": "DD-00018060",
+      "raised": "2026-12-05",
+      "system": "GR016.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Воздух в топливной системе",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024187"
     },
     {
       "asset": "GR001",
@@ -82029,8 +82094,8 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
+      "woStatus": "PCNF",
+      "cmmsStatus": "In progress",
       "open": false,
       "planStart": "2026-12-05",
       "planStartDt": "2026-12-05T00:00:00",
@@ -82399,6 +82464,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-01",
       "actualStartDt": "2026-12-01T07:00:00",
       "actualEnd": "2026-12-01"
+    },
+    {
+      "equip": "CD007",
+      "cls": "GEN",
+      "woNumber": "WO-023997",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "1000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-11",
+      "planStartDt": "2026-12-11T00:00:00",
+      "planEnd": "2026-12-11",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "CD008",
@@ -83368,6 +83452,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-30",
       "actualStartDt": "2026-11-30T01:00:00",
       "actualEnd": "2026-11-30"
+    },
+    {
+      "equip": "CD010",
+      "cls": "GEN",
+      "woNumber": "WO-023992",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-11",
+      "planStartDt": "2026-12-11T00:00:00",
+      "planEnd": "2026-12-11",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "CN001",
@@ -85281,6 +85384,27 @@ window.CM_WO_DATA = {
       "actualStart": "2026-09-09",
       "actualStartDt": "2026-09-09T19:00:00",
       "actualEnd": "2026-09-10"
+    },
+    {
+      "equip": "CN014",
+      "cls": "CRN",
+      "woNumber": "WO-023985",
+      "maintType": "4000 Hours service Planned",
+      "hours": 4000,
+      "cmLabel": "General Inspection",
+      "cmTypes": [
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-11",
+      "planStartDt": "2026-12-11T00:00:00",
+      "planEnd": "2026-12-11",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "CN015",
