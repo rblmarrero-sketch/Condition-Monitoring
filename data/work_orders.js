@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T04:43:16+00:00",
+  "generated": "2026-12-05T05:03:11+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 518,
+  "duplicateRowsCollapsed": 519,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -104296,6 +104296,28 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-11-21"
     },
     {
+      "equip": "EX002",
+      "cls": "EXC",
+      "woNumber": "WO-023983",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection",
+      "cmTypes": [
+        "FC",
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-12",
+      "planStartDt": "2026-12-12T00:00:00",
+      "planEnd": "2026-12-12",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "EX003",
       "cls": "EXC",
       "woNumber": null,
@@ -132383,9 +132405,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-11-23",
-      "planStartDt": "2026-11-23T00:00:00",
-      "planEnd": "2026-11-23",
+      "planStart": "2026-12-07",
+      "planStartDt": "2026-12-07T00:00:00",
+      "planEnd": "2026-12-08",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -157903,7 +157925,7 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-13",
@@ -199502,6 +199524,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-19",
       "actualStartDt": "2026-11-19T20:00:00",
       "actualEnd": "2026-11-20"
+    },
+    {
+      "equip": "TK167",
+      "cls": "GEN",
+      "woNumber": "WO-023960",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-11",
+      "planStartDt": "2026-12-11T00:00:00",
+      "planEnd": "2026-12-11",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK168",
