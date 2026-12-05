@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T10:36:16+00:00",
+  "generated": "2026-12-05T10:42:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6640,19 +6640,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024173"
     },
     {
-      "asset": "TK162",
-      "defect": "DD-00018066",
-      "raised": "2026-12-05",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK162 STARTER MOTOR OldNumber (UT162)",
-      "defectType": "4.16 Starter motor fault / Неисправность стартера",
-      "descr": "отказ стартера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024193"
-    },
-    {
       "asset": "EX011",
       "defect": "DD-00018048",
       "raised": "2026-12-05",
@@ -6794,6 +6781,19 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-024194"
+    },
+    {
+      "asset": "TK162",
+      "defect": "DD-00018066",
+      "raised": "2026-12-05",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK162 STARTER MOTOR OldNumber (UT162)",
+      "defectType": "4.16 Starter motor fault / Неисправность стартера",
+      "descr": "отказ стартера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024193"
     },
     {
       "asset": "TK153",
@@ -9461,6 +9461,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023756"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00017842",
+      "raised": "2026-12-01",
+      "system": "CR002.CRS.LNR (Liners (Mantle & Concaves) / Футеровка (броня)",
+      "defectType": "7.01 Cone crusher liner wear / Износ брони конусной дробилки",
+      "descr": "Неравномерный износ футеровок камеры дробления - овальность, предельный износ гайки подвижного конуса",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023774"
+    },
+    {
       "asset": "BS015",
       "defect": "DD-00017789",
       "raised": "2026-12-01",
@@ -9862,19 +9875,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023747"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00017842",
-      "raised": "2026-12-01",
-      "system": "CR002.CRS.LNR (Liners (Mantle & Concaves) / Футеровка (броня)",
-      "defectType": "7.01 Cone crusher liner wear / Износ брони конусной дробилки",
-      "descr": "Неравномерный износ футеровок камеры дробления - овальность, предельный износ гайки подвижного конуса",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-023774"
     },
     {
       "asset": "CR003",
