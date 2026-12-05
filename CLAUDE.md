@@ -6987,3 +6987,15 @@ counterpart, so those still open the old editor and nothing is guessed. The pref
 shared-editor save. (3) `tests/lint.cjs` reads `dashboard-next/index.html` too, and found its week stepper's
 arrows (`‹ ›`) with no accessible name in the markup (the label was set only at runtime). `tests/pxshared.cjs`
 §6b/§7 cover (1) and (2) on both pages.
+
+**THE SWEEP OF 05.12.2026 ON BUILD 641 (build 642).** Twelve suites red; two were real defects, ten were tests that had aged.
+Real: both dashboards asked for `/site/px-tools.js` on every host, so every host without the site kit (a test server,
+GitHub Pages) logged a 404 and broke the rule that nothing is requested from `/site/` outside `/cm/`. Firebase does serve the
+file, so it is now asked for only under `/cm/` and on `*.web.app` (an inline loader in the head of both pages); a test that wants
+the shared editor off the site puts its stub in with `addInitScript`, as `tests/pxshared.cjs` does. And Equipment History's "Next 1C PM"
+card printed every round type of a work order on one line; it shows the first and a count, the whole list on its title.
+Aged tests: fixed "future" due dates that have passed (`ops4`, as `rptfleet` before it), a fixture older than the 90-day window
+(`data-window-next`, `failure-next`), the 25-row pager that build 628 retired (`tablekit-scale-next`), a live 1C order stamping a
+position (`sweep614`: plant `SCHED`), and the old-rule card that was designed to go on 23.11 (`cmflow`). dashboard-next's Affected
+equipment lists findings and the classic page lists machines: a recorded difference (`docs/dashboard-next-parity.md`), and
+`failure-next` now checks the two cover the same machines. Still silent: `eq1c.cjs` asserts nothing (not looked at).
