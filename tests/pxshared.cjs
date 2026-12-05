@@ -69,7 +69,7 @@ const STUB = `(function(){ if(window.PXTools) return;
       const b64 = c.toDataURL("image/jpeg", 0.9);
       window.__b64len = b64.length;
       try {
-        await window.__cfg.onSave({ b64, recipe: { v: 1, rec: { rot: 0, flip: false, marks: [{ t: "ring", x: 10, y: 10, w2: 50, h2: 50 }] } }, caption: { en: "Scored shaft", ru: "" } });
+        await window.__cfg.onSave({ b64, recipe: { v: 1, rec: { rot: 0, flip: false, marks: [{ t: "ring", x: 10, y: 10, w2: 50, h2: 50 }] } }, caption: { en: "Scored shaft", ru: "" } });; { const bgr = window.__pxBg ? await window.__pxBg : { ok: true }; if (!bgr.ok) throw new Error(bgr.err); }
         return { ok: true };
       } catch (e) { return { ok: false, err: String(e && e.message || e) }; }
     });
@@ -112,7 +112,7 @@ const STUB = `(function(){ if(window.PXTools) return;
     }, t0);
     ok(wiring.whole === true && !wiring.shownIsOrig, "the edited photograph is marked whole once its stored picture is showing");
     ok(wiring.built === true, "the report builds", String(wiring.built));
-    ok(wiring.told, "  and the report engine is told to print that picture whole, not cropped to the tile", "told " + wiring.n);
+    ok(!wiring.told, "  and the report prints it like every other photograph (fills its tile), not fitted inside with white bars", "told " + wiring.n);
 
     console.log("\n4. REOPENING GIVES THE EDITOR ITS OWN RECIPE, ON THE ORIGINAL");
     await p.evaluate(() => { window.__opens = []; });
@@ -129,13 +129,13 @@ const STUB = `(function(){ if(window.PXTools) return;
     const fresh = await p.evaluate(async (ctx) => {
       const before = JSON.stringify(pxGet(ctx.rk, ctx.name));
       CMDrive.putMedia = () => Promise.reject(new Error("Drive is full"));
-      let err = ""; try { await window.__cfg.onSave({ b64: "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQ", recipe: { v: 1 }, caption: { en: "x", ru: "" } }); } catch (e) { err = String(e.message || e); }
+      let err = ""; try { await window.__cfg.onSave({ b64: "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQ", recipe: { v: 1 }, caption: { en: "x", ru: "" } });; { const bgr = window.__pxBg ? await window.__pxBg : { ok: true }; if (!bgr.ok) throw new Error(bgr.err); } } catch (e) { err = String(e.message || e); }
       return { err, same: before === JSON.stringify(pxGet(ctx.rk, ctx.name)) };
     }, t0);
     ok(/full/.test(fresh.err), "the editor is told why", fresh.err);
     ok(fresh.same, "  and the stored edit is untouched");
 
-    console.log("\n5b. THE UPLOAD AND THE SAVE OVERLAP, AND A BIG PICTURE IS CAPPED");
+    console.log("\n5b. THE EDITOR CLOSES AT ONCE, THE UPLOAD AND THE SAVE OVERLAP, AND NO QUALITY IS LOST");
     await p.evaluate(() => { window.__opens = []; });
     await p.reload({ waitUntil: "load" }); await p.waitForTimeout(2200);
     await p.evaluate(BUNDLED + "()"); await p.waitForTimeout(800);
@@ -154,12 +154,13 @@ const STUB = `(function(){ if(window.PXTools) return;
       for (let i = 0; i < id.data.length; i += 4) { id.data[i] = (i >> 3) & 255; id.data[i + 1] = (i >> 5) & 255; id.data[i + 2] = (i >> 7) & 255; id.data[i + 3] = 255; }
       g.putImageData(id, 0, 0);
       const b64 = c.toDataURL("image/jpeg", 0.95); ev.srcBytes = Math.round(b64.length * 0.75);
-      await window.__cfg.onSave({ b64, recipe: { v: 1, again: 1 }, caption: { en: "Big", ru: "" } });
+      await window.__cfg.onSave({ b64, recipe: { v: 1, again: 1 }, caption: { en: "Big", ru: "" } }); ev.closed = now();; { const bgr = window.__pxBg ? await window.__pxBg : { ok: true }; if (!bgr.ok) throw new Error(bgr.err); }
       CMDrive.putMedia = mp; CMDrive.saveEdit = se; return ev;
     });
+    ok(speed.closed < speed.upEnd, "the editor closes before the picture has finished going up", `closed at ${Math.round(speed.closed - speed.upStart)} ms, upload took ${Math.round(speed.upEnd - speed.upStart)} ms`);
     ok(speed.saveStart < speed.upEnd, "the edit is sent while the picture is still going up", `save began ${Math.round(speed.saveStart - speed.upStart)} ms after the upload began, upload took ${Math.round(speed.upEnd - speed.upStart)} ms`);
-    ok(Math.max(speed.w, speed.h) === 1600, "a 3200 px picture is stored at 1600 px", speed.w + "x" + speed.h);
-    ok(speed.bytes < speed.srcBytes, "  and is smaller than what the editor made", speed.bytes + " < " + speed.srcBytes);
+    ok(Math.max(speed.w, speed.h) === 3200, "a 3200 px picture is stored at its full size (no quality is thrown away)", speed.w + "x" + speed.h);
+    ok(Math.abs(speed.bytes - speed.srcBytes) < speed.srcBytes * 0.02, "  and is the very file the editor made", speed.bytes + " vs " + speed.srcBytes);
 
     console.log("\n5c. A PICTURE THAT FAILS TO LAND TAKES THE EDIT BACK OUT OF THE SERVER TOO");
     const before5 = await p.evaluate(ctx => (pxGet(ctx.rk, ctx.name) || {}).px2 && pxGet(ctx.rk, ctx.name).px2.file, t0);
@@ -167,7 +168,7 @@ const STUB = `(function(){ if(window.PXTools) return;
     await p.waitForTimeout(300);
     const failed = await p.evaluate(async () => {
       const mp = CMDrive.putMedia; CMDrive.putMedia = () => Promise.reject(new Error("Drive is full"));
-      let err = ""; try { await window.__cfg.onSave({ b64: document.createElement("canvas").toDataURL("image/jpeg"), recipe: { v: 1, third: 1 }, caption: { en: "Lost", ru: "" } }); } catch (e) { err = String(e.message || e); }
+      let err = ""; try { await window.__cfg.onSave({ b64: document.createElement("canvas").toDataURL("image/jpeg"), recipe: { v: 1, third: 1 }, caption: { en: "Lost", ru: "" } });; { const bgr = window.__pxBg ? await window.__pxBg : { ok: true }; if (!bgr.ok) throw new Error(bgr.err); } } catch (e) { err = String(e.message || e); }
       CMDrive.putMedia = mp; return err;
     });
     ok(/full/.test(failed), "the editor is told why", failed);
@@ -211,7 +212,7 @@ const STUB = `(function(){ if(window.PXTools) return;
     await p.evaluate(() => { window.__opens = []; });
     const saved6 = await p.evaluate(async ({ rk, name }) => {
       const c = document.createElement("canvas"); c.width = 40; c.height = 30; c.getContext("2d").fillRect(0, 0, 40, 30);
-      await window.__cfg.onSave({ b64: c.toDataURL("image/jpeg"), recipe: { v: 1, rec: { rot: 90 } }, caption: { en: "Old words", ru: "" } });
+      await window.__cfg.onSave({ b64: c.toDataURL("image/jpeg"), recipe: { v: 1, rec: { rot: 90 } }, caption: { en: "Old words", ru: "" } });; { const bgr = window.__pxBg ? await window.__pxBg : { ok: true }; if (!bgr.ok) throw new Error(bgr.err); }
       const r = pxGet(rk, name); return { px2: !!(r && r.px2 && r.px2.file), preferred: r && r.preferred, histRot: r && r.hist && r.hist.length && r.hist[r.hist.length - 1].rot };
     }, t0);
     ok(saved6.px2 && saved6.histRot === 90, "saving there keeps the old edit in its history", JSON.stringify(saved6));
