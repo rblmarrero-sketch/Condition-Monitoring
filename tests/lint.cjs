@@ -82,8 +82,14 @@ for (const f of PAGES) {
   const refs = [...src.matchAll(/<script src="([^"?]+)[^"]*"/g)].map(m => m[1])
     .concat([...src.matchAll(/<link[^>]+href="([^"?#]+)[^"]*"/g)].map(m => m[1]))
     .filter(u => !/^https?:/.test(u));
-  const missing = refs.filter(u => !fs.existsSync(path.join(dir, u)));
-  ok(short + ': every script and stylesheet resolves', missing.length === 0, missing.join(',') || refs.length + ' checked');
+  /* /site/... is served by the company site (PECHANKA: std.js, px-tools.js ...),
+     never by this repository, so there is no file here to find. The pages load
+     them only under /cm/ and run without them. Count them, do not check them. */
+  const siteRefs = refs.filter(u => u.startsWith('/site/'));
+  const local = refs.filter(u => !u.startsWith('/site/'));
+  const missing = local.filter(u => !fs.existsSync(path.join(dir, u)));
+  ok(short + ': every script and stylesheet resolves', missing.length === 0,
+     missing.join(',') || local.length + ' checked, ' + siteRefs.length + ' served by the site');
 
   /* An unversioned asset is one a phone can serve from cache after the rest of
      the build has moved on — the mismatch that makes a report print with last
