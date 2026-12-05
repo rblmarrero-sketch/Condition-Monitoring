@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T08:33:03+00:00",
+  "generated": "2026-12-05T08:47:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -443,12 +443,12 @@ window.CM_WO_DATA = {
     "regBy": "Contact person initiator WR"
   },
   "cmDateFrom": {
-    "raised": 234,
+    "raised": 235,
     "detected": 0,
     "planStart": 0
   },
   "cmCauseFrom": {
-    "wo": 145,
+    "wo": 146,
     "wr": 89,
     "cert": 0,
     "none": 0
@@ -4022,6 +4022,32 @@ window.CM_WO_DATA = {
       "raisedBy": "ГДК Баимская",
       "woNumber": null,
       "maintType": null,
+      "planned": false
+    },
+    {
+      "date": "2026-10-02",
+      "dateFrom": "raised",
+      "raised": "2026-10-02",
+      "detected": "2026-10-02",
+      "planStart": "2026-12-04",
+      "closed": null,
+      "asset": "CN018",
+      "defect": "DD-00013880",
+      "requestNo": "DD-00013880",
+      "eqType": "CRANE, MOBILE",
+      "system": "CN018.DRS.PG (Power Generator / Генератор)",
+      "priority": "P4 Planned (Repair)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "cause": "Усталостная трещина",
+      "causeFrom": "wo",
+      "descr": "Усталостное растрескивание рабочего профиля (зубьев) приводных ремней генератора.",
+      "status": "Elimination scheduled",
+      "by": "Irek",
+      "byFull": "Irek Rayanov",
+      "regBy": "Раянов Ирек Ямильевич",
+      "raisedBy": "ГДК Баимская",
+      "woNumber": "WO-020782",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T08:33:03+00:00",
+  "generated": "2026-12-05T08:47:51+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -10714,6 +10714,24 @@
       "cause": "Усталостная трещина",
       "pmStatus": "complete",
       "completed": "2026-11-06"
+    },
+    {
+      "wo": "WO-020782",
+      "equip": "CN018",
+      "cls": "",
+      "comp": "CN018.DRS.PG (Power Generator / Генератор)",
+      "desc": "Усталостное растрескивание рабочего профиля (зубьев) приводных ремней генератора.",
+      "priority": "P4 Planned (Repair)",
+      "raised": "2026-10-02",
+      "type": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "hours": null,
+      "plan": "2026-12-04",
+      "status": "Elimination scheduled",
+      "request": "DD-00013880",
+      "defType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "cause": "Усталостная трещина",
+      "pmStatus": "open",
+      "completed": ""
     },
     {
       "wo": "WO-020796",
