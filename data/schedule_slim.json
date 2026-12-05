@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T19:22:44+00:00",
+  "generated": "2026-12-05T19:37:48+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -565,15 +565,6 @@
     ],
     "TK107": [
       {
-        "wo": "WO-023127",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-04",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-023856",
         "hours": 1000,
         "types": [
@@ -673,15 +664,6 @@
       }
     ],
     "TK114": [
-      {
-        "wo": "WO-023136",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-04",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-023858",
         "hours": 1000,
@@ -974,15 +956,6 @@
       }
     ],
     "TK152": [
-      {
-        "wo": "WO-023255",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-02",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-023784",
         "hours": 10000,
@@ -4084,30 +4057,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-04",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023136",
-      "equip": "TK114",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-04",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-04",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-04"
     },
     {
       "wo": "WO-023331",
@@ -4200,6 +4155,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023169",
+      "equip": "LD006",
+      "cls": "LDR",
+      "comp": "",
+      "desc": "1000h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-03",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-03",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-03"
+    },
+    {
       "wo": "WO-023397",
       "equip": "LS041",
       "cls": "GEN",
@@ -4252,6 +4225,24 @@
       "cause": "",
       "pmStatus": "open",
       "completed": ""
+    },
+    {
+      "wo": "WO-023136",
+      "equip": "TK114",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-03",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-03",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-04"
     },
     {
       "wo": "WO-023141",
@@ -4308,22 +4299,22 @@
       "completed": "2026-12-02"
     },
     {
-      "wo": "WO-023169",
-      "equip": "LD006",
+      "wo": "WO-022123",
+      "equip": "LD008",
       "cls": "LDR",
       "comp": "",
-      "desc": "1000h service",
+      "desc": "8000h service",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-02",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
+      "type": "8000 Hours service Planned",
+      "hours": 8000,
       "plan": "2026-12-02",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-03"
     },
     {
       "wo": "WO-023395",
@@ -4426,12 +4417,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-02",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-02"
     },
     {
       "wo": "WO-022151",
@@ -4515,24 +4506,6 @@
       "raised": "2026-12-01",
       "type": "500 Hours service Planned",
       "hours": 500,
-      "plan": "2026-12-01",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-022123",
-      "equip": "LD008",
-      "cls": "LDR",
-      "comp": "",
-      "desc": "8000h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-01",
-      "type": "8000 Hours service Planned",
-      "hours": 8000,
       "plan": "2026-12-01",
       "status": "Elimination scheduled",
       "request": "",
