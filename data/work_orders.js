@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T02:58:07+00:00",
+  "generated": "2026-12-05T03:13:06+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6770,6 +6770,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024113"
     },
     {
+      "asset": "EX019",
+      "defect": "DD-00018052",
+      "raised": "2026-12-05",
+      "system": "EX019.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Ремонт рабочего освещения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024178"
+    },
+    {
       "asset": "CO009",
       "defect": "DD-00018046",
       "raised": "2026-12-05",
@@ -6781,6 +6794,19 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-024116"
+    },
+    {
+      "asset": "SN004",
+      "defect": "DD-00018051",
+      "raised": "2026-12-05",
+      "system": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.17 Phase loss / imbalance / Потеря фазы / дисбаланс фаз",
+      "descr": "Обрыв фазы питающего кабеля вибромотора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-024177"
     },
     {
       "asset": "BS003",
@@ -14219,19 +14245,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023172"
     },
     {
-      "asset": "TK154",
-      "defect": "DD-00017371",
-      "raised": "2026-11-24",
-      "system": "TK154.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Прокачка подвесок",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023157"
-    },
-    {
       "asset": "LV021",
       "defect": "DD-00017400",
       "raised": "2026-11-24",
@@ -14828,6 +14841,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023176"
+    },
+    {
+      "asset": "TK154",
+      "defect": "DD-00017371",
+      "raised": "2026-11-24",
+      "system": "TK154.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Прокачка подвесок",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023157"
     },
     {
       "asset": "TK092",
@@ -123592,6 +123618,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2025-12-23"
     },
     {
+      "equip": "GE038",
+      "cls": "GEN",
+      "woNumber": "WO-023989",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-10",
+      "planStartDt": "2026-12-10T00:00:00",
+      "planEnd": "2026-12-10",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GE039",
       "cls": "GEN",
       "woNumber": "GD-002253",
@@ -148716,6 +148761,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-10-08",
       "actualStartDt": "2026-10-08T10:00:00",
       "actualEnd": "2026-10-08"
+    },
+    {
+      "equip": "PU010",
+      "cls": "GEN",
+      "woNumber": "WO-023962",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-10",
+      "planStartDt": "2026-12-10T00:00:00",
+      "planEnd": "2026-12-10",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "SN001",
@@ -196136,9 +196200,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-17",
-      "planStartDt": "2026-12-17T00:00:00",
-      "planEnd": "2026-12-17",
+      "planStart": "2026-12-19",
+      "planStartDt": "2026-12-19T00:00:00",
+      "planEnd": "2026-12-19",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

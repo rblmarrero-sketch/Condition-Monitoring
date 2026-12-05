@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T02:58:07+00:00",
+  "generated": "2026-12-05T03:13:06+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -1025,7 +1025,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-17",
+        "plan": "2026-12-19",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1423,6 +1423,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023783",
+      "equip": "TK154",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-19",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-19",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023836",
       "equip": "DZ003",
       "cls": "DOZ",
@@ -1606,24 +1624,6 @@
       "wo": "WO-023843",
       "equip": "TK122",
       "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-17",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-17",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023783",
-      "equip": "TK154",
-      "cls": "HT",
       "comp": "",
       "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
@@ -2512,6 +2512,42 @@
       "raised": "2026-12-10",
       "type": "2000 Hours service Planned",
       "hours": 2000,
+      "plan": "2026-12-10",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023989",
+      "equip": "GE038",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-10",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-10",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023962",
+      "equip": "PU010",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-10",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-10",
       "status": "Elimination scheduled",
       "request": "",
@@ -11463,12 +11499,28 @@
       "x": "Потёря мощности /Ошибка L03"
     },
     {
+      "d": "DD-00018052",
+      "u": "EX019",
+      "s": "EX019.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "p": "P2",
+      "r": "2026-12-05",
+      "x": "Ремонт рабочего освещения"
+    },
+    {
       "d": "DD-00018046",
       "u": "CO009",
       "s": "CO009.ELS (Electrical System / Электросистема)",
       "p": "P2",
       "r": "2026-12-05",
       "x": "не запускается ДВС"
+    },
+    {
+      "d": "DD-00018051",
+      "u": "SN004",
+      "s": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "p": "P2",
+      "r": "2026-12-05",
+      "x": "Обрыв фазы питающего кабеля вибромотора"
     },
     {
       "d": "DD-00018031",
@@ -32367,14 +32419,6 @@
       "x": "Течь переднего сальника коленчатого вала"
     },
     {
-      "d": "DD-00017371",
-      "u": "TK154",
-      "s": "TK154.CH.SU (Suspension / Подвеска)",
-      "p": "P4",
-      "r": "2026-11-24",
-      "x": "Прокачка подвесок"
-    },
-    {
       "d": "DD-00017403",
       "u": "TK044",
       "s": "TK044.OC.GL (Glass / Стекла)",
@@ -32517,6 +32561,14 @@
       "p": "P4",
       "r": "2026-11-24",
       "x": "зазор разгрузочной щели не регулируется"
+    },
+    {
+      "d": "DD-00017371",
+      "u": "TK154",
+      "s": "TK154.CH.SU (Suspension / Подвеска)",
+      "p": "P4",
+      "r": "2026-11-24",
+      "x": "Прокачка подвесок"
     },
     {
       "d": "DD-00017420",
