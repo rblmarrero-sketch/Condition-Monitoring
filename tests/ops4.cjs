@@ -21,14 +21,16 @@ const SEED = () => {
   const it = (o) => Object.assign({ key: '4C', label: 'Left Rear Final Drive', defect: 'Ferrous debris', action: 'SCH', actionLabel: 'Schedule repair' }, o);
   /* Walked two days ago: inside every interval, so the schedule reads them
      as completed. Only TK108's plug round, from January, is overdue. */
+  /* A due date that is still ahead - relative, because a fixed one goes past and the row turns into an overdue action. */
+  const FUT = new Date(Date.now() + 60 * 864e5).toISOString().slice(0, 10);
   const d = new Date(DUE.today() + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() - 2); const recent = d.toISOString().slice(0, 10);
   const recs = [
-    { equip: 'TK101', date: recent, type: 'MP', cls: 'HT', by: 'Ivanov', smu: '100', items: [it({ grade: 2, owner: 'A', due: '2026-12-01' })] },                    // incipient
-    { equip: 'TK102', date: recent, type: 'MP', cls: 'HT', by: 'Ivanov', smu: '100', items: [it({ grade: 5, owner: 'A', due: '2026-12-01', prio: 'P1' })] },        // critical
+    { equip: 'TK101', date: recent, type: 'MP', cls: 'HT', by: 'Ivanov', smu: '100', items: [it({ grade: 2, owner: 'A', due: FUT })] },                    // incipient
+    { equip: 'TK102', date: recent, type: 'MP', cls: 'HT', by: 'Ivanov', smu: '100', items: [it({ grade: 5, owner: 'A', due: FUT, prio: 'P1' })] },        // critical
     { equip: 'TK103', date: recent, type: 'MP', cls: 'HT', by: 'Ivanov', smu: '100', items: [it({ grade: 3, owner: 'A', due: '2026-01-01', prio: 'P2' })] },        // overdue action
     { equip: 'TK104', date: recent, type: 'MP', cls: 'HT', by: 'Ivanov', smu: '100', items: [it({ grade: 3 })] },                                                     // unassigned action
-    { equip: 'TK105', date: recent, type: 'MP', cls: 'HT', by: 'Ivanov', smu: '100', items: [it({ grade: 4, owner: 'A', due: '2026-12-01', status: 'WIP', prio: 'P2' })] }, // severe, WIP without WO
-    { equip: 'TK106', date: recent, type: 'MP', cls: 'HT', by: 'Ivanov', smu: '100', items: [it({ grade: 3, owner: 'A', due: '2026-12-01', prio: 'P2', wo: 'WO-6' })] },     // degraded
+    { equip: 'TK105', date: recent, type: 'MP', cls: 'HT', by: 'Ivanov', smu: '100', items: [it({ grade: 4, owner: 'A', due: FUT, status: 'WIP', prio: 'P2' })] }, // severe, WIP without WO
+    { equip: 'TK106', date: recent, type: 'MP', cls: 'HT', by: 'Ivanov', smu: '100', items: [it({ grade: 3, owner: 'A', due: FUT, prio: 'P2', wo: 'WO-6' })] },     // degraded
     { equip: 'TK107', date: recent, type: 'MP', cls: 'HT', by: 'Ivanov', smu: '100', items: [{ key: '4C', label: 'Left Rear Final Drive', grade: 1 }] },              // nothing
     { equip: 'TK108', date: '2026-01-01', type: 'MP', cls: 'HT', by: 'Ivanov', smu: '100', items: [{ key: '4C', label: 'Left Rear Final Drive', grade: 1 }] },              // overdue round
     { equip: 'TK108', date: recent, type: 'INSP', cls: 'HT', by: 'Ivanov', smu: '100', items: [{ key: '4C', label: 'x', grade: 1, _needsPoint: true, photos: 1 }] },   // exception

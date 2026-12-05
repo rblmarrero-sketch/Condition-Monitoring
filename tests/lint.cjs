@@ -21,7 +21,7 @@ const warn = (n, c, d) => { console.log((c ? '  PASS  ' : '  WARN  ') + n + (d !
 const note = (n, d) => console.log('   ·      ' + n + '   ' + d);
 const read = f => fs.readFileSync(path.join(REPO, f), 'utf8');
 
-const PAGES = ['mobile/index.html', 'dashboard/index.html'];
+const PAGES = ['mobile/index.html', 'dashboard/index.html', 'dashboard-next/index.html'];
 
 /* ── 1. the markup itself ────────────────────────────────────────────────── */
 console.log('the markup holds together');

@@ -3387,7 +3387,12 @@ setTimeout(done,20000);})();</script>
 #actFlow.cmflow .cfprob button.on{background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--border)}   /* CM_ACTFLOW_V1 */   /* a 32 px target that does not make the header taller */
 :is(#kpis,#actFlow).cmflow button:focus-visible,:is(#kpis,#actFlow).cmflow .cfgo:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </style>
-<script src="/site/px-tools.js?v=641" data-m="PX_TOOLS_V1"></script>
+<script>/* The shared photo editor (PX_TOOLS_V1) is the site's, not this repository's: it is asked for only
+   where the site serves it - under /cm/ and on the Firebase host - so that every other host (a test server,
+   GitHub Pages) makes no request to /site/ and logs no 404. Without it the page's own editor opens. */
+(function(){var h=location.hostname,p=location.pathname;
+if(!(/^\/cm\//.test(p)||/\.web\.app$/.test(h))) return;
+var s=document.createElement("script"); s.src="/site/px-tools.js?v=642"; s.setAttribute("data-m","PX_TOOLS_V1"); document.head.appendChild(s);})();</script>
 </head>
 <body>
 <header class="app">
@@ -5218,24 +5223,24 @@ window.addEventListener("error", function (ev) { if (ev && ev.message) bad("unca
      builds, and the report it prints belongs to neither. The version tag makes
      each build a new URL, so the pair always arrives together. Bump it with
      mobile/index.html's BUILD; ver.cjs fails the sweep if they drift. -->
-<script src="../data/magnetic_plug.js?v=641"></script>
+<script src="../data/magnetic_plug.js?v=642"></script>
 <!-- 1C's planned PM service work orders (Start date plan / Start date
      actual), ingested by ingest/ingest_work_orders.py from WO.xlsx. Used
      only by the Plan vs Actual tab -- everything else on this page is
      unaffected if this file is stale or absent. -->
-<script src="../data/work_orders.js?v=641"></script>
-<script src="../mobile/hme.js?v=641"></script>
-<script src="../mobile/mp-fc.js?v=641"></script>
-<script src="../mobile/rtw.js?v=641"></script>
-<script src="../mobile/hme-cascade.js?v=641"></script>
-<script src="../mobile/temp-limits.js?v=641"></script>
+<script src="../data/work_orders.js?v=642"></script>
+<script src="../mobile/hme.js?v=642"></script>
+<script src="../mobile/mp-fc.js?v=642"></script>
+<script src="../mobile/rtw.js?v=642"></script>
+<script src="../mobile/hme-cascade.js?v=642"></script>
+<script src="../mobile/temp-limits.js?v=642"></script>
 <!-- The register and the wear reference, the same files the phones carry. A
      millimetre is judged here exactly as it was judged in the pit; the exported
      figures are a fallback for a machine this build does not know. -->
-<script src="../mobile/assets.js?v=641"></script>
-<script src="../mobile/equip1c.js?v=641"></script>
-<script src="../mobile/normalize.js?v=641"></script>
-<script src="../mobile/terms.js?v=641"></script>
+<script src="../mobile/assets.js?v=642"></script>
+<script src="../mobile/equip1c.js?v=642"></script>
+<script src="../mobile/normalize.js?v=642"></script>
+<script src="../mobile/terms.js?v=642"></script>
 <!-- BOOT-SAFE. The dictionary is a file, and a file can fail to arrive: a
      phone's very first load on a one-bar link got index.html and nothing
      else, the language table below then read TERMS.en at load, the main
@@ -5254,22 +5259,22 @@ if (!window.TERMS) {
   })();
 }
 </script>
-<script src="../mobile/grade.js?v=641"></script>
-<script src="../mobile/edits.js?v=641"></script>
-<script src="../mobile/due.js?v=641"></script>
-<script src="../dashboard/cm-flow.js?v=641"></script>
-<script src="../mobile/wear.js?v=641"></script>
-<script src="../mobile/wear-map.js?v=641"></script>
-<script src="../mobile/lube.js?v=641"></script>
-<script src="../mobile/lube-overrides.js?v=641"></script>
-<script src="../mobile/lube2027.js?v=641"></script>
-<script src="../mobile/lube-tds.js?v=641"></script>
-<script src="../dashboard/lube-master.js?v=641"></script>
-<script src="../dashboard/wear-limits.js?v=641"></script>
+<script src="../mobile/grade.js?v=642"></script>
+<script src="../mobile/edits.js?v=642"></script>
+<script src="../mobile/due.js?v=642"></script>
+<script src="../dashboard/cm-flow.js?v=642"></script>
+<script src="../mobile/wear.js?v=642"></script>
+<script src="../mobile/wear-map.js?v=642"></script>
+<script src="../mobile/lube.js?v=642"></script>
+<script src="../mobile/lube-overrides.js?v=642"></script>
+<script src="../mobile/lube2027.js?v=642"></script>
+<script src="../mobile/lube-tds.js?v=642"></script>
+<script src="../dashboard/lube-master.js?v=642"></script>
+<script src="../dashboard/wear-limits.js?v=642"></script>
 <!-- The same destinations file the phones read on first open, so one place
      configures both and a new browser needs nothing typed into it. -->
-<script src="../mobile/upload-defaults.js?v=641"></script>
-<script src="../mobile/machine-photos.js?v=641"></script>
+<script src="../mobile/upload-defaults.js?v=642"></script>
+<script src="../mobile/machine-photos.js?v=642"></script>
 <script>
 /* The artwork lives beside the app, and both modules build their URLs from
    this one base. Left as "machine/" it resolves against /dashboard/ and every
@@ -5278,17 +5283,17 @@ if (!window.TERMS) {
    on it. GET reads the same property, so this fixes both rounds. */
 if (window.MACHINE_PHOTOS) MACHINE_PHOTOS.BASE = "../mobile/machine/";
 </script>
-<script src="../mobile/machine-fig.js?v=641"></script>
-<script src="../mobile/get.js?v=641"></script>
-<script src="../mobile/points.js?v=641"></script>
-<script src="../mobile/uc-points.js?v=641"></script>
-<script src="../mobile/inspect-guide.js?v=641"></script>
-<script src="../mobile/get-figs.js?v=641"></script>
-<script src="../mobile/body-points.js?v=641"></script>
-<script src="../mobile/body-map.js?v=641"></script>
-<script src="../mobile/jspdf.umd.min.js?v=641"></script>
-<script src="../mobile/html2canvas.min.js?v=641"></script>
-<script src="../mobile/report-core.js?v=641"></script>
+<script src="../mobile/machine-fig.js?v=642"></script>
+<script src="../mobile/get.js?v=642"></script>
+<script src="../mobile/points.js?v=642"></script>
+<script src="../mobile/uc-points.js?v=642"></script>
+<script src="../mobile/inspect-guide.js?v=642"></script>
+<script src="../mobile/get-figs.js?v=642"></script>
+<script src="../mobile/body-points.js?v=642"></script>
+<script src="../mobile/body-map.js?v=642"></script>
+<script src="../mobile/jspdf.umd.min.js?v=642"></script>
+<script src="../mobile/html2canvas.min.js?v=642"></script>
+<script src="../mobile/report-core.js?v=642"></script>
 <script>
 const $=(id)=>document.getElementById(id);
 /* ---- settings handed over in the link ----
@@ -5876,7 +5881,7 @@ const I18N={
   px_del_confirm:"This permanently deletes {n} from the folder. Nothing brings it back — “Remove from the record” hides it and keeps it. Type {x} to confirm, and give the admin password.",
   px_del_ok:"✅ {n} deleted from the folder, with the reason recorded.",
   px_del_no:"The server would not delete it.",
-  px_edited:"edited", px_pending:"The original is still uploading. The edit will wait for it.",
+  px_edited:"edited", px_lost:"{n} edited photograph(s) could not be loaded; the original is shown.", px_lost_rpt:"{n} edited photograph(s) could not be loaded; the original is printed.", px_pending:"The original is still uploading. The edit will wait for it.",
   px_nochange:"No change to save. Use Reset to remove the edit.",
   px_nothing:"Nothing to save yet — crop, rotate, zoom or add a caption first.",
   /* "Triage" is a hospital word. What this state actually means is that a
@@ -6902,7 +6907,7 @@ const I18N={
   px_del_confirm:"Это безвозвратно удалит {n} из папки. Восстановить нельзя — «Убрать из записи» скрывает и сохраняет. Введите {x} для подтверждения и пароль администратора.",
   px_del_ok:"✅ {n} удалён из папки, причина записана.",
   px_del_no:"Сервер отказался удалять файл.",
-  px_edited:"с правкой", px_pending:"Оригинал ещё загружается. Правка дождётся его.",
+  px_edited:"с правкой", px_lost:"Не удалось загрузить фото с правкой: {n}; показан оригинал.", px_lost_rpt:"Не удалось загрузить фото с правкой: {n}; напечатан оригинал.", px_pending:"Оригинал ещё загружается. Правка дождётся его.",
   px_nochange:"Изменений нет. Чтобы убрать правку, нажмите «Вернуть оригинал».",
   px_nothing:"Пока нечего сохранять — кадрируйте, поверните, приблизьте или добавьте подпись.",
   as_open:"Открыто", as_triage:"Требуется планирование", as_closed:"Закрыто",
@@ -10897,6 +10902,16 @@ function pxShown(rk,name,orig){
   pxDerive(rk,name,orig,sig);
   return orig;                                    // the original until the render lands
 }
+/* AN EDITED PICTURE THAT CANNOT BE FETCHED IS SAID, NOT SHOWN AS THE ORIGINAL. The shared
+   editor's result is a stored file; when it cannot be read back (no link, the file gone) the
+   original used to appear in its place and nothing said it was not the edit. */
+const PXLOST=new Set();
+function pxLost(name){
+  name=pxKey(name);
+  if(PXLOST.has(name)) return;
+  PXLOST.add(name);
+  try{ flashSync(t("px_lost",{n:PXLOST.size}),"px_lost",{n:PXLOST.size}); }catch(e){ if(window.bad) bad("px-lost",e); }
+}
 function pxDerive(rk,name,orig,sig){
   const key=name+"|"+sig;
   if(pxDeriving.has(key)) return pxDeriving.get(key);
@@ -10904,11 +10919,12 @@ function pxDerive(rk,name,orig,sig){
   if(r2 && r2.px2 && r2.px2.file && window.CMDrive && CMDrive.fetchByName){
     /* An edit made in the shared editor is a stored file, not a recipe this page can draw. */
     const p2=CMDrive.fetchByName(r2.px2.file).then(url=>{
-      if(!url) return null;
+      if(!url){ pxLost(name); return null; }
+      PXLOST.delete(pxKey(name));
       const old=PXD.get(name);
       PXD.set(name,{sig,url}); pxSwap(orig,url); if(old && old.url!==url) pxSwap(old.url,url);
       return url;
-    }).catch(()=>null).finally(()=>pxDeriving.delete(key));
+    }).catch(()=>{ pxLost(name); return null; }).finally(()=>pxDeriving.delete(key));
     pxDeriving.set(key,p2); return p2;
   }
   const pr=new Promise(res=>{
@@ -10959,6 +10975,12 @@ async function pxDeriveAll(recs){
     });
   });
   await Promise.all(jobs);
+  /* How many of THESE records' edited pictures could not be loaded - a report that prints the
+     original in their place says so. */
+  let lost=0;
+  (recs||[]).forEach(rec=>{ const rk=ekOf(rec), all=pxAll(rk);
+    Object.keys(all).forEach(k=>{ if(all[k] && all[k].px2 && PXLOST.has(k)) lost++; }); });
+  return lost;
 }
 function pxPresent(rk,list){
   list.forEach(m=>{ m.orig=m.orig||m.src; if(m.kind!=="video") m.src=pxShown(rk,m.name,m.orig); });
@@ -15513,7 +15535,7 @@ function pxPaint(){
   if(!pxTouched(recipe)){ if(pxOrigSrc) img.src=pxOrigSrc; return; }
   const want=++pxPaintSeq;
   if(recipe.px2 && recipe.px2.file && window.CMDrive && CMDrive.fetchByName){
-    CMDrive.fetchByName(recipe.px2.file).then(u=>{ if(u && want===pxPaintSeq) img.src=u; }).catch(()=>{});
+    CMDrive.fetchByName(recipe.px2.file).then(u=>{ if(!u) pxLost(pxKey(lbCtx?lbCtx.name:"")); else if(want===pxPaintSeq) img.src=u; }).catch(()=>{ pxLost(pxKey(lbCtx?lbCtx.name:"")); });
     return;
   }
   const probe=new Image();
@@ -15613,12 +15635,32 @@ function pxSyncControls(){
   const rat=$("pxRatio"); if(rat) rat.value=pxDraft.crop?(pxDraft.crop.ratio||"free"):"";
   pxRatioSync();
 }
+/* AN EDIT MADE IN THIS PAGE'S OWN EDITOR REOPENS IN THE SHARED ONE ONLY WHERE IT CONVERTS EXACTLY:
+   a turn and a crop. Both editors rotate clockwise from the picture's own size, and this page keeps
+   the crop in fractions of the turned frame where the shared one keeps pixels of it, so the same
+   rectangle is bw*x, bh*y. A straightening angle and marks have no exact counterpart (the shared
+   editor has no straighten, and its marks are other shapes in pixels), so those still open the old
+   editor and nothing is guessed. */
+function pxOldConvertible(r){
+  const n=pxNorm(r);
+  return !!(pxVisual(n) && !n.px2 && !n.straighten && !pxMarksOf(n).length);
+}
+function pxSharedFromOld(old,w,h){
+  const n=pxNorm(old), rot=((n.rot%360)+360)%360, bw=(rot%180)?h:w, bh=(rot%180)?w:h;
+  let crop=null;
+  if(n.crop){
+    const cx=Math.max(0,Math.min(1,n.crop.x)), cy=Math.max(0,Math.min(1,n.crop.y));
+    const cw=Math.max(0.02,Math.min(1-cx,n.crop.w)), ch=Math.max(0.02,Math.min(1-cy,n.crop.h));
+    crop={x:Math.round(bw*cx), y:Math.round(bh*cy), w:Math.round(bw*cw), h:Math.round(bh*ch)};
+  }
+  return { v:1, rec:{ rot, flip:false, crop, adj:{b:0,c:0,s:0,auto:null}, cap:{en:String(n.caption||""),ru:""}, marks:[] }, refs:[] };
+}
 function pxOpenPanel(){
   if($("pxOpen").hidden) return;
   /* The shared editor only where its save can be kept (pxSaveFromTools), and not over an edit
      made in this page's own editor: that one cannot be carried into it and would be lost. */
   if(window.PXTools && PXTools.use() && typeof pxSaveFromTools==="function"
-     && !(pxRecipe && pxVisual(pxRecipe) && !pxRecipe.px2)){
+     && !(pxRecipe && pxVisual(pxRecipe) && !pxRecipe.px2 && !pxOldConvertible(pxRecipe))){
     const im = $("lbimg");
     const rec = pxRecipe || pxDraft || {};
     const curName = lbCtx ? lbCtx.name : "";
@@ -15631,19 +15673,27 @@ function pxOpenPanel(){
       order: item.order || (idx + 1)
     }));
 
-    PXTools.open({
-      src: pxOrigSrc || (im ? im.src : ""),
-      name: curName,
-      recipe: (rec.px2 && rec.px2.rec) || null,
-      others: others,
-      caption: (rec.px2 && rec.px2.cap) || { en: $("pxCap") ? $("pxCap").value : "", ru: "" },
-      onSave: function(res){
-        const orig=pxOrigSrc;
-        return pxSaveFromTools(rk, curName, res, orig).then(function(){
-          if(im && res && res.b64) im.src = res.b64;
-        });
-      }
-    });
+    const open=function(shared){
+      PXTools.open({
+        src: pxOrigSrc || (im ? im.src : ""),
+        name: curName,
+        recipe: (rec.px2 && rec.px2.rec) || shared || null,
+        others: others,
+        caption: (rec.px2 && rec.px2.cap) || { en: $("pxCap") ? $("pxCap").value : "", ru: "" },
+        onSave: function(res){
+          const orig=pxOrigSrc;
+          return pxSaveFromTools(rk, curName, res, orig).then(function(){
+            if(im && res && res.b64) im.src = res.b64;
+          });
+        }
+      });
+    };
+    if(!(rec.px2 && rec.px2.rec) && pxVisual(rec) && pxOldConvertible(rec)){
+      const pic=new Image();
+      pic.onload=function(){ open(pxSharedFromOld(rec, pic.naturalWidth||pic.width, pic.naturalHeight||pic.height)); };
+      pic.onerror=function(){ open(null); };
+      pic.src=pxOrigSrc || (im ? im.src : "");
+    }else open(null);
     return;
   }
   pxZoomReset();
@@ -16214,6 +16264,7 @@ async function pxSaveFromTools(rk,name,res,origSrc){
   const cap=res.caption||{};
   const at=new Date().toISOString();
   media[name]=Object.assign({}, PX_BLANK, {
+    preferred:(priorOne?pxNorm(priorOne).preferred:0),
     caption:String(cap.en||cap.ru||"").trim(),
     px2:{ file:file.name, rec:res.recipe||null, cap:{en:String(cap.en||""),ru:String(cap.ru||"")}, v:1 },
     src:name, by, at, fp, v:hist.length+1, hist });
@@ -17272,7 +17323,8 @@ async function runReport(scope, target, btn, opts){
       /* The crops and rotations the office made, drawn before a page is laid
          out: a report that prints the original because the rendition was
          still rendering is the report that disagrees with the screen. */
-      await pxDeriveAll(recs);
+      const lostPx=await pxDeriveAll(recs);
+      if(lostPx) fetchNote=(fetchNote?fetchNote+" · ":"")+t("px_lost_rpt",{n:lostPx});
     }
     const n = await window.CMReport.generate(scope, target, {photos, scale, lang:opts.lang, bi:opts.bi, jpeg:opts.jpeg},
       (i,total)=>say(t("r_rendering",{i,n:total})));
@@ -22215,11 +22267,11 @@ document.querySelector(".lang").addEventListener("click",e=>{
   setTimeout(()=>{ if(!RECS.length && !drvOn()) openData(); }, 300);
 })();
 </script>
-<script src="../dashboard/drive.js?v=641"></script>
-<script src="../dashboard/sync-adapter.js?v=641"></script>
-<script src="../dashboard/report.js?v=641"></script>
-<script src="../dashboard/reliability.js?v=641"></script>
-<script src="../dashboard/day-summary.js?v=641"></script>
+<script src="../dashboard/drive.js?v=642"></script>
+<script src="../dashboard/sync-adapter.js?v=642"></script>
+<script src="../dashboard/report.js?v=642"></script>
+<script src="../dashboard/reliability.js?v=642"></script>
+<script src="../dashboard/day-summary.js?v=642"></script>
 <script>
 /* THE CLOSED FILTER SAYS WHAT IS CHOSEN. A dropdown narrower than its option
    text ellipsises ("All t…", audit of 2026-10-01). Between 1331 and 1500 px
@@ -22709,7 +22761,7 @@ html.cmwkOn .cmwk{display:inline-flex}
   if(!document.getElementById("fRange")) return;
   const $$=id=>document.getElementById(id);
   const st=document.createElement("span"); st.className="cmwk"; st.id="cmWk"; st.setAttribute("role","group");
-  st.innerHTML='<button type="button" class="cmwka" data-d="-1">‹</button><button type="button" class="cmwkn" aria-haspopup="menu" aria-expanded="false"></button><button type="button" class="cmwka" data-d="1">›</button>';
+  st.innerHTML='<button type="button" class="cmwka" data-d="-1" aria-label="'+t("wk_prev")+'">‹</button><button type="button" class="cmwkn" aria-haspopup="menu" aria-expanded="false"></button><button type="button" class="cmwka" data-d="1" aria-label="'+t("wk_next")+'">›</button>';
   const [bP,bN,bX]=st.children;
   const pop=document.createElement("div"); pop.className="cmwkpop"; pop.hidden=true; pop.setAttribute("role","menu"); document.body.appendChild(pop);
   const tag=w=>t("wk_tag",{n:w}), dm=d=>{ const x=cmWkIso(d); return x.slice(8,10)+"."+x.slice(5,7); };

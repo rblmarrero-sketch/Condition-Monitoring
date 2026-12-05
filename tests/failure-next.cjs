@@ -55,6 +55,11 @@ const srv = http.createServer((q, r) => {
   fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); r.end(); } else { r.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }); r.end(d); } });
 });
 const FLEET = JSON.parse(fs.readFileSync(path.join(__dirname, 'fleet-fixture.json'), 'utf8'));
+/* dashboard-next opens on a 90-day window counted back from today, and this snapshot has fixed dates: shift them all by
+   one number of days so the newest record is today and the spread is what it was (see data-window-next.cjs). */
+{ const newest = FLEET.reduce((m, r) => (r.date > m ? r.date : m), '0000-00-00');
+  const shift = Math.round((Date.parse(new Date().toISOString().slice(0, 10)) - Date.parse(newest)) / 864e5);
+  FLEET.forEach(r => { r.date = new Date(Date.parse(r.date) + shift * 864e5).toISOString().slice(0, 10); }); }
 
 const readFailure = async p => {
   await p.evaluate(() => { location.hash = '#failure'; });
@@ -65,7 +70,10 @@ const readFailure = async p => {
   const causeN = await paretoCounts('#paretoCause');
   const isoN = await paretoCounts('#paretoIso');
   const affRows = await p.$$eval('#failAffTbl tbody tr', rs => rs.filter(r => !r.querySelector('td.empty')).length).catch(() => 0);
-  return { defectN, causeN, isoN, affRows };
+  /* The machines the findings belong to, asked of the page: dashboard-next lists the FINDINGS and the classic page lists
+     these machines, so the same machines is the thing both must agree on. */
+  const affUnits = await p.evaluate(() => { try { return new Set(findings(filtered()).map(x => x.r.equip)).size; } catch (e) { return 0; } });
+  return { defectN, causeN, isoN, affRows, affUnits };
 };
 
 (async () => {
@@ -102,8 +110,10 @@ const readFailure = async p => {
      `next=${JSON.stringify(next.causeN)} dashboard=${JSON.stringify(baseline.causeN)}`);
   ok('Pareto (ISO 14224 mechanism) counts match', JSON.stringify(next.isoN) === JSON.stringify(baseline.isoN),
      `next=${JSON.stringify(next.isoN)} dashboard=${JSON.stringify(baseline.isoN)}`);
-  ok('Affected equipment row count matches', next.affRows === baseline.affRows,
-     `next=${next.affRows} dashboard=${baseline.affRows}`);
+  /* A recorded design difference (dashboard-next lists findings at finding level, the classic page one row per machine),
+     which a 25-row pager used to hide: since build 628 both draw every row. They must cover the same machines. */
+  ok('Affected equipment covers the same machines', next.affUnits === baseline.affRows && baseline.affRows > 0,
+     `next=${next.affUnits} machines (${next.affRows} finding rows drawn) dashboard=${baseline.affRows} machines`);
 
   /* ── the Pareto carries a cumulative-share column (brief §13) ──────────── */
   const cum = await n.$$eval('#paretoDefect .cum', els => els.map(e => e.textContent.trim()));
