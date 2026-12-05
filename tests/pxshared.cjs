@@ -158,7 +158,7 @@ const STUB = `(function(){ if(window.PXTools) return;
       CMDrive.putMedia = mp; CMDrive.saveEdit = se; return ev;
     });
     ok(speed.saveStart < speed.upEnd, "the edit is sent while the picture is still going up", `save began ${Math.round(speed.saveStart - speed.upStart)} ms after the upload began, upload took ${Math.round(speed.upEnd - speed.upStart)} ms`);
-    ok(Math.max(speed.w, speed.h) === 1600, "a 3200 px picture is stored at 1600 px", speed.w + "x" + speed.h);
+    ok(Math.max(speed.w, speed.h) === 1280, "a 3200 px picture is stored at 1280 px", speed.w + "x" + speed.h);
     ok(speed.bytes < speed.srcBytes, "  and is smaller than what the editor made", speed.bytes + " < " + speed.srcBytes);
 
     console.log("\n5c. A PICTURE THAT FAILS TO LAND TAKES THE EDIT BACK OUT OF THE SERVER TOO");
