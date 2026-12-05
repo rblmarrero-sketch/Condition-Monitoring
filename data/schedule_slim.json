@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T02:17:51+00:00",
+  "generated": "2026-12-05T02:37:49+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -2526,6 +2526,24 @@
       "cls": "AT",
       "comp": "",
       "desc": "General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-10",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-10",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023961",
+      "equip": "TK133",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "1000h service",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-10",
       "type": "1000 Hours service Planned",
