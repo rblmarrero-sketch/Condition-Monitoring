@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T04:28:04+00:00",
+  "generated": "2026-12-05T04:43:16+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6919,7 +6919,7 @@ window.CM_WO_DATA = {
       "system": "GR016.DRS.FUE (Fuel System / Топливная система)",
       "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
       "descr": "Воздух в топливной системе",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -6950,6 +6950,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024093"
+    },
+    {
+      "asset": "CR006",
+      "defect": "DD-00018061",
+      "raised": "2026-12-05",
+      "system": "CR006.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Отказ блока дополнительных контактов в цепи главного конвейера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-024188"
     },
     {
       "asset": "LV070",
