@@ -326,9 +326,14 @@
       b.onclick = function (e) { e.stopPropagation(); set(!b.classList.contains('open')); };
     });
   }
-  function card(k, v, s, info, cls, go) {
+  function card(k, v, s, info, cls, go, full) {
     return '<div class="kpi ' + (cls || '') + '"' + (go ? ' role="button" tabindex="0" data-cgo="' + E(go) + '"' : '') + '><span class="hd"><span class="k">' + E(k) + tip(info) + '</span></span>'
-      + '<span class="v">' + E(v) + '</span><span class="s">' + E(s) + '</span></div>';
+      + '<span class="v">' + E(v) + '</span><span class="s"' + (full ? ' title="' + E(full) + '"' : '') + '>' + E(s) + '</span></div>';
+  }
+  /* A work order can cover five round types; a card line is for the first and how many more, the whole list on its title. */
+  function nextRounds(r) {
+    var all = String((r && r.info && r.info.label) || '').split(' / ').filter(Boolean);
+    return { all: all.join(' / '), short: all.length > 1 ? all[0] + ' +' + (all.length - 1) : (all[0] || '') };
   }
   function dmy(d) { var p = String(d || '').slice(0, 10).split('-'); return p.length === 3 ? p[2] + '.' + p[1] + '.' + p[0] : String(d || ''); }
   function num(n) { return Number(n || 0).toLocaleString('en-US'); }
@@ -391,8 +396,8 @@
         L('Findings graded 3–5 on this machine whose action is not closed.', 'Замечания 3–5 на этой единице, действие по которым не закрыто.'), worst >= 5 ? 'hot' : (worst >= 3 ? 'warnv' : ''))
       + card(L('1C defects open', 'Дефекты 1С открыты'), num(ds.length), ds.length ? ds.slice(0, 2).map(function (d) { return d.defect; }).join(' · ') + (ds.length > 2 ? ' …' : '') : L('none open in 1C', 'в 1С нет открытых'),
         L('Defects raised in 1C for this machine that are not completed (Defects raised).', 'Дефекты 1С по этой единице, которые не выполнены (вкладка «Дефекты»).'), '', ds.length ? 'cmwo' : '')
-      + card(L('Next 1C PM', 'Следующее ТО 1С'), next ? dmy(next.w.planStart) : '–', next ? [next.w.woNumber || '', next.info && next.info.label || ''].filter(Boolean).join(' · ') : L('no open PM work order', 'нет открытого наряда ТО'),
-        L('The earliest open 1C PM work order for this machine (Plan vs Actual).', 'Ближайший открытый наряд ТО 1С по этой единице (План / факт).'), next && String(next.w.planStart) < t0 ? 'hot' : '');
+      + card(L('Next 1C PM', 'Следующее ТО 1С'), next ? dmy(next.w.planStart) : '–', next ? [next.w.woNumber || '', nextRounds(next).short].filter(Boolean).join(' · ') : L('no open PM work order', 'нет открытого наряда ТО'),
+        L('The earliest open 1C PM work order for this machine (Plan vs Actual).', 'Ближайший открытый наряд ТО 1С по этой единице (План / факт).'), next && String(next.w.planStart) < t0 ? 'hot' : '', '', next ? [next.w.woNumber || '', nextRounds(next).all].filter(Boolean).join(' · ') : '');
     wireTips(el);
     wireGo(el, function (go) { try { var q = document.getElementById('fQ'); if (q) { q.value = U; q.dispatchEvent(new Event('input', { bubbles: true })); } showTab(go); } catch (e) {} });
     return { open: open.length, defects: ds.length, last: last ? last.date : '', next: next ? next.w.planStart : '' };

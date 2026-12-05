@@ -6976,3 +6976,14 @@ page's own editor opens that editor. `__seed` resets the server between pages, b
 rightly there when the second loads. It fails 12+ checks on build 639. The site's real editor was run against both pages
 in a headless browser (it opens, draws, returns a 330 kB JPEG), but one real edit, save and reopen on a desk is what
 confirms it end to end.
+
+**THE SHARED EDITOR'S FOLLOW-UPS (build 642).** Three loose ends of builds 640-641, closed. (1) An edited
+photograph whose stored picture cannot be fetched is SAID, not shown as the original: `pxLost` flashes
+`px_lost` ("N edited photograph(s) could not be loaded; the original is shown"), and `pxDeriveAll` returns the
+count so a report's status line says `px_lost_rpt`. (2) A turn and a crop made in the page's own editor
+reopen in the shared one (`pxSharedFromOld`: both turn clockwise from the picture's own size; the crop is
+fractions of the turned frame here and pixels of it there). A straightening angle or marks have no exact
+counterpart, so those still open the old editor and nothing is guessed. The preferred flag is kept through a
+shared-editor save. (3) `tests/lint.cjs` reads `dashboard-next/index.html` too, and found its week stepper's
+arrows (`‹ ›`) with no accessible name in the markup (the label was set only at runtime). `tests/pxshared.cjs`
+§6b/§7 cover (1) and (2) on both pages.

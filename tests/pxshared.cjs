@@ -38,7 +38,8 @@ const STUB = `(function(){ if(window.PXTools) return;
     await ctx.addInitScript(u => { try { localStorage.setItem("cm_drive_url", u); } catch (e) {} }, `http://127.0.0.1:${PORT}/exec`);
     const p = await ctx.newPage();
     const errs = []; p.on("pageerror", e => errs.push(e.message));
-    await p.route("**/site/px-tools.js*", r => r.fulfill({ contentType: "text/javascript", body: STUB }));
+    /* The page asks for the site's editor only under /cm/ or on the Firebase host, so on this server the stub is put in before the page runs, as the site's script would have. */
+    await ctx.addInitScript(STUB);
     await p.goto(URL, { waitUntil: "load" }); await p.waitForTimeout(1800);
     await p.evaluate(BUNDLED + "()"); await p.waitForTimeout(600);
     await p.evaluate(() => { try { localStorage.setItem("cm_dash_who", "Test Editor"); localStorage.removeItem("px_tools"); } catch (e) {} });
@@ -181,13 +182,51 @@ const STUB = `(function(){ if(window.PXTools) return;
     await openPhoto(); await p.waitForTimeout(500);
     await p.evaluate(() => document.querySelector("#drwBody [data-i]").click()); await p.waitForTimeout(700);
     await p.evaluate(({ rk, name }) => {
-      edits[rk] = Object.assign({}, edits[rk], { media: { [name]: { rot: 90, straighten: 0, crop: null, caption: "", preferred: 0, marks: null, src: name, by: "x", at: new Date().toISOString(), v: 1, hist: [] } } });
+      edits[rk] = Object.assign({}, edits[rk], { media: { [name]: { rot: 90, straighten: 4, crop: null, caption: "", preferred: 0, marks: null, src: name, by: "x", at: new Date().toISOString(), v: 1, hist: [] } } });
       window.__opens = []; pxRecipe = pxGet(rk, name); pxDraft = pxNorm(pxRecipe);
     }, t0);
     await p.waitForFunction(() => typeof pxOrigSrc === "string" && pxOrigSrc && lbCtx, null, { timeout: 8000 });
     await p.evaluate(() => pxOpenPanel()); await p.waitForTimeout(300);
     const o3 = await p.evaluate(() => ({ n: window.__opens.length, panel: !document.getElementById("pxPanel").classList.contains("hidden") }));
-    ok(o3.n === 0 && o3.panel, "a rotated photograph opens the page's own editor, which can carry it");
+    ok(o3.n === 0 && o3.panel, "a straightened photograph opens the page's own editor, which can carry it");
+
+    console.log("\n6b. A TURN AND A CROP MADE IN THE PAGE'S OWN EDITOR REOPEN IN THE SHARED ONE, EXACTLY");
+    await p.evaluate(({ rk, name }) => {
+      edits[rk] = Object.assign({}, edits[rk], { media: { [name]: { rot: 90, straighten: 0, crop: { x: 0.1, y: 0.2, w: 0.5, h: 0.4 }, caption: "Old words", preferred: 1, marks: null, src: name, by: "x", at: new Date().toISOString(), v: 1, hist: [] } } });
+      window.__opens = []; pxRecipe = pxGet(rk, name); pxDraft = pxNorm(pxRecipe);
+    }, t0);
+    await p.evaluate(() => { document.getElementById("pxPanel").classList.add("hidden"); });
+    await p.evaluate(() => pxOpenPanel()); await p.waitForTimeout(1500);
+    const o4 = await p.evaluate(async () => {
+      const o = window.__opens[0] || null; if (!o) return { n: 0 };
+      const dim = await new Promise(r => { const i = new Image(); i.onload = () => r([i.naturalWidth, i.naturalHeight]); i.src = o.src; });
+      return { n: window.__opens.length, rec: o.recipe && o.recipe.rec, dim, panel: !document.getElementById("pxPanel").classList.contains("hidden") };
+    });
+    ok(o4.n === 1 && !o4.panel, "it opens the shared editor, not the old panel");
+    const bw = o4.dim && o4.dim[1], bh = o4.dim && o4.dim[0];       // a quarter turn swaps width and height
+    ok(o4.rec && o4.rec.rot === 90 && !o4.rec.flip, "the turn is carried", JSON.stringify(o4.rec && { rot: o4.rec.rot, flip: o4.rec.flip }));
+    ok(o4.rec && o4.rec.crop && o4.rec.crop.x === Math.round(bw * 0.1) && o4.rec.crop.y === Math.round(bh * 0.2)
+       && o4.rec.crop.w === Math.round(bw * 0.5) && o4.rec.crop.h === Math.round(bh * 0.4), "the crop is the same rectangle, in pixels of the turned frame", JSON.stringify(o4.rec && o4.rec.crop) + " of " + bw + "x" + bh);
+    ok(o4.rec && o4.rec.cap && o4.rec.cap.en === "Old words", "the caption is carried");
+    await p.evaluate(() => { window.__opens = []; });
+    const saved6 = await p.evaluate(async ({ rk, name }) => {
+      const c = document.createElement("canvas"); c.width = 40; c.height = 30; c.getContext("2d").fillRect(0, 0, 40, 30);
+      await window.__cfg.onSave({ b64: c.toDataURL("image/jpeg"), recipe: { v: 1, rec: { rot: 90 } }, caption: { en: "Old words", ru: "" } });
+      const r = pxGet(rk, name); return { px2: !!(r && r.px2 && r.px2.file), preferred: r && r.preferred, histRot: r && r.hist && r.hist.length && r.hist[r.hist.length - 1].rot };
+    }, t0);
+    ok(saved6.px2 && saved6.histRot === 90, "saving there keeps the old edit in its history", JSON.stringify(saved6));
+    ok(saved6.preferred === 1, "and the photograph stays the preferred one", String(saved6.preferred));
+
+    console.log("\n7. AN EDITED PICTURE THAT CANNOT BE FETCHED IS SAID");
+    const lost = await p.evaluate(async ({ rk, name }) => {
+      const rec = RECS.find(r => ekOf(r) === rk);
+      edits[rk] = Object.assign({}, edits[rk], { media: { [name]: Object.assign({}, PX_BLANK, { px2: { file: "gone.px2-zzz.jpg", rec: null, cap: { en: "", ru: "" }, v: 1 }, src: name, by: "x", at: new Date().toISOString(), v: 1, hist: [] }) } });
+      PXD.delete(pxKey(name)); PXLOST.clear(); const fl = document.getElementById("syncFlash"); if (fl) fl.classList.remove("on");
+      const n = await pxDeriveAll([rec]);
+      return { n, flash: fl && fl.classList.contains("on") && fl.textContent };
+    }, t0);
+    ok(lost.n >= 1, "a report is told how many it could not load", String(lost.n));
+    ok(/could not be loaded/.test(lost.flash || ""), "the screen says so", String(lost.flash));
 
     ok(errs.length === 0, "no script errors", errs.join(" | "));
     await ctx.close();

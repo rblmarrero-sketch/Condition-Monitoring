@@ -164,6 +164,9 @@ const ok = (n, c, d) => { console.log((c ? '  PASS  ' : '  FAIL  ') + n + (d !==
   ok('"Additional" keeps every photograph, shows each and offers another', mph.extra === 2 && mph.thumbs === 2 && /Add another/.test(mph.add), JSON.stringify(mph));
 
   const leave = await m.evaluate(async () => {
+    /* Plant the schedule: a live 1C order open for this machine stamps the new round's first position
+       with its work order, which is a position and not a leftover of the discarded round. */
+    SCHED = { generated: new Date().toISOString(), byUnit: {} };
     const s = document.getElementById('typeSel'); const n0 = Object.keys(draft.positions).length;
     s.value = 'FC'; s.dispatchEvent(new Event('change'));
     await new Promise(r => setTimeout(r, 150));

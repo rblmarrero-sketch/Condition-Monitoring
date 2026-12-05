@@ -75,7 +75,9 @@ const srv = http.createServer((q, r) => {
     ok('"Overdue" opens Plan vs Actual on overdue orders', pa.tab === 'planact' && pa.w === 'over', JSON.stringify(pa));
     await p.evaluate(() => showTab('sync', true)); await p.waitForTimeout(600);
     const cmp = await p.evaluate(() => { const c = document.getElementById('cfCompare'); return c ? c.querySelectorAll('tbody tr').length : 0; });
-    ok('Data & Sync shows the old rule beside the new rule (5 rows since build 630)', cmp === 5, cmp);
+    /* The card is a one-week check (CMP_UNTIL in cm-flow.js, 2026-11-23): shown with its five rows until then, removed after. */
+    const cardOn = new Date().toISOString().slice(0, 10) <= '2026-11-23';
+    ok(cardOn ? 'Data & Sync shows the old rule beside the new rule (5 rows since build 630)' : 'the old-rule card has gone, as planned, after 23.11.2026', cmp === (cardOn ? 5 : 0), cmp);
     await p.evaluate(() => { lang = 'ru'; showTab('overview', true); renderAll(); }); await p.waitForTimeout(300);
     const ru = await p.evaluate(() => document.getElementById('kpis').textContent);
     ok('Russian labels', /Просрочено/.test(ru) && /Не оформлено в 1С/.test(ru) && !/Overdue|Not raised/.test(ru));
