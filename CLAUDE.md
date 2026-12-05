@@ -6999,3 +6999,5 @@ Aged tests: fixed "future" due dates that have passed (`ops4`, as `rptfleet` bef
 position (`sweep614`: plant `SCHED`), and the old-rule card that was designed to go on 23.11 (`cmflow`). dashboard-next's Affected
 equipment lists findings and the classic page lists machines: a recorded difference (`docs/dashboard-next-parity.md`), and
 `failure-next` now checks the two cover the same machines. Still silent: `eq1c.cjs` asserts nothing (not looked at).
+
+**AN EDITED PHOTOGRAPH FILLS ITS TILE LIKE EVERY OTHER (build 643, Rickie 05.12.2026 "the middle photo i edited ... the report did not fit. the other photos fit").** Build 641 fitted a photograph edited in the shared editor INSIDE its square (`CMR.keepWhole`), which left white bars above and below it on a board whose other tiles were filled. `dashboard/report.js` no longer calls `keepWhole` (the function stays in the engine, tested by `tests/pxwhole.cjs`); an edited frame is cropped to the tile like the rest, so a mark near an edge can be clipped. To control what is kept, crop to a square in the editor. `tests/pxshared.cjs` now asserts the engine is not told to print it whole.

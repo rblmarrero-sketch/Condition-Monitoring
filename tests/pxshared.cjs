@@ -112,7 +112,7 @@ const STUB = `(function(){ if(window.PXTools) return;
     }, t0);
     ok(wiring.whole === true && !wiring.shownIsOrig, "the edited photograph is marked whole once its stored picture is showing");
     ok(wiring.built === true, "the report builds", String(wiring.built));
-    ok(wiring.told, "  and the report engine is told to print that picture whole, not cropped to the tile", "told " + wiring.n);
+    ok(!wiring.told, "  and the report prints it like every other photograph (fills its tile), not fitted inside with white bars", "told " + wiring.n);
 
     console.log("\n4. REOPENING GIVES THE EDITOR ITS OWN RECIPE, ON THE ORIGINAL");
     await p.evaluate(() => { window.__opens = []; });
