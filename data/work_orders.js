@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T16:32:51+00:00",
+  "generated": "2026-12-05T16:47:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6588,6 +6588,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024208"
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00018087",
+      "raised": "2026-12-06",
+      "system": "TK033.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отсутствие подъема кузова",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024209"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00018073",
       "raised": "2026-12-06",
@@ -6695,13 +6708,26 @@ window.CM_WO_DATA = {
       "asset": "LV058",
       "defect": "DD-00018082",
       "raised": "2026-12-06",
-      "system": "LV058.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
-      "descr": "ДВС не  греется",
+      "system": "LV058.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ошибка ABS",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "DZ007",
+      "defect": "DD-00018086",
+      "raised": "2026-12-06",
+      "system": "DZ007.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Залом 1 болта замка левой гусеничной ленты",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -6820,6 +6846,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024174"
+    },
+    {
+      "asset": "TK032",
+      "defect": "DD-00018065",
+      "raised": "2026-12-05",
+      "system": "TK032.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "ДВС замена сальника лобовой крышки двигателя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024192"
     },
     {
       "asset": "EX004",
@@ -6997,7 +7036,7 @@ window.CM_WO_DATA = {
       "system": "CR004.CH.CV (Conveyor / Конвейер)",
       "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
       "descr": "Износ подшипника приводного барабана конвейера-питателя",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
@@ -7184,19 +7223,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024092"
-    },
-    {
-      "asset": "TK032",
-      "defect": "DD-00018065",
-      "raised": "2026-12-05",
-      "system": "TK032.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "ДВС замена сальника лобовой крышки двигателя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024192"
     },
     {
       "asset": "EX005",
@@ -83616,8 +83642,8 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-09-08T00:00:00",
       "planEnd": "2026-09-08",
       "actualStart": "2026-09-08",
-      "actualStartDt": "2026-09-08T00:00:00",
-      "actualEnd": "2026-09-08"
+      "actualStartDt": "2026-09-08T03:00:00",
+      "actualEnd": "2026-09-09"
     },
     {
       "equip": "CD010",
