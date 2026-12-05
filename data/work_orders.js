@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-05T01:32:57+00:00",
+  "generated": "2026-12-05T01:46:28+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6677,6 +6677,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024105"
+    },
+    {
+      "asset": "DZ014",
+      "defect": "DD-00018049",
+      "raised": "2026-12-05",
+      "system": "DZ014.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.01 Short circuiting / Короткое замыкание",
+      "descr": "замкнуло тумблер света",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024175"
     },
     {
       "asset": "BS015",
@@ -14479,6 +14492,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023217"
     },
     {
+      "asset": "TK044",
+      "defect": "DD-00017405",
+      "raised": "2026-11-24",
+      "system": "TK044.OC.CO (Console / Консоль)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Требуется замена кнопки освещения салона",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024030"
+    },
+    {
       "asset": "GR003",
       "defect": "DD-00017380",
       "raised": "2026-11-24",
@@ -14505,6 +14531,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023219"
     },
     {
+      "asset": "TK044",
+      "defect": "DD-00017406",
+      "raised": "2026-11-24",
+      "system": "TK044.CH.BED (Bed / Кузов)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется регулировка боковых направляющих кузова",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024031"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00017408",
+      "raised": "2026-11-24",
+      "system": "TK044.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Выхлопные газы поступают в кабину",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024032"
+    },
+    {
       "asset": "TK109",
       "defect": "DD-00017439",
       "raised": "2026-11-24",
@@ -14529,6 +14581,19 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-023228"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00017409",
+      "raised": "2026-11-24",
+      "system": "TK044.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Требуется доп.освещения заднего хода",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024033"
     },
     {
       "asset": "TK091",
@@ -14979,58 +15044,6 @@ window.CM_WO_DATA = {
       "system": "GE032.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "ТО + проверка после простоя",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017405",
-      "raised": "2026-11-24",
-      "system": "TK044.OC.CO (Console / Консоль)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Требуется замена кнопки освещения салона",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017409",
-      "raised": "2026-11-24",
-      "system": "TK044.ELS.WH (Wiring Harness / Жгут проводов)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Требуется доп.освещения заднего хода",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017408",
-      "raised": "2026-11-24",
-      "system": "TK044.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Выхлопные газы поступают в кабину",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017406",
-      "raised": "2026-11-24",
-      "system": "TK044.CH.BED (Bed / Кузов)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется регулировка боковых направляющих кузова",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -117445,6 +117458,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-01"
     },
     {
+      "equip": "FL002",
+      "cls": "GEN",
+      "woNumber": "WO-023993",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "1000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-09",
+      "planStartDt": "2026-12-09T00:00:00",
+      "planEnd": "2026-12-09",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "FL003",
       "cls": "GEN",
       "woNumber": "GD-001901",
@@ -130042,6 +130074,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-11-26"
     },
     {
+      "equip": "GE110",
+      "cls": "GEN",
+      "woNumber": "WO-023986",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-09",
+      "planStartDt": "2026-12-09T00:00:00",
+      "planEnd": "2026-12-09",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GE111",
       "cls": "GEN",
       "woNumber": null,
@@ -136527,6 +136578,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-10-27",
       "actualStartDt": "2026-10-27T07:00:00",
       "actualEnd": "2026-10-27"
+    },
+    {
+      "equip": "HX055",
+      "cls": "GEN",
+      "woNumber": "WO-023971",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-09",
+      "planStartDt": "2026-12-09T00:00:00",
+      "planEnd": "2026-12-09",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "HX058",
@@ -153020,7 +153090,7 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-13",
