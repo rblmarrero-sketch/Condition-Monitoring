@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T00:22:50+00:00",
+  "generated": "2026-12-06T00:37:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6640,19 +6640,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024209"
     },
     {
-      "asset": "DZ007",
-      "defect": "DD-00018088",
-      "raised": "2026-12-06",
-      "system": "DZ007.CH.TRK (Tracks / Гусеницы)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замок гусеничной ленты (залом, сварочные работы)",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024210"
-    },
-    {
       "asset": "DZ002",
       "defect": "DD-00018109",
       "raised": "2026-12-06",
@@ -6664,6 +6651,19 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-024221"
+    },
+    {
+      "asset": "DZ007",
+      "defect": "DD-00018088",
+      "raised": "2026-12-06",
+      "system": "DZ007.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замок гусеничной ленты (залом, сварочные работы)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024210"
     },
     {
       "asset": "DR007",
