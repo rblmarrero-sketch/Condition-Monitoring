@@ -8,15 +8,15 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Condition">
 <title>Condition Monitoring — Field Capture</title>
-<link rel="manifest" href="manifest.webmanifest?v=645">
+<link rel="manifest" href="manifest.webmanifest?v=646">
 <!-- iOS does not read the manifest for "Add to Home Screen". Without an
      apple-touch-icon it puts a screenshot of the page on the home screen,
      which is unrecognisable at icon size and looks like a bookmark rather
      than an app. Same file the manifest uses; iOS wants 180×180 and will
      scale 192 without complaint. -->
-<link rel="apple-touch-icon" href="icon-192.png?v=645">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=645">
-<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png?v=645">
+<link rel="apple-touch-icon" href="icon-192.png?v=646">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=646">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png?v=646">
 <!--
   Truck Inspection — mobile CAPTURE app (offline-first) for NHL TR60 dump trucks.
   Three types via the dropdown: Magnetic Plug (MP) · Filter Cut (FC) · Inspection (INSP).
@@ -3009,17 +3009,17 @@ window.addEventListener("error", function (ev) {
   }
 })();
 </script>
-<script src="native.js?v=645"></script>
-<script src="upload-defaults.js?v=645"></script>
-<script src="hme.js?v=645"></script>
-<script src="mp-fc.js?v=645"></script>
-<script src="rtw.js?v=645"></script>
-<script src="hme-cascade.js?v=645"></script>
-<script src="assets.js?v=645"></script>
-<script src="equip1c.js?v=645"></script>
-<script src="temp-limits.js?v=645"></script>
-<script src="normalize.js?v=645"></script>
-<script src="terms.js?v=645"></script>
+<script src="native.js?v=646"></script>
+<script src="upload-defaults.js?v=646"></script>
+<script src="hme.js?v=646"></script>
+<script src="mp-fc.js?v=646"></script>
+<script src="rtw.js?v=646"></script>
+<script src="hme-cascade.js?v=646"></script>
+<script src="assets.js?v=646"></script>
+<script src="equip1c.js?v=646"></script>
+<script src="temp-limits.js?v=646"></script>
+<script src="normalize.js?v=646"></script>
+<script src="terms.js?v=646"></script>
 <!-- BOOT-SAFE. The dictionary is a file, and a file can fail to arrive: a
      phone's very first load on a one-bar link got index.html and nothing
      else, the language table below then read TERMS.en at load, the main
@@ -3038,25 +3038,25 @@ if (!window.TERMS) {
   })();
 }
 </script>
-<script src="grade.js?v=645"></script>
-<script src="edits.js?v=645"></script>
-<script src="due.js?v=645"></script>
-<script src="wear.js?v=645"></script>
-<script src="wear-figs.js?v=645"></script>
-<script src="wear-map.js?v=645"></script>
-<script src="machine-photos.js?v=645"></script>
-<script src="machine-fig.js?v=645"></script>
-<script src="get.js?v=645"></script>
-<script src="points.js?v=645"></script>
-<script src="uc-points.js?v=645"></script>
-<script src="inspect-guide.js?v=645"></script>
-<script src="get-figs.js?v=645"></script>
-<script src="body-points.js?v=645"></script>
-<script src="body-map.js?v=645"></script>
-<script src="lube.js?v=645"></script>
-<script src="lube-overrides.js?v=645"></script>
-<script src="lube2027.js?v=645"></script>
-<script src="report-core.js?v=645"></script>
+<script src="grade.js?v=646"></script>
+<script src="edits.js?v=646"></script>
+<script src="due.js?v=646"></script>
+<script src="wear.js?v=646"></script>
+<script src="wear-figs.js?v=646"></script>
+<script src="wear-map.js?v=646"></script>
+<script src="machine-photos.js?v=646"></script>
+<script src="machine-fig.js?v=646"></script>
+<script src="get.js?v=646"></script>
+<script src="points.js?v=646"></script>
+<script src="uc-points.js?v=646"></script>
+<script src="inspect-guide.js?v=646"></script>
+<script src="get-figs.js?v=646"></script>
+<script src="body-points.js?v=646"></script>
+<script src="body-map.js?v=646"></script>
+<script src="lube.js?v=646"></script>
+<script src="lube-overrides.js?v=646"></script>
+<script src="lube2027.js?v=646"></script>
+<script src="report-core.js?v=646"></script>
 <!-- jsQR, qrcode, jsPDF and html2canvas are fetched on the tap that needs
      them; see loadLib(). The service worker precaches all four at install,
      so that tap resolves from cache and works with no signal. -->
@@ -3286,7 +3286,7 @@ const I18N = {
     src_t_photo:"Add a photograph", src_t_video:"Add a video",
     src_take:"📷 Take one now", src_record:"🎥 Record one now",
     src_gallery:"🖼 Choose from the gallery", src_cancel:"Not now",
-    gal_full_t:"Not everything fitted", gal_full_b:"{n} of the files you chose were left out. A position holds up to {p} photographs and one video clip.",
+    gal_full_t:"Not everything fitted", gal_full_b:"{n} of the files you chose were left out. A position holds one video clip.",
     gal_odd_t:"Kept, but not in the usual format",
     gal_odd_b:"{n} photograph(s) could not be converted to the standard format on this phone, so they were kept exactly as they are ({names}). They may not display in the office. Taking the shot with the camera button here always works.",
     gal_odd_heic:"{n} photograph(s) are in Apple's HEIC format and this phone cannot convert them ({names}). They were kept as they are, but the office may not be able to open them. Either take the shot with the camera button here, or set iPhone Settings \u2192 Camera \u2192 Formats to \u201cMost Compatible\u201d.",
@@ -3297,7 +3297,7 @@ const I18N = {
     video_odd_own:"This phone handed the app a video clip and then could not read it back ({names}). It has been kept, but it may not survive to the upload. Record it again with the video button here — that copy is held by the app itself and cannot be reclaimed by the phone.",
     verify_fail_t:"Saved — but retake this now",
     verify_fail_b:"{x} is saved and queued. Checking it back just now found {n} photograph(s) that can no longer be read on this phone: {names}. This can happen quietly after saving, with no warning at the time — which is why it is being said now instead of after you leave. Retake it while you are still at the machine; it may not be recoverable once you go.",
-    media_hint:"Up to {p} photos + 1 video (max {s} sec).", media_empty:"No photos yet.",
+    media_hint:"Any number of photos + 1 video (max {s} sec).", media_empty:"No photos yet.",
     media_photo_n:"Photo {n}", media_del:"Remove",
     m_oops_t:"That did not work",
     mic_title:"Dictate", reload_title:"Reload the app", back_title:"Back",
@@ -3393,7 +3393,7 @@ const I18N = {
     fir_def_t:"1C defect", fir_def_q:"Search defect number, unit or system", fir_def_none:"No 1C defect matches. A FIR starts from a defect already raised in 1C.",
     fir_def_use:"Use {d}", fir_def_manual:"Not in this phone's list yet (it refreshes hourly). Unit:", fir_def_change:"Change",
     fir_def_list:"{n} defect(s) of the last 60 days, P1 and P2 first", fir_unit_ph:"Unit, e.g. TK148",
-    fir_photos_t:"Photographs", fir_photos_s:"They go straight into the FIR's photo section. Up to {n}.",
+    fir_photos_t:"Photographs", fir_photos_s:"They go straight into the FIR's photo section.",
     fir_take:"Take photo", fir_gallery:"From gallery", fir_cap_ph:"What the photo shows",
     fir_note_t:"What was found", fir_note_ph:"Damage, conditions, what was done on site",
     fir_by:"Your name", fir_by_ph:"First and last name", fir_save:"Save for the FIR",
@@ -3412,7 +3412,7 @@ const I18N = {
     ncr_scan_na:"This phone cannot read codes. Type the number from the label; the photo is kept.",
     ncr_scan_cap:"Part label", ncr_dd_t:"1C defect / work order (optional)", ncr_dd_none:"— none —",
     ncr_qty_t:"Defective quantity", ncr_photos_t:"Photographs",
-    ncr_photos_s:"They go into the NCR's photographs. Up to {n}; the office chooses 6 for the report.",
+    ncr_photos_s:"They go into the NCR's photographs; the office chooses 6 for the report.",
     ncr_note_t:"What is wrong", ncr_note_ph:"Supplied vs original: size, marking, damage - with measurements",
     ncr_save:"Save for the NCR", ncr_need_ncr:"Choose the NCR, or switch to New NCR.", ncr_need_part:"Write the part number (or scan the label).",
     ncr_need_unit:"Write the unit, or tick 'No unit'.", ncr_need_ph:"Add at least one photograph or a note.", ncr_need_by:"Write your name.",
@@ -4055,7 +4055,7 @@ const I18N = {
     src_t_photo:"Добавить фото", src_t_video:"Добавить видео",
     src_take:"📷 Снять сейчас", src_record:"🎥 Записать сейчас",
     src_gallery:"🖼 Выбрать из галереи", src_cancel:"Не сейчас",
-    gal_full_t:"Поместилось не всё", gal_full_b:"Не добавлено файлов: {n}. На одну позицию — до {p} фотографий и один видеоролик.",
+    gal_full_t:"Поместилось не всё", gal_full_b:"Не добавлено файлов: {n}. На одну позицию — один видеоролик.",
     gal_odd_t:"Сохранено, но не в обычном формате",
     gal_odd_b:"Не удалось привести к стандартному формату фотографий: {n} ({names}). Они сохранены как есть; в офисе они могут не открыться. Съёмка кнопкой камеры в приложении работает всегда.",
     gal_odd_heic:"Фотографий в формате Apple HEIC: {n} ({names}). Этот телефон не может их преобразовать — они сохранены как есть, но в офисе могут не открыться. Снимайте кнопкой камеры в приложении или переключите на iPhone: Настройки \u2192 Камера \u2192 Форматы \u2192 \u00abНаиболее совместимые\u00bb.",
@@ -4066,7 +4066,7 @@ const I18N = {
     video_odd_own:"Телефон передал приложению видеоролик и тут же не смог прочитать его обратно ({names}). Он сохранён, но может не дойти до выгрузки. Запишите заново кнопкой видео в приложении — такая копия хранится самим приложением, и телефон её не удалит.",
     verify_fail_t:"Сохранено — но переснимите это сейчас",
     verify_fail_b:"{x} сохранён и поставлен в очередь. Проверка прямо сейчас показала: {n} фотограф(ий/ия/ию) больше нельзя прочитать на этом телефоне: {names}. Это может произойти незаметно уже после сохранения, без предупреждения в тот момент — поэтому это говорится сейчас, а не после того как вы уедете. Переснимите, пока вы ещё у машины — после отъезда это может быть невозможно восстановить.",
-    media_hint:"До {p} фото + 1 видео (макс. {s} сек).", media_empty:"Пока нет фото.",
+    media_hint:"Любое число фото + 1 видео (макс. {s} сек).", media_empty:"Пока нет фото.",
     media_photo_n:"Фото {n}", media_del:"Удалить",
     m_oops_t:"Не получилось",
     mic_title:"Диктовать", reload_title:"Перезагрузить приложение", back_title:"Назад",
@@ -4154,7 +4154,7 @@ const I18N = {
     fir_def_t:"Дефект 1С", fir_def_q:"Поиск по номеру дефекта, машине или системе", fir_def_none:"Нет подходящего дефекта 1С. FIR начинается с дефекта, уже заведённого в 1С.",
     fir_def_use:"Выбрать {d}", fir_def_manual:"Его ещё нет в списке телефона (обновляется каждый час). Машина:", fir_def_change:"Изменить",
     fir_def_list:"Дефектов за 60 дней: {n}, сначала P1 и P2", fir_unit_ph:"Машина, напр. TK148",
-    fir_photos_t:"Фотографии", fir_photos_s:"Попадают прямо в раздел фото FIR. Не более {n}.",
+    fir_photos_t:"Фотографии", fir_photos_s:"Попадают прямо в раздел фото FIR.",
     fir_take:"Сделать фото", fir_gallery:"Из галереи", fir_cap_ph:"Что на фото",
     fir_note_t:"Что обнаружено", fir_note_ph:"Повреждение, условия, что сделано на месте",
     fir_by:"Ваше имя", fir_by_ph:"Имя и фамилия", fir_save:"Сохранить для FIR",
@@ -4173,7 +4173,7 @@ const I18N = {
     ncr_scan_na:"Этот телефон не читает коды. Введите номер с этикетки; фото сохранено.",
     ncr_scan_cap:"Этикетка запчасти", ncr_dd_t:"Дефект / заказ-наряд 1С (если есть)", ncr_dd_none:"— нет —",
     ncr_qty_t:"Кол-во дефектных", ncr_photos_t:"Фотографии",
-    ncr_photos_s:"Попадают в фото NCR. Не более {n}; 6 для отчёта выбирает офис.",
+    ncr_photos_s:"Попадают в фото NCR; 6 для отчёта выбирает офис.",
     ncr_note_t:"Что не так", ncr_note_ph:"Поставлено / оригинал: размер, маркировка, повреждение — с замерами",
     ncr_save:"Сохранить для NCR", ncr_need_ncr:"Выберите NCR или переключитесь на «Новый NCR».", ncr_need_part:"Укажите каталожный номер (или отсканируйте этикетку).",
     ncr_need_unit:"Укажите машину или отметьте «Без машины».", ncr_need_ph:"Добавьте хотя бы одно фото или заметку.", ncr_need_by:"Укажите своё имя.",
@@ -6174,7 +6174,8 @@ function applyForm(){ applyRoundSkin();
 
    It is a ceiling, not a target. Nobody photographs a sound roller ten times,
    and the strip only grows for the positions that earn it. */
-const MAX_PHOTOS=10, MAX_VIDEO_SEC=60;
+/* No cap on photographs (05.12.2026, Rickie: "remove limit all, except machine photo slots" - a slot holds one by its own rule). Infinity keeps every "room" / ">=" test below true to itself. */
+const MAX_PHOTOS=Infinity, MAX_VIDEO_SEC=60;
 /* One call, two implementations — see mobile/native.js. In a browser this is
    still the hidden file input below; inside the shell it is the platform
    camera, which keeps the resolution and the orientation the web path loses.
@@ -12271,7 +12272,7 @@ $("pmStartRtwBtn").onclick=()=>{ if(pmInfoRow) rtwPickRow(pmInfoRow); };
    into its photo section, and the office can remove or change them there. A FIR saved again here (Edit in Saved)
    sends what was added; the office keeps its own choice for what it already took.
    Each photograph has its own position key (F1, F2 ...) given once, so removing one never renames the others. */
-const FIR_MAX=6;
+const FIR_MAX=Infinity;
 let firDraft=null, firEditing=null, firSaving=false;
 const firPool=urlPool();
 function firDefects(){ return (SCHED && Array.isArray(SCHED.firDefects)) ? SCHED.firDefects : []; }
@@ -12347,7 +12348,7 @@ function firRender(){
       <input type="text" data-fcap="${esc(ph.key)}" placeholder="${esc(t("fir_cap_ph"))}" value="${esc(ph.cap||"")}"></div>`).join("");
   const full=d.photos.length>=FIR_MAX;
   const body=defHtml+`
-    <div class="fir-card"><h4>${esc(t("fir_photos_t"))} · ${d.photos.length}/${FIR_MAX}</h4>
+    <div class="fir-card"><h4>${esc(t("fir_photos_t"))} · ${d.photos.length}</h4>
       <div class="hint" style="margin:0">${esc(t("fir_photos_s",{n:FIR_MAX}))}</div>
       ${tiles?`<div class="fir-grid">${tiles}</div>`:""}
       <div class="fir-btns"><button type="button" class="btn" id="firTake" ${full?"disabled":""}>📷 ${esc(t("fir_take"))}</button>
@@ -12511,7 +12512,7 @@ $("pmStartFirBtn").onclick=()=>{
    Draft NCR in the register; the NCR document (Word / PDF) is made there, so the phone's report button is hidden.
    One NCR per unit per day per phone (the sidecar is <unit>_<date>_NCR.json); a part with no unit is filed under
    STORE-<part number>, so two store parts the same day are two NCRs. */
-const NCR_MAX=12;
+const NCR_MAX=Infinity;
 let ncrDraft=null, ncrEditing=null, ncrSaving=false;
 const ncrPool=urlPool();
 function ncrList(){ return (SCHED && Array.isArray(SCHED.ncrList)) ? SCHED.ncrList : []; }
@@ -12609,7 +12610,7 @@ function ncrRender(){
       <button type="button" class="x" data-ndel="${esc(ph.key)}" aria-label="${esc(t("media_del"))}">✕</button>
       <input type="text" data-ncap="${esc(ph.key)}" placeholder="${esc(t("fir_cap_ph"))}" value="${esc(ph.cap||"")}"></div>`).join("");
   const full=d.photos.length>=NCR_MAX;
-  h+=`<div class="fir-card"><h4>${esc(t("ncr_photos_t"))} · ${d.photos.length}/${NCR_MAX}</h4>
+  h+=`<div class="fir-card"><h4>${esc(t("ncr_photos_t"))} · ${d.photos.length}</h4>
       <div class="hint" style="margin:0">${esc(t("ncr_photos_s",{n:NCR_MAX}))}</div>
       ${tiles?`<div class="fir-grid">${tiles}</div>`:""}
       <div class="fir-btns"><button type="button" class="btn" id="ncrTake" ${full?"disabled":""}>📷 ${esc(t("fir_take"))}</button>
@@ -16271,7 +16272,7 @@ const DEST_IDS=["gas","mirror","pa","post"];
    same string for a phone set up from scratch; this one is what the one-time
    upgrade moves an existing phone to. */
 const FOLDER_DEFAULT="{TYPE}/{UNIT}/{YYYY-MM-DD}";
-const BUILD="645";
+const BUILD="646";
 /* Eight hundred and fifty kilobytes of the payload is a PDF engine, a QR reader
    and a QR writer. A round of measurements touches none of them, yet every cold
    start waited for all four before the first paint. Fetch them on the tap that

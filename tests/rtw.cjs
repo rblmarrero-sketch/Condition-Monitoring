@@ -183,16 +183,8 @@ const jpg = p => p.evaluate(() => {
   await p.waitForTimeout(300);
   ok('the general-evidence photo is held on the draft', await p.evaluate(() => rtwDraft.general.photos.length) === 1);
 
-  console.log('\n5b. the photo cap says so, the same way addPicked already does for a graded round');
-  /* rtwIntakeFiles broke out of MAX_PHOTOS in silence — addPicked's own cap
-     shows the gal_full_t/gal_full_b dialog the moment a photograph is left
-     out; nothing mirrored that here, so a checklist item photographed past
-     the cap simply had fewer photographs than the inspector took, with
-     nothing on screen ever saying one was dropped. */
+  console.log('\n5b. no photo cap on a checklist item (removed 05.12.2026)');
   const capNo = items[0];
-  /* #rtwPhotoInput has no "multiple" attribute — one file per pick, exactly
-     like the phone's camera capture — so the cap is reached position by
-     position, one photograph filling it and the very next one hitting it. */
   await p.evaluate(no => {
     rtwDraft.items[no].photos = Array.from({ length: 10 }, (_, i) => ({ name: 'pre' + i + '.jpg', dataUrl: 'data:image/jpeg;base64,AA==' }));
   }, capNo);
@@ -203,12 +195,8 @@ const jpg = p => p.evaluate(() => {
   await p.setInputFiles('#rtwPhotoInput', { name: 'onemore.jpg', mimeType: 'image/jpeg', buffer: Buffer.from(bCap, 'base64') });
   await p.waitForTimeout(300);
   const capLen = await p.evaluate(no => rtwDraft.items[no].photos.length, capNo);
-  ok('the cap actually holds — already at 10, the new one is not added', capLen === 10, capLen);
-  const dlgSeen = await p.evaluate(() => document.getElementById('dlg').open);
-  const dlgText = await p.evaluate(() => ({ title: document.getElementById('dlgTitle').textContent, msg: document.getElementById('dlgMsg').textContent }));
-  ok('the phone says so — one left out, not silence', dlgSeen && dlgText.title === 'Not everything fitted' && /\b1\b/.test(dlgText.msg),
-     JSON.stringify(dlgText));
-  if (await p.evaluate(() => document.getElementById('dlg')?.open)) { await p.click('#dlgOk'); await p.waitForTimeout(200); }
+  ok('the eleventh photograph is kept', capLen === 11, capLen);
+  ok('and no "not everything fitted" dialog', !(await p.evaluate(() => document.getElementById('dlg').open)));
 
   console.log('\n6. Release still needs the senior mechanic and a signature');
   ok('Save stays disabled with the checklist complete but nobody named', await p.isDisabled('#rtwSaveBtn'));
