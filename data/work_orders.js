@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T13:57:54+00:00",
+  "generated": "2026-12-06T14:17:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6900,19 +6900,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024206"
     },
     {
-      "asset": "GR009",
-      "defect": "DD-00018110",
-      "raised": "2026-12-06",
-      "system": "GR009.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не работает отопитель салона",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024222"
-    },
-    {
       "asset": "DZ022",
       "defect": "DD-00018111",
       "raised": "2026-12-06",
@@ -6937,6 +6924,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024227"
+    },
+    {
+      "asset": "GR009",
+      "defect": "DD-00018110",
+      "raised": "2026-12-06",
+      "system": "GR009.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает отопитель салона",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024222"
     },
     {
       "asset": "EX011",
@@ -55300,19 +55300,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ009",
-      "defect": "DD-00014013",
-      "raised": "2026-10-04",
-      "system": "DZ009.CH.FR (Frame / Рама)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Разрушение подножки на толкающем брусе",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-019020"
-    },
-    {
-      "asset": "DZ009",
       "defect": "DD-00014015",
       "raised": "2026-10-04",
       "system": "DZ009.DRS.FD (Final Drives / Конечные передачи)",
@@ -55323,6 +55310,19 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": "WO-019021"
+    },
+    {
+      "asset": "DZ009",
+      "defect": "DD-00014013",
+      "raised": "2026-10-04",
+      "system": "DZ009.CH.FR (Frame / Рама)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Разрушение подножки на толкающем брусе",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-019020"
     },
     {
       "asset": "EX009",
