@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T16:45:44+00:00",
+  "generated": "2026-12-06T16:57:38+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -3750,24 +3750,6 @@
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-024251",
-      "equip": "EX010",
-      "cls": "",
-      "comp": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "desc": "Течь РВД пилотного управления в зоне гидрораспределителя",
-      "priority": "P4 Planned (Repair)",
-      "raised": "2026-12-06",
-      "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "hours": null,
-      "plan": "2026-12-07",
-      "status": "Elimination scheduled",
-      "request": "DD-00018123",
-      "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "cause": "Поврежден прокладки",
       "pmStatus": "open",
       "completed": ""
     },
