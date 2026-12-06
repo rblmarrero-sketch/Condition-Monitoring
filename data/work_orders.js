@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T01:52:56+00:00",
+  "generated": "2026-12-06T02:07:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6653,6 +6653,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024221"
     },
     {
+      "asset": "TK133",
+      "defect": "DD-00018114",
+      "raised": "2026-12-06",
+      "system": "TK133.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Пропадает воздух в 1м контуре",
+      "status": "Elimination scheduled",
+      "priority": "P1 Breakdown",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024226"
+    },
+    {
       "asset": "EX011",
       "defect": "DD-00018113",
       "raised": "2026-12-06",
@@ -6871,6 +6884,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00018115",
+      "raised": "2026-12-06",
+      "system": "EX005.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
+      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
+      "descr": "Диагностика и ремонт цепи датчика температуры ДВС",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -58445,8 +58471,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58458,8 +58484,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
