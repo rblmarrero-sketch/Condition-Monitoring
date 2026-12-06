@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T12:07:46+00:00",
+  "generated": "2026-12-06T12:22:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6679,19 +6679,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024218"
     },
     {
-      "asset": "EX005",
-      "defect": "DD-00018076",
-      "raised": "2026-12-06",
-      "system": "EX005.DRS.COO.THS (Thermostat / Термостат)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "греется ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024202"
-    },
-    {
       "asset": "TK088",
       "defect": "DD-00018119",
       "raised": "2026-12-06",
@@ -7262,6 +7249,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024253"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00018076",
+      "raised": "2026-12-06",
+      "system": "EX005.DRS.COO.THS (Thermostat / Термостат)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "греется ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024202"
     },
     {
       "asset": "LV133",
