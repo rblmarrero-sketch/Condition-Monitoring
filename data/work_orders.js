@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T21:30:53+00:00",
+  "generated": "2026-12-06T21:42:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -1560,7 +1560,7 @@ window.CM_WO_DATA = {
       "raised": "2026-11-14",
       "detected": "2026-11-14",
       "planStart": "2026-12-05",
-      "closed": null,
+      "closed": "2026-12-05",
       "asset": "EX012",
       "defect": "DD-00016888",
       "requestNo": "DD-00016888",
@@ -1571,7 +1571,7 @@ window.CM_WO_DATA = {
       "cause": "Задиры/царапины",
       "causeFrom": "wo",
       "descr": "Истирание шланга ЦСС об болт крепление пальца ковша",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
@@ -1767,8 +1767,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-09",
       "detected": "2026-11-09",
-      "planStart": "2026-12-04",
-      "closed": null,
+      "planStart": "2026-12-05",
+      "closed": "2026-12-05",
       "asset": "TK161",
       "defect": "DD-00016578",
       "requestNo": "DD-00016578",
@@ -7069,6 +7069,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024234"
     },
     {
+      "asset": "TK043",
+      "defect": "DD-00018116",
+      "raised": "2026-12-06",
+      "system": "TK043.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ремонт магистрали выхлопных газов, устранение утечки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024228"
+    },
+    {
       "asset": "LV153",
       "defect": "DD-00018127",
       "raised": "2026-12-06",
@@ -7095,19 +7108,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024229"
     },
     {
-      "asset": "TK043",
-      "defect": "DD-00018116",
-      "raised": "2026-12-06",
-      "system": "TK043.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Ремонт магистрали выхлопных газов, устранение утечки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024228"
-    },
-    {
       "asset": "TK133",
       "defect": "DD-00018114",
       "raised": "2026-12-06",
@@ -7119,19 +7119,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024226"
-    },
-    {
-      "asset": "CN023",
-      "defect": "DD-00018132",
-      "raised": "2026-12-06",
-      "system": "CN023.BS (Braking System / Тормозная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Отогрев пмевматических линий",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024239"
     },
     {
       "asset": "CR007",
@@ -7197,6 +7184,19 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-024244"
+    },
+    {
+      "asset": "CN023",
+      "defect": "DD-00018132",
+      "raised": "2026-12-06",
+      "system": "CN023.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отогрев пмевматических линий",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024239"
     },
     {
       "asset": "TK157",
@@ -15935,19 +15935,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023168"
     },
     {
-      "asset": "EX012",
-      "defect": "DD-00017377",
-      "raised": "2026-11-24",
-      "system": "EX012.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД гидрораспределителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023219"
-    },
-    {
       "asset": "TK044",
       "defect": "DD-00017406",
       "raised": "2026-11-24",
@@ -16299,6 +16286,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023194"
     },
     {
+      "asset": "EX012",
+      "defect": "DD-00017377",
+      "raised": "2026-11-24",
+      "system": "EX012.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД гидрораспределителя",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023219"
+    },
+    {
       "asset": "GE106",
       "defect": "DD-00017427",
       "raised": "2026-11-24",
@@ -16648,19 +16648,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-023096"
-    },
-    {
-      "asset": "LD001",
-      "defect": "DD-00017340",
-      "raised": "2026-11-23",
-      "system": "LD001.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Дополнительная печка дует холодным воздухом",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023162"
     },
     {
       "asset": "TK143",
@@ -17051,6 +17038,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023101"
+    },
+    {
+      "asset": "LD001",
+      "defect": "DD-00017340",
+      "raised": "2026-11-23",
+      "system": "LD001.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Дополнительная печка дует холодным воздухом",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023162"
     },
     {
       "asset": "LD002",
@@ -21648,7 +21648,7 @@ window.CM_WO_DATA = {
       "system": "TK122.DRS.COO (Cooling System / Система охлаждения)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Устранение утечки",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
@@ -23624,7 +23624,7 @@ window.CM_WO_DATA = {
       "system": "LD004.OC.HE (Heating / Отопление)",
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Неисправен фен",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
@@ -27017,7 +27017,7 @@ window.CM_WO_DATA = {
       "system": "TK122.OC.DO (Doors / Двери)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Неисправность ручки двери",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
@@ -36475,19 +36475,6 @@ window.CM_WO_DATA = {
       "wo": "WO-020901"
     },
     {
-      "asset": "TK115",
-      "defect": "DD-00015790",
-      "raised": "2026-10-27",
-      "system": "TK115.OC.HE (Heating / Отопление)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Не работает допю отопителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-022706"
-    },
-    {
       "asset": "EX011",
       "defect": "DD-00015771",
       "raised": "2026-10-27",
@@ -36572,11 +36559,24 @@ window.CM_WO_DATA = {
       "system": "TK115.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Выхлопные газы попадают в кабину",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-022707"
+    },
+    {
+      "asset": "TK115",
+      "defect": "DD-00015790",
+      "raised": "2026-10-27",
+      "system": "TK115.OC.HE (Heating / Отопление)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Не работает допю отопителя",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-022706"
     },
     {
       "asset": "CR003",
