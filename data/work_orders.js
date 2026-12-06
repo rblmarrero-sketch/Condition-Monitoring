@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T09:37:46+00:00",
+  "generated": "2026-12-06T09:52:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7056,19 +7056,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024226"
     },
     {
-      "asset": "TK037",
-      "defect": "DD-00018125",
-      "raised": "2026-12-06",
-      "system": "TK037.DRS (Drive System / Система передачи)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена крестовины карданного вала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024235"
-    },
-    {
       "asset": "CN023",
       "defect": "DD-00018132",
       "raised": "2026-12-06",
@@ -7171,6 +7158,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024199"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00018125",
+      "raised": "2026-12-06",
+      "system": "TK037.DRS (Drive System / Система передачи)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена крестовины карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024235"
     },
     {
       "asset": "LV133",
@@ -8395,19 +8395,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024075"
     },
     {
-      "asset": "TK037",
-      "defect": "DD-00018005",
-      "raised": "2026-12-04",
-      "system": "TK037.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Диагностика и ремонт отказа блокировок моста",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024077"
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00018038",
       "raised": "2026-12-04",
@@ -8601,6 +8588,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024094"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00018005",
+      "raised": "2026-12-04",
+      "system": "TK037.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Диагностика и ремонт отказа блокировок моста",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024077"
     },
     {
       "asset": "DR009",
