@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T07:12:51+00:00",
+  "generated": "2026-12-06T07:27:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7093,6 +7093,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024238"
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00018134",
+      "raised": "2026-12-06",
+      "system": "CR007.LS (Lubrication System / Система смазки)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла системы смазки конуса",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024240"
     },
     {
       "asset": "LV133",
