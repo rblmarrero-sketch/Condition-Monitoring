@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T14:32:41+00:00",
+  "generated": "2026-12-06T14:47:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7277,6 +7277,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024202"
     },
     {
+      "asset": "TK110",
+      "defect": "DD-00018095",
+      "raised": "2026-12-06",
+      "system": "TK110.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отсутсвует запуск ДВС /Самопроизвольное прекращение работы ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024216"
+    },
+    {
       "asset": "LV133",
       "defect": "DD-00018083",
       "raised": "2026-12-06",
@@ -7493,19 +7506,6 @@ window.CM_WO_DATA = {
       "descr": "Требуется замена выхлопного тракта (от турбины до глушителя)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK110",
-      "defect": "DD-00018095",
-      "raised": "2026-12-06",
-      "system": "TK110.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Отсутсвует запуск ДВС /Самопроизвольное прекращение работы ДВС",
-      "status": "Registered",
-      "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -8304,6 +8304,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024056"
     },
     {
+      "asset": "TK154",
+      "defect": "DD-00017980",
+      "raised": "2026-12-04",
+      "system": "TK154.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка антифриза",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024059"
+    },
+    {
       "asset": "BS009",
       "defect": "DD-00017974",
       "raised": "2026-12-04",
@@ -8858,19 +8871,6 @@ window.CM_WO_DATA = {
       "descr": "Требуется ошипование гусеничных лент",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK154",
-      "defect": "DD-00017980",
-      "raised": "2026-12-04",
-      "system": "TK154.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка антифриза",
-      "status": "Registered",
-      "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
