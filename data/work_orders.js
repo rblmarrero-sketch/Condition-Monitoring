@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T20:57:50+00:00",
+  "generated": "2026-12-06T21:27:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -36488,19 +36488,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022706"
     },
     {
-      "asset": "TK115",
-      "defect": "DD-00015791",
-      "raised": "2026-10-27",
-      "system": "TK115.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Выхлопные газы попадают в кабину",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-022707"
-    },
-    {
       "asset": "EX011",
       "defect": "DD-00015771",
       "raised": "2026-10-27",
@@ -36577,6 +36564,19 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-022701"
+    },
+    {
+      "asset": "TK115",
+      "defect": "DD-00015791",
+      "raised": "2026-10-27",
+      "system": "TK115.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Выхлопные газы попадают в кабину",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-022707"
     },
     {
       "asset": "CR003",
@@ -117540,8 +117540,8 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "PCNF",
-      "cmmsStatus": "In progress",
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-12-05",
       "planStartDt": "2026-12-05T00:00:00",
@@ -174095,15 +174095,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-06",
-      "planStartDt": "2026-12-06T00:00:00",
-      "planEnd": "2026-12-06",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-05",
+      "planStartDt": "2026-12-05T00:00:00",
+      "planEnd": "2026-12-05",
+      "actualStart": "2026-12-05",
+      "actualStartDt": "2026-12-05T07:00:00",
+      "actualEnd": "2026-12-05"
     },
     {
       "equip": "TK112",
@@ -177669,15 +177669,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-06",
-      "planStartDt": "2026-12-06T00:00:00",
-      "planEnd": "2026-12-06",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-05",
+      "planStartDt": "2026-12-05T00:00:00",
+      "planEnd": "2026-12-05",
+      "actualStart": "2026-12-05",
+      "actualStartDt": "2026-12-05T07:00:00",
+      "actualEnd": "2026-12-05"
     },
     {
       "equip": "TK115",
@@ -199024,15 +199024,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-05",
       "planStartDt": "2026-12-05T00:00:00",
       "planEnd": "2026-12-05",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-05",
+      "actualStartDt": "2026-12-05T07:00:00",
+      "actualEnd": "2026-12-05"
     },
     {
       "equip": "TK161",

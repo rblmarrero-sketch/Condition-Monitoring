@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T20:57:50+00:00",
+  "generated": "2026-12-06T21:27:49+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -621,16 +621,6 @@
     ],
     "TK112": [
       {
-        "wo": "WO-023852",
-        "hours": 1000,
-        "types": [
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-06",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-023855",
         "hours": 250,
         "types": [
@@ -664,16 +654,6 @@
       }
     ],
     "TK115": [
-      {
-        "wo": "WO-021943",
-        "hours": 1000,
-        "types": [
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-06",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-023848",
         "hours": 250,
@@ -1030,16 +1010,6 @@
       }
     ],
     "TK161": [
-      {
-        "wo": "WO-023256",
-        "hours": 500,
-        "types": [
-          "LUBE",
-          "MP"
-        ],
-        "plan": "2026-12-05",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-023785",
         "hours": 250,
@@ -3627,42 +3597,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023852",
-      "equip": "TK112",
-      "cls": "AT",
-      "comp": "",
-      "desc": "General Inspection / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-06",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
-      "plan": "2026-12-06",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-021943",
-      "equip": "TK115",
-      "cls": "AT",
-      "comp": "",
-      "desc": "General Inspection / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-06",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
-      "plan": "2026-12-06",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023140",
       "equip": "TK122",
       "cls": "AT",
@@ -3763,12 +3697,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-05",
-      "status": "In progress",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "inprogress",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-05"
     },
     {
       "wo": "WO-024062",
@@ -3843,6 +3777,42 @@
       "completed": ""
     },
     {
+      "wo": "WO-023852",
+      "equip": "TK112",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-05",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-05",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-05"
+    },
+    {
+      "wo": "WO-021943",
+      "equip": "TK115",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-05",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-05",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-05"
+    },
+    {
       "wo": "WO-021959",
       "equip": "TK126",
       "cls": "AT",
@@ -3907,12 +3877,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-05",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-05"
     },
     {
       "wo": "WO-023000",
@@ -37681,14 +37651,6 @@
       "x": "Не работает допю отопителя"
     },
     {
-      "d": "DD-00015791",
-      "u": "TK115",
-      "s": "TK115.DRS.ENG (Engine / Двигатель)",
-      "p": "P4",
-      "r": "2026-10-27",
-      "x": "Выхлопные газы попадают в кабину"
-    },
-    {
       "d": "DD-00015771",
       "u": "EX011",
       "s": "EX011.OC.GL (Glass / Стекла)",
@@ -37735,6 +37697,14 @@
       "p": "P4",
       "r": "2026-10-27",
       "x": "Не работает побогрев зеркала заднего вида"
+    },
+    {
+      "d": "DD-00015791",
+      "u": "TK115",
+      "s": "TK115.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-10-27",
+      "x": "Выхлопные газы попадают в кабину"
     },
     {
       "d": "DD-00015783",
