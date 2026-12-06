@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T06:43:01+00:00",
+  "generated": "2026-12-06T06:57:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -443,13 +443,13 @@ window.CM_WO_DATA = {
     "regBy": "Contact person initiator WR"
   },
   "cmDateFrom": {
-    "raised": 237,
+    "raised": 238,
     "detected": 0,
     "planStart": 0
   },
   "cmCauseFrom": {
     "wo": 146,
-    "wr": 91,
+    "wr": 92,
     "cert": 0,
     "none": 0
   },
@@ -462,6 +462,32 @@ window.CM_WO_DATA = {
     "Bekzhan"
   ],
   "cmWorkOrders": [
+    {
+      "date": "2026-12-06",
+      "dateFrom": "raised",
+      "raised": "2026-12-06",
+      "detected": "2026-12-06",
+      "planStart": null,
+      "closed": null,
+      "asset": "EX011",
+      "defect": "DD-00018131",
+      "requestNo": "DD-00018131",
+      "eqType": "EXCAVATOR, BUCKET",
+      "system": "EX011.DRS.WH (Engine Wiring Harness / Жгут проводки двигателя)",
+      "priority": "P4 Planned (Repair)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "cause": "Отсутствует крепеж",
+      "causeFrom": "wr",
+      "descr": "Во многих местах жгуты электропроводки не закреплены в штатных клипсах.",
+      "status": "Registered",
+      "by": "Slam",
+      "byFull": "Slam Taganov",
+      "regBy": "Таганов Слам Джумамуратович",
+      "raisedBy": "ГДК Баимская",
+      "woNumber": null,
+      "maintType": null,
+      "planned": false
+    },
     {
       "date": "2026-12-06",
       "dateFrom": "raised",
@@ -6991,19 +7017,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024236"
     },
     {
-      "asset": "TK133",
-      "defect": "DD-00018114",
-      "raised": "2026-12-06",
-      "system": "TK133.BS (Braking System / Тормозная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Пропадает воздух в 1м контуре",
-      "status": "Elimination scheduled",
-      "priority": "P1 Breakdown",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024226"
-    },
-    {
       "asset": "TK031",
       "defect": "DD-00018117",
       "raised": "2026-12-06",
@@ -7030,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024228"
     },
     {
+      "asset": "TK133",
+      "defect": "DD-00018114",
+      "raised": "2026-12-06",
+      "system": "TK133.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Пропадает воздух в 1м контуре",
+      "status": "Elimination scheduled",
+      "priority": "P1 Breakdown",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024226"
+    },
+    {
       "asset": "TK037",
       "defect": "DD-00018125",
       "raised": "2026-12-06",
@@ -7041,6 +7067,32 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024235"
+    },
+    {
+      "asset": "CN023",
+      "defect": "DD-00018132",
+      "raised": "2026-12-06",
+      "system": "CN023.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отогрев пмевматических линий",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024239"
+    },
+    {
+      "asset": "CR006",
+      "defect": "DD-00018133",
+      "raised": "2026-12-06",
+      "system": "CR006.DRS.PG (Power Generator / Генератор)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Износ подшипника натяжителя генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024238"
     },
     {
       "asset": "LV133",
@@ -9409,19 +9461,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
-      "wo": null
-    },
-    {
       "asset": "FL001",
       "defect": "DD-00017967",
       "raised": "2026-12-03",
@@ -9471,6 +9510,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -57275,6 +57327,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57363,19 +57428,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
