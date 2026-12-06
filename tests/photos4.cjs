@@ -31,14 +31,15 @@ const ok = (n, c, d) => { console.log((c ? '  PASS  ' : '  FAIL  ') + n + (d !==
     for (let i = 0; i < n; i++) {
       const f = await fetch(d).then(r => r.blob());
       // exactly what the camera's onchange handler does
-      if (pos.photos.length < MAX_PHOTOS) pos.photos.push(f);
+      if (pos.photos.length < MAX_PHOTOS) pos.photos.push(f); // MAX_PHOTOS is Infinity: no cap (05.12.2026)
     }
     renderMedia(); renderChips();
     return { held: pos.photos.length, btnOff: document.getElementById('takeBtn').disabled };
   }, { n, d: px });
 
-  const CAP = await p.evaluate(() => MAX_PHOTOS);
-  console.log('  the limit is ' + CAP + ', and it is per component');
+  ok('there is no photo limit per component (asked for 05.12.2026)', await p.evaluate(() => MAX_PHOTOS === Infinity));
+  const CAP = 12;   // more than the old cap of 10
+  console.log('  twelve per component, no limit');
   await p.evaluate(() => { const s = document.getElementById('typeSel'); s.value = 'MP'; s.dispatchEvent(new Event('change')); });
   await p.waitForTimeout(300);
   await p.evaluate(() => selectEquip('TK151'));
@@ -48,9 +49,9 @@ const ok = (n, c, d) => { console.log((c ? '  PASS  ' : '  FAIL  ') + n + (d !==
   ok('this machine has more than one plug position', keys.length >= 3, keys.join(','));
 
   await p.evaluate(k => { saveCur(); curItem = k; loadPos(); }, keys[0]);
-  const over = await shoot(CAP + 2);                // try to take two too many
-  ok('one past the limit is refused', over.held === CAP, over.held + ' held, cap ' + CAP);
-  ok('and the shutter goes flat once it is full', over.btnOff);
+  const over = await shoot(CAP);
+  ok('twelve are taken, past the old cap of ten', over.held === CAP, over.held + ' held');
+  ok('and the shutter stays live', !over.btnOff);
 
   // the next component starts from an empty strip — the cap did not follow it
   await p.evaluate(k => { saveCur(); curItem = k; loadPos(); }, keys[1]);
@@ -77,7 +78,7 @@ const ok = (n, c, d) => { console.log((c ? '  PASS  ' : '  FAIL  ') + n + (d !==
     held: curP().photos.length, btnOff: document.getElementById('takeBtn').disabled,
     others: Object.values(draft.positions).map(x => (x.photos || []).length) }));
   ok('the strip drops by one', afterDel.held === CAP-1, String(afterDel.held));
-  ok('and the shutter comes back', !afterDel.btnOff);
+  ok('and the shutter is live', !afterDel.btnOff);
   ok('no other component lost one', afterDel.others.filter(n => n === CAP).length === 2,
     afterDel.others.join(','));
   await shoot(1);
@@ -106,7 +107,7 @@ const ok = (n, c, d) => { console.log((c ? '  PASS  ' : '  FAIL  ') + n + (d !==
       btnOff: document.getElementById('takeBtn').disabled }; }, keys);
   ok('a reopen gives them all back', back.held === CAP, String(back.held));
   ok('and shows a tile each, not one', back.tiles === CAP, String(back.tiles));
-  ok('the shutter is correctly flat again', back.btnOff);
+  ok('the shutter stays live', !back.btnOff);
 
   console.log('\n  a distinct file name each, so none overwrites another');
   const names = await p.evaluate(async id => {
@@ -162,16 +163,15 @@ const ok = (n, c, d) => { console.log((c ? '  PASS  ' : '  FAIL  ') + n + (d !==
     rows + ' rows, ' + tileSizes.size + ' distinct tile size(s)');
   /* Four across, capped — never a wider row chosen because it divides a
      remainder more evenly (report-core.js's GAL_TILE_COLS, fixed for
-     TK109's Rear Differential plug — see galorphan.cjs). CAP is 10 here, so
-     each position is 4+4+2: two full rows of four tiles and one short row
-     of two, the SAME tile size as the full rows — never re-flowed into,
+     TK109's Rear Differential plug — see galorphan.cjs). CAP is 12 here, so
+     each position is 4+4+4: three full rows of four tiles, the SAME tile size as the full rows — never re-flowed into,
      say, two rows of five. Tiles are positioned by `left:Npx`, not a CSS
      grid, so "how many columns" is read off how many distinct left-offsets
      appear in one row's own markup. */
   const rowBodies = html.split('class="phgrow"').slice(1)
     .map(s => [...s.matchAll(/<div style="position:absolute;left:(\d+)px/g)].length);
   ok('every position renders at four columns once past four photographs, not a wider row chosen to avoid a remainder',
-    rowBodies.length === 9 && rowBodies.filter(n => n === 4).length === 6 && rowBodies.filter(n => n === 2).length === 3,
+    rowBodies.length === 9 && rowBodies.every(n => n === 4),
     CAP + ' photos into rows of ' + rowBodies.join(','));
   /* The "+6" badge was the failure mode, not the fallback: it turned up on
      exactly the positions with the most photographs, which are the positions
