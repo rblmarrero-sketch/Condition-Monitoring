@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T01:23:16+00:00",
+  "generated": "2026-12-06T01:38:05+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6653,6 +6653,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024221"
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00018113",
+      "raised": "2026-12-06",
+      "system": "EX011.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с гидроцилиндра ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024225"
+    },
+    {
       "asset": "DZ007",
       "defect": "DD-00018088",
       "raised": "2026-12-06",
@@ -7069,19 +7082,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024200"
     },
     {
-      "asset": "GR001",
-      "defect": "DD-00018063",
-      "raised": "2026-12-05",
-      "system": "GR001.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется ремонт ходовой части",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024190"
-    },
-    {
       "asset": "DR011",
       "defect": "DD-00018023",
       "raised": "2026-12-05",
@@ -7405,6 +7405,19 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-024194"
+    },
+    {
+      "asset": "GR001",
+      "defect": "DD-00018063",
+      "raised": "2026-12-05",
+      "system": "GR001.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "замена ножей отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024190"
     },
     {
       "asset": "EX008",
