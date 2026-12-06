@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T09:07:43+00:00",
+  "generated": "2026-12-06T09:22:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7082,19 +7082,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024239"
     },
     {
-      "asset": "TK157",
-      "defect": "DD-00018073",
-      "raised": "2026-12-06",
-      "system": "TK157.HS.MP (Hydraulic Pumps / Гидронасосы)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Отсутствие рулевого управления и подьема кузова",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024199"
-    },
-    {
       "asset": "CR007",
       "defect": "DD-00018134",
       "raised": "2026-12-06",
@@ -7147,6 +7134,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024238"
     },
     {
+      "asset": "TK099",
+      "defect": "DD-00018139",
+      "raised": "2026-12-06",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK099 HEATING OldNumber (UT099)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель воздушный ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024245"
+    },
+    {
       "asset": "SN002",
       "defect": "DD-00018138",
       "raised": "2026-12-06",
@@ -7158,6 +7158,19 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-024244"
+    },
+    {
+      "asset": "TK157",
+      "defect": "DD-00018073",
+      "raised": "2026-12-06",
+      "system": "TK157.HS.MP (Hydraulic Pumps / Гидронасосы)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отсутствие рулевого управления и подьема кузова",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024199"
     },
     {
       "asset": "LV133",
