@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T02:28:02+00:00",
+  "generated": "2026-12-06T02:57:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6614,6 +6614,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024202"
     },
     {
+      "asset": "TK031",
+      "defect": "DD-00018117",
+      "raised": "2026-12-06",
+      "system": "TK031.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы отбойника",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024229"
+    },
+    {
       "asset": "EX007",
       "defect": "DD-00018085",
       "raised": "2026-12-06",
@@ -6690,6 +6703,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024210"
+    },
+    {
+      "asset": "TK043",
+      "defect": "DD-00018116",
+      "raised": "2026-12-06",
+      "system": "TK043.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ремонт магистрали выхлопных газов, устранение утечки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024228"
     },
     {
       "asset": "DR007",
@@ -6848,6 +6874,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024223"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00018115",
+      "raised": "2026-12-06",
+      "system": "EX005.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
+      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
+      "descr": "Диагностика и ремонт цепи датчика температуры ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024227"
+    },
+    {
       "asset": "LV133",
       "defect": "DD-00018083",
       "raised": "2026-12-06",
@@ -6884,19 +6923,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00018115",
-      "raised": "2026-12-06",
-      "system": "EX005.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
-      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
-      "descr": "Диагностика и ремонт цепи датчика температуры ДВС",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -11320,6 +11346,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CN024.SS",
+      "defect": "EB-00000110",
+      "raised": "2026-11-29",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Maksat Shakhmurat",
+      "regBy": "Maksat Shakhmurat",
+      "wo": "WO-023642"
+    },
+    {
       "asset": "BS019",
       "defect": "DD-00017692",
       "raised": "2026-11-29",
@@ -11656,19 +11695,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023640"
-    },
-    {
-      "asset": "CN024.SS",
-      "defect": "EB-00000110",
-      "raised": "2026-11-29",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Maksat Shakhmurat",
-      "regBy": "Maksat Shakhmurat",
-      "wo": "WO-023642"
     },
     {
       "asset": "DZ019",
@@ -13978,7 +14004,7 @@ window.CM_WO_DATA = {
       "system": "CN001.CH.STR (Superstructure / Надстройка)",
       "defectType": "7.09 Screen media tear / breakage / Разрыв / поломка ситовой панели",
       "descr": "нет зарядки",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Ilshat Sabitov",
       "regBy": "Сабитов Ильшат Рашидович",
