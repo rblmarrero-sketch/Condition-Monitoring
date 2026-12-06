@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T06:12:52+00:00",
+  "generated": "2026-12-06T06:27:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6705,19 +6705,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024233"
     },
     {
-      "asset": "TK037",
-      "defect": "DD-00018125",
-      "raised": "2026-12-06",
-      "system": "TK037 65201 KAMAZ",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена крестовины карданного вала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024235"
-    },
-    {
       "asset": "DZ007",
       "defect": "DD-00018088",
       "raised": "2026-12-06",
@@ -7041,6 +7028,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024228"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00018125",
+      "raised": "2026-12-06",
+      "system": "TK037.DRS (Drive System / Система передачи)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена крестовины карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024235"
     },
     {
       "asset": "LV133",
