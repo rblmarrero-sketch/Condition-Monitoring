@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T11:37:58+00:00",
+  "generated": "2026-12-06T11:58:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6770,6 +6770,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024241"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00018145",
+      "raised": "2026-12-06",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Смазка РО",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024252"
+    },
+    {
       "asset": "DR007",
       "defect": "DD-00018089",
       "raised": "2026-12-06",
@@ -7147,19 +7160,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024244"
     },
     {
-      "asset": "TK037",
-      "defect": "DD-00018125",
-      "raised": "2026-12-06",
-      "system": "TK037.DRS (Drive System / Система передачи)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена крестовины карданного вала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024235"
-    },
-    {
       "asset": "TK157",
       "defect": "DD-00018073",
       "raised": "2026-12-06",
@@ -7212,6 +7212,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024248"
     },
     {
+      "asset": "TK037",
+      "defect": "DD-00018125",
+      "raised": "2026-12-06",
+      "system": "TK037.DRS (Drive System / Система передачи)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена крестовины карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024235"
+    },
+    {
       "asset": "EX008",
       "defect": "DD-00018143",
       "raised": "2026-12-06",
@@ -7236,6 +7249,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024250"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00018146",
+      "raised": "2026-12-06",
+      "system": "TK092.DRS.CLU (Clutch / Сцепление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Сцепление отсутствие. Утечка тормозной жидкости с ПГУ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024253"
     },
     {
       "asset": "LV133",
