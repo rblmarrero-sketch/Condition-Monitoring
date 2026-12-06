@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T22:57:54+00:00",
+  "generated": "2026-12-06T23:12:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6744,6 +6744,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024261"
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00018162",
+      "raised": "2026-12-07",
+      "system": "GR004.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с лобовины ДВС",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "LD005",
       "defect": "DD-00018159",
       "raised": "2026-12-07",
@@ -6754,6 +6767,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK126",
+      "defect": "DD-00018161",
+      "raised": "2026-12-07",
+      "system": "TK126.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Низкое давление в энергоаккумуляторах",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "CN020",
+      "defect": "DD-00018163",
+      "raised": "2026-12-07",
+      "system": "CN020.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отогрев пмематических линий",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -9305,19 +9344,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024047"
     },
     {
-      "asset": "TK156",
-      "defect": "DD-00017956",
-      "raised": "2026-12-03",
-      "system": "TK156.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
-      "descr": "Ошибки по КПП (не переключаются скорости)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024046"
-    },
-    {
       "asset": "TK085",
       "defect": "DD-00017942",
       "raised": "2026-12-03",
@@ -9630,6 +9656,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024007"
     },
     {
+      "asset": "TK156",
+      "defect": "DD-00017956",
+      "raised": "2026-12-03",
+      "system": "TK156.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Ошибки по КПП (не переключаются скорости)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024046"
+    },
+    {
       "asset": "TK162",
       "defect": "DD-00017927",
       "raised": "2026-12-03",
@@ -9666,19 +9705,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -9874,6 +9900,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -11386,11 +11425,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK091",
-      "defect": "DD-00017806",
+      "defect": "DD-00017807",
       "raised": "2026-12-01",
-      "system": "TK091.OC.CR (Cab ROPS / Защитный каркас ROPS)",
-      "defectType": "6.03 Structural crack / Трещина конструкции",
-      "descr": "Трщина бампера",
+      "system": "TK091.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Протяжка балансиров",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -11399,11 +11438,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK091",
-      "defect": "DD-00017807",
+      "defect": "DD-00017806",
       "raised": "2026-12-01",
-      "system": "TK091.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Протяжка балансиров",
+      "system": "TK091.OC.CR (Cab ROPS / Защитный каркас ROPS)",
+      "defectType": "6.03 Structural crack / Трещина конструкции",
+      "descr": "Трщина бампера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -14349,19 +14388,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023288"
     },
     {
-      "asset": "TK129",
-      "defect": "DD-00017535",
-      "raised": "2026-11-26",
-      "system": "EMERGENCY EQUIPMENT, FIRE-TRUCK IVECO AMT 473916, TK129 TANK OldNumber (ET002)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Не исправен СГУ (Сигнально-голосовое устройство)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Сабитов Ильшат Рашидович",
-      "wo": "WO-023400"
-    },
-    {
       "asset": "TK108",
       "defect": "DD-00017493",
       "raised": "2026-11-26",
@@ -14841,6 +14867,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023387"
+    },
+    {
+      "asset": "TK129",
+      "defect": "DD-00017535",
+      "raised": "2026-11-26",
+      "system": "EMERGENCY EQUIPMENT, FIRE-TRUCK IVECO AMT 473916, TK129 TANK OldNumber (ET002)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Не исправен СГУ (Сигнально-голосовое устройство)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
+      "wo": "WO-023400"
     },
     {
       "asset": "LV022",
@@ -16273,26 +16312,13 @@ window.CM_WO_DATA = {
       "wo": "WO-023157"
     },
     {
-      "asset": "TK092",
-      "defect": "DD-00017420",
-      "raised": "2026-11-24",
-      "system": "TK092.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка воздуха",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-023416"
-    },
-    {
       "asset": "TK091",
       "defect": "DD-00017426",
       "raised": "2026-11-24",
       "system": "TK091.OC.SE (Seat / Сиденье)",
       "defectType": "4.02 Open circuit / Разрыв цепи",
       "descr": "диагностика и ремонт пневмосиденья.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -16349,6 +16375,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023219"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00017420",
+      "raised": "2026-11-24",
+      "system": "TK092.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023416"
     },
     {
       "asset": "GE106",
@@ -19451,7 +19490,7 @@ window.CM_WO_DATA = {
       "system": "TK032.CH.BY (Dump Body / Самосвальный кузов)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Требуется регулировка кузова",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -25106,7 +25145,7 @@ window.CM_WO_DATA = {
       "system": "TK092.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "каплевидная утечка по лобовине ДВС, замена уплотнения",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -28720,7 +28759,7 @@ window.CM_WO_DATA = {
       "system": "TK092.BS.BPC (Brake Packs / Тормозные пакеты)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Проверка-регулировка или замена тормозных колодок переднего правого колеса",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -28733,7 +28772,7 @@ window.CM_WO_DATA = {
       "system": "TK092.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Выхлопные газы попадают в кабину",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -29526,7 +29565,7 @@ window.CM_WO_DATA = {
       "system": "TK092.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Требуется замена передних амортизаторов, втулок стабилизатора",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -44457,19 +44496,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022927"
     },
     {
-      "asset": "TK091",
-      "defect": "DD-00015141",
-      "raised": "2026-10-19",
-      "system": "TK091.CH.FR (Frame / Рама)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Требуется замена бампера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-023420"
-    },
-    {
       "asset": "FL002",
       "defect": "DD-00015140",
       "raised": "2026-10-19",
@@ -44494,6 +44520,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022930"
+    },
+    {
+      "asset": "TK091",
+      "defect": "DD-00015141",
+      "raised": "2026-10-19",
+      "system": "TK091.CH.FR (Frame / Рама)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется замена бампера",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023420"
     },
     {
       "asset": "LV120",
@@ -57678,6 +57717,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57753,19 +57805,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -59966,19 +60005,6 @@ window.CM_WO_DATA = {
       "wo": "WO-013469"
     },
     {
-      "asset": "CN004.CH",
-      "defect": "EB-00000070",
-      "raised": "2026-07-24",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P1 Breakdown",
-      "by": "Temir Marochko",
-      "regBy": "Temir Marochko",
-      "wo": null
-    },
-    {
       "asset": "CR001",
       "defect": "DD-00009554",
       "raised": "2026-07-24",
@@ -60002,6 +60028,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
       "regBy": "Мусаферов Ринат Искакович",
+      "wo": null
+    },
+    {
+      "asset": "CN004.CH",
+      "defect": "EB-00000070",
+      "raised": "2026-07-24",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P1 Breakdown",
+      "by": "Temir Marochko",
+      "regBy": "Temir Marochko",
       "wo": null
     },
     {
@@ -86061,7 +86100,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-10-27T00:00:00",
       "planEnd": "2026-10-27",
       "actualStart": "2026-10-27",
-      "actualStartDt": "2026-10-27T00:00:00",
+      "actualStartDt": "2026-10-27T07:00:00",
       "actualEnd": "2026-10-27"
     },
     {
