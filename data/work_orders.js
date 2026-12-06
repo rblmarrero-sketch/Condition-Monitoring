@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T22:28:02+00:00",
+  "generated": "2026-12-06T22:42:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6731,6 +6731,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024260"
     },
     {
+      "asset": "EX004",
+      "defect": "DD-00018160",
+      "raised": "2026-12-07",
+      "system": "EX004.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Разрушение воздушного фильтра ДВС замена фильтров",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-024261"
+    },
+    {
+      "asset": "LD005",
+      "defect": "DD-00018159",
+      "raised": "2026-12-07",
+      "system": "LD005.WE.BKL (Bucket Link / Тяга ковша)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется устранение люфтов рабочего оборудования",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "LV079",
       "defect": "DD-00018153",
       "raised": "2026-12-07",
@@ -7381,19 +7407,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV058",
-      "defect": "DD-00018082",
-      "raised": "2026-12-06",
-      "system": "LV058.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
-      "descr": "ДВС не  греется",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
       "asset": "LV053",
       "defect": "DD-00018107",
       "raised": "2026-12-06",
@@ -7404,6 +7417,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV058",
+      "defect": "DD-00018082",
+      "raised": "2026-12-06",
+      "system": "LV058.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ошибка ABS",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
@@ -11645,6 +11671,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023689"
     },
     {
+      "asset": "FL013",
+      "defect": "DD-00017762",
+      "raised": "2026-11-30",
+      "system": "FL013.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Замена ремня генератора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023692"
+    },
+    {
       "asset": "GR003",
       "defect": "DD-00017763",
       "raised": "2026-11-30",
@@ -11695,19 +11734,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023694"
-    },
-    {
-      "asset": "FL013",
-      "defect": "DD-00017762",
-      "raised": "2026-11-30",
-      "system": "FL013.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
-      "descr": "Замена ремня генератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023692"
     },
     {
       "asset": "SN003",
@@ -25035,19 +25061,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022363"
     },
     {
-      "asset": "TR015",
-      "defect": "DD-00016701",
-      "raised": "2026-11-11",
-      "system": "TR015.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "У трала не работают тормоза",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022409"
-    },
-    {
       "asset": "LV087",
       "defect": "DD-00016716",
       "raised": "2026-11-11",
@@ -25098,6 +25111,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023412"
+    },
+    {
+      "asset": "TR015",
+      "defect": "DD-00016701",
+      "raised": "2026-11-11",
+      "system": "TR015.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "У трала не работают тормоза",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022409"
     },
     {
       "asset": "TK097",
@@ -57431,12 +57457,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GR012",
-      "defect": "DD-00011496",
+      "asset": "DZ001",
+      "defect": "DD-00011490",
       "raised": "2026-08-24",
-      "system": "GR012.ELS (Electrical System / Электросистема)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Не исправен датчик уровня топлива",
+      "system": "DZ001.OC.SE (Seat / Сиденье)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "неисправность механизма сиденья оператора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
@@ -57444,12 +57470,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ001",
-      "defect": "DD-00011490",
+      "asset": "GR012",
+      "defect": "DD-00011496",
       "raised": "2026-08-24",
-      "system": "DZ001.OC.SE (Seat / Сиденье)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "неисправность механизма сиденья оператора",
+      "system": "GR012.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Не исправен датчик уровня топлива",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
@@ -86035,7 +86061,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-10-27T00:00:00",
       "planEnd": "2026-10-27",
       "actualStart": "2026-10-27",
-      "actualStartDt": "2026-10-27T07:00:00",
+      "actualStartDt": "2026-10-27T00:00:00",
       "actualEnd": "2026-10-27"
     },
     {
@@ -104181,15 +104207,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-30",
       "planStartDt": "2026-11-30T00:00:00",
       "planEnd": "2026-11-30",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-30",
+      "actualStartDt": "2026-11-30T00:00:00",
+      "actualEnd": "2026-11-30"
     },
     {
       "equip": "EX002",
