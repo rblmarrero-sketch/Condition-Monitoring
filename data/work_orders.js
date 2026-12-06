@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T09:52:50+00:00",
+  "generated": "2026-12-06T10:22:32+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6906,7 +6906,7 @@ window.CM_WO_DATA = {
       "system": "DZ022.BS (Braking System / Тормозная система)",
       "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
       "descr": "Ремонт педали тормоза/не срабатывает",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -7147,19 +7147,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024244"
     },
     {
-      "asset": "TK157",
-      "defect": "DD-00018073",
-      "raised": "2026-12-06",
-      "system": "TK157.HS.MP (Hydraulic Pumps / Гидронасосы)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Отсутствие рулевого управления и подьема кузова",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024199"
-    },
-    {
       "asset": "TK037",
       "defect": "DD-00018125",
       "raised": "2026-12-06",
@@ -7171,6 +7158,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024235"
+    },
+    {
+      "asset": "TK157",
+      "defect": "DD-00018073",
+      "raised": "2026-12-06",
+      "system": "TK157.HS.MP (Hydraulic Pumps / Гидронасосы)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отсутствие рулевого управления и подьема кузова",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024199"
     },
     {
       "asset": "LV133",
@@ -7417,6 +7417,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00018140",
+      "raised": "2026-12-06",
+      "system": "TK037.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "P2 ДВС утечка масла с лобовой крышки двигателя",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
