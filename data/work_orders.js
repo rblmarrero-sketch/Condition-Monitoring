@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T04:32:56+00:00",
+  "generated": "2026-12-06T05:02:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -443,13 +443,13 @@ window.CM_WO_DATA = {
     "regBy": "Contact person initiator WR"
   },
   "cmDateFrom": {
-    "raised": 235,
+    "raised": 236,
     "detected": 0,
     "planStart": 0
   },
   "cmCauseFrom": {
     "wo": 146,
-    "wr": 89,
+    "wr": 90,
     "cert": 0,
     "none": 0
   },
@@ -462,6 +462,32 @@ window.CM_WO_DATA = {
     "Bekzhan"
   ],
   "cmWorkOrders": [
+    {
+      "date": "2026-12-06",
+      "dateFrom": "raised",
+      "raised": "2026-12-06",
+      "detected": "2026-12-06",
+      "planStart": null,
+      "closed": null,
+      "asset": "EX010",
+      "defect": "DD-00018123",
+      "requestNo": "DD-00018123",
+      "eqType": "EXCAVATOR, BUCKET",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "priority": "P4 Planned (Repair)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "cause": "Поврежден прокладки",
+      "causeFrom": "wr",
+      "descr": "Течь РВД пилотного управления в зоне гидрораспределителя",
+      "status": "Registered",
+      "by": "Slam",
+      "byFull": "Slam Taganov",
+      "regBy": "Таганов Слам Джумамуратович",
+      "raisedBy": "ГДК Баимская",
+      "woNumber": null,
+      "maintType": null,
+      "planned": false
+    },
     {
       "date": "2026-12-02",
       "dateFrom": "raised",
@@ -6640,32 +6666,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024229"
     },
     {
-      "asset": "EX007",
-      "defect": "DD-00018085",
-      "raised": "2026-12-06",
-      "system": "EX007.CH.CRW (Crawler Chassis / Гусеничное шасси)",
-      "defectType": "8.10 Take-up / tensioner fault / Отказ натяжного устройства",
-      "descr": "Натяжение гусеничной ленты. Доливка ОЖ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024208"
-    },
-    {
-      "asset": "TK033",
-      "defect": "DD-00018087",
-      "raised": "2026-12-06",
-      "system": "TK033.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Отсутствие подъема кузова",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024209"
-    },
-    {
       "asset": "DZ002",
       "defect": "DD-00018109",
       "raised": "2026-12-06",
@@ -6939,12 +6939,51 @@ window.CM_WO_DATA = {
       "wo": "WO-024232"
     },
     {
+      "asset": "EX007",
+      "defect": "DD-00018085",
+      "raised": "2026-12-06",
+      "system": "EX007.CH.CRW (Crawler Chassis / Гусеничное шасси)",
+      "defectType": "8.10 Take-up / tensioner fault / Отказ натяжного устройства",
+      "descr": "Натяжение гусеничной ленты. Доливка ОЖ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024208"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00018087",
+      "raised": "2026-12-06",
+      "system": "TK033.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отсутствие подъема кузова",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024209"
+    },
+    {
       "asset": "LV133",
       "defect": "DD-00018083",
       "raised": "2026-12-06",
       "system": "LV133.ELS.PH (Preheater / Предпусковой подогреватель)",
       "defectType": "4.02 Open circuit / Разрыв цепи",
       "descr": "Не запускается ПЖД",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "LV058",
+      "defect": "DD-00018082",
+      "raised": "2026-12-06",
+      "system": "LV058.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
+      "descr": "ДВС не  греется",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -6962,19 +7001,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV058",
-      "defect": "DD-00018082",
-      "raised": "2026-12-06",
-      "system": "LV058.ELS (Electrical System / Электросистема)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Ошибка ABS",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
@@ -7413,7 +7439,7 @@ window.CM_WO_DATA = {
       "system": "TK004.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
       "descr": "потеря мощности замена турбокомпресора",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -7433,19 +7459,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024111"
     },
     {
-      "asset": "TK162",
-      "defect": "DD-00018066",
-      "raised": "2026-12-05",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK162 STARTER MOTOR OldNumber (UT162)",
-      "defectType": "4.16 Starter motor fault / Неисправность стартера",
-      "descr": "отказ стартера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024193"
-    },
-    {
       "asset": "TK153",
       "defect": "DD-00018044",
       "raised": "2026-12-05",
@@ -7459,19 +7472,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024112"
     },
     {
-      "asset": "CO009",
-      "defect": "DD-00018046",
-      "raised": "2026-12-05",
-      "system": "CO009.ELS (Electrical System / Электросистема)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "не запускается ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-024116"
-    },
-    {
       "asset": "EX019",
       "defect": "DD-00018052",
       "raised": "2026-12-05",
@@ -7483,6 +7483,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024178"
+    },
+    {
+      "asset": "CO009",
+      "defect": "DD-00018046",
+      "raised": "2026-12-05",
+      "system": "CO009.ELS (Electrical System / Электросистема)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не запускается ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-024116"
     },
     {
       "asset": "SN004",
@@ -7550,6 +7563,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024176"
     },
     {
+      "asset": "LV058",
+      "defect": "DD-00018070",
+      "raised": "2026-12-05",
+      "system": "LV058.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
+      "descr": "Отказ генератора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024197"
+    },
+    {
       "asset": "LD005",
       "defect": "DD-00018057",
       "raised": "2026-12-05",
@@ -7576,19 +7602,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024185"
     },
     {
-      "asset": "LV058",
-      "defect": "DD-00018070",
-      "raised": "2026-12-05",
-      "system": "LV058.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
-      "descr": "Отказ генератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024197"
-    },
-    {
       "asset": "SN004",
       "defect": "DD-00018053",
       "raised": "2026-12-05",
@@ -7600,19 +7613,6 @@ window.CM_WO_DATA = {
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
       "wo": "WO-024181"
-    },
-    {
-      "asset": "EX001",
-      "defect": "DD-00018055",
-      "raised": "2026-12-05",
-      "system": "EX001.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка ОЖ, замена / ремонт трубки на ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024182"
     },
     {
       "asset": "TK119",
@@ -7673,7 +7673,7 @@ window.CM_WO_DATA = {
       "system": "BS002.OC.HE (Heating / Отопление)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Отопитель кабины и кунга ремонт",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -7730,6 +7730,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024113"
+    },
+    {
+      "asset": "EX001",
+      "defect": "DD-00018055",
+      "raised": "2026-12-05",
+      "system": "EX001.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка ОЖ, замена / ремонт трубки на ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024182"
+    },
+    {
+      "asset": "TK162",
+      "defect": "DD-00018066",
+      "raised": "2026-12-05",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK162 STARTER MOTOR OldNumber (UT162)",
+      "defectType": "4.16 Starter motor fault / Неисправность стартера",
+      "descr": "отказ стартера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024193"
     },
     {
       "asset": "LV070",
@@ -57132,6 +57158,19 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -57233,19 +57272,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
