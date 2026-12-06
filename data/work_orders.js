@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-06T16:13:02+00:00",
+  "generated": "2026-12-06T16:42:35+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6692,6 +6692,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024256"
     },
     {
+      "asset": "LV079",
+      "defect": "DD-00018153",
+      "raised": "2026-12-07",
+      "system": "LV079.ELS.ALT (Alternator / Генератор)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремень генератора трещины",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
       "asset": "LD004",
       "defect": "DD-00018096",
       "raised": "2026-12-06",
@@ -8187,6 +8200,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV079",
+      "defect": "DD-00018152",
+      "raised": "2026-12-05",
+      "system": "LV079.CH.SU (Suspension / Подвеска)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Стойки стабилизатора (линки)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV079",
+      "defect": "DD-00018151",
+      "raised": "2026-12-05",
+      "system": "LV079.CH.SU (Suspension / Подвеска)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Нижние шаровые опоры износ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
       "asset": "TK033",
       "defect": "DD-00018022",
       "raised": "2026-12-04",
@@ -8744,6 +8783,32 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024077"
+    },
+    {
+      "asset": "BS015",
+      "defect": "DD-00018155",
+      "raised": "2026-12-04",
+      "system": "BS015.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Регулировка валов РК несоосность",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "BS015",
+      "defect": "DD-00018154",
+      "raised": "2026-12-04",
+      "system": "BS015.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Тормозные колодки износ фрикционного слоя феродо",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
     },
     {
       "asset": "DR009",
