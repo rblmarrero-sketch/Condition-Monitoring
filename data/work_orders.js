@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T23:40:21+00:00",
+  "generated": "2026-12-07T23:42:59+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -8434,19 +8434,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024200"
     },
     {
-      "asset": "DR007",
-      "defect": "DD-00018040",
-      "raised": "2026-12-05",
-      "system": "DR007.DRS.ENG (Engine / Двигатель)",
-      "defectType": "4.01 Short circuiting / Короткое замыкание",
-      "descr": "Требуется ремонт ПЖД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024109"
-    },
-    {
       "asset": "DR011",
       "defect": "DD-00018023",
       "raised": "2026-12-05",
@@ -8965,6 +8952,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024113"
+    },
+    {
+      "asset": "DR007",
+      "defect": "DD-00018040",
+      "raised": "2026-12-05",
+      "system": "DR007.DRS.ENG (Engine / Двигатель)",
+      "defectType": "4.01 Short circuiting / Короткое замыкание",
+      "descr": "Требуется ремонт ПЖД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024109"
     },
     {
       "asset": "CN020",
@@ -18769,19 +18769,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023020"
     },
     {
-      "asset": "DR007",
-      "defect": "DD-00017235",
-      "raised": "2026-11-21",
-      "system": "DR007.CH.MT (Mast / Мачта)",
-      "defectType": "2.06 Abrasive wear / Абразивный износ",
-      "descr": "Износ пыльников колпака",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023622"
-    },
-    {
       "asset": "TK010",
       "defect": "DD-00017271",
       "raised": "2026-11-21",
@@ -18832,6 +18819,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023434"
+    },
+    {
+      "asset": "DR007",
+      "defect": "DD-00017235",
+      "raised": "2026-11-21",
+      "system": "DR007.CH.MT (Mast / Мачта)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Износ пыльников колпака",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023622"
     },
     {
       "asset": "LV124",
@@ -44249,6 +44249,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023186"
     },
     {
+      "asset": "TK105",
+      "defect": "DD-00015135",
+      "raised": "2026-10-19",
+      "system": "TK105.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт внешней крестовины приводного вала передней оси",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-022700"
+    },
+    {
       "asset": "CD001",
       "defect": "DD-00015205",
       "raised": "2026-10-19",
@@ -45092,19 +45105,6 @@ window.CM_WO_DATA = {
       "by": "Eduard Shapoval",
       "regBy": "Шаповал Эдуард Владимирович",
       "wo": "WO-020280"
-    },
-    {
-      "asset": "TK105",
-      "defect": "DD-00015135",
-      "raised": "2026-10-19",
-      "system": "TK105.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт внешней крестовины приводного вала передней оси",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-022700"
     },
     {
       "asset": "BS003",
@@ -53401,6 +53401,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK105",
+      "defect": "DD-00014403",
+      "raised": "2026-10-08",
+      "system": "TK105.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Осмотр на утечки, замена сальника хвостовика среднего моста",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-022699"
+    },
+    {
       "asset": "EX009",
       "defect": "DD-00014303",
       "raised": "2026-10-08",
@@ -54634,19 +54647,6 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-020908"
-    },
-    {
-      "asset": "TK105",
-      "defect": "DD-00014403",
-      "raised": "2026-10-08",
-      "system": "TK105.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Осмотр на утечки, замена сальника хвостовика среднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-022699"
     },
     {
       "asset": "LV066",
