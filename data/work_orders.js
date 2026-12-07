@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T10:27:52+00:00",
+  "generated": "2026-12-07T10:47:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7069,6 +7069,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024295"
     },
     {
+      "asset": "TK030",
+      "defect": "DD-00018186",
+      "raised": "2026-12-07",
+      "system": "TK030.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Подъем кузова неисправен (груженый). Электрооборудование неисправна кнопка КОМ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024296"
+    },
+    {
       "asset": "LD005",
       "defect": "DD-00018159",
       "raised": "2026-12-07",
@@ -7092,6 +7105,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK089",
+      "defect": "DD-00018187",
+      "raised": "2026-12-07",
+      "system": "TK089.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "излом фланца карданного вала между ведущими осями",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
       "wo": null
     },
     {
@@ -7485,6 +7511,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024226"
     },
     {
+      "asset": "TK157",
+      "defect": "DD-00018073",
+      "raised": "2026-12-06",
+      "system": "TK157.HS.MP (Hydraulic Pumps / Гидронасосы)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отсутствие рулевого управления и подьема кузова",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024199"
+    },
+    {
       "asset": "CR007",
       "defect": "DD-00018134",
       "raised": "2026-12-06",
@@ -7548,19 +7587,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024239"
-    },
-    {
-      "asset": "TK157",
-      "defect": "DD-00018073",
-      "raised": "2026-12-06",
-      "system": "TK157.HS.MP (Hydraulic Pumps / Гидронасосы)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Отсутствие рулевого управления и подьема кузова",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024199"
     },
     {
       "asset": "TK037",
@@ -58874,8 +58900,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58887,8 +58913,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
