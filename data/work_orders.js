@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T13:52:44+00:00",
+  "generated": "2026-12-07T14:12:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6744,6 +6744,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024303"
     },
     {
+      "asset": "TK150",
+      "defect": "DD-00018193",
+      "raised": "2026-12-08",
+      "system": "TK150.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Клинят жалюзи",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024304"
+    },
+    {
       "asset": "GR003",
       "defect": "DD-00018147",
       "raised": "2026-12-07",
@@ -7615,19 +7628,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024242"
     },
     {
-      "asset": "CR006",
-      "defect": "DD-00018133",
-      "raised": "2026-12-06",
-      "system": "CR006.DRS.PG (Power Generator / Генератор)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "Износ подшипника натяжителя генератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-024238"
-    },
-    {
       "asset": "SN002",
       "defect": "DD-00018138",
       "raised": "2026-12-06",
@@ -7652,6 +7652,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024239"
+    },
+    {
+      "asset": "CR006",
+      "defect": "DD-00018133",
+      "raised": "2026-12-06",
+      "system": "CR006.DRS.PG (Power Generator / Генератор)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Износ подшипника натяжителя генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024238"
     },
     {
       "asset": "TK037",
