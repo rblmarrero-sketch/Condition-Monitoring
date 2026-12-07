@@ -521,7 +521,9 @@
   }
   var zipBusy = false;
   async function downloadReports(list, btn, msg) {
-    var say = function (t) { if (msg) msg.textContent = t; };
+    /* progress goes on the button itself: #dsMsg sits under the whole table, out of sight */
+    var q = function (id) { return document.getElementById(id); };
+    var say = function (t) { var m = q('dsMsg') || msg; if (m) m.textContent = t; var b = q('dsZip'); if (b && zipBusy) b.textContent = t.length > 48 ? t.slice(0, 46) + '…' : t; };
     if (zipBusy) return;
     if (typeof runReport !== 'function' || typeof reportOpts !== 'function') { say(w('zipno')); return; }
     zipBusy = true; if (btn) btn.disabled = true;
@@ -546,7 +548,10 @@
         for (var k = 0; k < got.length; k++) { saveBlob(got[k].blob, got[k].name); await new Promise(function (res) { setTimeout(res, 400); }); }
         say(w('zipdone', { n: got.length, f: '' }).replace(/\s*[—:-]\s*$/, '') + (failed.length ? ' · ' + w('zipfail', { u: failed.join(', ') }) : ''));
       }
-    } finally { zipBusy = false; if (btn) btn.disabled = false; }
+    } finally {
+      zipBusy = false; var b2 = document.getElementById('dsZip');
+      if (b2) { b2.disabled = false; b2.textContent = w('zip'); var m2 = document.getElementById('dsMsg'); if (m2 && m2.textContent) { try { b2.title = m2.textContent; m2.scrollIntoView({ block: 'nearest' }); } catch (x) {} } }
+    }
   }
   function clip(html, text, done) {
     try {
