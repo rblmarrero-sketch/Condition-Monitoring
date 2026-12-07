@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T04:23:30+00:00",
+  "generated": "2026-12-07T04:38:14+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -443,13 +443,13 @@ window.CM_WO_DATA = {
     "regBy": "Contact person initiator WR"
   },
   "cmDateFrom": {
-    "raised": 238,
+    "raised": 239,
     "detected": 0,
     "planStart": 0
   },
   "cmCauseFrom": {
     "wo": 149,
-    "wr": 89,
+    "wr": 90,
     "cert": 0,
     "none": 0
   },
@@ -462,6 +462,32 @@ window.CM_WO_DATA = {
     "Bekzhan"
   ],
   "cmWorkOrders": [
+    {
+      "date": "2026-12-07",
+      "dateFrom": "raised",
+      "raised": "2026-12-07",
+      "detected": "2026-12-07",
+      "planStart": null,
+      "closed": null,
+      "asset": "DZ005",
+      "defect": "DD-00018175",
+      "requestNo": "DD-00018175",
+      "eqType": "DOZER, TRACK TYPE",
+      "system": "DZ005.CH.BL (Blade / Отвал)",
+      "priority": "P4 Planned (Repair)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "cause": "Повреждение футеровки",
+      "causeFrom": "wr",
+      "descr": "Трещина на брусе футеровки",
+      "status": "Registered",
+      "by": "Slam",
+      "byFull": "Slam Taganov",
+      "regBy": "Таганов Слам Джумамуратович",
+      "raisedBy": "ГДК Баимская",
+      "woNumber": null,
+      "maintType": null,
+      "planned": false
+    },
     {
       "date": "2026-12-06",
       "dateFrom": "raised",
@@ -6783,19 +6809,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024263"
     },
     {
-      "asset": "GR004",
-      "defect": "DD-00018162",
-      "raised": "2026-12-07",
-      "system": "GR004.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла с лобовины ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024262"
-    },
-    {
       "asset": "DR008",
       "defect": "DD-00018166",
       "raised": "2026-12-07",
@@ -6807,6 +6820,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024266"
+    },
+    {
+      "asset": "GR004",
+      "defect": "DD-00018162",
+      "raised": "2026-12-07",
+      "system": "GR004.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с лобовины ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024262"
     },
     {
       "asset": "TK038",
@@ -6898,6 +6924,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024280"
+    },
+    {
+      "asset": "TK150",
+      "defect": "DD-00018174",
+      "raised": "2026-12-07",
+      "system": "TK150.OC (Operator Cab / Кабина оператора)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Ремонт жалюзи",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024281"
     },
     {
       "asset": "LD005",
@@ -7322,7 +7361,7 @@ window.CM_WO_DATA = {
       "system": "TK133.BS (Braking System / Тормозная система)",
       "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
       "descr": "Пропадает воздух в 1м контуре",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P1 Breakdown",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -7366,19 +7405,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024238"
-    },
-    {
-      "asset": "TK099",
-      "defect": "DD-00018139",
-      "raised": "2026-12-06",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK099 HEATING OldNumber (UT099)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Отопитель воздушный ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024245"
     },
     {
       "asset": "SN002",
@@ -7472,30 +7498,17 @@ window.CM_WO_DATA = {
       "wo": "WO-024248"
     },
     {
-      "asset": "EX008",
-      "defect": "DD-00018143",
+      "asset": "TK099",
+      "defect": "DD-00018139",
       "raised": "2026-12-06",
-      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "РВД гидроцилиндра ковша изготовление и замена",
-      "status": "Elimination scheduled",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK099 HEATING OldNumber (UT099)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель воздушный ремонт",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024249"
-    },
-    {
-      "asset": "TK030",
-      "defect": "DD-00018144",
-      "raised": "2026-12-06",
-      "system": "TK030.OC.GL (Glass / Стекла)",
-      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
-      "descr": "Стеклоочистители ремонт электрооборудования",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024250"
+      "wo": "WO-024245"
     },
     {
       "asset": "EX005",
@@ -7522,6 +7535,32 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024253"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00018143",
+      "raised": "2026-12-06",
+      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД гидроцилиндра ковша изготовление и замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024249"
+    },
+    {
+      "asset": "TK030",
+      "defect": "DD-00018144",
+      "raised": "2026-12-06",
+      "system": "TK030.OC.GL (Glass / Стекла)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Стеклоочистители ремонт электрооборудования",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024250"
     },
     {
       "asset": "TK135",
@@ -8369,6 +8408,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024108"
     },
     {
+      "asset": "LV160",
+      "defect": "DD-00018176",
+      "raised": "2026-12-05",
+      "system": "LV160.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не запускается ДВС",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": null
+    },
+    {
       "asset": "LV070",
       "defect": "DD-00018030",
       "raised": "2026-12-05",
@@ -8986,7 +9038,7 @@ window.CM_WO_DATA = {
       "system": "CD008.ELS.ALT (Alternator / Генератор)",
       "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
       "descr": "Ошибка зарядки АКБ. Генератор замена",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -11911,7 +11963,7 @@ window.CM_WO_DATA = {
       "system": "SN003.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Проверка регулировка и ремонт конвейерных лент",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
@@ -13406,7 +13458,7 @@ window.CM_WO_DATA = {
       "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
       "defectType": "7.12 Wear of the side liners in the crushing chamber / Износ боковых футеровок камеры дробления",
       "descr": "Предельный износ нижних боковых футеровок камеры дробления",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
@@ -57262,6 +57314,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57350,19 +57415,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58679,8 +58731,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58692,8 +58744,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
