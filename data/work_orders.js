@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T01:18:15+00:00",
+  "generated": "2026-12-07T01:32:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -2001,7 +2001,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-31",
       "detected": "2026-10-31",
-      "planStart": "2026-12-20",
+      "planStart": "2026-12-17",
       "closed": null,
       "asset": "DZ011",
       "defect": "DD-00016046",
@@ -6757,6 +6757,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024265"
     },
     {
+      "asset": "SN003",
+      "defect": "DD-00018164",
+      "raised": "2026-12-07",
+      "system": "SN003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.17 Phase loss / imbalance / Потеря фазы / дисбаланс фаз",
+      "descr": "Повреждение силового кабеля главного конвейера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-024270"
+    },
+    {
       "asset": "CN020",
       "defect": "DD-00018163",
       "raised": "2026-12-07",
@@ -6794,19 +6807,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024266"
-    },
-    {
-      "asset": "SN003",
-      "defect": "DD-00018164",
-      "raised": "2026-12-07",
-      "system": "SN003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.17 Phase loss / imbalance / Потеря фазы / дисбаланс фаз",
-      "descr": "Повреждение силового кабеля главного конвейера",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": null
     },
     {
       "asset": "LD005",
@@ -24645,19 +24645,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ011",
-      "defect": "DD-00016693",
-      "raised": "2026-11-11",
-      "system": "DZ011.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "на носке стойки рыхлителя палец крепления коронки не фиксируется( вылетает)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023639"
-    },
-    {
       "asset": "TK015",
       "defect": "DD-00016715",
       "raised": "2026-11-11",
@@ -25202,6 +25189,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022409"
+    },
+    {
+      "asset": "DZ011",
+      "defect": "DD-00016693",
+      "raised": "2026-11-11",
+      "system": "DZ011.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "на носке стойки рыхлителя палец крепления коронки не фиксируется( вылетает)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023639"
     },
     {
       "asset": "TK097",
