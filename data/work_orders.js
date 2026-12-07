@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T06:58:03+00:00",
+  "generated": "2026-12-07T07:12:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -499,7 +499,7 @@ window.CM_WO_DATA = {
       "defect": "DD-00018181",
       "requestNo": "DD-00018181",
       "eqType": "EXCAVATOR, BUCKET",
-      "system": "EX025 CLG970E LIUGONG",
+      "system": "EX025.DRS.ENG.LUB Lubrication System / Система смазки",
       "priority": "P4 Planned (Repair)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "cause": "Разрушение от удара",
@@ -12964,11 +12964,11 @@ window.CM_WO_DATA = {
       "system": "GR004.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Регулировка рулевых тяг",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
+      "wo": "WO-024294"
     },
     {
       "asset": "DZ004",
@@ -54831,6 +54831,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "GR001",
+      "defect": "DD-00014146",
+      "raised": "2026-10-05",
+      "system": "GR001.ELS (Electrical System / Электросистема)",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": "Замена сигнала заднего хода",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024293"
+    },
+    {
       "asset": "TK162",
       "defect": "DD-00014083",
       "raised": "2026-10-05",
@@ -55101,19 +55114,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "GR001",
-      "defect": "DD-00014146",
-      "raised": "2026-10-05",
-      "system": "GR001.ELS (Electrical System / Электросистема)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": "Замена сигнала заднего хода",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
