@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T20:57:47+00:00",
+  "generated": "2026-12-07T21:12:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7108,19 +7108,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024262"
     },
     {
-      "asset": "TK038",
-      "defect": "DD-00018167",
-      "raised": "2026-12-07",
-      "system": "TK038.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
-      "descr": "Ремонт электроцепи генератора зарядки АКБ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024273"
-    },
-    {
       "asset": "EX012",
       "defect": "DD-00018169",
       "raised": "2026-12-07",
@@ -7160,17 +7147,17 @@ window.CM_WO_DATA = {
       "wo": "WO-024278"
     },
     {
-      "asset": "LS013",
-      "defect": "DD-00018172",
+      "asset": "TK038",
+      "defect": "DD-00018167",
       "raised": "2026-12-07",
-      "system": "LS013.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Диагностика и устранение отказа пуска ДВС",
-      "status": "Elimination scheduled",
+      "system": "TK038.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
+      "descr": "Ремонт электроцепи генератора зарядки АКБ",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024279"
+      "wo": "WO-024273"
     },
     {
       "asset": "TK150",
@@ -7186,17 +7173,17 @@ window.CM_WO_DATA = {
       "wo": "WO-024281"
     },
     {
-      "asset": "DZ012",
-      "defect": "DD-00018168",
+      "asset": "LS013",
+      "defect": "DD-00018172",
       "raised": "2026-12-07",
-      "system": "DZ012.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы брони ДВС",
-      "status": "Elimination scheduled",
+      "system": "LS013.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Диагностика и устранение отказа пуска ДВС",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024274"
+      "wo": "WO-024279"
     },
     {
       "asset": "EX006",
@@ -7210,6 +7197,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024282"
+    },
+    {
+      "asset": "DZ012",
+      "defect": "DD-00018168",
+      "raised": "2026-12-07",
+      "system": "DZ012.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы брони ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024274"
     },
     {
       "asset": "TK032",
@@ -8037,7 +8037,7 @@ window.CM_WO_DATA = {
       "system": "TK110.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
       "descr": "Отсутсвует запуск ДВС /Самопроизвольное прекращение работы ДВС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -8460,6 +8460,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024186"
     },
     {
+      "asset": "DR007",
+      "defect": "DD-00018040",
+      "raised": "2026-12-05",
+      "system": "DR007.DRS.ENG (Engine / Двигатель)",
+      "defectType": "4.01 Short circuiting / Короткое замыкание",
+      "descr": "Требуется ремонт ПЖД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024109"
+    },
+    {
       "asset": "EX004",
       "defect": "DD-00018033",
       "raised": "2026-12-05",
@@ -8523,19 +8536,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024175"
-    },
-    {
-      "asset": "DR007",
-      "defect": "DD-00018040",
-      "raised": "2026-12-05",
-      "system": "DR007.DRS.ENG (Engine / Двигатель)",
-      "defectType": "4.01 Short circuiting / Короткое замыкание",
-      "descr": "Требуется ремонт ПЖД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024109"
     },
     {
       "asset": "TK004",
@@ -14934,19 +14934,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023454"
     },
     {
-      "asset": "GE025",
-      "defect": "DD-00017536",
-      "raised": "2026-11-26",
-      "system": "GENERATOR, CATERPILLAR C18, GE025 ENGINE OldNumber (GN025)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Демонтаж радиатора ОЖ",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023427"
-    },
-    {
       "asset": "DZ019",
       "defect": "DD-00017554",
       "raised": "2026-11-26",
@@ -15530,6 +15517,19 @@ window.CM_WO_DATA = {
       "by": "Ilshat Sabitov",
       "regBy": "Сабитов Ильшат Рашидович",
       "wo": "WO-023400"
+    },
+    {
+      "asset": "GE025",
+      "defect": "DD-00017536",
+      "raised": "2026-11-26",
+      "system": "GENERATOR, CATERPILLAR C18, GE025 ENGINE OldNumber (GN025)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Демонтаж радиатора ОЖ",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023427"
     },
     {
       "asset": "LV022",
@@ -86794,9 +86794,9 @@ window.CM_WO_DATA = {
       "planStart": "2026-07-23",
       "planStartDt": "2026-07-23T19:00:00",
       "planEnd": "2026-07-24",
-      "actualStart": "2026-07-22",
-      "actualStartDt": "2026-07-22T00:00:00",
-      "actualEnd": "2026-07-22"
+      "actualStart": "2026-07-23",
+      "actualStartDt": "2026-07-23T19:00:00",
+      "actualEnd": "2026-07-24"
     },
     {
       "equip": "CN023",
@@ -200436,9 +200436,9 @@ window.CM_WO_DATA = {
       "planStart": "2026-09-17",
       "planStartDt": "2026-09-17T00:00:00",
       "planEnd": "2026-09-17",
-      "actualStart": "2026-09-15",
-      "actualStartDt": "2026-09-15T19:00:00",
-      "actualEnd": "2026-09-16"
+      "actualStart": "2026-09-17",
+      "actualStartDt": "2026-09-17T00:00:00",
+      "actualEnd": "2026-09-17"
     },
     {
       "equip": "TK167",
