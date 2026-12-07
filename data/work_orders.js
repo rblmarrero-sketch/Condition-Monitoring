@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T08:27:51+00:00",
+  "generated": "2026-12-07T08:44:25+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6952,19 +6952,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024279"
     },
     {
-      "asset": "TK117",
-      "defect": "DD-00018173",
-      "raised": "2026-12-07",
-      "system": "TK117.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Разрушение заднего карданного вала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024280"
-    },
-    {
       "asset": "TK150",
       "defect": "DD-00018174",
       "raised": "2026-12-07",
@@ -7067,6 +7054,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024291"
+    },
+    {
+      "asset": "TK117",
+      "defect": "DD-00018173",
+      "raised": "2026-12-07",
+      "system": "TK117.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Разрушение заднего карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024280"
     },
     {
       "asset": "LD005",
@@ -8980,19 +8980,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024074"
     },
     {
-      "asset": "LV086",
-      "defect": "DD-00018004",
-      "raised": "2026-12-04",
-      "system": "LV086.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена топливных форсунок",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024075"
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00018038",
       "raised": "2026-12-04",
@@ -9212,6 +9199,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024288"
+    },
+    {
+      "asset": "LV086",
+      "defect": "DD-00018004",
+      "raised": "2026-12-04",
+      "system": "LV086.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена топливных форсунок",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024075"
     },
     {
       "asset": "BS015",
@@ -11541,6 +11541,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023911"
     },
     {
+      "asset": "LV006",
+      "defect": "DD-00017823",
+      "raised": "2026-12-01",
+      "system": "LV006.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Пробуксовка сцепления",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024023"
+    },
+    {
       "asset": "LV129",
       "defect": "DD-00017808",
       "raised": "2026-12-01",
@@ -11573,19 +11586,6 @@ window.CM_WO_DATA = {
       "system": "LV036.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
       "descr": "Потеря мощности ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV006",
-      "defect": "DD-00017823",
-      "raised": "2026-12-01",
-      "system": "LV006.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Пробуксовка сцепления",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
