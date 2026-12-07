@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T16:28:01+00:00",
+  "generated": "2026-12-07T16:43:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6770,6 +6770,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024309"
     },
     {
+      "asset": "GR009",
+      "defect": "DD-00018205",
+      "raised": "2026-12-08",
+      "system": "GR009.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт фена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024315"
+    },
+    {
       "asset": "GR012",
       "defect": "DD-00018194",
       "raised": "2026-12-08",
@@ -6781,19 +6794,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024305"
-    },
-    {
-      "asset": "TK035",
-      "defect": "DD-00018197",
-      "raised": "2026-12-08",
-      "system": "TK035.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Ошибка двигателя. Посторонний металлический звук с ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024308"
     },
     {
       "asset": "EX021",
@@ -6820,6 +6820,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024307"
+    },
+    {
+      "asset": "TK035",
+      "defect": "DD-00018197",
+      "raised": "2026-12-08",
+      "system": "TK035.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Ошибка двигателя. Посторонний металлический звук с ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024308"
     },
     {
       "asset": "TK003",
@@ -6854,7 +6867,7 @@ window.CM_WO_DATA = {
       "system": "TK167.OC.HE (Heating / Отопление)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Отопитель воздушный ремонт",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -6867,11 +6880,24 @@ window.CM_WO_DATA = {
       "system": "EX010.DRS.ENG (Engine / Двигатель)",
       "defectType": "3.06 Sensor failure / Отказ датчика",
       "descr": "Чистка датчика уровня антифриза, доливка ОЖ",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024314"
+    },
+    {
+      "asset": "TK004",
+      "defect": "DD-00018207",
+      "raised": "2026-12-08",
+      "system": "TK004.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Тормозная система отсутствие торможения 3ей оси",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024316"
     },
     {
       "asset": "EX010",
@@ -6884,6 +6910,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK019",
+      "defect": "DD-00018206",
+      "raised": "2026-12-08",
+      "system": "TK019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла ГУР",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
@@ -7972,7 +8011,7 @@ window.CM_WO_DATA = {
       "system": "DZ007.CH.TRK (Tracks / Гусеницы)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "Залом 1 болта замка левой гусеничной ленты",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
