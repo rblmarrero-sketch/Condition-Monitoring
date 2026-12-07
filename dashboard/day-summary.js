@@ -27,7 +27,8 @@
       c_desc: 'Description', c_no: 'Defect no.', c_ex: 'Existing defect', nodef: 'Not raised in 1C', c_prio: 'Priority', c_sev: 'Severity',
       normal_n: '{n} other points', meas: '{n} points measured', worst: 'Worst: {p}', intro: 'Condition monitoring, {d}: {r} round(s), {u} unit(s), {f} finding(s).',
       byline: 'Inspected by: {p}', foot: 'Reports of each round attached.', all_on: 'All', all_off: 'None',
-      sel: '{n} of {m} rounds'
+      sel: '{n} of {m} rounds',
+      zip: 'Download reports (PDF)', zipone: 'One ZIP file', zipbusy: 'Making report {i} of {n}: {u}…', zipdone: '{n} report(s) downloaded: {f}', zipfail: 'Not made: {u}', zipnone: 'No report could be made.', zipno: 'The PDF report is not available on this page.'
     },
     ru: {
       h: 'Итог дня для письма',
@@ -41,10 +42,11 @@
       c_desc: 'Описание', c_no: '№ дефекта', c_ex: 'Существующий дефект', nodef: 'Нет в 1С', c_prio: 'Приоритет', c_sev: 'Критичность',
       normal_n: 'Остальные точки: {n}', meas: 'Замерено точек: {n}', worst: 'Худшие: {p}', intro: 'Мониторинг состояния, {d}: обходов {r}, единиц {u}, дефектов {f}.',
       byline: 'Осмотр провёл: {p}', foot: 'Отчёты по каждому обходу приложены.', all_on: 'Все', all_off: 'Ни одного',
-      sel: '{n} из {m} обходов'
+      sel: '{n} из {m} обходов',
+      zip: 'Скачать отчёты (PDF)', zipone: 'Одним ZIP-файлом', zipbusy: 'Отчёт {i} из {n}: {u}…', zipdone: 'Скачано отчётов: {n} — {f}', zipfail: 'Не сделан: {u}', zipnone: 'Не удалось сделать ни одного отчёта.', zipno: 'PDF-отчёт на этой странице недоступен.'
     }
   };
-  var S = { day: '', from: '', to: '', who: '', off: {}, lang: lsGet('cm_daymail_lang') || 'both', every: lsGet('cm_daymail_every') === '1' };
+  var S = { day: '', from: '', to: '', who: '', off: {}, lang: lsGet('cm_daymail_lang') || 'both', every: lsGet('cm_daymail_every') === '1', zipOne: lsGet('cm_daymail_zip') !== '0' };
   function lsGet(k) { try { return localStorage.getItem(k); } catch (x) { return null; } }
   function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (x) {} }
   function L() { return (typeof lang !== 'undefined' && lang === 'ru') ? 'ru' : 'en'; }
@@ -439,6 +441,8 @@
       '<span class="fld"><span>' + e(q2('lang')) + '</span>' + seg('dsLang', [['both', 'EN + RU'], ['en', 'EN'], ['ru', 'RU']], S.lang) + '</span></div>';
     h += '<div class="ddbar dsBar"><button type="button" class="btn primary" id="dsCopy"' + (list.length ? '' : ' disabled') + '>' + e(w('copy')) + '</button>' +
       '<button type="button" class="btn ghost" id="dsSubj"' + (list.length ? '' : ' disabled') + '>' + e(q2('subj')) + '</button>' +
+      '<button type="button" class="btn" id="dsZip"' + (list.length ? '' : ' disabled') + '>' + e(w('zip')) + '</button>' +
+      '<label class="dsEvery"><input type="checkbox" id="dsZipOne"' + (S.zipOne ? ' checked' : '') + '> ' + e(w('zipone')) + '</label>' +
       '<button type="button" class="btn ghost" id="dsCsv"' + (rows.length ? '' : ' disabled') + '>' + e(w('csv')) + '</button>' +
       '<label class="dsEvery"><input type="checkbox" id="dsEvery"' + (S.every ? ' checked' : '') + '> ' + e(q2('every')) + '</label></div>';
     if (!dayList.length) { box.innerHTML = h + '<div class="empty">' + e(w('none')) + '</div>'; wire(box, dayList, rows, list); return; }
@@ -469,6 +473,8 @@
     if (q('dsExBack')) q('dsExBack').onclick = function () { this.dataset.keys.split('\n').forEach(function (k) { delete EXH[k]; }); exSave(); draw(); };
     var msgOf = function (k) { var msg = q('dsMsg'); return function (ok) { if (msg) msg.textContent = ok ? k : w('copyfail'); }; };
     if (q('dsCopy')) q('dsCopy').onclick = function () { clip(mailHtml(rows, list), mailText(rows, list), msgOf(w('copied'))); };
+    if (q('dsZipOne')) q('dsZipOne').onchange = function () { S.zipOne = this.checked; lsSet('cm_daymail_zip', S.zipOne ? '1' : '0'); };
+    if (q('dsZip')) q('dsZip').onclick = function () { downloadReports(list, this, q('dsMsg')); };
     if (q('dsSubj')) q('dsSubj').onclick = function () { clip(null, subject(shape(rows, list)), msgOf(q2('subjok'))); };
     if (q('dsCsv')) q('dsCsv').onclick = function () {
       var C = [['date', 'c_date'], ['unit', 'c_unit'], ['comp', 'c_comp'], ['type', 'c_type'], ['desc', 'c_desc'], ['no', 'c_no'], ['prio', 'c_prio'], ['sev', 'c_sev']];
@@ -479,6 +485,68 @@
       var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv' }));
       a.download = 'cm_day_summary_' + S.from + (S.to !== S.from ? '_' + S.to : '') + '.csv'; document.body.appendChild(a); a.click(); a.remove();
     };
+  }
+  /* DOWNLOAD THE TICKED ROUNDS' REPORTS. One PDF per round, made by the same
+     report engine and the same settings as Reports -> PDF report (language,
+     photographs, scale), one after another. Saved as one ZIP (default) or as
+     separate files, ready to attach to the e-mail. A round that fails is named
+     and the rest still come. */
+  var CRC_T = null;
+  function crc32(u8) {
+    if (!CRC_T) { CRC_T = new Uint32Array(256); for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; CRC_T[n] = c >>> 0; } }
+    var c2 = 0xFFFFFFFF; for (var i = 0; i < u8.length; i++) c2 = CRC_T[(c2 ^ u8[i]) & 255] ^ (c2 >>> 8); return (c2 ^ 0xFFFFFFFF) >>> 0;
+  }
+  /* A ZIP that stores its files as they are: a PDF is already compressed, so
+     nothing is gained by deflating it and no library is needed. */
+  function zipStore(files) {
+    var enc = new TextEncoder(), parts = [], cen = [], off = 0, d = new Date();
+    var dt = ((d.getFullYear() - 1980) << 9 | (d.getMonth() + 1) << 5 | d.getDate()) & 0xFFFF, tm = (d.getHours() << 11 | d.getMinutes() << 5 | (d.getSeconds() >> 1)) & 0xFFFF;
+    files.forEach(function (f) {
+      var nm = enc.encode(f.name), crc = crc32(f.bytes), sz = f.bytes.length;
+      var lh = new DataView(new ArrayBuffer(30)); lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true); lh.setUint16(8, 0, true);
+      lh.setUint16(10, tm, true); lh.setUint16(12, dt, true); lh.setUint32(14, crc, true); lh.setUint32(18, sz, true); lh.setUint32(22, sz, true); lh.setUint16(26, nm.length, true); lh.setUint16(28, 0, true);
+      parts.push(lh.buffer, nm, f.bytes);
+      var ch = new DataView(new ArrayBuffer(46)); ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0x0800, true); ch.setUint16(10, 0, true);
+      ch.setUint16(12, tm, true); ch.setUint16(14, dt, true); ch.setUint32(16, crc, true); ch.setUint32(20, sz, true); ch.setUint32(24, sz, true); ch.setUint16(28, nm.length, true);
+      ch.setUint32(42, off, true); cen.push(ch.buffer, nm);
+      off += 30 + nm.length + sz;
+    });
+    var cenLen = cen.reduce(function (n, b) { return n + (b.byteLength || b.length); }, 0);
+    var end = new DataView(new ArrayBuffer(22)); end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true); end.setUint32(12, cenLen, true); end.setUint32(16, off, true);
+    return new Blob(parts.concat(cen, [end.buffer]), { type: 'application/zip' });
+  }
+  function saveBlob(blob, name) {
+    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click();
+    setTimeout(function () { a.remove(); URL.revokeObjectURL(a.href); }, 4000);
+  }
+  var zipBusy = false;
+  async function downloadReports(list, btn, msg) {
+    var say = function (t) { if (msg) msg.textContent = t; };
+    if (zipBusy) return;
+    if (typeof runReport !== 'function' || typeof reportOpts !== 'function') { say(w('zipno')); return; }
+    zipBusy = true; if (btn) btn.disabled = true;
+    var got = [], failed = [];
+    try {
+      for (var i = 0; i < list.length; i++) {
+        var r = list[i], got0 = got.length;
+        var o = Object.assign({}, reportOpts(), {
+          msg: { set textContent(t) { say(w('zipbusy', { i: i + 1, n: list.length, u: r.equip + ' ' + typeName(r.type) }) + ' · ' + t); } },
+          collect: function (name, blob) { got.push({ name: name, blob: blob }); } });
+        try { await runReport('one', rk(r), null, o); } catch (x) { /* named below */ }
+        if (got.length === got0) failed.push(r.equip + ' ' + typeName(r.type));
+      }
+      if (!got.length) { say(w('zipnone')); return; }
+      var span = S.from + (S.to !== S.from ? '_' + S.to : '');
+      if (S.zipOne) {
+        var files = [];
+        for (var j = 0; j < got.length; j++) files.push({ name: got[j].name, bytes: new Uint8Array(await got[j].blob.arrayBuffer()) });
+        var zname = 'CM_reports_' + span + '.zip'; saveBlob(zipStore(files), zname);
+        say(w('zipdone', { n: got.length, f: zname }) + (failed.length ? ' · ' + w('zipfail', { u: failed.join(', ') }) : ''));
+      } else {
+        for (var k = 0; k < got.length; k++) { saveBlob(got[k].blob, got[k].name); await new Promise(function (res) { setTimeout(res, 400); }); }
+        say(w('zipdone', { n: got.length, f: '' }).replace(/\s*[—:-]\s*$/, '') + (failed.length ? ' · ' + w('zipfail', { u: failed.join(', ') }) : ''));
+      }
+    } finally { zipBusy = false; if (btn) btn.disabled = false; }
   }
   function clip(html, text, done) {
     try {
