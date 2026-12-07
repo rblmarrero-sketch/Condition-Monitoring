@@ -915,7 +915,11 @@
       /* Before the save, so the figure is the making and not the browser's
          download dialog. */
       noteRate(n, Date.now() - t0);
-      doc.save(`CM_${scope}_${safe}_${stamp}.pdf`);
+      /* A caller that wants the file itself (the Day summary's "Download
+         reports" makes one per round and zips them) passes opts.collect and
+         nothing is saved here. */
+      if (typeof opts.collect === "function") opts.collect(`CM_${scope}_${safe}_${stamp}.pdf`, doc.output("blob"), n);
+      else doc.save(`CM_${scope}_${safe}_${stamp}.pdf`);
       return n;
     } finally { st.remove(); }
   }
