@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T03:23:01+00:00",
+  "generated": "2026-12-07T03:37:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -4107,7 +4107,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-02",
       "detected": "2026-10-02",
-      "planStart": "2026-12-04",
+      "planStart": "2026-12-05",
       "closed": null,
       "asset": "CN018",
       "defect": "DD-00013880",
@@ -7433,19 +7433,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024247"
     },
     {
-      "asset": "DZ021",
-      "defect": "DD-00018142",
-      "raised": "2026-12-06",
-      "system": "DZ021.OC.HE (Heating / Отопление)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Отсутствие циркуляции через радиатор печки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024248"
-    },
-    {
       "asset": "TK037",
       "defect": "DD-00018125",
       "raised": "2026-12-06",
@@ -7457,6 +7444,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024235"
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00018142",
+      "raised": "2026-12-06",
+      "system": "DZ021.OC.HE (Heating / Отопление)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отсутствие циркуляции через радиатор печки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024248"
     },
     {
       "asset": "EX008",
@@ -15174,7 +15174,7 @@ window.CM_WO_DATA = {
       "system": "TK084.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
       "descr": "Неисправность ДВС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Kiselev",
       "regBy": "Киселев Алексей Александрович",
@@ -15486,7 +15486,7 @@ window.CM_WO_DATA = {
       "system": "GE025.CH (Structure & Chassis / Рама и конструкция)",
       "defectType": "6.03 Structural crack / Трещина конструкции",
       "descr": "Утечка антифриза",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Kiselev",
       "regBy": "Киселев Алексей Александрович",
@@ -19620,7 +19620,7 @@ window.CM_WO_DATA = {
       "system": "TK032.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Выхлопные газы тянет в кабину",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
