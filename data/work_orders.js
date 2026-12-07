@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T03:53:14+00:00",
+  "generated": "2026-12-07T04:08:19+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6887,6 +6887,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024279"
     },
     {
+      "asset": "TK117",
+      "defect": "DD-00018173",
+      "raised": "2026-12-07",
+      "system": "TK117.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Разрушение заднего карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024280"
+    },
+    {
       "asset": "LD005",
       "defect": "DD-00018159",
       "raised": "2026-12-07",
@@ -7413,7 +7426,7 @@ window.CM_WO_DATA = {
       "system": "TK037.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "P2 ДВС утечка масла с лобовой крышки двигателя",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -7485,19 +7498,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024250"
     },
     {
-      "asset": "TK092",
-      "defect": "DD-00018146",
-      "raised": "2026-12-06",
-      "system": "TK092.DRS.CLU (Clutch / Сцепление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Сцепление отсутствие. Утечка тормозной жидкости с ПГУ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024253"
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00018076",
       "raised": "2026-12-06",
@@ -7509,6 +7509,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024202"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00018146",
+      "raised": "2026-12-06",
+      "system": "TK092.DRS.CLU (Clutch / Сцепление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Сцепление отсутствие. Утечка тормозной жидкости с ПГУ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024253"
     },
     {
       "asset": "TK135",
@@ -8999,7 +9012,7 @@ window.CM_WO_DATA = {
       "system": "TK037.DRS.AXL (Axles / Мосты)",
       "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "descr": "Диагностика и ремонт отказа блокировок моста",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -13374,6 +13387,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023533"
     },
     {
+      "asset": "LV032",
+      "defect": "DD-00017653",
+      "raised": "2026-11-28",
+      "system": "LV032.OC.HE (Heating / Отопление)",
+      "defectType": "4.01 Short circuiting / Короткое замыкание",
+      "descr": "Оплавление проводов.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-023613"
+    },
+    {
       "asset": "CR005",
       "defect": "DD-00017741",
       "raised": "2026-11-28",
@@ -13419,19 +13445,6 @@ window.CM_WO_DATA = {
       "system": "BS014.BS.PU (Pneumatic Control / Пневмоуправление)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка воздуха.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV032",
-      "defect": "DD-00017653",
-      "raised": "2026-11-28",
-      "system": "LV032.OC.HE (Heating / Отопление)",
-      "defectType": "4.01 Short circuiting / Короткое замыкание",
-      "descr": "Оплавление проводов.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -14238,7 +14251,7 @@ window.CM_WO_DATA = {
       "system": "GE020.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Выброс масла",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -20361,7 +20374,7 @@ window.CM_WO_DATA = {
       "system": "SN003.ELS.WH (Wiring Harness / Жгут проводов)",
       "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
       "descr": "Отсутствует связь с силовым генератором и контроллером ( ориентровочно обрыв провода)",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Nazmutdinov",
       "regBy": "Назмутдинов Сергей Зуфарович",
@@ -27615,7 +27628,7 @@ window.CM_WO_DATA = {
       "system": "SN002.SCN.MED (Screen Media / Сита)",
       "defectType": "7.08 Screen media wear / Износ сит / панелей грохота",
       "descr": "износ просеевающих сит",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
@@ -27628,7 +27641,7 @@ window.CM_WO_DATA = {
       "system": "SN002.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
       "defectType": "8.05 Conveyor belt wear / Износ конвейерной ленты",
       "descr": "износ конвейернй ленты бокового конвейера",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
