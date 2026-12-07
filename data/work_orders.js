@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T02:18:25+00:00",
+  "generated": "2026-12-07T02:33:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -1794,7 +1794,7 @@ window.CM_WO_DATA = {
       "raised": "2026-11-08",
       "detected": "2026-11-08",
       "planStart": "2026-12-06",
-      "closed": null,
+      "closed": "2026-12-06",
       "asset": "TK122",
       "defect": "DD-00016516",
       "requestNo": "DD-00016516",
@@ -1805,7 +1805,7 @@ window.CM_WO_DATA = {
       "cause": "Попадание пыли",
       "causeFrom": "wo",
       "descr": "На пальцевом соединении задней левой подвески не смазываются из-за неисправности тавотницы",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Zhomart",
       "byFull": "Zhomart Khasenov",
       "regBy": "Хасенов Жомарт",
@@ -2001,7 +2001,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-31",
       "detected": "2026-10-31",
-      "planStart": "2026-12-17",
+      "planStart": "2026-12-15",
       "closed": null,
       "asset": "DZ011",
       "defect": "DD-00016046",
@@ -3353,7 +3353,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-13",
       "detected": "2026-10-13",
-      "planStart": "2026-12-19",
+      "planStart": "2026-12-16",
       "closed": null,
       "asset": "DZ012",
       "defect": "DD-00014679",
@@ -3379,7 +3379,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-13",
       "detected": "2026-10-13",
-      "planStart": "2026-12-19",
+      "planStart": "2026-12-16",
       "closed": null,
       "asset": "DZ012",
       "defect": "DD-00014678",
@@ -3405,7 +3405,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-13",
       "detected": "2026-10-13",
-      "planStart": "2026-12-19",
+      "planStart": "2026-12-16",
       "closed": null,
       "asset": "DZ012",
       "defect": "DD-00014677",
@@ -4601,7 +4601,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-09-28",
       "detected": "2026-09-28",
-      "planStart": "2026-12-07",
+      "planStart": "2026-12-13",
       "closed": null,
       "asset": "DZ018",
       "defect": "DD-00013585",
@@ -6833,6 +6833,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024274"
+    },
+    {
+      "asset": "EX012",
+      "defect": "DD-00018169",
+      "raised": "2026-12-07",
+      "system": "EX012.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы межзубьевой защиты",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024275"
     },
     {
       "asset": "LD005",
@@ -10553,6 +10566,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023902"
     },
     {
+      "asset": "GE106",
+      "defect": "DD-00017899",
+      "raised": "2026-12-02",
+      "system": "GE106.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Подготовка к эксплуатации",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023910"
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00017898",
       "raised": "2026-12-02",
@@ -10564,19 +10590,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-023909"
-    },
-    {
-      "asset": "GE106",
-      "defect": "DD-00017899",
-      "raised": "2026-12-02",
-      "system": "GE106.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Подготовка к эксплуатации",
-      "status": "Completed",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023910"
     },
     {
       "asset": "TK088",
@@ -10629,6 +10642,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024272"
+    },
+    {
+      "asset": "DZ018",
+      "defect": "DD-00017866",
+      "raised": "2026-12-02",
+      "system": "DZ018.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД подъема рыхлителя/Течь РВД цилиндра фиксации пальца рыхлителя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024276"
     },
     {
       "asset": "GE097",
@@ -10693,19 +10719,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ018",
-      "defect": "DD-00017866",
-      "raised": "2026-12-02",
-      "system": "DZ018.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД подъема рыхлителя/Течь РВД цилиндра фиксации пальца рыхлителя",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -56340,19 +56353,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ012",
-      "defect": "DD-00012651",
-      "raised": "2026-09-15",
-      "system": "DZ012.ELS (Electrical System / Электросистема)",
-      "defectType": "4.01 Short circuiting / Короткое замыкание",
-      "descr": "Утечка масла с клапанных крышек ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023648"
-    },
-    {
-      "asset": "DZ012",
       "defect": "DD-00012650",
       "raised": "2026-09-15",
       "system": "DZ012.BS (Braking System / Тормозная система)",
@@ -56363,6 +56363,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023653"
+    },
+    {
+      "asset": "DZ012",
+      "defect": "DD-00012651",
+      "raised": "2026-09-15",
+      "system": "DZ012.ELS (Electrical System / Электросистема)",
+      "defectType": "4.01 Short circuiting / Короткое замыкание",
+      "descr": "Утечка масла с клапанных крышек ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023648"
     },
     {
       "asset": "GR016",
@@ -101319,9 +101332,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-20",
-      "planStartDt": "2026-12-20T00:00:00",
-      "planEnd": "2026-12-20",
+      "planStart": "2026-12-15",
+      "planStartDt": "2026-12-15T00:00:00",
+      "planEnd": "2026-12-15",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -101697,9 +101710,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-19",
-      "planStartDt": "2026-12-19T00:00:00",
-      "planEnd": "2026-12-19",
+      "planStart": "2026-12-16",
+      "planStartDt": "2026-12-16T00:00:00",
+      "planEnd": "2026-12-16",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -157872,15 +157885,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-11-30",
       "planStartDt": "2026-11-30T00:00:00",
       "planEnd": "2026-11-30",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-11-30",
+      "actualStartDt": "2026-11-30T00:00:00",
+      "actualEnd": "2026-11-30"
     },
     {
       "equip": "TK043",
@@ -161365,15 +161378,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-03",
       "planStartDt": "2026-12-03T00:00:00",
       "planEnd": "2026-12-03",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-03",
+      "actualStartDt": "2026-12-03T00:00:00",
+      "actualEnd": "2026-12-03"
     },
     {
       "equip": "TK092",

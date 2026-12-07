@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T02:18:25+00:00",
+  "generated": "2026-12-07T02:33:44+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -104,7 +104,7 @@
           "INSP",
           "UC"
         ],
-        "plan": "2026-12-20",
+        "plan": "2026-12-15",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -117,7 +117,7 @@
           "INSP",
           "UC"
         ],
-        "plan": "2026-12-19",
+        "plan": "2026-12-16",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -414,17 +414,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "TK042": [
-      {
-        "wo": "WO-023322",
-        "hours": 500,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-11-30",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "TK043": [
       {
         "wo": "WO-023892",
@@ -449,17 +438,6 @@
           "TB"
         ],
         "plan": "2026-12-13",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK091": [
-      {
-        "wo": "WO-023338",
-        "hours": 500,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-03",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1149,24 +1127,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023829",
-      "equip": "DZ011",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection / Undercarriage",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-20",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
-      "plan": "2026-12-20",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023809",
       "equip": "EX011",
       "cls": "EXC",
@@ -1231,24 +1191,6 @@
       "type": "10000 Hours service Planned",
       "hours": 10000,
       "plan": "2026-12-20",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023819",
-      "equip": "DZ012",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection / Undercarriage",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-19",
-      "type": "2000 Hours service Planned",
-      "hours": 2000,
-      "plan": "2026-12-19",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1581,6 +1523,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023819",
+      "equip": "DZ012",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-16",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
+      "plan": "2026-12-16",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023793",
       "equip": "GR014",
       "cls": "GRD",
@@ -1681,6 +1641,24 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-16",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023829",
+      "equip": "DZ011",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-15",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-15",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -4201,12 +4179,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-03",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-03"
     },
     {
       "wo": "WO-023136",
@@ -4741,12 +4719,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-11-30",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-11-30"
     },
     {
       "wo": "WO-023134",
@@ -9313,12 +9291,12 @@
       "type": "1.13 Fluid contamination (water/dirt) / Загрязнение жидкости (вода/пыль)",
       "hours": null,
       "plan": "2026-12-06",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "DD-00016516",
       "defType": "1.13 Fluid contamination (water/dirt) / Загрязнение жидкости (вода/пыль)",
       "cause": "Попадание пыли",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-06"
     },
     {
       "wo": "WO-022597",
@@ -9654,7 +9632,7 @@
       "raised": "2026-10-31",
       "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "hours": null,
-      "plan": "2026-12-17",
+      "plan": "2026-12-15",
       "status": "Elimination scheduled",
       "request": "DD-00016046",
       "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
@@ -10086,7 +10064,7 @@
       "raised": "2026-10-13",
       "type": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "hours": null,
-      "plan": "2026-12-19",
+      "plan": "2026-12-16",
       "status": "Elimination scheduled",
       "request": "DD-00014679",
       "defType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
@@ -10104,7 +10082,7 @@
       "raised": "2026-10-13",
       "type": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "hours": null,
-      "plan": "2026-12-19",
+      "plan": "2026-12-16",
       "status": "Elimination scheduled",
       "request": "DD-00014678",
       "defType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
@@ -10122,7 +10100,7 @@
       "raised": "2026-10-13",
       "type": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "hours": null,
-      "plan": "2026-12-19",
+      "plan": "2026-12-16",
       "status": "Elimination scheduled",
       "request": "DD-00014677",
       "defType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
@@ -10428,7 +10406,7 @@
       "raised": "2026-09-28",
       "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "hours": null,
-      "plan": "2026-12-07",
+      "plan": "2026-12-13",
       "status": "Elimination scheduled",
       "request": "DD-00013585",
       "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
@@ -11289,6 +11267,14 @@
       "p": "P2",
       "r": "2026-12-07",
       "x": "Сварочные работы брони ДВС"
+    },
+    {
+      "d": "DD-00018169",
+      "u": "EX012",
+      "s": "EX012.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-07",
+      "x": "Сварочные работы межзубьевой защиты"
     },
     {
       "d": "DD-00018119",
@@ -31299,20 +31285,20 @@
       "x": "Требуется прокачка стоек"
     },
     {
-      "d": "DD-00017898",
-      "u": "DZ008",
-      "s": "DZ008.CH.BL (Blade / Отвал)",
-      "p": "P4",
-      "r": "2026-12-02",
-      "x": "Требуется замена (переворот) ножей отвала"
-    },
-    {
       "d": "DD-00017899",
       "u": "GE106",
       "s": "GE106.DRS.ENG (Engine / Двигатель)",
       "p": "P4",
       "r": "2026-12-02",
       "x": "Подготовка к эксплуатации"
+    },
+    {
+      "d": "DD-00017898",
+      "u": "DZ008",
+      "s": "DZ008.CH.BL (Blade / Отвал)",
+      "p": "P4",
+      "r": "2026-12-02",
+      "x": "Требуется замена (переворот) ножей отвала"
     },
     {
       "d": "DD-00017874",
@@ -31329,6 +31315,14 @@
       "p": "P4",
       "r": "2026-12-02",
       "x": "Разбиты пальцы и втулки отвала/замена"
+    },
+    {
+      "d": "DD-00017866",
+      "u": "DZ018",
+      "s": "DZ018.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P4",
+      "r": "2026-12-02",
+      "x": "Течь РВД подъема рыхлителя/Течь РВД цилиндра фиксации пальца рыхлителя"
     },
     {
       "d": "DD-00017856",
@@ -31369,14 +31363,6 @@
       "p": "P4",
       "r": "2026-12-02",
       "x": "Втулка балансира заднего моста износ"
-    },
-    {
-      "d": "DD-00017866",
-      "u": "DZ018",
-      "s": "DZ018.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P4",
-      "r": "2026-12-02",
-      "x": "Течь РВД подъема рыхлителя/Течь РВД цилиндра фиксации пальца рыхлителя"
     },
     {
       "d": "DD-00017865",
