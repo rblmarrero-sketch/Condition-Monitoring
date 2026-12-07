@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T02:52:56+00:00",
+  "generated": "2026-12-07T03:09:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6848,6 +6848,45 @@ window.CM_WO_DATA = {
       "wo": "WO-024275"
     },
     {
+      "asset": "DR007",
+      "defect": "DD-00018170",
+      "raised": "2026-12-07",
+      "system": "DR007.CH.MT (Mast / Мачта)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена пластин скольжения  мачты",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024277"
+    },
+    {
+      "asset": "GR001",
+      "defect": "DD-00018171",
+      "raised": "2026-12-07",
+      "system": "GR001.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024278"
+    },
+    {
+      "asset": "LS013",
+      "defect": "DD-00018172",
+      "raised": "2026-12-07",
+      "system": "LS013.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Диагностика и устранение отказа пуска ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024279"
+    },
+    {
       "asset": "LD005",
       "defect": "DD-00018159",
       "raised": "2026-12-07",
@@ -7524,19 +7563,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV058",
-      "defect": "DD-00018082",
-      "raised": "2026-12-06",
-      "system": "LV058.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Посторонний стук",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
       "asset": "LV053",
       "defect": "DD-00018107",
       "raised": "2026-12-06",
@@ -7547,6 +7573,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV058",
+      "defect": "DD-00018082",
+      "raised": "2026-12-06",
+      "system": "LV058.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ошибка ABS",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
