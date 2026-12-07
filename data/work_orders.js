@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T06:00:23+00:00",
+  "generated": "2026-12-07T06:58:03+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -443,13 +443,13 @@ window.CM_WO_DATA = {
     "regBy": "Contact person initiator WR"
   },
   "cmDateFrom": {
-    "raised": 240,
+    "raised": 241,
     "detected": 0,
     "planStart": 0
   },
   "cmCauseFrom": {
     "wo": 150,
-    "wr": 90,
+    "wr": 91,
     "cert": 0,
     "none": 0
   },
@@ -462,6 +462,32 @@ window.CM_WO_DATA = {
     "Bekzhan"
   ],
   "cmWorkOrders": [
+    {
+      "date": "2026-12-07",
+      "dateFrom": "raised",
+      "raised": "2026-12-07",
+      "detected": "2026-12-07",
+      "planStart": null,
+      "closed": null,
+      "asset": "TK146",
+      "defect": "DD-00018184",
+      "requestNo": "DD-00018184",
+      "eqType": "TRUCK, DUMP",
+      "system": "TK146.CH.BY (Dump Body / Самосвальный кузов)",
+      "priority": "P4 Planned (Repair)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "cause": "Усталостная трещина",
+      "causeFrom": "wr",
+      "descr": "Трещина на наружной панели кузова над левым колесом.",
+      "status": "Registered",
+      "by": "Slam",
+      "byFull": "Slam Taganov",
+      "regBy": "Таганов Слам Джумамуратович",
+      "raisedBy": "ГДК Баимская",
+      "woNumber": null,
+      "maintType": null,
+      "planned": false
+    },
     {
       "date": "2026-12-07",
       "dateFrom": "raised",
@@ -7030,6 +7056,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024287"
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00018183",
+      "raised": "2026-12-07",
+      "system": "TK033.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена ПГУ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024291"
+    },
+    {
       "asset": "LD005",
       "defect": "DD-00018159",
       "raised": "2026-12-07",
@@ -8492,7 +8531,7 @@ window.CM_WO_DATA = {
       "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
       "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
       "descr": "Потёря мощности /Ошибка L03",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -10852,6 +10891,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024276"
     },
     {
+      "asset": "EX022",
+      "defect": "DD-00017895",
+      "raised": "2026-12-02",
+      "system": "EX022.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка с РВД ГЦ ковша",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024292"
+    },
+    {
       "asset": "GE097",
       "defect": "DD-00017856",
       "raised": "2026-12-02",
@@ -10940,19 +10992,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX022",
-      "defect": "DD-00017895",
-      "raised": "2026-12-02",
-      "system": "EX022.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка с РВД ГЦ ковша",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -12218,11 +12257,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CN013",
-      "defect": "DD-00017755",
+      "defect": "DD-00017753",
       "raised": "2026-11-30",
       "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Самопроизвольное подруливание задней оси",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь сальника аутригера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -12231,11 +12270,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CN013",
-      "defect": "DD-00017753",
+      "defect": "DD-00017755",
       "raised": "2026-11-30",
       "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь сальника аутригера",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Самопроизвольное подруливание задней оси",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -15987,6 +16026,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023172"
     },
     {
+      "asset": "EX022",
+      "defect": "DD-00017394",
+      "raised": "2026-11-24",
+      "system": "EX022.OC.HE (Heating / Отопление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь ОЖ с корпуса ПЖД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023191"
+    },
+    {
       "asset": "LV021",
       "defect": "DD-00017400",
       "raised": "2026-11-24",
@@ -16219,19 +16271,6 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-023226"
-    },
-    {
-      "asset": "EX022",
-      "defect": "DD-00017394",
-      "raised": "2026-11-24",
-      "system": "EX022.OC.HE (Heating / Отопление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь ОЖ с корпуса ПЖД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023191"
     },
     {
       "asset": "EX022",
@@ -16663,6 +16702,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023416"
     },
     {
+      "asset": "EX015",
+      "defect": "DD-00017376",
+      "raised": "2026-11-24",
+      "system": "EX015.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД подъема стрелы/Замена РВД распределителя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024289"
+    },
+    {
+      "asset": "EX015",
+      "defect": "DD-00017375",
+      "raised": "2026-11-24",
+      "system": "EX015.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение течи ДТ с топливного бака",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024290"
+    },
+    {
       "asset": "GE106",
       "defect": "DD-00017427",
       "raised": "2026-11-24",
@@ -16755,19 +16820,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX015",
-      "defect": "DD-00017376",
-      "raised": "2026-11-24",
-      "system": "EX015.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД подъема стрелы/Замена РВД распределителя",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX015",
       "defect": "DD-00017372",
       "raised": "2026-11-24",
       "system": "EX015.CH.UC (Undercarriage / Ходовая часть)",
@@ -16786,19 +16838,6 @@ window.CM_WO_DATA = {
       "system": "EX015.CH.BUC (Bucket / Ковш)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Требуется футеровка ковша",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00017375",
-      "raised": "2026-11-24",
-      "system": "EX015.DRS.FS (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение течи ДТ с топливного бака",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -24892,6 +24931,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022407"
     },
     {
+      "asset": "EX024",
+      "defect": "DD-00016703",
+      "raised": "2026-11-11",
+      "system": "EX024.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.13 Fluid contamination (water/dirt) / Загрязнение жидкости (вода/пыль)",
+      "descr": "Требуется ревизия распределителя ЦСС, очистка",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": null
+    },
+    {
       "asset": "CR004",
       "defect": "DD-00016710",
       "raised": "2026-11-11",
@@ -25563,19 +25615,6 @@ window.CM_WO_DATA = {
       "descr": "свист натяжного ролика генератора",
       "status": "Registered",
       "priority": "P2 Urgent",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": null
-    },
-    {
-      "asset": "EX024",
-      "defect": "DD-00016703",
-      "raised": "2026-11-11",
-      "system": "EX024.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.13 Fluid contamination (water/dirt) / Загрязнение жидкости (вода/пыль)",
-      "descr": "Требуется ревизия распределителя ЦСС, очистка",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": null
@@ -54649,6 +54688,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023209"
     },
     {
+      "asset": "EX025",
+      "defect": "DD-00014209",
+      "raised": "2026-10-06",
+      "system": "EX025.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "/Изготовление РВД/Замена РВД",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX024",
+      "defect": "DD-00014208",
+      "raised": "2026-10-06",
+      "system": "EX024.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Изготовление РВД/Замена РВД",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX022",
       "defect": "DD-00014156",
       "raised": "2026-10-06",
@@ -54763,32 +54828,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "EX025",
-      "defect": "DD-00014209",
-      "raised": "2026-10-06",
-      "system": "EX025.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "/Изготовление РВД/Замена РВД",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX024",
-      "defect": "DD-00014208",
-      "raised": "2026-10-06",
-      "system": "EX024.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Изготовление РВД/Замена РВД",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -57405,19 +57444,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57506,6 +57532,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
