@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T13:08:05+00:00",
+  "generated": "2026-12-07T13:23:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -10891,19 +10891,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023902"
     },
     {
-      "asset": "GE106",
-      "defect": "DD-00017899",
-      "raised": "2026-12-02",
-      "system": "GE106.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Подготовка к эксплуатации",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-023910"
-    },
-    {
       "asset": "DZ008",
       "defect": "DD-00017898",
       "raised": "2026-12-02",
@@ -10993,6 +10980,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024292"
+    },
+    {
+      "asset": "GE106",
+      "defect": "DD-00017899",
+      "raised": "2026-12-02",
+      "system": "GE106.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Подготовка к эксплуатации",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-023910"
     },
     {
       "asset": "GE097",
