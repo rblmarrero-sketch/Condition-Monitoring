@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T22:17:54+00:00",
+  "generated": "2026-12-07T22:33:03+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6783,6 +6783,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024315"
     },
     {
+      "asset": "SR001",
+      "defect": "DD-00018211",
+      "raised": "2026-12-08",
+      "system": "SR001.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Запуск ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024320"
+    },
+    {
       "asset": "GR012",
       "defect": "DD-00018194",
       "raised": "2026-12-08",
@@ -6926,12 +6939,51 @@ window.CM_WO_DATA = {
       "wo": "WO-024318"
     },
     {
+      "asset": "EX006",
+      "defect": "DD-00018212",
+      "raised": "2026-12-08",
+      "system": "EX006.CH.CRW (Crawler Chassis / Гусеничное шасси)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Монтаж и фиксация пальца гусеничной ленты с применениес сварочных работ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024321"
+    },
+    {
+      "asset": "TK101",
+      "defect": "DD-00018213",
+      "raised": "2026-12-08",
+      "system": "TK101.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена масла после замены ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024322"
+    },
+    {
       "asset": "EX009",
       "defect": "DD-00018210",
       "raised": "2026-12-08",
       "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь масла в районе поворотного редуктора",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "LD004",
+      "defect": "DD-00018214",
+      "raised": "2026-12-08",
+      "system": "LD004.OC.SE (Seat / Сиденье)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Ремонт сиденья оператора",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
@@ -6952,6 +7004,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK109",
+      "defect": "DD-00016629",
+      "raised": "2026-12-08",
+      "system": "TK109.BS.RCH (Brake Chambers / Тормозные камеры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с правой передней бортовой",
+      "status": null,
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": null
+    },
+    {
       "asset": "TK019",
       "defect": "DD-00018206",
       "raised": "2026-12-08",
@@ -6962,19 +7027,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "SR001",
-      "defect": "DD-00018211",
-      "raised": "2026-12-08",
-      "system": "SR001.DRS.ENG (Engine / Двигатель)",
-      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
-      "descr": "Запуск ДВС",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -26618,19 +26670,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK109",
-      "defect": "DD-00016629",
-      "raised": "2026-11-10",
-      "system": "TK109.BS.RCH (Brake Chambers / Тормозные камеры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с правой передней бортовой",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
       "wo": null
     },
     {
@@ -163393,9 +163432,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-24",
-      "planStartDt": "2026-12-24T00:00:00",
-      "planEnd": "2026-12-24",
+      "planStart": "2026-12-21",
+      "planStartDt": "2026-12-21T00:00:00",
+      "planEnd": "2026-12-21",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
