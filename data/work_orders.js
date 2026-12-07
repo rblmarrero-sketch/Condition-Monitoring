@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T07:57:57+00:00",
+  "generated": "2026-12-07T08:12:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7680,19 +7680,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024250"
     },
     {
-      "asset": "TK135",
-      "defect": "DD-00018137",
-      "raised": "2026-12-06",
-      "system": "TK135.BS (Braking System / Тормозная система)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "P2 Горный тормоз неисправен (при торможении с блокировкой колес ДВС останавливается). Отопитель воздушный замена. Замена балансиров задней т",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024243"
-    },
-    {
       "asset": "TK110",
       "defect": "DD-00018095",
       "raised": "2026-12-06",
@@ -7730,6 +7717,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024230"
+    },
+    {
+      "asset": "TK135",
+      "defect": "DD-00018137",
+      "raised": "2026-12-06",
+      "system": "TK135.BS (Braking System / Тормозная система)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "P2 Горный тормоз неисправен (при торможении с блокировкой колес ДВС останавливается). Отопитель воздушный замена. Замена балансиров задней т",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024243"
     },
     {
       "asset": "LV133",
