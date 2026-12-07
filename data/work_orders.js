@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T01:01:23+00:00",
+  "generated": "2026-12-07T01:18:15+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -60356,6 +60356,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ010",
+      "defect": "EB-00000052",
+      "raised": "2026-06-28",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Elimination scheduled",
+      "priority": "P5 shutdown",
+      "by": "maksim olshevskiy",
+      "regBy": "maksim olshevskiy",
+      "wo": "WO-011474"
+    },
+    {
       "asset": "EX013",
       "defect": "DD-00007878",
       "raised": "2026-06-28",
@@ -60393,19 +60406,6 @@ window.CM_WO_DATA = {
       "by": "maksim olshevskiy",
       "regBy": "maksim olshevskiy",
       "wo": "WO-011472"
-    },
-    {
-      "asset": "DZ010",
-      "defect": "EB-00000052",
-      "raised": "2026-06-28",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Elimination scheduled",
-      "priority": "P5 shutdown",
-      "by": "maksim olshevskiy",
-      "regBy": "maksim olshevskiy",
-      "wo": "WO-011474"
     },
     {
       "asset": "TK088",
@@ -60900,6 +60900,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-011036"
+    },
+    {
+      "asset": "DZ010",
+      "defect": "DD-00007165",
+      "raised": "2026-06-17",
+      "system": "DZ010.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Отсуцтвует топливная трубка(снята и установлена на DZ011)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Kiselev",
+      "regBy": "Киселев Алексей Александрович",
+      "wo": "WO-010547"
     },
     {
       "asset": "EX016",
