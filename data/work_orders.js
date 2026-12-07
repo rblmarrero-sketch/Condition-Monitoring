@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-07T15:27:57+00:00",
+  "generated": "2026-12-07T15:42:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6822,6 +6822,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024307"
     },
     {
+      "asset": "TK003",
+      "defect": "DD-00018200",
+      "raised": "2026-12-08",
+      "system": "TK003.OC.HE (Heating / Отопление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель воздушный замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024311"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00018201",
+      "raised": "2026-12-08",
+      "system": "TK092.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Освещение. Замена лампы головного освещения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024312"
+    },
+    {
       "asset": "GR003",
       "defect": "DD-00018147",
       "raised": "2026-12-07",
@@ -7914,6 +7940,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024300"
     },
     {
+      "asset": "TK003",
+      "defect": "DD-00018199",
+      "raised": "2026-12-06",
+      "system": "TK003.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Задний борт сварочные работы петель борта (излом)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024310"
+    },
+    {
       "asset": "LV133",
       "defect": "DD-00018083",
       "raised": "2026-12-06",
@@ -8132,19 +8171,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "TK003",
-      "defect": "DD-00018199",
-      "raised": "2026-12-06",
-      "system": "TK003.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Задний борт сварочные работы петель борта (излом)",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
