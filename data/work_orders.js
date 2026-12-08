@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T02:43:27+00:00",
+  "generated": "2026-12-08T03:02:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7004,6 +7004,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024333"
     },
     {
+      "asset": "TK110",
+      "defect": "DD-00018220",
+      "raised": "2026-12-08",
+      "system": "TK110.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ремонт передних бортовых редукторов (правый/левый)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024336"
+    },
+    {
       "asset": "EX009",
       "defect": "DD-00018210",
       "raised": "2026-12-08",
@@ -7092,6 +7105,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "CN002",
+      "defect": "DD-00018222",
+      "raised": "2026-12-08",
+      "system": "CN002.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена прокладок выхлопного коллектора",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "TK146",
+      "defect": "DD-00018221",
+      "raised": "2026-12-08",
+      "system": "TK146.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с переднего-левого суппорта",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7394,19 +7433,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024284"
     },
     {
-      "asset": "TK033",
-      "defect": "DD-00018183",
-      "raised": "2026-12-07",
-      "system": "TK033.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена ПГУ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024291"
-    },
-    {
       "asset": "TK117",
       "defect": "DD-00018173",
       "raised": "2026-12-07",
@@ -7418,6 +7444,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024280"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00018183",
+      "raised": "2026-12-07",
+      "system": "TK033.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена ПГУ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024291"
     },
     {
       "asset": "TK036",
@@ -8128,7 +8167,7 @@ window.CM_WO_DATA = {
       "system": "TK088.DRS.COO (Cooling System / Система охлаждения)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Устранение утечки ОЖ",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -25243,6 +25282,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022593"
     },
     {
+      "asset": "TK110",
+      "defect": "DD-00016765",
+      "raised": "2026-11-12",
+      "system": "TK110.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "течь переднего  правого бортового редуктора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-024335"
+    },
+    {
       "asset": "LV066",
       "defect": "DD-00016749",
       "raised": "2026-11-12",
@@ -25344,19 +25396,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK110",
-      "defect": "DD-00016765",
-      "raised": "2026-11-12",
-      "system": "TK110.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "течь переднего  правого бортового редуктора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
       "wo": null
     },
     {
