@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T23:23:12+00:00",
+  "generated": "2026-12-08T23:37:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6822,12 +6822,51 @@ window.CM_WO_DATA = {
       "wo": "WO-024383"
     },
     {
+      "asset": "SN003",
+      "defect": "DD-00018290",
+      "raised": "2026-12-09",
+      "system": "SN003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.07 Breaker trip / overload / Срабатывание защиты / перегрузка",
+      "descr": "Сработало тепловое реле в цепи левого конвейера (засыпало ленту)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-024418"
+    },
+    {
+      "asset": "DZ020",
+      "defect": "DD-00018288",
+      "raised": "2026-12-09",
+      "system": "DZ020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена уплотнительного кольца сливной пробки ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK104",
       "defect": "DD-00018274",
       "raised": "2026-12-09",
       "system": "TK104.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь масла соединительную муфту бочка охлаждения тормозов",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK113",
+      "defect": "DD-00018287",
+      "raised": "2026-12-09",
+      "system": "TK113.BS.BP (Brake Pump / Тормозной насос)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с тормозного насоса",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -6874,6 +6913,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00018291",
+      "raised": "2026-12-09",
+      "system": "CR004.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ РВД подкапотного пространства",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": null
+    },
+    {
       "asset": "DZ001",
       "defect": "DD-00018277",
       "raised": "2026-12-09",
@@ -6898,6 +6950,32 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-024370"
+    },
+    {
+      "asset": "CR004",
+      "defect": "DD-00018289",
+      "raised": "2026-12-09",
+      "system": "CR004.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Подтеки 2-x гидроцилиндров разгрузки чаши камеры дробления",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024417"
+    },
+    {
+      "asset": "EX025",
+      "defect": "DD-00018281",
+      "raised": "2026-12-09",
+      "system": "EX025.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Осмотр/ремонт ковша",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024400"
     },
     {
       "asset": "EX006",
@@ -6963,19 +7041,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024401"
-    },
-    {
-      "asset": "EX025",
-      "defect": "DD-00018281",
-      "raised": "2026-12-09",
-      "system": "EX025.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Осмотр/ремонт ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024400"
     },
     {
       "asset": "GE006",
@@ -7436,9 +7501,9 @@ window.CM_WO_DATA = {
       "asset": "TK019",
       "defect": "DD-00018206",
       "raised": "2026-12-08",
-      "system": "TK019.AU.CS (Control System / Система управления)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Погнута поперечная рулевая тяга",
+      "system": "TK019.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Стружка в  мостах",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -7560,19 +7625,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "SN004",
-      "defect": "DD-00018253",
-      "raised": "2026-12-08",
-      "system": "SN004.ELS.BAT (Batteries / Аккумуляторные батареи)",
-      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
-      "descr": "замена АКБ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
       "wo": null
     },
     {
@@ -7782,6 +7834,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024320"
+    },
+    {
+      "asset": "SN004",
+      "defect": "DD-00018253",
+      "raised": "2026-12-08",
+      "system": "SN004.ELS.BAT (Batteries / Аккумуляторные батареи)",
+      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
+      "descr": "замена АКБ",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024416"
     },
     {
       "asset": "SN004",
@@ -10442,7 +10507,7 @@ window.CM_WO_DATA = {
       "system": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
       "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
       "descr": "Частые сбои в цепи запуска агрегатов",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
@@ -11190,6 +11255,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024037"
     },
     {
+      "asset": "TK099",
+      "defect": "DD-00017936",
+      "raised": "2026-12-03",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK099 TANK OldNumber (UT099)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы хомута крепления цистерны",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024017"
+    },
+    {
       "asset": "TK159",
       "defect": "DD-00017931",
       "raised": "2026-12-03",
@@ -11552,19 +11630,6 @@ window.CM_WO_DATA = {
       "by": "Ilshat Sabitov",
       "regBy": "Сабитов Ильшат Рашидович",
       "wo": "WO-024025"
-    },
-    {
-      "asset": "TK099",
-      "defect": "DD-00017936",
-      "raised": "2026-12-03",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK099 TANK OldNumber (UT099)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы хомута крепления цистерны",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024017"
     },
     {
       "asset": "DZ008",
@@ -57405,19 +57470,6 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -57519,6 +57571,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58848,8 +58913,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58861,8 +58926,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
