@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T22:48:00+00:00",
+  "generated": "2026-12-08T23:08:05+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 537,
+  "duplicateRowsCollapsed": 538,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6835,6 +6835,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK113",
+      "defect": "DD-00018286",
+      "raised": "2026-12-09",
+      "system": "TK113.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с передней левой бортовой передачи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK127",
       "defect": "DD-00018279",
       "raised": "2026-12-09",
@@ -6885,6 +6898,19 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-024370"
+    },
+    {
+      "asset": "EX006",
+      "defect": "DD-00018285",
+      "raised": "2026-12-09",
+      "system": "EX006.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024413"
     },
     {
       "asset": "EX008",
@@ -7512,37 +7538,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR007",
-      "defect": "DD-00018246",
-      "raised": "2026-12-08",
-      "system": "CR007.CONV.BEL (Conveyor Belt / Конвейерная лента)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Ремонт бункера питателя",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
-      "asset": "CR007",
       "defect": "DD-00018248",
       "raised": "2026-12-08",
       "system": "CR007 MT300MC NMS",
       "defectType": "2.01 Wear / Износ",
       "descr": "замена ленты главного конвейера",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
-      "asset": "CR007",
-      "defect": "DD-00018245",
-      "raised": "2026-12-08",
-      "system": "CR007.CH.CV (Conveyor / Конвейер)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Ремонт главного конвейера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Perevozchikov",
@@ -7569,45 +7569,6 @@ window.CM_WO_DATA = {
       "system": "SN004.ELS.BAT (Batteries / Аккумуляторные батареи)",
       "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
       "descr": "замена АКБ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
-      "asset": "SN004",
-      "defect": "DD-00018252",
-      "raised": "2026-12-08",
-      "system": "SN004.FEED.CHU (Feed Chute / Питающий лоток)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Ремонт разгрузочных лотков",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
-      "asset": "SN004",
-      "defect": "DD-00018251",
-      "raised": "2026-12-08",
-      "system": "SN004.FEED.CHU (Feed Chute / Питающий лоток)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Ремонт приемного лотка",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
-      "asset": "SN004",
-      "defect": "DD-00018250",
-      "raised": "2026-12-08",
-      "system": "SN004.CH.CV (Conveyor / Конвейер)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена ленты бокового конвейера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Perevozchikov",
@@ -7821,6 +7782,71 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024320"
+    },
+    {
+      "asset": "SN004",
+      "defect": "DD-00018252",
+      "raised": "2026-12-08",
+      "system": "SN004.FEED.CHU (Feed Chute / Питающий лоток)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт разгрузочных лотков",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024415"
+    },
+    {
+      "asset": "SN004",
+      "defect": "DD-00018251",
+      "raised": "2026-12-08",
+      "system": "SN004.FEED.CHU (Feed Chute / Питающий лоток)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт приемного лотка",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024414"
+    },
+    {
+      "asset": "SN004",
+      "defect": "DD-00018250",
+      "raised": "2026-12-08",
+      "system": "SN004.CH.CV (Conveyor / Конвейер)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена ленты бокового конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024412"
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00018246",
+      "raised": "2026-12-08",
+      "system": "CR007.CONV.BEL (Conveyor Belt / Конвейерная лента)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт бункера питателя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024411"
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00018245",
+      "raised": "2026-12-08",
+      "system": "CR007.CH.CV (Conveyor / Конвейер)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт главного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024410"
     },
     {
       "asset": "CR006",
@@ -9110,6 +9136,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV058",
+      "defect": "DD-00018082",
+      "raised": "2026-12-06",
+      "system": "LV058.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
+      "descr": "ДВС не  греется",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "LV053",
       "defect": "DD-00018107",
       "raised": "2026-12-06",
@@ -9120,19 +9159,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV058",
-      "defect": "DD-00018082",
-      "raised": "2026-12-06",
-      "system": "LV058.ELS (Electrical System / Электросистема)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Ошибка ABS",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
@@ -10410,6 +10436,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024083"
     },
     {
+      "asset": "SN004",
+      "defect": "DD-00018011",
+      "raised": "2026-12-04",
+      "system": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Частые сбои в цепи запуска агрегатов",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-024084"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00017988",
       "raised": "2026-12-04",
@@ -10629,19 +10668,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024288"
-    },
-    {
-      "asset": "SN004",
-      "defect": "DD-00018011",
-      "raised": "2026-12-04",
-      "system": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "Частые сбои в цепи запуска агрегатов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-024084"
     },
     {
       "asset": "TK147",
@@ -57379,6 +57405,19 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -57480,19 +57519,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -165502,9 +165528,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-19",
-      "planStartDt": "2026-12-19T00:00:00",
-      "planEnd": "2026-12-19",
+      "planStart": "2026-12-20",
+      "planStartDt": "2026-12-20T00:00:00",
+      "planEnd": "2026-12-20",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -171296,9 +171322,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-18",
-      "planStartDt": "2026-12-18T00:00:00",
-      "planEnd": "2026-12-18",
+      "planStart": "2026-12-19",
+      "planStartDt": "2026-12-19T00:00:00",
+      "planEnd": "2026-12-19",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -194519,6 +194545,27 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-07",
       "planStartDt": "2026-12-07T00:00:00",
       "planEnd": "2026-12-08",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK146",
+      "cls": "HT",
+      "woNumber": "WO-023794",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-20",
+      "planStartDt": "2026-12-20T00:00:00",
+      "planEnd": "2026-12-20",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
