@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T12:57:46+00:00",
+  "generated": "2026-12-08T13:08:02+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7368,19 +7368,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CR004",
-      "defect": "DD-00018236",
-      "raised": "2026-12-08",
-      "system": "CR004.CH.CV (Conveyor / Конвейер)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "Износ подшипника ведущего барабана главного конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-024359"
-    },
-    {
       "asset": "TK042",
       "defect": "DD-00018239",
       "raised": "2026-12-08",
@@ -7392,6 +7379,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024360"
+    },
+    {
+      "asset": "CR004",
+      "defect": "DD-00018236",
+      "raised": "2026-12-08",
+      "system": "CR004.CH.CV (Conveyor / Конвейер)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Износ подшипника ведущего барабана главного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024359"
     },
     {
       "asset": "EX004",
@@ -11697,6 +11697,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024255"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00017894",
+      "raised": "2026-12-02",
+      "system": "CR003.ELS (Electrical System / Электросистема)",
+      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
+      "descr": "Замыкание банок аккумуляторных батарей, не держат заряд",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023908"
+    },
+    {
       "asset": "LV078",
       "defect": "DD-00017907",
       "raised": "2026-12-02",
@@ -11890,19 +11903,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024271"
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00017894",
-      "raised": "2026-12-02",
-      "system": "CR003.ELS (Electrical System / Электросистема)",
-      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
-      "descr": "Замыкание банок аккумуляторных батарей, не держат заряд",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-023908"
     },
     {
       "asset": "GR005",
