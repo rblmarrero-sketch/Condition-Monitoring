@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T04:52:47+00:00",
+  "generated": "2026-12-08T05:08:23+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7069,6 +7069,45 @@ window.CM_WO_DATA = {
       "wo": "WO-024354"
     },
     {
+      "asset": "EX025",
+      "defect": "DD-00018225",
+      "raised": "2026-12-08",
+      "system": "EX025.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Ошибка ДВС/Очистка сапуна",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024355"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00018227",
+      "raised": "2026-12-08",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена коронок ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024357"
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00018226",
+      "raised": "2026-12-08",
+      "system": "DZ021.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "2.15 Brittle fracture / embrittlement / Хрупкое разрушение / охрупчивание",
+      "descr": "Открутился блок маячка",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "LD004",
       "defect": "DD-00018214",
       "raised": "2026-12-08",
@@ -8320,9 +8359,9 @@ window.CM_WO_DATA = {
       "asset": "LV058",
       "defect": "DD-00018082",
       "raised": "2026-12-06",
-      "system": "LV058.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
-      "descr": "ДВС не  греется",
+      "system": "LV058.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Посторонний стук",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -58042,8 +58081,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58055,8 +58094,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
