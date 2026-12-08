@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T18:32:47+00:00",
+  "generated": "2026-12-08T18:52:37+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6809,6 +6809,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024381"
     },
     {
+      "asset": "TK038",
+      "defect": "DD-00018273",
+      "raised": "2026-12-09",
+      "system": "TK038.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "ТНВД утечка топлива с трубок",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Parilov",
+      "regBy": "Парилов Сергей Михайлович",
+      "wo": "WO-024383"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00018259",
       "raised": "2026-12-09",
@@ -7197,6 +7210,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Parilov",
       "regBy": "Парилов Сергей Михайлович",
       "wo": "WO-024378"
+    },
+    {
+      "asset": "BS016",
+      "defect": "DD-00018272",
+      "raised": "2026-12-08",
+      "system": "BS016.OC.HE (Heating / Отопление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель воздушный замена дозирующего насоса",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Parilov",
+      "regBy": "Парилов Сергей Михайлович",
+      "wo": "WO-024382"
     },
     {
       "asset": "TK146",
