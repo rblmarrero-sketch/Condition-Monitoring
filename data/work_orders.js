@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T08:32:32+00:00",
+  "generated": "2026-12-08T09:03:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7095,19 +7095,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024357"
     },
     {
-      "asset": "EX004",
-      "defect": "DD-00018230",
-      "raised": "2026-12-08",
-      "system": "EX004.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Отказ блокировки поворота платфомы (самопроизвольный ход)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024358"
-    },
-    {
       "asset": "DZ021",
       "defect": "DD-00018226",
       "raised": "2026-12-08",
@@ -7121,6 +7108,45 @@ window.CM_WO_DATA = {
       "wo": "WO-024356"
     },
     {
+      "asset": "EX004",
+      "defect": "DD-00018230",
+      "raised": "2026-12-08",
+      "system": "EX004.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отказ блокировки поворота платфомы (самопроизвольный ход)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024358"
+    },
+    {
+      "asset": "TK042",
+      "defect": "DD-00018239",
+      "raised": "2026-12-08",
+      "system": "TK042.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Патрубок расширительного бака порыв",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024360"
+    },
+    {
+      "asset": "CR004",
+      "defect": "DD-00018236",
+      "raised": "2026-12-08",
+      "system": "CR004.CH.CV (Conveyor / Конвейер)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Износ подшипника ведущего барабана главного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024359"
+    },
+    {
       "asset": "TK143",
       "defect": "DD-00018232",
       "raised": "2026-12-08",
@@ -7131,19 +7157,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "CR006",
-      "defect": "DD-00018228",
-      "raised": "2026-12-08",
-      "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "износ неподвижной плиты",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
       "wo": null
     },
     {
@@ -7161,11 +7174,50 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR006",
+      "defect": "DD-00018228",
+      "raised": "2026-12-08",
+      "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "износ неподвижной плиты",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": null
+    },
+    {
+      "asset": "CR006",
       "defect": "DD-00018231",
       "raised": "2026-12-08",
       "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Износ боковых броней камеры дробления",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": null
+    },
+    {
+      "asset": "CR006",
+      "defect": "DD-00018237",
+      "raised": "2026-12-08",
+      "system": "CR006.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "трещина на лапе крепления корпуса камеры дробления",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": null
+    },
+    {
+      "asset": "CR006",
+      "defect": "DD-00018238",
+      "raised": "2026-12-08",
+      "system": "CR006.FEED.FUN (Feeder Funnel / Воронка питателя)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт бункера питателя",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Perevozchikov",
@@ -54168,12 +54220,12 @@ window.CM_WO_DATA = {
       "wo": "WO-024293"
     },
     {
-      "asset": "TK162",
-      "defect": "DD-00014083",
+      "asset": "LV158",
+      "defect": "DD-00014121",
       "raised": "2026-10-05",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с РК",
+      "system": "LV158.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется замена нижних и верхних шаровых опор, замена втулок и стоек стабилизатора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -54181,12 +54233,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV158",
-      "defect": "DD-00014121",
+      "asset": "TK162",
+      "defect": "DD-00014083",
       "raised": "2026-10-05",
-      "system": "LV158.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется замена нижних и верхних шаровых опор, замена втулок и стоек стабилизатора",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с РК",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -56755,19 +56807,6 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -56869,6 +56908,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
