@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T09:18:07+00:00",
+  "generated": "2026-12-08T09:34:31+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7017,19 +7017,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024333"
     },
     {
-      "asset": "TK110",
-      "defect": "DD-00018220",
-      "raised": "2026-12-08",
-      "system": "TK110.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Ремонт передних бортовых редукторов (правый/левый)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024336"
-    },
-    {
       "asset": "CN002",
       "defect": "DD-00018222",
       "raised": "2026-12-08",
@@ -7041,6 +7028,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024337"
+    },
+    {
+      "asset": "TK110",
+      "defect": "DD-00018220",
+      "raised": "2026-12-08",
+      "system": "TK110.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ремонт передних бортовых редукторов (правый/левый)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024336"
     },
     {
       "asset": "PU006",
@@ -7147,6 +7147,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024359"
     },
     {
+      "asset": "DZ011",
+      "defect": "DD-00018241",
+      "raised": "2026-12-08",
+      "system": "DZ011.DRS.AIR (Air Intake System / Система впуска воздуха)",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "descr": "Замена воздушного и салонного фильтров",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024361"
+    },
+    {
+      "asset": "TK107",
+      "defect": "DD-00018242",
+      "raised": "2026-12-08",
+      "system": "TK107.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Долить ОЖ",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024362"
+    },
+    {
       "asset": "TK143",
       "defect": "DD-00018232",
       "raised": "2026-12-08",
@@ -7218,6 +7244,19 @@ window.CM_WO_DATA = {
       "system": "CR006.FEED.FUN (Feeder Funnel / Воронка питателя)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Ремонт бункера питателя",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": null
+    },
+    {
+      "asset": "CR006",
+      "defect": "DD-00018240",
+      "raised": "2026-12-08",
+      "system": "CR006.CONV.MAIN (Main Conveyor / Главный конвейер)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ боковых роликов",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Perevozchikov",
