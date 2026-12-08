@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T07:57:46+00:00",
+  "generated": "2026-12-08T08:32:32+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7148,6 +7148,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR006",
+      "defect": "DD-00018235",
+      "raised": "2026-12-08",
+      "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ распорной плиты",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": null
+    },
+    {
+      "asset": "CR006",
       "defect": "DD-00018231",
       "raised": "2026-12-08",
       "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
@@ -8450,9 +8463,9 @@ window.CM_WO_DATA = {
       "asset": "LV058",
       "defect": "DD-00018082",
       "raised": "2026-12-06",
-      "system": "LV058.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
-      "descr": "ДВС не  греется",
+      "system": "LV058.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Посторонний стук",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
