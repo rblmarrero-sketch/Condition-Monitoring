@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T20:15:27+00:00",
+  "generated": "2026-12-08T20:28:18+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6835,6 +6835,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK127",
+      "defect": "DD-00018279",
+      "raised": "2026-12-09",
+      "system": "TK127.OC.SE (Seat / Сиденье)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт сиденья",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00018259",
       "raised": "2026-12-09",
@@ -6845,6 +6858,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "DZ001",
+      "defect": "DD-00018277",
+      "raised": "2026-12-09",
+      "system": "DZ001.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется диагностика ходовой части /через мерный люфт балансирной балки",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -6859,6 +6885,32 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-024370"
+    },
+    {
+      "asset": "GE006",
+      "defect": "DD-00018278",
+      "raised": "2026-12-09",
+      "system": "GE006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
+      "descr": "Устранение отказа жалюзей теплоотводящего проема блок-контейнера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024386"
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00018276",
+      "raised": "2026-12-09",
+      "system": "DZ021.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Некорректно работает управление отвалом",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024385"
     },
     {
       "asset": "PU010",
@@ -8980,19 +9032,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV053",
-      "defect": "DD-00018107",
-      "raised": "2026-12-06",
-      "system": "LV053.OC (Operator Cab / Кабина оператора)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Деформация переднего крыла, правой двери.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "LV058",
       "defect": "DD-00018082",
       "raised": "2026-12-06",
@@ -9003,6 +9042,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "LV053",
+      "defect": "DD-00018107",
+      "raised": "2026-12-06",
+      "system": "LV053.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Деформация переднего крыла, правой двери.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -50724,11 +50776,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV050",
-      "defect": "DD-00014699",
+      "defect": "DD-00014701",
       "raised": "2026-10-14",
-      "system": "LV050.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Зазор в шаровых пальцах.",
+      "system": "LV050.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -50737,11 +50789,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV050",
-      "defect": "DD-00014701",
+      "defect": "DD-00014699",
       "raised": "2026-10-14",
-      "system": "LV050.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка топлива",
+      "system": "LV050.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Зазор в шаровых пальцах.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -58095,19 +58147,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000078",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Sergey Gulin",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000079",
       "raised": "2026-08-13",
       "system": null,
@@ -58117,6 +58156,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000078",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Sergey Gulin",
       "wo": null
     },
     {
@@ -59264,6 +59316,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00009814",
+      "raised": "2026-07-29",
+      "system": "EX003.OC.GL (Glass / Стекла)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещина стекла",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00009831",
       "raised": "2026-07-29",
@@ -59283,19 +59348,6 @@ window.CM_WO_DATA = {
       "system": "EX002.HS.MP (Hydraulic Pumps / Гидронасосы)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Масляное запотевание насоса",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00009814",
-      "raised": "2026-07-29",
-      "system": "EX003.OC.GL (Glass / Стекла)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещина стекла",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -116502,9 +116554,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-19",
-      "planStartDt": "2026-12-19T00:00:00",
-      "planEnd": "2026-12-19",
+      "planStart": "2026-12-20",
+      "planStartDt": "2026-12-20T00:00:00",
+      "planEnd": "2026-12-20",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -136518,9 +136570,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-15",
-      "planStartDt": "2026-12-15T00:00:00",
-      "planEnd": "2026-12-15",
+      "planStart": "2026-12-14",
+      "planStartDt": "2026-12-14T00:00:00",
+      "planEnd": "2026-12-14",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -138468,9 +138520,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-13",
-      "planStartDt": "2026-12-13T00:00:00",
-      "planEnd": "2026-12-13",
+      "planStart": "2026-12-14",
+      "planStartDt": "2026-12-14T00:00:00",
+      "planEnd": "2026-12-14",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

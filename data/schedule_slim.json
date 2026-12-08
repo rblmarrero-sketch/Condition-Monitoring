@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T20:15:27+00:00",
+  "generated": "2026-12-08T20:28:18+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -1163,6 +1163,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023823",
+      "equip": "EX022",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-20",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-20",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023855",
       "equip": "TK112",
       "cls": "AT",
@@ -1209,24 +1227,6 @@
       "type": "10000 Hours service Planned",
       "hours": 10000,
       "plan": "2026-12-20",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023823",
-      "equip": "EX022",
-      "cls": "EXC",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-19",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-19",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1757,24 +1757,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023824",
-      "equip": "GR015",
-      "cls": "GRD",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-15",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-15",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023790",
       "equip": "LD004",
       "cls": "LDR",
@@ -1868,6 +1850,42 @@
       "wo": "WO-023800",
       "equip": "EX021",
       "cls": "EXC",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-14",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-14",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023824",
+      "equip": "GR015",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-14",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-14",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023814",
+      "equip": "LD002",
+      "cls": "LDR",
       "comp": "",
       "desc": "500h service",
       "priority": "P3 Planned (PM)",
@@ -2054,24 +2072,6 @@
       "raised": "2026-12-13",
       "type": "250 Hours service Planned",
       "hours": 250,
-      "plan": "2026-12-13",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023814",
-      "equip": "LD002",
-      "cls": "LDR",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-13",
-      "type": "500 Hours service Planned",
-      "hours": 500,
       "plan": "2026-12-13",
       "status": "Elimination scheduled",
       "request": "",
@@ -11163,6 +11163,14 @@
       "p": "P2",
       "r": "2026-12-09",
       "x": "Отказ сигнала заднего хода"
+    },
+    {
+      "d": "DD-00018278",
+      "u": "GE006",
+      "s": "GE006.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-09",
+      "x": "Устранение отказа жалюзей теплоотводящего проема блок-контейнера"
     },
     {
       "d": "DD-00018275",
@@ -30629,12 +30637,36 @@
       "x": "Течь масла соединительную муфту бочка охлаждения тормозов"
     },
     {
+      "d": "DD-00018279",
+      "u": "TK127",
+      "s": "TK127.OC.SE (Seat / Сиденье)",
+      "p": "P4",
+      "r": "2026-12-09",
+      "x": "Ремонт сиденья"
+    },
+    {
       "d": "DD-00018259",
       "u": "EX010",
       "s": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
       "p": "P4",
       "r": "2026-12-09",
       "x": "Течь пилотного РВД 209-62-43111"
+    },
+    {
+      "d": "DD-00018277",
+      "u": "DZ001",
+      "s": "DZ001.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-12-09",
+      "x": "Требуется диагностика ходовой части /через мерный люфт балансирной балки"
+    },
+    {
+      "d": "DD-00018276",
+      "u": "DZ021",
+      "s": "DZ021.HS.CV (Control Valves / Гидрораспределители)",
+      "p": "P4",
+      "r": "2026-12-09",
+      "x": "Некорректно работает управление отвалом"
     },
     {
       "d": "DD-00018265",
@@ -31149,20 +31181,20 @@
       "x": "Течь катка с левой стороны 2й  /течь катка с провой стороны 4й"
     },
     {
-      "d": "DD-00018107",
-      "u": "LV053",
-      "s": "LV053.OC (Operator Cab / Кабина оператора)",
-      "p": "P4",
-      "r": "2026-12-06",
-      "x": "Деформация переднего крыла, правой двери."
-    },
-    {
       "d": "DD-00018082",
       "u": "LV058",
       "s": "LV058.ELS (Electrical System / Электросистема)",
       "p": "P4",
       "r": "2026-12-06",
       "x": "Ошибка ABS"
+    },
+    {
+      "d": "DD-00018107",
+      "u": "LV053",
+      "s": "LV053.OC (Operator Cab / Кабина оператора)",
+      "p": "P4",
+      "r": "2026-12-06",
+      "x": "Деформация переднего крыла, правой двери."
     },
     {
       "d": "DD-00018083",
@@ -40637,20 +40669,20 @@
       "x": "Требуется проверить давление азота"
     },
     {
-      "d": "DD-00014699",
-      "u": "LV050",
-      "s": "LV050.CH.SU (Suspension / Подвеска)",
-      "p": "P4",
-      "r": "2026-10-14",
-      "x": "Зазор в шаровых пальцах."
-    },
-    {
       "d": "DD-00014701",
       "u": "LV050",
       "s": "LV050.DRS.ENG (Engine / Двигатель)",
       "p": "P4",
       "r": "2026-10-14",
       "x": "Утечка топлива"
+    },
+    {
+      "d": "DD-00014699",
+      "u": "LV050",
+      "s": "LV050.CH.SU (Suspension / Подвеска)",
+      "p": "P4",
+      "r": "2026-10-14",
+      "x": "Зазор в шаровых пальцах."
     },
     {
       "d": "DD-00014700",
