@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T05:58:26+00:00",
+  "generated": "2026-12-08T06:13:09+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -1109,24 +1109,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024269",
-      "equip": "DZ010",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-21",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-21",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-021277",
       "equip": "TK101",
       "cls": "AT",
@@ -1227,24 +1209,6 @@
       "type": "10000 Hours service Planned",
       "hours": 10000,
       "plan": "2026-12-20",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023806",
-      "equip": "EX012",
-      "cls": "EXC",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-19",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-19",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1508,6 +1472,24 @@
       "wo": "WO-023832",
       "equip": "DZ004",
       "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-17",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023806",
+      "equip": "EX012",
+      "cls": "EXC",
       "comp": "",
       "desc": "250h service",
       "priority": "P3 Planned (PM)",
@@ -1839,6 +1821,24 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-15",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024269",
+      "equip": "DZ010",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-14",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-14",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -10352,7 +10352,7 @@
       "raised": "2026-09-28",
       "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "hours": null,
-      "plan": "2026-12-13",
+      "plan": "2026-12-14",
       "status": "Elimination scheduled",
       "request": "DD-00013585",
       "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
@@ -30509,6 +30509,14 @@
       "x": "Ремонт передних бортовых редукторов (правый/левый)"
     },
     {
+      "d": "DD-00018231",
+      "u": "CR006",
+      "s": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
+      "p": "P4",
+      "r": "2026-12-08",
+      "x": "Износ боковых броней камеры дробления"
+    },
+    {
       "d": "DD-00018228",
       "u": "CR006",
       "s": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
@@ -34069,14 +34077,6 @@
       "x": "Демонтаж стартера с нового ДВС. Консервация"
     },
     {
-      "d": "DD-00016935",
-      "u": "DZ020",
-      "s": "DZ020.CH.BL (Blade / Отвал)",
-      "p": "P4",
-      "r": "2026-11-15",
-      "x": "Отломилась подножка на брусе отвала для подъема в кабину"
-    },
-    {
       "d": "DD-00016948",
       "u": "TK122",
       "s": "TK122.DRS.COO (Cooling System / Система охлаждения)",
@@ -34147,6 +34147,14 @@
       "p": "P4",
       "r": "2026-11-15",
       "x": "лопнула решетка защиты вентиллятора"
+    },
+    {
+      "d": "DD-00016935",
+      "u": "DZ020",
+      "s": "DZ020.CH.BL (Blade / Отвал)",
+      "p": "P4",
+      "r": "2026-11-15",
+      "x": "Отломилась подножка на брусе отвала для подъема в кабину"
     },
     {
       "d": "DD-00016929",
@@ -40285,20 +40293,20 @@
       "x": "Зазор в шарнирах рулевого управления."
     },
     {
-      "d": "DD-00014699",
-      "u": "LV050",
-      "s": "LV050.CH.SU (Suspension / Подвеска)",
-      "p": "P4",
-      "r": "2026-10-14",
-      "x": "Зазор в шаровых пальцах."
-    },
-    {
       "d": "DD-00014701",
       "u": "LV050",
       "s": "LV050.DRS.ENG (Engine / Двигатель)",
       "p": "P4",
       "r": "2026-10-14",
       "x": "Утечка топлива"
+    },
+    {
+      "d": "DD-00014699",
+      "u": "LV050",
+      "s": "LV050.CH.SU (Suspension / Подвеска)",
+      "p": "P4",
+      "r": "2026-10-14",
+      "x": "Зазор в шаровых пальцах."
     },
     {
       "d": "DD-00014721",
