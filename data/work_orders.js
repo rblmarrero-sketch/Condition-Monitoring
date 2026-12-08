@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T06:57:59+00:00",
+  "generated": "2026-12-08T07:12:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -23254,19 +23254,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023712"
     },
     {
-      "asset": "CR002",
-      "defect": "DD-00016936",
-      "raised": "2026-11-15",
-      "system": "CR002.HS.CV (Control Valves / Гидрораспределители)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Заклинил гидрораспределитель",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-022595"
-    },
-    {
       "asset": "DZ020",
       "defect": "DD-00016935",
       "raised": "2026-11-15",
@@ -23278,6 +23265,19 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-023227"
+    },
+    {
+      "asset": "CR002",
+      "defect": "DD-00016936",
+      "raised": "2026-11-15",
+      "system": "CR002.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Заклинил гидрораспределитель",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-022595"
     },
     {
       "asset": "LV069",
@@ -35410,19 +35410,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR002",
-      "defect": "DD-00015998",
-      "raised": "2026-10-30",
-      "system": "CR002.CRS.CHM (Crushing Chamber / Камера дробления)",
-      "defectType": "6.02 Crack at weld / HAZ / Трещина по шву / зоне терм. влияния",
-      "descr": "износ футеровки приемного бункера камеры дробления",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Murashko",
-      "regBy": "Мурашко Сергей Борисович",
-      "wo": "WO-021295"
-    },
-    {
-      "asset": "CR002",
       "defect": "DD-00015987",
       "raised": "2026-10-30",
       "system": "CR002.HS.HOS (Hoses & Piping / Шланги и трубки)",
@@ -35433,6 +35420,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Murashko",
       "regBy": "Мурашко Сергей Борисович",
       "wo": "WO-021279"
+    },
+    {
+      "asset": "CR002",
+      "defect": "DD-00015986",
+      "raised": "2026-10-30",
+      "system": "CR002.CH.ROL (Track Rollers / Поддерживающие ролики)",
+      "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
+      "descr": "заклинивание ролика",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Murashko",
+      "regBy": "Мурашко Сергей Борисович",
+      "wo": "WO-021248"
+    },
+    {
+      "asset": "CR002",
+      "defect": "DD-00015998",
+      "raised": "2026-10-30",
+      "system": "CR002.CRS.CHM (Crushing Chamber / Камера дробления)",
+      "defectType": "6.02 Crack at weld / HAZ / Трещина по шву / зоне терм. влияния",
+      "descr": "износ футеровки приемного бункера камеры дробления",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Murashko",
+      "regBy": "Мурашко Сергей Борисович",
+      "wo": "WO-021295"
     },
     {
       "asset": "CR002",
@@ -35459,19 +35472,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Murashko",
       "regBy": "Мурашко Сергей Борисович",
       "wo": "WO-021293"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00015986",
-      "raised": "2026-10-30",
-      "system": "CR002.CH.ROL (Track Rollers / Поддерживающие ролики)",
-      "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
-      "descr": "заклинивание ролика",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Murashko",
-      "regBy": "Мурашко Сергей Борисович",
-      "wo": "WO-021248"
     },
     {
       "asset": "TK162",
