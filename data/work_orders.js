@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T02:27:53+00:00",
+  "generated": "2026-12-08T02:43:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6848,19 +6848,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024308"
     },
     {
-      "asset": "TK003",
-      "defect": "DD-00018200",
-      "raised": "2026-12-08",
-      "system": "TK003.OC.HE (Heating / Отопление)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Отопитель воздушный замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024311"
-    },
-    {
       "asset": "TK092",
       "defect": "DD-00018201",
       "raised": "2026-12-08",
@@ -6898,6 +6885,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024314"
+    },
+    {
+      "asset": "TK003",
+      "defect": "DD-00018200",
+      "raised": "2026-12-08",
+      "system": "TK003.OC.HE (Heating / Отопление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель воздушный замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024311"
     },
     {
       "asset": "TK004",
@@ -6976,6 +6976,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024327"
+    },
+    {
+      "asset": "EX001",
+      "defect": "DD-00018218",
+      "raised": "2026-12-08",
+      "system": "EX001.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Ремонт электроцепи рабочего освещения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024332"
+    },
+    {
+      "asset": "TK107",
+      "defect": "DD-00018219",
+      "raised": "2026-12-08",
+      "system": "TK107.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт переднего правого бортового редуктора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024333"
     },
     {
       "asset": "EX009",
@@ -7413,7 +7439,7 @@ window.CM_WO_DATA = {
       "system": "TK030.CH.BY (Dump Body / Самосвальный кузов)",
       "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
       "descr": "Подъем кузова неисправен (груженый). Электрооборудование неисправна кнопка КОМ",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -53622,6 +53648,19 @@ window.CM_WO_DATA = {
       "wo": "WO-019922"
     },
     {
+      "asset": "TK110",
+      "defect": "DD-00014263",
+      "raised": "2026-10-07",
+      "system": "TK110.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла через уплотнение редуктора переднего моста слева",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-024334"
+    },
+    {
       "asset": "TK145",
       "defect": "DD-00014282",
       "raised": "2026-10-07",
@@ -53658,19 +53697,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
-      "wo": null
-    },
-    {
-      "asset": "TK110",
-      "defect": "DD-00014263",
-      "raised": "2026-10-07",
-      "system": "TK110.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла через уплотнение редуктора переднего моста слева",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
       "wo": null
     },
     {
