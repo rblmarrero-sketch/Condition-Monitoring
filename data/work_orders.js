@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T14:17:47+00:00",
+  "generated": "2026-12-08T14:32:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6731,19 +6731,6 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
-      "asset": "TK021",
-      "defect": "DD-00018260",
-      "raised": "2026-12-09",
-      "system": "TK021.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Отказ сигнала заднего хода",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
-      "wo": null
-    },
-    {
       "asset": "EX010",
       "defect": "DD-00018259",
       "raised": "2026-12-09",
@@ -6755,6 +6742,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "TK021",
+      "defect": "DD-00018260",
+      "raised": "2026-12-09",
+      "system": "TK021.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Отказ сигнала заднего хода",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-024370"
     },
     {
       "asset": "EX009",
