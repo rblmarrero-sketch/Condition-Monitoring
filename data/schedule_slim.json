@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T22:12:46+00:00",
+  "generated": "2026-12-08T22:32:56+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -611,7 +611,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-16",
+        "plan": "2026-12-17",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -622,7 +622,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-20",
+        "plan": "2026-12-18",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -645,7 +645,7 @@
           "INSP",
           "MP"
         ],
-        "plan": "2026-12-16",
+        "plan": "2026-12-17",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -656,7 +656,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-19",
+        "plan": "2026-12-18",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -956,7 +956,7 @@
           "MP",
           "TB"
         ],
-        "plan": "2026-12-20",
+        "plan": "2026-12-17",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1175,24 +1175,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023855",
-      "equip": "TK112",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-20",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-20",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023862",
       "equip": "TK118",
       "cls": "AT",
@@ -1211,16 +1193,16 @@
       "completed": ""
     },
     {
-      "wo": "WO-023798",
-      "equip": "TK153",
-      "cls": "HT",
+      "wo": "WO-023797",
+      "equip": "GR009",
+      "cls": "GRD",
       "comp": "",
-      "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
+      "desc": "250h service",
       "priority": "P3 Planned (PM)",
-      "raised": "2026-12-20",
-      "type": "10000 Hours service Planned",
-      "hours": 10000,
-      "plan": "2026-12-20",
+      "raised": "2026-12-19",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-19",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1247,11 +1229,11 @@
       "completed": ""
     },
     {
-      "wo": "WO-023863",
-      "equip": "TK104",
-      "cls": "AT",
+      "wo": "WO-023792",
+      "equip": "LD001",
+      "cls": "LDR",
       "comp": "",
-      "desc": "Magnetic Plug",
+      "desc": "500h service",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-19",
       "type": "500 Hours service Planned",
@@ -1265,15 +1247,15 @@
       "completed": ""
     },
     {
-      "wo": "WO-023848",
-      "equip": "TK115",
+      "wo": "WO-023863",
+      "equip": "TK104",
       "cls": "AT",
       "comp": "",
       "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-19",
-      "type": "250 Hours service Planned",
-      "hours": 250,
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-19",
       "status": "Elimination scheduled",
       "request": "",
@@ -1373,42 +1355,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023797",
-      "equip": "GR009",
-      "cls": "GRD",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-18",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-18",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023792",
-      "equip": "LD001",
-      "cls": "LDR",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-18",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-18",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023851",
       "equip": "TK109",
       "cls": "AT",
@@ -1427,16 +1373,34 @@
       "completed": ""
     },
     {
-      "wo": "WO-023833",
-      "equip": "DZ002",
-      "cls": "DOZ",
+      "wo": "WO-023855",
+      "equip": "TK112",
+      "cls": "AT",
       "comp": "",
-      "desc": "250h service",
+      "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
-      "raised": "2026-12-17",
+      "raised": "2026-12-18",
       "type": "250 Hours service Planned",
       "hours": 250,
-      "plan": "2026-12-17",
+      "plan": "2026-12-18",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023848",
+      "equip": "TK115",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-18",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-18",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1473,6 +1437,78 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023849",
+      "equip": "TK111",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-17",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023858",
+      "equip": "TK114",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-17",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023798",
+      "equip": "TK153",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-17",
+      "type": "10000 Hours service Planned",
+      "hours": 10000,
+      "plan": "2026-12-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023833",
+      "equip": "DZ002",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-16",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-16",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1537,42 +1573,6 @@
     {
       "wo": "WO-023856",
       "equip": "TK107",
-      "cls": "AT",
-      "comp": "",
-      "desc": "General Inspection / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-16",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
-      "plan": "2026-12-16",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023849",
-      "equip": "TK111",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-16",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-16",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023858",
-      "equip": "TK114",
       "cls": "AT",
       "comp": "",
       "desc": "General Inspection / Magnetic Plug",
@@ -11187,20 +11187,28 @@
       "x": "ТНВД утечка топлива с трубок"
     },
     {
-      "d": "DD-00018283",
-      "u": "TK119",
-      "s": "TK119.CH.UC (Undercarriage / Ходовая часть)",
-      "p": "P2",
-      "r": "2026-12-09",
-      "x": "Разрушение переднего левого карданного привода"
-    },
-    {
       "d": "DD-00018260",
       "u": "TK021",
       "s": "TK021.ELS.LIG (Head Lighting System / Система головного освещения)",
       "p": "P2",
       "r": "2026-12-09",
       "x": "Отказ сигнала заднего хода"
+    },
+    {
+      "d": "DD-00018284",
+      "u": "EX008",
+      "s": "EX008.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-09",
+      "x": "ДВС не развивает обороты, трудный запуск. Диагностика и ремонт"
+    },
+    {
+      "d": "DD-00018283",
+      "u": "TK119",
+      "s": "TK119.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P2",
+      "r": "2026-12-09",
+      "x": "Разрушение переднего левого карданного привода"
     },
     {
       "d": "DD-00018282",
@@ -12707,6 +12715,14 @@
       "x": "Ошибка зарядки АКБ. Генератор замена"
     },
     {
+      "d": "DD-00018010",
+      "u": "CR006",
+      "s": "CR006.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "p": "P2",
+      "r": "2026-12-04",
+      "x": "Периодические отказы пусковой апаратуры"
+    },
+    {
       "d": "DD-00018069",
       "u": "CN001",
       "s": "CN001.DRS.PG (Power Generator / Генератор)",
@@ -12729,14 +12745,6 @@
       "p": "P2",
       "r": "2026-12-04",
       "x": "Частые сбои в цепи запуска агрегатов"
-    },
-    {
-      "d": "DD-00018010",
-      "u": "CR006",
-      "s": "CR006.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "p": "P2",
-      "r": "2026-12-04",
-      "x": "Периодические отказы пусковой апаратуры"
     },
     {
       "d": "DD-00018008",
@@ -30859,14 +30867,6 @@
       "x": "Требуется замена датчика уровня антифриза (зависает)"
     },
     {
-      "d": "DD-00018240",
-      "u": "CR006",
-      "s": "CR006.CONV.MAIN (Main Conveyor / Главный конвейер)",
-      "p": "P4",
-      "r": "2026-12-08",
-      "x": "Износ боковых роликов"
-    },
-    {
       "d": "DD-00018249",
       "u": "CR007",
       "s": "CR007.CONV (Conveyors / Конвейеры)",
@@ -30977,6 +30977,14 @@
       "p": "P4",
       "r": "2026-12-08",
       "x": "Замена масла после замены ДВС"
+    },
+    {
+      "d": "DD-00018240",
+      "u": "CR006",
+      "s": "CR006.CONV.MAIN (Main Conveyor / Главный конвейер)",
+      "p": "P4",
+      "r": "2026-12-08",
+      "x": "Износ боковых роликов"
     },
     {
       "d": "DD-00018238",
@@ -37475,6 +37483,14 @@
       "x": "замена РВД"
     },
     {
+      "d": "DD-00015880",
+      "u": "TK111",
+      "s": "TK111.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-10-29",
+      "x": "Диагностика течи масла с сальника коренного"
+    },
+    {
       "d": "DD-00015864",
       "u": "LV041",
       "s": "LV041.ELS.AS (Alarm System / Система сигнализации)",
@@ -37545,14 +37561,6 @@
       "p": "P4",
       "r": "2026-10-29",
       "x": "Протерся шламовый рукав"
-    },
-    {
-      "d": "DD-00015880",
-      "u": "TK111",
-      "s": "TK111.DRS.ENG (Engine / Двигатель)",
-      "p": "P4",
-      "r": "2026-10-29",
-      "x": "Диагностика течи масла с сальника коренного"
     },
     {
       "d": "DD-00015866",

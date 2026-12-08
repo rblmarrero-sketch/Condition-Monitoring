@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T22:12:46+00:00",
+  "generated": "2026-12-08T22:32:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6835,19 +6835,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK119",
-      "defect": "DD-00018283",
-      "raised": "2026-12-09",
-      "system": "TK119.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Разрушение переднего левого карданного привода",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK127",
       "defect": "DD-00018279",
       "raised": "2026-12-09",
@@ -6898,6 +6885,32 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-024370"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00018284",
+      "raised": "2026-12-09",
+      "system": "EX008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "ДВС не развивает обороты, трудный запуск. Диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024409"
+    },
+    {
+      "asset": "TK119",
+      "defect": "DD-00018283",
+      "raised": "2026-12-09",
+      "system": "TK119.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Разрушение переднего левого карданного привода",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024408"
     },
     {
       "asset": "LD006",
@@ -7485,19 +7498,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CR006",
-      "defect": "DD-00018240",
-      "raised": "2026-12-08",
-      "system": "CR006.CONV.MAIN (Main Conveyor / Главный конвейер)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ боковых роликов",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
       "asset": "CR007",
       "defect": "DD-00018249",
       "raised": "2026-12-08",
@@ -7824,6 +7824,32 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR006",
+      "defect": "DD-00018240",
+      "raised": "2026-12-08",
+      "system": "CR006.CONV.MAIN (Main Conveyor / Главный конвейер)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ боковых роликов",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024407"
+    },
+    {
+      "asset": "EX009",
+      "defect": "DD-00018210",
+      "raised": "2026-12-08",
+      "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла в районе поворотного редуктора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024319"
+    },
+    {
+      "asset": "CR006",
       "defect": "DD-00018238",
       "raised": "2026-12-08",
       "system": "CR006.FEED.FUN (Feeder Funnel / Воронка питателя)",
@@ -7886,19 +7912,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024396"
-    },
-    {
-      "asset": "EX009",
-      "defect": "DD-00018210",
-      "raised": "2026-12-08",
-      "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла в районе поворотного редуктора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024319"
     },
     {
       "asset": "TK042",
@@ -10384,6 +10397,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024089"
     },
     {
+      "asset": "CR006",
+      "defect": "DD-00018010",
+      "raised": "2026-12-04",
+      "system": "CR006.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Периодические отказы пусковой апаратуры",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-024083"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00017988",
       "raised": "2026-12-04",
@@ -10616,19 +10642,6 @@ window.CM_WO_DATA = {
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
       "wo": "WO-024084"
-    },
-    {
-      "asset": "CR006",
-      "defect": "DD-00018010",
-      "raised": "2026-12-04",
-      "system": "CR006.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
-      "descr": "Периодические отказы пусковой апаратуры",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-024083"
     },
     {
       "asset": "TK147",
@@ -36293,6 +36306,19 @@ window.CM_WO_DATA = {
       "wo": "WO-021279"
     },
     {
+      "asset": "TK111",
+      "defect": "DD-00015880",
+      "raised": "2026-10-29",
+      "system": "TK111.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика течи масла с сальника коренного",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-022190"
+    },
+    {
       "asset": "EX021",
       "defect": "DD-00015850",
       "raised": "2026-10-29",
@@ -37045,19 +37071,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": null
-    },
-    {
-      "asset": "TK111",
-      "defect": "DD-00015880",
-      "raised": "2026-10-29",
-      "system": "TK111.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Диагностика течи масла с сальника коренного",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-022190"
     },
     {
       "asset": "EX009",
@@ -92609,9 +92622,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-17",
-      "planStartDt": "2026-12-17T00:00:00",
-      "planEnd": "2026-12-17",
+      "planStart": "2026-12-16",
+      "planStartDt": "2026-12-16T00:00:00",
+      "planEnd": "2026-12-16",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -135088,9 +135101,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-18",
-      "planStartDt": "2026-12-18T00:00:00",
-      "planEnd": "2026-12-18",
+      "planStart": "2026-12-19",
+      "planStartDt": "2026-12-19T00:00:00",
+      "planEnd": "2026-12-19",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -138059,9 +138072,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-18",
-      "planStartDt": "2026-12-18T00:00:00",
-      "planEnd": "2026-12-18",
+      "planStart": "2026-12-19",
+      "planStartDt": "2026-12-19T00:00:00",
+      "planEnd": "2026-12-19",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -172780,9 +172793,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-16",
-      "planStartDt": "2026-12-16T00:00:00",
-      "planEnd": "2026-12-16",
+      "planStart": "2026-12-17",
+      "planStartDt": "2026-12-17T00:00:00",
+      "planEnd": "2026-12-17",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -173978,9 +173991,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-20",
-      "planStartDt": "2026-12-20T00:00:00",
-      "planEnd": "2026-12-20",
+      "planStart": "2026-12-18",
+      "planStartDt": "2026-12-18T00:00:00",
+      "planEnd": "2026-12-18",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -176417,9 +176430,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-16",
-      "planStartDt": "2026-12-16T00:00:00",
-      "planEnd": "2026-12-16",
+      "planStart": "2026-12-17",
+      "planStartDt": "2026-12-17T00:00:00",
+      "planEnd": "2026-12-17",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -177552,9 +177565,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-19",
-      "planStartDt": "2026-12-19T00:00:00",
-      "planEnd": "2026-12-19",
+      "planStart": "2026-12-18",
+      "planStartDt": "2026-12-18T00:00:00",
+      "planEnd": "2026-12-18",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -196673,9 +196686,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-20",
-      "planStartDt": "2026-12-20T00:00:00",
-      "planEnd": "2026-12-21",
+      "planStart": "2026-12-17",
+      "planStartDt": "2026-12-17T00:00:00",
+      "planEnd": "2026-12-17",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
