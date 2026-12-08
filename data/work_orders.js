@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T20:47:54+00:00",
+  "generated": "2026-12-08T21:08:22+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -7303,6 +7303,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024382"
     },
     {
+      "asset": "TK034",
+      "defect": "DD-00018224",
+      "raised": "2026-12-08",
+      "system": "TK034.CH.BED (Bed / Кузов)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы заднего борта",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024354"
+    },
+    {
       "asset": "TK146",
       "defect": "DD-00018221",
       "raised": "2026-12-08",
@@ -7691,19 +7704,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024357"
-    },
-    {
-      "asset": "TK034",
-      "defect": "DD-00018224",
-      "raised": "2026-12-08",
-      "system": "TK034.CH.BED (Bed / Кузов)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы заднего борта",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024354"
     },
     {
       "asset": "PU006",
@@ -8863,6 +8863,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024240"
     },
     {
+      "asset": "TK003",
+      "defect": "DD-00018199",
+      "raised": "2026-12-06",
+      "system": "TK003.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Задний борт сварочные работы петель борта (излом)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024310"
+    },
+    {
       "asset": "DR007",
       "defect": "DD-00018072",
       "raised": "2026-12-06",
@@ -9108,19 +9121,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024326"
-    },
-    {
-      "asset": "TK003",
-      "defect": "DD-00018199",
-      "raised": "2026-12-06",
-      "system": "TK003.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Задний борт сварочные работы петель борта (излом)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024310"
     },
     {
       "asset": "EX005",
@@ -22097,19 +22097,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022784"
     },
     {
-      "asset": "TK158",
-      "defect": "DD-00017043",
-      "raised": "2026-11-17",
-      "system": "TK158.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Установка АКПП после ремонта, обвязка, тест",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-022742"
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00017021",
       "raised": "2026-11-17",
@@ -22641,6 +22628,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-022696"
+    },
+    {
+      "asset": "TK158",
+      "defect": "DD-00017043",
+      "raised": "2026-11-17",
+      "system": "TK158.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Установка АКПП после ремонта, обвязка, тест",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-022742"
     },
     {
       "asset": "TK101",
@@ -33511,19 +33511,6 @@ window.CM_WO_DATA = {
       "wo": "WO-021472"
     },
     {
-      "asset": "TK158",
-      "defect": "DD-00016090",
-      "raised": "2026-11-01",
-      "system": "TK158.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Ошибка КПП, поиск неисправности",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-021420"
-    },
-    {
       "asset": "DZ010",
       "defect": "DD-00016100",
       "raised": "2026-11-01",
@@ -34211,6 +34198,19 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-023707"
+    },
+    {
+      "asset": "TK158",
+      "defect": "DD-00016090",
+      "raised": "2026-11-01",
+      "system": "TK158.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Ошибка КПП, поиск неисправности",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-021420"
     },
     {
       "asset": "GR003",
