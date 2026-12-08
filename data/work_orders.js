@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T03:17:54+00:00",
+  "generated": "2026-12-08T03:32:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -448,8 +448,8 @@ window.CM_WO_DATA = {
     "planStart": 0
   },
   "cmCauseFrom": {
-    "wo": 150,
-    "wr": 91,
+    "wo": 151,
+    "wr": 90,
     "cert": 0,
     "none": 0
   },
@@ -1169,7 +1169,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-25",
       "detected": "2026-11-25",
-      "planStart": null,
+      "planStart": "2026-12-24",
       "closed": null,
       "asset": "TK127",
       "defect": "DD-00017450",
@@ -1179,15 +1179,15 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "cause": "Износ уплотнения",
-      "causeFrom": "wr",
+      "causeFrom": "wo",
       "descr": "Течь РВД охлаждения тормозов среднего моста",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-024352",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -7017,6 +7017,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024336"
     },
     {
+      "asset": "CN002",
+      "defect": "DD-00018222",
+      "raised": "2026-12-08",
+      "system": "CN002.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена прокладок выхлопного коллектора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024337"
+    },
+    {
+      "asset": "PU006",
+      "defect": "DD-00018223",
+      "raised": "2026-12-08",
+      "system": "PU006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "Нестабильная работа ДВС замена топливной форсунки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-024340"
+    },
+    {
       "asset": "EX009",
       "defect": "DD-00018210",
       "raised": "2026-12-08",
@@ -7105,19 +7131,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "CN002",
-      "defect": "DD-00018222",
-      "raised": "2026-12-08",
-      "system": "CN002.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена прокладок выхлопного коллектора",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -7550,25 +7563,25 @@ window.CM_WO_DATA = {
       "wo": "WO-024298"
     },
     {
-      "asset": "LD005",
-      "defect": "DD-00018159",
-      "raised": "2026-12-07",
-      "system": "LD005.WE.BKL (Bucket Link / Тяга ковша)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется устранение люфтов рабочего оборудования",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK126",
       "defect": "DD-00018161",
       "raised": "2026-12-07",
       "system": "TK126.BS (Braking System / Тормозная система)",
       "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
       "descr": "Низкое давление в энергоаккумуляторах",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024339"
+    },
+    {
+      "asset": "LD005",
+      "defect": "DD-00018159",
+      "raised": "2026-12-07",
+      "system": "LD005.WE.BKL (Bucket Link / Тяга ковша)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется устранение люфтов рабочего оборудования",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -8265,6 +8278,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024243"
     },
     {
+      "asset": "TK126",
+      "defect": "DD-00018106",
+      "raised": "2026-12-06",
+      "system": "TK126.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ двух подушек кузова",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024338"
+    },
+    {
       "asset": "LV133",
       "defect": "DD-00018083",
       "raised": "2026-12-06",
@@ -8349,19 +8375,6 @@ window.CM_WO_DATA = {
       "system": "EX010.CH.AL (Central Lubrication System / Централизованная система смазки)",
       "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
       "descr": "Неисправность смазчика",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK126",
-      "defect": "DD-00018106",
-      "raised": "2026-12-06",
-      "system": "TK126.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ двух подушек кузова",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -53999,12 +54012,12 @@ window.CM_WO_DATA = {
       "wo": "WO-024293"
     },
     {
-      "asset": "TK162",
-      "defect": "DD-00014083",
+      "asset": "LV158",
+      "defect": "DD-00014121",
       "raised": "2026-10-05",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с РК",
+      "system": "LV158.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется замена нижних и верхних шаровых опор, замена втулок и стоек стабилизатора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -54012,12 +54025,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV158",
-      "defect": "DD-00014121",
+      "asset": "TK162",
+      "defect": "DD-00014083",
       "raised": "2026-10-05",
-      "system": "LV158.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется замена нижних и верхних шаровых опор, замена втулок и стоек стабилизатора",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с РК",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -56586,19 +56599,6 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -56700,6 +56700,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -60811,19 +60824,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK127",
-      "defect": "DD-00005888",
-      "raised": "2026-05-27",
-      "system": "TK127.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь жидкости из радиатора охлаждения ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
       "asset": "LV010",
       "defect": "DD-00005908",
       "raised": "2026-05-27",
@@ -60848,6 +60848,19 @@ window.CM_WO_DATA = {
       "by": "Amanzhan Kunaev",
       "regBy": "Кунаев Аманжан",
       "wo": null
+    },
+    {
+      "asset": "TK127",
+      "defect": "DD-00005888",
+      "raised": "2026-05-27",
+      "system": "TK127.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь жидкости из радиатора охлаждения ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-024341"
     },
     {
       "asset": "EX013",
