@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T16:17:50+00:00",
+  "generated": "2026-12-08T16:37:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6757,17 +6757,17 @@ window.CM_WO_DATA = {
       "wo": "WO-024372"
     },
     {
-      "asset": "TK033",
-      "defect": "DD-00018262",
+      "asset": "EX008",
+      "defect": "DD-00018266",
       "raised": "2026-12-09",
-      "system": "TK033.DRS.CLU (Clutch / Сцепление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка торм. жидкости через возд. контур ПГУ",
-      "status": "Registered",
+      "system": "EX008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "ДВС доливка масла. Тавотница стрелы замена",
+      "status": "Completed",
       "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": null
+      "by": "Sergey Parilov",
+      "regBy": "Парилов Сергей Михайлович",
+      "wo": "WO-024376"
     },
     {
       "asset": "EX010",
@@ -6794,6 +6794,32 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-024370"
+    },
+    {
+      "asset": "WE001",
+      "defect": "DD-00018267",
+      "raised": "2026-12-09",
+      "system": "WE001.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024377"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00018262",
+      "raised": "2026-12-09",
+      "system": "TK033.DRS.CLU (Clutch / Сцепление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка торм. жидкости через возд. контур ПГУ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024373"
     },
     {
       "asset": "GR015",
@@ -7119,6 +7145,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024367"
+    },
+    {
+      "asset": "TK027",
+      "defect": "DD-00018268",
+      "raised": "2026-12-08",
+      "system": "TK027.BS.SHO (Brake Shoes / Тормозные колодки)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Тормозная система (клинит колесо) ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Parilov",
+      "regBy": "Парилов Сергей Михайлович",
+      "wo": "WO-024378"
     },
     {
       "asset": "TK146",
@@ -54883,12 +54922,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV158",
-      "defect": "DD-00014121",
+      "asset": "TK162",
+      "defect": "DD-00014083",
       "raised": "2026-10-05",
-      "system": "LV158.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется замена нижних и верхних шаровых опор, замена втулок и стоек стабилизатора",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с РК",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -54896,12 +54935,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK162",
-      "defect": "DD-00014083",
+      "asset": "LV158",
+      "defect": "DD-00014121",
       "raised": "2026-10-05",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с РК",
+      "system": "LV158.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется замена нижних и верхних шаровых опор, замена втулок и стоек стабилизатора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -58575,8 +58614,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58588,8 +58627,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59187,11 +59226,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX006",
-      "defect": "DD-00009822",
+      "defect": "DD-00009819",
       "raised": "2026-07-29",
-      "system": "EX006.CH.FR (Frame / Рама)",
+      "system": "EX006.HS (Hydraulic System / Гидравлическая система)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Отсутствуют ступеньки на раме",
+      "descr": "Отсутствует 2 болта на крышке гидробака (заломыши)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -59200,11 +59239,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX006",
-      "defect": "DD-00009819",
+      "defect": "DD-00009822",
       "raised": "2026-07-29",
-      "system": "EX006.HS (Hydraulic System / Гидравлическая система)",
+      "system": "EX006.CH.FR (Frame / Рама)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Отсутствует 2 болта на крышке гидробака (заломыши)",
+      "descr": "Отсутствуют ступеньки на раме",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
