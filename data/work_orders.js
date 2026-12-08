@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T16:52:47+00:00",
+  "generated": "2026-12-08T17:07:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6770,6 +6770,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024376"
     },
     {
+      "asset": "TK106",
+      "defect": "DD-00018269",
+      "raised": "2026-12-09",
+      "system": "TK106.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка масла в ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024379"
+    },
+    {
+      "asset": "TK010",
+      "defect": "DD-00018270",
+      "raised": "2026-12-09",
+      "system": "TK010.ELS (Electrical System / Электросистема)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Диагностика АКБ. Ремонт горного тормоза",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Parilov",
+      "regBy": "Парилов Сергей Михайлович",
+      "wo": "WO-024380"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00018259",
       "raised": "2026-12-09",
@@ -7498,19 +7524,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK042",
-      "defect": "DD-00018239",
-      "raised": "2026-12-08",
-      "system": "TK042.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Патрубок расширительного бака порыв",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024360"
-    },
-    {
       "asset": "CR004",
       "defect": "DD-00018236",
       "raised": "2026-12-08",
@@ -7522,6 +7535,19 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-024359"
+    },
+    {
+      "asset": "TK042",
+      "defect": "DD-00018239",
+      "raised": "2026-12-08",
+      "system": "TK042.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Патрубок расширительного бака порыв",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024360"
     },
     {
       "asset": "EX004",
