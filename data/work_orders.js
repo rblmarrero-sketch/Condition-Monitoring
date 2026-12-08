@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T21:08:22+00:00",
+  "generated": "2026-12-08T21:37:33+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 524,
+  "duplicateRowsCollapsed": 537,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6978,19 +6978,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024374"
     },
     {
-      "asset": "EX009",
-      "defect": "DD-00018210",
-      "raised": "2026-12-08",
-      "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла в районе поворотного редуктора",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "GR015",
       "defect": "DD-00018192",
       "raised": "2026-12-08",
@@ -7499,19 +7486,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR006",
-      "defect": "DD-00018228",
-      "raised": "2026-12-08",
-      "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "износ неподвижной плиты",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
-      "asset": "CR006",
       "defect": "DD-00018235",
       "raised": "2026-12-08",
       "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
@@ -7847,6 +7821,32 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024320"
+    },
+    {
+      "asset": "CR006",
+      "defect": "DD-00018228",
+      "raised": "2026-12-08",
+      "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "износ неподвижной плиты",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024396"
+    },
+    {
+      "asset": "EX009",
+      "defect": "DD-00018210",
+      "raised": "2026-12-08",
+      "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла в районе поворотного редуктора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024319"
     },
     {
       "asset": "TK042",
@@ -9045,19 +9045,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV058",
-      "defect": "DD-00018082",
-      "raised": "2026-12-06",
-      "system": "LV058.ELS (Electrical System / Электросистема)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Ошибка ABS",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
       "asset": "LV053",
       "defect": "DD-00018107",
       "raised": "2026-12-06",
@@ -9068,6 +9055,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV058",
+      "defect": "DD-00018082",
+      "raised": "2026-12-06",
+      "system": "LV058.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ошибка ABS",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
@@ -9162,19 +9162,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024232"
     },
     {
-      "asset": "TK096",
-      "defect": "DD-00018081",
-      "raised": "2026-12-06",
-      "system": "TK096.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Нет запуска. Не поддаётся компютерной диагностике.",
-      "status": "Elimination scheduled",
-      "priority": "P1 Breakdown",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024206"
-    },
-    {
       "asset": "DZ002",
       "defect": "DD-00018109",
       "raised": "2026-12-06",
@@ -9186,6 +9173,19 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-024221"
+    },
+    {
+      "asset": "TK096",
+      "defect": "DD-00018081",
+      "raised": "2026-12-06",
+      "system": "TK096.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска. Не поддаётся компютерной диагностике.",
+      "status": "Elimination scheduled",
+      "priority": "P1 Breakdown",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024206"
     },
     {
       "asset": "GE056",
@@ -13518,11 +13518,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CN013",
-      "defect": "DD-00017755",
+      "defect": "DD-00017753",
       "raised": "2026-11-30",
       "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Самопроизвольное подруливание задней оси",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь сальника аутригера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -13531,11 +13531,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CN013",
-      "defect": "DD-00017753",
+      "defect": "DD-00017755",
       "raised": "2026-11-30",
       "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь сальника аутригера",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Самопроизвольное подруливание задней оси",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -22448,19 +22448,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023403"
     },
     {
-      "asset": "EX021",
-      "defect": "DD-00017049",
-      "raised": "2026-11-17",
-      "system": "EX021.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Критический износ опорных катков",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": null
-    },
-    {
       "asset": "TK169",
       "defect": "DD-00017030",
       "raised": "2026-11-17",
@@ -22628,6 +22615,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-022696"
+    },
+    {
+      "asset": "EX021",
+      "defect": "DD-00017049",
+      "raised": "2026-11-17",
+      "system": "EX021.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Критический износ опорных катков",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-024397"
     },
     {
       "asset": "TK158",
@@ -35045,19 +35045,6 @@ window.CM_WO_DATA = {
       "wo": "WO-021445"
     },
     {
-      "asset": "EX021",
-      "defect": "DD-00016020",
-      "raised": "2026-10-31",
-      "system": "EX021.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Требуется замена обводных роликов привода ремня",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": null
-    },
-    {
       "asset": "DZ017",
       "defect": "DD-00016054",
       "raised": "2026-10-31",
@@ -35134,6 +35121,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
       "wo": null
+    },
+    {
+      "asset": "EX021",
+      "defect": "DD-00016020",
+      "raised": "2026-10-31",
+      "system": "EX021.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Требуется замена обводных роликов привода ремня",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-024398"
     },
     {
       "asset": "TK123",
@@ -47942,6 +47942,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX021",
+      "defect": "DD-00014879",
+      "raised": "2026-10-16",
+      "system": "EX021.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Заклиневают поддерживающие катки",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": null
+    },
+    {
+      "asset": "EX021",
       "defect": "DD-00014882",
       "raised": "2026-10-16",
       "system": "EX021.OC.FS (Fire Suppression / Система пожаротушения)",
@@ -48744,19 +48757,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX021",
-      "defect": "DD-00014879",
-      "raised": "2026-10-16",
-      "system": "EX021.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Заклиневают поддерживающие катки",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
       "wo": null
     },
     {
@@ -57314,19 +57314,6 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -57428,6 +57415,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58147,19 +58147,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -58169,6 +58156,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -94805,9 +94805,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-17",
-      "planStartDt": "2026-12-17T00:00:00",
-      "planEnd": "2026-12-17",
+      "planStart": "2026-12-15",
+      "planStartDt": "2026-12-15T00:00:00",
+      "planEnd": "2026-12-15",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -111340,6 +111340,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-10-31",
       "actualStartDt": "2026-10-31T09:25:00",
       "actualEnd": "2026-10-31"
+    },
+    {
+      "equip": "EX011",
+      "cls": "EXC",
+      "woNumber": "WO-021328",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-11-11",
+      "planStartDt": "2026-11-11T00:00:00",
+      "planEnd": "2026-11-12",
+      "actualStart": "2026-11-11",
+      "actualStartDt": "2026-11-11T07:00:00",
+      "actualEnd": "2026-11-11"
     },
     {
       "equip": "EX011",
