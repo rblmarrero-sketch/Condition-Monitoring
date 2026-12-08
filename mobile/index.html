@@ -8,15 +8,15 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Condition">
 <title>Condition Monitoring — Field Capture</title>
-<link rel="manifest" href="manifest.webmanifest?v=648">
+<link rel="manifest" href="manifest.webmanifest?v=649">
 <!-- iOS does not read the manifest for "Add to Home Screen". Without an
      apple-touch-icon it puts a screenshot of the page on the home screen,
      which is unrecognisable at icon size and looks like a bookmark rather
      than an app. Same file the manifest uses; iOS wants 180×180 and will
      scale 192 without complaint. -->
-<link rel="apple-touch-icon" href="icon-192.png?v=648">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=648">
-<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png?v=648">
+<link rel="apple-touch-icon" href="icon-192.png?v=649">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=649">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png?v=649">
 <!--
   Truck Inspection — mobile CAPTURE app (offline-first) for NHL TR60 dump trucks.
   Three types via the dropdown: Magnetic Plug (MP) · Filter Cut (FC) · Inspection (INSP).
@@ -3009,17 +3009,17 @@ window.addEventListener("error", function (ev) {
   }
 })();
 </script>
-<script src="native.js?v=648"></script>
-<script src="upload-defaults.js?v=648"></script>
-<script src="hme.js?v=648"></script>
-<script src="mp-fc.js?v=648"></script>
-<script src="rtw.js?v=648"></script>
-<script src="hme-cascade.js?v=648"></script>
-<script src="assets.js?v=648"></script>
-<script src="equip1c.js?v=648"></script>
-<script src="temp-limits.js?v=648"></script>
-<script src="normalize.js?v=648"></script>
-<script src="terms.js?v=648"></script>
+<script src="native.js?v=649"></script>
+<script src="upload-defaults.js?v=649"></script>
+<script src="hme.js?v=649"></script>
+<script src="mp-fc.js?v=649"></script>
+<script src="rtw.js?v=649"></script>
+<script src="hme-cascade.js?v=649"></script>
+<script src="assets.js?v=649"></script>
+<script src="equip1c.js?v=649"></script>
+<script src="temp-limits.js?v=649"></script>
+<script src="normalize.js?v=649"></script>
+<script src="terms.js?v=649"></script>
 <!-- BOOT-SAFE. The dictionary is a file, and a file can fail to arrive: a
      phone's very first load on a one-bar link got index.html and nothing
      else, the language table below then read TERMS.en at load, the main
@@ -3038,25 +3038,25 @@ if (!window.TERMS) {
   })();
 }
 </script>
-<script src="grade.js?v=648"></script>
-<script src="edits.js?v=648"></script>
-<script src="due.js?v=648"></script>
-<script src="wear.js?v=648"></script>
-<script src="wear-figs.js?v=648"></script>
-<script src="wear-map.js?v=648"></script>
-<script src="machine-photos.js?v=648"></script>
-<script src="machine-fig.js?v=648"></script>
-<script src="get.js?v=648"></script>
-<script src="points.js?v=648"></script>
-<script src="uc-points.js?v=648"></script>
-<script src="inspect-guide.js?v=648"></script>
-<script src="get-figs.js?v=648"></script>
-<script src="body-points.js?v=648"></script>
-<script src="body-map.js?v=648"></script>
-<script src="lube.js?v=648"></script>
-<script src="lube-overrides.js?v=648"></script>
-<script src="lube2027.js?v=648"></script>
-<script src="report-core.js?v=648"></script>
+<script src="grade.js?v=649"></script>
+<script src="edits.js?v=649"></script>
+<script src="due.js?v=649"></script>
+<script src="wear.js?v=649"></script>
+<script src="wear-figs.js?v=649"></script>
+<script src="wear-map.js?v=649"></script>
+<script src="machine-photos.js?v=649"></script>
+<script src="machine-fig.js?v=649"></script>
+<script src="get.js?v=649"></script>
+<script src="points.js?v=649"></script>
+<script src="uc-points.js?v=649"></script>
+<script src="inspect-guide.js?v=649"></script>
+<script src="get-figs.js?v=649"></script>
+<script src="body-points.js?v=649"></script>
+<script src="body-map.js?v=649"></script>
+<script src="lube.js?v=649"></script>
+<script src="lube-overrides.js?v=649"></script>
+<script src="lube2027.js?v=649"></script>
+<script src="report-core.js?v=649"></script>
 <!-- jsQR, qrcode, jsPDF and html2canvas are fetched on the tap that needs
      them; see loadLib(). The service worker precaches all four at install,
      so that tap resolves from cache and works with no signal. -->
@@ -16272,7 +16272,7 @@ const DEST_IDS=["gas","mirror","pa","post"];
    same string for a phone set up from scratch; this one is what the one-time
    upgrade moves an existing phone to. */
 const FOLDER_DEFAULT="{TYPE}/{UNIT}/{YYYY-MM-DD}";
-const BUILD="648";
+const BUILD="649";
 /* Eight hundred and fifty kilobytes of the payload is a PDF engine, a QR reader
    and a QR writer. A round of measurements touches none of them, yet every cold
    start waited for all four before the first paint. Fetch them on the tap that
@@ -17684,6 +17684,14 @@ function sentMark(map, name){
 async function putAll(dest, files, rec, sent){
   if(!files.length) return;
   sent = sent || {};
+  /* PHOTOGRAPHS BEFORE VIDEO. A clip is the one file that can be too big for
+     the endpoint (a 47 MB mp4 is ~63 MB on the wire, over what an Apps Script
+     request carries), and its failure ends this record's turn. Read off TK146,
+     19.11.2026: two clips refused, and three small photographs queued behind
+     them never went for 17 days. Sorted so every photograph is away before a
+     clip is tried; the order inside each group is kept (stable sort). */
+  files = files.map((f,i)=>({f,i,v:/^video\//i.test(String(f.type||"")) || /\.(mp4|mov|m4v|webm)$/i.test(String(f.name||""))?1:0}))
+               .sort((a,b)=>(a.v-b.v)||(a.i-b.i)).map(x=>x.f);
   /* The first file of a record goes on its own so the folder chain exists
      before the rest arrive — but only when nothing has landed yet. On a resume
      the folders are already there and the lone first file is just a lost lane. */
