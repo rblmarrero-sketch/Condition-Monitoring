@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T00:22:49+00:00",
+  "generated": "2026-12-08T00:38:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -27323,19 +27323,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022156"
     },
     {
-      "asset": "TK111",
-      "defect": "DD-00016591",
-      "raised": "2026-11-09",
-      "system": "TK111.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла c тривода генератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-022192"
-    },
-    {
       "asset": "LD008",
       "defect": "DD-00016554",
       "raised": "2026-11-09",
@@ -27542,6 +27529,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022913"
+    },
+    {
+      "asset": "TK111",
+      "defect": "DD-00016591",
+      "raised": "2026-11-09",
+      "system": "TK111.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла c тривода генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-022192"
     },
     {
       "asset": "LV066",
