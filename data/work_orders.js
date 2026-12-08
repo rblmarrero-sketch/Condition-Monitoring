@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-08T01:57:07+00:00",
+  "generated": "2026-12-08T02:12:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6867,7 +6867,7 @@ window.CM_WO_DATA = {
       "system": "TK092.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
       "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
       "descr": "Освещение. Замена лампы головного освещения",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -7400,7 +7400,7 @@ window.CM_WO_DATA = {
       "system": "TK036.OC.HE (Heating / Отопление)",
       "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
       "descr": "ОТказ мотора отопителя кабины",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
@@ -7431,19 +7431,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024297"
-    },
-    {
-      "asset": "TK092",
-      "defect": "DD-00018188",
-      "raised": "2026-12-07",
-      "system": "TK092.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Подъем кузова неисправен (груженый)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024298"
     },
     {
       "asset": "EX005",
@@ -7483,6 +7470,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024301"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00018188",
+      "raised": "2026-12-07",
+      "system": "TK092.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Подъем кузова неисправен (груженый)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024298"
     },
     {
       "asset": "LD005",
@@ -8109,19 +8109,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024230"
     },
     {
-      "asset": "TK135",
-      "defect": "DD-00018137",
-      "raised": "2026-12-06",
-      "system": "TK135.BS (Braking System / Тормозная система)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "P2 Горный тормоз неисправен (при торможении с блокировкой колес ДВС останавливается). Отопитель воздушный замена. Замена балансиров задней т",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024243"
-    },
-    {
       "asset": "TK110",
       "defect": "DD-00018095",
       "raised": "2026-12-06",
@@ -8185,6 +8172,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024326"
+    },
+    {
+      "asset": "TK118",
+      "defect": "DD-00018098",
+      "raised": "2026-12-06",
+      "system": "TK118.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "descr": "Требуется замена пресс-масленок на ШСЛ подъема кузова",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024331"
+    },
+    {
+      "asset": "TK135",
+      "defect": "DD-00018137",
+      "raised": "2026-12-06",
+      "system": "TK135.BS (Braking System / Тормозная система)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "P2 Горный тормоз неисправен (при торможении с блокировкой колес ДВС останавливается). Отопитель воздушный замена. Замена балансиров задней т",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024243"
     },
     {
       "asset": "LV133",
@@ -8297,19 +8310,6 @@ window.CM_WO_DATA = {
       "system": "TK122.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла с бортовых редукторов первого моста",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK118",
-      "defect": "DD-00018098",
-      "raised": "2026-12-06",
-      "system": "TK118.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "5.07 Dust ingress / Попадание пыли",
-      "descr": "Требуется замена пресс-масленок на ШСЛ подъема кузова",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -21330,19 +21330,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022684"
     },
     {
-      "asset": "TK120",
-      "defect": "DD-00017025",
-      "raised": "2026-11-17",
-      "system": "TK120.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Произвести ревизию освещения, заменить треснутые стекла на фонарях",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-022711"
-    },
-    {
       "asset": "DZ003",
       "defect": "DD-00017007",
       "raised": "2026-11-17",
@@ -21705,6 +21692,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-022693"
+    },
+    {
+      "asset": "TK120",
+      "defect": "DD-00017025",
+      "raised": "2026-11-17",
+      "system": "TK120.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Произвести ревизию освещения, заменить треснутые стекла на фонарях",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-022711"
     },
     {
       "asset": "LV067",
@@ -56365,12 +56365,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DR011",
-      "defect": "DD-00011415",
+      "asset": "TK123",
+      "defect": "DD-00011449",
       "raised": "2026-08-23",
-      "system": "DR011.OC.GL (Glass / Стекла)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещина на нижнем стекле правой двери кабины оператора",
+      "system": "TK123.DRS (Drive System / Система передачи)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт на крестовине карданного вала привода коровки передач",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
@@ -56378,12 +56378,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK123",
-      "defect": "DD-00011449",
+      "asset": "DR011",
+      "defect": "DD-00011415",
       "raised": "2026-08-23",
-      "system": "TK123.DRS (Drive System / Система передачи)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт на крестовине карданного вала привода коровки передач",
+      "system": "DR011.OC.GL (Glass / Стекла)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещина на нижнем стекле правой двери кабины оператора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
@@ -182322,9 +182322,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-14",
-      "planStartDt": "2026-12-14T00:00:00",
-      "planEnd": "2026-12-14",
+      "planStart": "2026-12-15",
+      "planStartDt": "2026-12-15T00:00:00",
+      "planEnd": "2026-12-15",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -187198,9 +187198,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-12",
-      "planStartDt": "2026-12-12T00:00:00",
-      "planEnd": "2026-12-13",
+      "planStart": "2026-12-14",
+      "planStartDt": "2026-12-14T00:00:00",
+      "planEnd": "2026-12-15",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
