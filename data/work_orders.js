@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T03:53:30+00:00",
+  "generated": "2026-12-09T04:08:11+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6731,6 +6731,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "H13",
+      "defect": "DD-00018299",
+      "raised": "2026-12-09",
+      "system": "WORKSHOP TSF, HANGAR #3",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "test",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024428"
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00018261",
       "raised": "2026-12-09",
@@ -6950,19 +6963,6 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-024370"
-    },
-    {
-      "asset": "H13",
-      "defect": "DD-00018299",
-      "raised": "2026-12-09",
-      "system": "WORKSHOP TSF, HANGAR #3",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "test",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024428"
     },
     {
       "asset": "EX005",
@@ -18081,19 +18081,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX015",
-      "defect": "DD-00017373",
-      "raised": "2026-11-24",
-      "system": "EX015.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется футеровка ковша",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX015",
       "defect": "DD-00017372",
       "raised": "2026-11-24",
       "system": "EX015.CH.UC (Undercarriage / Ходовая часть)",
@@ -18208,6 +18195,19 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-023226"
+    },
+    {
+      "asset": "EX015",
+      "defect": "DD-00017373",
+      "raised": "2026-11-24",
+      "system": "EX015.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется футеровка ковша",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024429"
     },
     {
       "asset": "EX015",
@@ -30612,19 +30612,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX015",
-      "defect": "DD-00016399",
-      "raised": "2026-11-06",
-      "system": "EX015.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Износ угловой защиты шва ковша",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Kiselev",
-      "regBy": "Киселев Алексей Александрович",
-      "wo": null
-    },
-    {
       "asset": "EX002",
       "defect": "DD-00016436",
       "raised": "2026-11-06",
@@ -30662,6 +30649,19 @@ window.CM_WO_DATA = {
       "by": "Roman Besedovskiy",
       "regBy": "Беседовский Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "EX015",
+      "defect": "DD-00016399",
+      "raised": "2026-11-06",
+      "system": "EX015.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Износ угловой защиты шва ковша",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Kiselev",
+      "regBy": "Киселев Алексей Александрович",
+      "wo": "WO-024430"
     },
     {
       "asset": "EX021",
@@ -36332,6 +36332,32 @@ window.CM_WO_DATA = {
       "wo": "WO-021295"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00015992",
+      "raised": "2026-10-30",
+      "system": "CR002.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "течь аутригера",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Murashko",
+      "regBy": "Мурашко Сергей Борисович",
+      "wo": "WO-021293"
+    },
+    {
+      "asset": "CR002",
+      "defect": "DD-00015987",
+      "raised": "2026-10-30",
+      "system": "CR002.HS.HOS (Hoses & Piping / Шланги и трубки)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Murashko",
+      "regBy": "Мурашко Сергей Борисович",
+      "wo": "WO-021279"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00015945",
       "raised": "2026-10-30",
@@ -36473,32 +36499,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00015992",
-      "raised": "2026-10-30",
-      "system": "CR002.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "течь аутригера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Murashko",
-      "regBy": "Мурашко Сергей Борисович",
-      "wo": "WO-021293"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00015987",
-      "raised": "2026-10-30",
-      "system": "CR002.HS.HOS (Hoses & Piping / Шланги и трубки)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Murashko",
-      "regBy": "Мурашко Сергей Борисович",
-      "wo": "WO-021279"
     },
     {
       "asset": "TK111",
