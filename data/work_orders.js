@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T09:42:48+00:00",
+  "generated": "2026-12-09T09:57:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7095,6 +7095,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024432"
     },
     {
+      "asset": "LV108",
+      "defect": "DD-00018306",
+      "raised": "2026-12-09",
+      "system": "LV108.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки масла",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024435"
+    },
+    {
       "asset": "GR001",
       "defect": "DD-00018316",
       "raised": "2026-12-09",
@@ -7405,19 +7418,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Parilov",
       "regBy": "Парилов Сергей Михайлович",
       "wo": "WO-024374"
-    },
-    {
-      "asset": "LV108",
-      "defect": "DD-00018306",
-      "raised": "2026-12-09",
-      "system": "LV108.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки масла",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024435"
     },
     {
       "asset": "TK092",
