@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T00:52:42+00:00",
+  "generated": "2026-12-09T01:08:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -24671,19 +24671,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022932"
     },
     {
-      "asset": "EX024",
-      "defect": "DD-00016883",
-      "raised": "2026-11-14",
-      "system": "EX024.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.06 Abrasive wear / Абразивный износ",
-      "descr": "имеется люфт соединения рукояти ковша",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": null
-    },
-    {
       "asset": "GE058",
       "defect": "DD-00016872",
       "raised": "2026-11-14",
@@ -24838,6 +24825,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "EX024",
+      "defect": "DD-00016883",
+      "raised": "2026-11-14",
+      "system": "EX024.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "имеется люфт соединения рукояти ковша",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-024423"
     },
     {
       "asset": "GR015",
