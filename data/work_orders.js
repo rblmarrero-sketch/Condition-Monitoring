@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T05:53:04+00:00",
+  "generated": "2026-12-09T06:28:02+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6861,6 +6861,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024404"
     },
     {
+      "asset": "DZ018",
+      "defect": "DD-00018300",
+      "raised": "2026-12-09",
+      "system": "DZ018.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
+      "descr": "некорректная работа гидравлики ( падает отвал )",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024431"
+    },
+    {
       "asset": "LV086",
       "defect": "DD-00018295",
       "raised": "2026-12-09",
@@ -6882,19 +6895,6 @@ window.CM_WO_DATA = {
       "descr": "Требуется замена уплотнительного кольца сливной пробки ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "DZ018",
-      "defect": "DD-00018300",
-      "raised": "2026-12-09",
-      "system": "DZ018.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
-      "descr": "некорректная работа гидравлики ( падает отвал )",
-      "status": "Registered",
-      "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -6923,6 +6923,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
+      "asset": "TK006",
+      "defect": "DD-00018310",
+      "raised": "2026-12-09",
+      "system": "TK006.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Передняя левая тупица периодический хруст",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
       "wo": null
     },
     {
@@ -7262,6 +7275,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024377"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00018308",
+      "raised": "2026-12-09",
+      "system": "TK033.HS.TIP (Tipping System / Система подъема кузова)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Диагностика и ремонт отказа подъема кузова",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024437"
     },
     {
       "asset": "CN002",
@@ -7813,7 +7839,7 @@ window.CM_WO_DATA = {
       "asset": "CR007",
       "defect": "DD-00018248",
       "raised": "2026-12-08",
-      "system": "CR007 MT300MC NMS",
+      "system": "CR007.CONV.BEL (Conveyor Belt / Конвейерная лента)",
       "defectType": "2.01 Wear / Износ",
       "descr": "замена ленты главного конвейера",
       "status": "Registered",
@@ -93262,15 +93288,15 @@ window.CM_WO_DATA = {
         "UC"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-07",
       "planStartDt": "2026-12-07T00:00:00",
       "planEnd": "2026-12-07",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-07",
+      "actualStartDt": "2026-12-07T22:45:00",
+      "actualEnd": "2026-12-08"
     },
     {
       "equip": "DZ003",
@@ -116138,9 +116164,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-05",
-      "planStartDt": "2026-12-05T00:00:00",
-      "planEnd": "2026-12-05",
+      "planStart": "2026-12-06",
+      "planStartDt": "2026-12-06T07:00:00",
+      "planEnd": "2026-12-06",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -133530,15 +133556,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-05",
-      "planStartDt": "2026-12-05T00:00:00",
-      "planEnd": "2026-12-05",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-06",
+      "planStartDt": "2026-12-06T00:00:00",
+      "planEnd": "2026-12-06",
+      "actualStart": "2026-12-06",
+      "actualStartDt": "2026-12-06T07:00:00",
+      "actualEnd": "2026-12-06"
     },
     {
       "equip": "GR008",

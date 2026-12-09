@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T05:53:04+00:00",
+  "generated": "2026-12-09T06:28:02+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -53,19 +53,6 @@
           "INSP"
         ],
         "plan": "2026-04-25",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "DZ003": [
-      {
-        "wo": "WO-023839",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP",
-          "UC"
-        ],
-        "plan": "2026-12-07",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -253,7 +240,7 @@
           "FC",
           "INSP"
         ],
-        "plan": "2026-12-05",
+        "plan": "2026-12-06",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -290,18 +277,6 @@
           "INSP"
         ],
         "plan": "2026-12-07",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "GR008": [
-      {
-        "wo": "WO-023182",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-12-05",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -3398,12 +3373,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-07",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-08"
     },
     {
       "wo": "WO-023027",
@@ -3640,6 +3615,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023208",
+      "equip": "EX022",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-06",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
+      "plan": "2026-12-06",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023345",
       "equip": "GE012",
       "cls": "GEN",
@@ -3674,6 +3667,24 @@
       "cause": "",
       "pmStatus": "open",
       "completed": ""
+    },
+    {
+      "wo": "WO-023182",
+      "equip": "GR008",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-06",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-06",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-06"
     },
     {
       "wo": "WO-023391",
@@ -3784,24 +3795,6 @@
       "completed": "2026-12-05"
     },
     {
-      "wo": "WO-023208",
-      "equip": "EX022",
-      "cls": "EXC",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-05",
-      "type": "2000 Hours service Planned",
-      "hours": 2000,
-      "plan": "2026-12-05",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023204",
       "equip": "EX024",
       "cls": "EXC",
@@ -3865,24 +3858,6 @@
       "raised": "2026-12-05",
       "type": "500 Hours service Planned",
       "hours": 500,
-      "plan": "2026-12-05",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023182",
-      "equip": "GR008",
-      "cls": "GRD",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-05",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
       "plan": "2026-12-05",
       "status": "Elimination scheduled",
       "request": "",
@@ -11132,6 +11107,14 @@
       "p": "P2",
       "r": "2026-12-09",
       "x": "Нет запуска"
+    },
+    {
+      "d": "DD-00018308",
+      "u": "TK033",
+      "s": "TK033.HS.TIP (Tipping System / Система подъема кузова)",
+      "p": "P2",
+      "r": "2026-12-09",
+      "x": "Диагностика и ремонт отказа подъема кузова"
     },
     {
       "d": "DD-00018262",
@@ -30342,6 +30325,14 @@
       "x": "Отсутствие запуска Замена ТНВД Замена стартера"
     },
     {
+      "d": "DD-00018310",
+      "u": "TK006",
+      "s": "TK006.DRS.AXL (Axles / Мосты)",
+      "p": "P4",
+      "r": "2026-12-09",
+      "x": "Передняя левая тупица периодический хруст"
+    },
+    {
       "d": "DD-00018274",
       "u": "TK104",
       "s": "TK104.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -30592,7 +30583,7 @@
     {
       "d": "DD-00018248",
       "u": "CR007",
-      "s": "CR007 MT300MC NMS",
+      "s": "CR007.CONV.BEL (Conveyor Belt / Конвейерная лента)",
       "p": "P4",
       "r": "2026-12-08",
       "x": "замена ленты главного конвейера"
