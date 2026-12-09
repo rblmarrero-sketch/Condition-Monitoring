@@ -2,10 +2,10 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T03:33:46+00:00",
+  "generated": "2026-12-09T03:53:30+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
-  "unitsInWorkbook": 817,
+  "unitsInWorkbook": 818,
   "unitsKept": [
     "BL001",
     "BL002",
@@ -6939,19 +6939,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX005",
-      "defect": "DD-00018298",
-      "raised": "2026-12-09",
-      "system": "EX005.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Ремонт выключателя ЦСС",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "TK021",
       "defect": "DD-00018260",
       "raised": "2026-12-09",
@@ -6963,6 +6950,32 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-024370"
+    },
+    {
+      "asset": "H13",
+      "defect": "DD-00018299",
+      "raised": "2026-12-09",
+      "system": "WORKSHOP TSF, HANGAR #3",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "test",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024428"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00018298",
+      "raised": "2026-12-09",
+      "system": "EX005.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ремонт выключателя ЦСС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024427"
     },
     {
       "asset": "EX010",
@@ -24125,6 +24138,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023227"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00016936",
+      "raised": "2026-11-15",
+      "system": "CR002.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Заклинил гидрораспределитель",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-022595"
+    },
+    {
       "asset": "TK148",
       "defect": "DD-00016956",
       "raised": "2026-11-15",
@@ -24149,19 +24175,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00016936",
-      "raised": "2026-11-15",
-      "system": "CR002.HS.CV (Control Valves / Гидрораспределители)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Заклинил гидрораспределитель",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-022595"
     },
     {
       "asset": "TK124",
@@ -28571,6 +28584,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022913"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00016588",
+      "raised": "2026-11-09",
+      "system": "CR002.FEED.BEL (Feeder Belt / Лента питателя)",
+      "defectType": "8.01 Conveyor belt cut / tear / Порез / разрыв конвейерной ленты",
+      "descr": "порез конвейерной ленты питателя",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-022408"
+    },
+    {
       "asset": "GE109",
       "defect": "DD-00016586",
       "raised": "2026-11-09",
@@ -28660,19 +28686,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-022192"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00016588",
-      "raised": "2026-11-09",
-      "system": "CR002.FEED.BEL (Feeder Belt / Лента питателя)",
-      "defectType": "8.01 Conveyor belt cut / tear / Порез / разрыв конвейерной ленты",
-      "descr": "порез конвейерной ленты питателя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-022408"
     },
     {
       "asset": "EX005",
@@ -36280,6 +36293,45 @@ window.CM_WO_DATA = {
       "wo": "WO-021271"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00015991",
+      "raised": "2026-10-30",
+      "system": "CR002.CRS.CHM (Crushing Chamber / Камера дробления)",
+      "defectType": "6.08 Guarding / cover damage / Повреждение ограждений / кожухов",
+      "descr": "сварочные работы разгрузочной камеры",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Murashko",
+      "regBy": "Мурашко Сергей Борисович",
+      "wo": "WO-021292"
+    },
+    {
+      "asset": "CR002",
+      "defect": "DD-00015986",
+      "raised": "2026-10-30",
+      "system": "CR002.CH.ROL (Track Rollers / Поддерживающие ролики)",
+      "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
+      "descr": "заклинивание ролика",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Murashko",
+      "regBy": "Мурашко Сергей Борисович",
+      "wo": "WO-021248"
+    },
+    {
+      "asset": "CR002",
+      "defect": "DD-00015998",
+      "raised": "2026-10-30",
+      "system": "CR002.CRS.CHM (Crushing Chamber / Камера дробления)",
+      "defectType": "6.02 Crack at weld / HAZ / Трещина по шву / зоне терм. влияния",
+      "descr": "износ футеровки приемного бункера камеры дробления",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Murashko",
+      "regBy": "Мурашко Сергей Борисович",
+      "wo": "WO-021295"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00015945",
       "raised": "2026-10-30",
@@ -36434,45 +36486,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Murashko",
       "regBy": "Мурашко Сергей Борисович",
       "wo": "WO-021293"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00015991",
-      "raised": "2026-10-30",
-      "system": "CR002.CRS.CHM (Crushing Chamber / Камера дробления)",
-      "defectType": "6.08 Guarding / cover damage / Повреждение ограждений / кожухов",
-      "descr": "сварочные работы разгрузочной камеры",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Murashko",
-      "regBy": "Мурашко Сергей Борисович",
-      "wo": "WO-021292"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00015998",
-      "raised": "2026-10-30",
-      "system": "CR002.CRS.CHM (Crushing Chamber / Камера дробления)",
-      "defectType": "6.02 Crack at weld / HAZ / Трещина по шву / зоне терм. влияния",
-      "descr": "износ футеровки приемного бункера камеры дробления",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Murashko",
-      "regBy": "Мурашко Сергей Борисович",
-      "wo": "WO-021295"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00015986",
-      "raised": "2026-10-30",
-      "system": "CR002.CH.ROL (Track Rollers / Поддерживающие ролики)",
-      "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
-      "descr": "заклинивание ролика",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Murashko",
-      "regBy": "Мурашко Сергей Борисович",
-      "wo": "WO-021248"
     },
     {
       "asset": "CR002",
