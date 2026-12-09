@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T22:08:19+00:00",
+  "generated": "2026-12-09T22:28:21+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6809,6 +6809,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024569"
     },
     {
+      "asset": "GR016",
+      "defect": "DD-00018350",
+      "raised": "2026-12-10",
+      "system": "GR016.AU (Monitoring & Telematics / Мониторинг и телематика)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Заломы крепления 3D СИСТЕМЫ",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00018339",
       "raised": "2026-12-10",
@@ -6858,6 +6871,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "LV030",
+      "defect": "DD-00018351",
+      "raised": "2026-12-10",
+      "system": "LV030.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена стоек передних аммортизаторов",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -7119,6 +7145,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024375"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00018262",
+      "raised": "2026-12-09",
+      "system": "TK033.DRS.CLU (Clutch / Сцепление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка торм. жидкости через возд. контур ПГУ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024373"
     },
     {
       "asset": "EX024",
@@ -7681,19 +7720,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK033",
-      "defect": "DD-00018262",
-      "raised": "2026-12-09",
-      "system": "TK033.DRS.CLU (Clutch / Сцепление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка торм. жидкости через возд. контур ПГУ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024373"
-    },
-    {
-      "asset": "TK033",
       "defect": "DD-00018308",
       "raised": "2026-12-09",
       "system": "TK033.HS.TIP (Tipping System / Система подъема кузова)",
@@ -7899,6 +7925,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024321"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00018227",
+      "raised": "2026-12-08",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена коронок ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024357"
     },
     {
       "asset": "GR015",
@@ -8419,19 +8458,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00018227",
-      "raised": "2026-12-08",
-      "system": "EX005.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена коронок ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024357"
     },
     {
       "asset": "PU006",
@@ -53609,19 +53635,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "HX019",
-      "defect": "DD-00014530",
-      "raised": "2026-10-11",
-      "system": "HX019 BV690FS MASTER",
-      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
-      "descr": "Перегрев",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "CD010",
       "defect": "DD-00014573",
       "raised": "2026-10-11",
@@ -53632,6 +53645,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Kuznetsov",
       "regBy": "Кузнецов Александр Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "HX019",
+      "defect": "DD-00014530",
+      "raised": "2026-10-11",
+      "system": "HX019 BV690FS MASTER",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Перегрев",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -59769,6 +59795,19 @@ window.CM_WO_DATA = {
       "by": "Rinat Musaferov",
       "regBy": "Мусаферов Ринат Искакович",
       "wo": null
+    },
+    {
+      "asset": "CN015",
+      "defect": "DD-00009538",
+      "raised": "2026-07-24",
+      "system": "CN015.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Master  Clutch cylinder / Slave cylinder",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Temir Marochko",
+      "regBy": "Марочко Темир",
+      "wo": "WO-013456"
     },
     {
       "asset": "CN007",
