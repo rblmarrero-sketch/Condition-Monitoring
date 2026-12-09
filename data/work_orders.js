@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T10:32:51+00:00",
+  "generated": "2026-12-09T11:07:35+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7043,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CD003",
+      "defect": "DD-00018318",
+      "raised": "2026-12-09",
+      "system": "CD003.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Излом фланца карданного вала",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": null
+    },
+    {
       "asset": "DZ001",
       "defect": "DD-00018277",
       "raised": "2026-12-09",
@@ -7251,19 +7264,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024413"
     },
     {
-      "asset": "EX008",
-      "defect": "DD-00018284",
-      "raised": "2026-12-09",
-      "system": "EX008.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "ДВС не развивает обороты, трудный запуск. Диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024409"
-    },
-    {
       "asset": "TK119",
       "defect": "DD-00018283",
       "raised": "2026-12-09",
@@ -7288,6 +7288,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024401"
+    },
+    {
+      "asset": "CR004",
+      "defect": "DD-00018317",
+      "raised": "2026-12-09",
+      "system": "CR004.HS.HOS (Hoses & Piping / Шланги и трубки)",
+      "defectType": "1.10 Rupture / Burst / Разрыв",
+      "descr": "Нарушение герметичности РВД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024546"
     },
     {
       "asset": "GE006",
@@ -7327,6 +7340,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-024384"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00018284",
+      "raised": "2026-12-09",
+      "system": "EX008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "ДВС не развивает обороты, трудный запуск. Диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024409"
     },
     {
       "asset": "TK021",
@@ -7771,6 +7797,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024323"
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00018236",
+      "raised": "2026-12-08",
+      "system": "CR004.CH.CV (Conveyor / Конвейер)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Износ подшипника ведущего барабана главного конвейера",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024359"
+    },
+    {
       "asset": "TK146",
       "defect": "DD-00018221",
       "raised": "2026-12-08",
@@ -7938,19 +7977,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
-    },
-    {
-      "asset": "CR004",
-      "defect": "DD-00018236",
-      "raised": "2026-12-08",
-      "system": "CR004.CH.CV (Conveyor / Конвейер)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "Износ подшипника ведущего барабана главного конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-024359"
     },
     {
       "asset": "TK042",
