@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T04:08:11+00:00",
+  "generated": "2026-12-09T04:28:12+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -26933,6 +26933,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023412"
     },
     {
+      "asset": "CR006",
+      "defect": "DD-00016695",
+      "raised": "2026-11-11",
+      "system": "CR006.CONV.MAIN (Main Conveyor / Главный конвейер)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена дисковых роликов",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Rinat Musaferov",
+      "regBy": "Мусаферов Ринат Искакович",
+      "wo": "WO-022362"
+    },
+    {
       "asset": "EX022",
       "defect": "DD-00016692",
       "raised": "2026-11-11",
@@ -27087,19 +27100,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-022399"
-    },
-    {
-      "asset": "CR006",
-      "defect": "DD-00016695",
-      "raised": "2026-11-11",
-      "system": "CR006.CONV.MAIN (Main Conveyor / Главный конвейер)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена дисковых роликов",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Rinat Musaferov",
-      "regBy": "Мусаферов Ринат Искакович",
-      "wo": "WO-022362"
     },
     {
       "asset": "TK111",
@@ -33563,6 +33563,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023402"
     },
     {
+      "asset": "CR007",
+      "defect": "DD-00016150",
+      "raised": "2026-11-02",
+      "system": "CR007.DRS.PG (Power Generator / Генератор)",
+      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
+      "descr": "сгорели обмотки силового генератора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-021472"
+    },
+    {
       "asset": "TK001",
       "defect": "DD-00016191",
       "raised": "2026-11-02",
@@ -33756,19 +33769,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "CR007",
-      "defect": "DD-00016150",
-      "raised": "2026-11-02",
-      "system": "CR007.DRS.PG (Power Generator / Генератор)",
-      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
-      "descr": "сгорели обмотки силового генератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-021472"
     },
     {
       "asset": "DZ010",
@@ -55858,19 +55858,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024264"
     },
     {
-      "asset": "GR008",
-      "defect": "DD-00012933",
-      "raised": "2026-09-19",
-      "system": "GR008.CH.FR (Frame / Рама)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Требуется заменить замки на вынос передней полурамы",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-018386"
-    },
-    {
       "asset": "TK047",
       "defect": "DD-00012958",
       "raised": "2026-09-19",
@@ -56467,19 +56454,6 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-015948"
-    },
-    {
-      "asset": "CR006",
-      "defect": "DD-00011736",
-      "raised": "2026-08-28",
-      "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена распорной плиты",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Rinat Musaferov",
-      "regBy": "Мусаферов Ринат Искакович",
-      "wo": "WO-015980"
     },
     {
       "asset": "TK163",
@@ -58664,19 +58638,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-013857"
-    },
-    {
-      "asset": "CR005",
-      "defect": "DD-00009938",
-      "raised": "2026-07-30",
-      "system": "CR005.CRS.JAW (Jaw Crusher / Щековая дробилка)",
-      "defectType": "7.06 Jaw crusher die / toggle breakage / Поломка щеки / распорной плиты щековой дробилки",
-      "descr": "Замена распорной плиты (износ 90%)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Rinat Musaferov",
-      "regBy": "Мусаферов Ринат Искакович",
-      "wo": "WO-016285"
     },
     {
       "asset": "EX014",
@@ -61446,19 +61407,6 @@ window.CM_WO_DATA = {
       "by": "Rinat Musaferov",
       "regBy": "Мусаферов Ринат Искакович",
       "wo": null
-    },
-    {
-      "asset": "SN003",
-      "defect": "DD-00005143",
-      "raised": "2026-05-16",
-      "system": "SN003.SCN.SPR (Isolation Springs / Амортизаторы (пружины)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Аммортизационные пружины грохота выход из строя (пружины заказанны, ожидаем поставку)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Rinat Musaferov",
-      "regBy": "Мусаферов Ринат Искакович",
-      "wo": "WO-020939"
     },
     {
       "asset": "DZ020",
