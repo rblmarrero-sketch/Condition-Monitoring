@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T02:43:02+00:00",
+  "generated": "2026-12-09T02:57:42+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -438,6 +438,17 @@
           "TB"
         ],
         "plan": "2026-12-13",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK086": [
+      {
+        "wo": "WO-024343",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-15",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1805,6 +1816,24 @@
       "raised": "2026-12-15",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-15",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024343",
+      "equip": "TK086",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-15",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-15",
       "status": "Elimination scheduled",
       "request": "",
@@ -11004,6 +11033,14 @@
       "p": "P2",
       "r": "2026-12-09",
       "x": "Сработало тепловое реле в цепи левого конвейера (засыпало ленту)"
+    },
+    {
+      "d": "DD-00018298",
+      "u": "EX005",
+      "s": "EX005.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
+      "p": "P2",
+      "r": "2026-12-09",
+      "x": "Ремонт выключателя ЦСС"
     },
     {
       "d": "DD-00018260",

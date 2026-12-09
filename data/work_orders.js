@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T02:43:02+00:00",
+  "generated": "2026-12-09T02:57:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 538,
+  "duplicateRowsCollapsed": 544,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6936,6 +6936,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00018298",
+      "raised": "2026-12-09",
+      "system": "EX005.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ремонт выключателя ЦСС",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -18899,6 +18912,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK124",
+      "defect": "DD-00017334",
+      "raised": "2026-11-23",
+      "system": "TK124.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт бортового редуктора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023104"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00017354",
       "raised": "2026-11-23",
@@ -18936,19 +18962,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-023113"
-    },
-    {
-      "asset": "TK124",
-      "defect": "DD-00017334",
-      "raised": "2026-11-23",
-      "system": "TK124.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Ремонт бортового редуктора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023104"
     },
     {
       "asset": "LV056",
@@ -54764,19 +54777,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": null
-    },
-    {
-      "asset": "DZ009",
-      "defect": "DD-00014015",
-      "raised": "2026-10-04",
-      "system": "DZ009.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ футеровки защиты бортовых передач",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-019021"
     },
     {
       "asset": "DZ009",
@@ -152529,14 +152529,13 @@ window.CM_WO_DATA = {
       "equip": "TK027",
       "cls": "HT",
       "woNumber": null,
-      "maintType": "4000 Hours service Planned",
-      "hours": 4000,
-      "cmLabel": "Filter Cut / General Inspection / Magnetic Plug / Dump Body Liner",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection / Magnetic Plug",
       "cmTypes": [
         "FC",
         "INSP",
-        "MP",
-        "TB"
+        "MP"
       ],
       "priority": "P3 Planned (PM)",
       "woStatus": null,
@@ -152553,13 +152552,14 @@ window.CM_WO_DATA = {
       "equip": "TK027",
       "cls": "HT",
       "woNumber": null,
-      "maintType": "1000 Hours service Planned",
-      "hours": 1000,
-      "cmLabel": "Filter Cut / General Inspection / Magnetic Plug",
+      "maintType": "4000 Hours service Planned",
+      "hours": 4000,
+      "cmLabel": "Filter Cut / General Inspection / Magnetic Plug / Dump Body Liner",
       "cmTypes": [
         "FC",
         "INSP",
-        "MP"
+        "MP",
+        "TB"
       ],
       "priority": "P3 Planned (PM)",
       "woStatus": null,
@@ -159527,6 +159527,27 @@ window.CM_WO_DATA = {
       "actualStart": "2026-01-14",
       "actualStartDt": "2026-01-14T16:00:00",
       "actualEnd": "2026-01-14"
+    },
+    {
+      "equip": "TK086",
+      "cls": "HT",
+      "woNumber": "WO-024343",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-15",
+      "planStartDt": "2026-12-15T00:00:00",
+      "planEnd": "2026-12-15",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK087",
