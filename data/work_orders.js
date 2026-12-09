@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T21:52:59+00:00",
+  "generated": "2026-12-09T22:08:19+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -1117,8 +1117,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-26",
       "detected": "2026-11-26",
-      "planStart": "2026-12-08",
-      "closed": null,
+      "planStart": "2026-12-09",
+      "closed": "2026-12-09",
       "asset": "DZ006",
       "defect": "DD-00017518",
       "requestNo": "DD-00017518",
@@ -1129,7 +1129,7 @@ window.CM_WO_DATA = {
       "cause": "Поврежден шланга/линии",
       "causeFrom": "wo",
       "descr": "Течь РВД гидроцилиндра рыхлителя.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
@@ -7108,6 +7108,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024427"
     },
     {
+      "asset": "GR015",
+      "defect": "DD-00018265",
+      "raised": "2026-12-09",
+      "system": "GR015.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Заменить ножи отвала",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024375"
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00018261",
       "raised": "2026-12-09",
@@ -7654,6 +7667,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024408"
     },
     {
+      "asset": "CN002",
+      "defect": "DD-00018307",
+      "raised": "2026-12-09",
+      "system": "CN002.AU.CS (Control System / Система управления)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "требуется замена анемометра (прибор безопасности)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024436"
+    },
+    {
       "asset": "TK033",
       "defect": "DD-00018262",
       "raised": "2026-12-09",
@@ -7795,32 +7821,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024377"
-    },
-    {
-      "asset": "CN002",
-      "defect": "DD-00018307",
-      "raised": "2026-12-09",
-      "system": "CN002.AU.CS (Control System / Система управления)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "требуется замена анемометра (прибор безопасности)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024436"
-    },
-    {
-      "asset": "GR015",
-      "defect": "DD-00018265",
-      "raised": "2026-12-09",
-      "system": "GR015.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Заменить ножи отвала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024375"
     },
     {
       "asset": "PU009",
@@ -25308,6 +25308,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022917"
     },
     {
+      "asset": "LV086",
+      "defect": "DD-00016878",
+      "raised": "2026-11-14",
+      "system": "LV086.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "диагностика ДВС (металлический стук)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023477"
+    },
+    {
       "asset": "LV017",
       "defect": "DD-00016877",
       "raised": "2026-11-14",
@@ -25540,19 +25553,6 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-022527"
-    },
-    {
-      "asset": "LV086",
-      "defect": "DD-00016878",
-      "raised": "2026-11-14",
-      "system": "LV086.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "диагностика ДВС (металлический стук)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-023477"
     },
     {
       "asset": "EX015",
@@ -26153,6 +26153,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022662"
     },
     {
+      "asset": "TK104",
+      "defect": "DD-00016795",
+      "raised": "2026-11-13",
+      "system": "TK104.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка по РВД трансмиссионых филтров",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-022697"
+    },
+    {
       "asset": "CR003",
       "defect": "DD-00016822",
       "raised": "2026-11-13",
@@ -26216,19 +26229,6 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-023635"
-    },
-    {
-      "asset": "TK104",
-      "defect": "DD-00016795",
-      "raised": "2026-11-13",
-      "system": "TK104.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка по РВД трансмиссионых филтров",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-022697"
     },
     {
       "asset": "TK047",
@@ -43001,6 +43001,19 @@ window.CM_WO_DATA = {
       "wo": "WO-020948"
     },
     {
+      "asset": "TK091",
+      "defect": "DD-00015440",
+      "raised": "2026-10-23",
+      "system": "TK091.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Периодически самопроизвольно включается межосевая блокировка.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023421"
+    },
+    {
       "asset": "EX016",
       "defect": "DD-00015495",
       "raised": "2026-10-23",
@@ -43051,19 +43064,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "TK091",
-      "defect": "DD-00015440",
-      "raised": "2026-10-23",
-      "system": "TK091.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Периодически самопроизвольно включается межосевая блокировка.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-023421"
     },
     {
       "asset": "EX025",
