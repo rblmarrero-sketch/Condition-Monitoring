@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T14:52:43+00:00",
+  "generated": "2026-12-09T15:13:10+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6731,6 +6731,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "EX010",
+      "defect": "DD-00018328",
+      "raised": "2026-12-10",
+      "system": "EX010.DRS.CS (Cooling System / Система охлаждения)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Зависает датчик уровня антифриза, требуется замена, на складе нет.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024556"
+    },
+    {
       "asset": "LD008",
       "defect": "DD-00018324",
       "raised": "2026-12-10",
@@ -6846,6 +6859,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024552"
+    },
+    {
+      "asset": "GR016",
+      "defect": "DD-00018294",
+      "raised": "2026-12-09",
+      "system": "GR016.AU.CS (Control System / Система управления)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "иногда глохнет",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-024422"
     },
     {
       "asset": "EX024",
@@ -7238,6 +7264,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024427"
     },
     {
+      "asset": "TK035",
+      "defect": "DD-00018327",
+      "raised": "2026-12-09",
+      "system": "TK035.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Клапанная крышка утечка масла. Замена прокладок",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024555"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00018297",
       "raised": "2026-12-09",
@@ -7249,19 +7288,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024425"
-    },
-    {
-      "asset": "GR016",
-      "defect": "DD-00018294",
-      "raised": "2026-12-09",
-      "system": "GR016.AU.CS (Control System / Система управления)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "иногда глохнет",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-024422"
     },
     {
       "asset": "DZ019",
@@ -18574,6 +18600,84 @@ window.CM_WO_DATA = {
       "wo": "WO-024289"
     },
     {
+      "asset": "TK044",
+      "defect": "DD-00017409",
+      "raised": "2026-11-24",
+      "system": "TK044.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Требуется доп.освещения заднего хода",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024033"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00017403",
+      "raised": "2026-11-24",
+      "system": "TK044.OC.GL (Glass / Стекла)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется замена щёток стеклоочистителя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024029"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00017402",
+      "raised": "2026-11-24",
+      "system": "TK044.OC.GL (Glass / Стекла)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется регулировка фар (светят вверх)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024028"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00017401",
+      "raised": "2026-11-24",
+      "system": "TK044.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Не включаются передачи (5,6 выскакивают)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024027"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00017405",
+      "raised": "2026-11-24",
+      "system": "TK044.OC.CO (Console / Консоль)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Требуется замена кнопки освещения салона",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024030"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00017406",
+      "raised": "2026-11-24",
+      "system": "TK044.CH.BED (Bed / Кузов)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется регулировка боковых направляющих кузова",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024031"
+    },
+    {
       "asset": "DZ016",
       "defect": "DD-00017383",
       "raised": "2026-11-24",
@@ -18627,19 +18731,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK044",
-      "defect": "DD-00017409",
-      "raised": "2026-11-24",
-      "system": "TK044.ELS.WH (Wiring Harness / Жгут проводов)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Требуется доп.освещения заднего хода",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024033"
-    },
-    {
-      "asset": "TK044",
       "defect": "DD-00017408",
       "raised": "2026-11-24",
       "system": "TK044.DRS.ENG (Engine / Двигатель)",
@@ -18650,19 +18741,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024032"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017406",
-      "raised": "2026-11-24",
-      "system": "TK044.CH.BED (Bed / Кузов)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется регулировка боковых направляющих кузова",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024031"
     },
     {
       "asset": "GR003",
@@ -18676,58 +18754,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023168"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017405",
-      "raised": "2026-11-24",
-      "system": "TK044.OC.CO (Console / Консоль)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Требуется замена кнопки освещения салона",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024030"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017402",
-      "raised": "2026-11-24",
-      "system": "TK044.OC.GL (Glass / Стекла)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется регулировка фар (светят вверх)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024028"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017401",
-      "raised": "2026-11-24",
-      "system": "TK044.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Не включаются передачи (5,6 выскакивают)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024027"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017403",
-      "raised": "2026-11-24",
-      "system": "TK044.OC.GL (Glass / Стекла)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется замена щёток стеклоочистителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024029"
     },
     {
       "asset": "LV016",
