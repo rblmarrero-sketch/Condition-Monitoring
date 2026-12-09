@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T19:29:21+00:00",
+  "generated": "2026-12-09T19:43:26+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -18314,6 +18314,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023153"
     },
     {
+      "asset": "DZ009",
+      "defect": "DD-00017387",
+      "raised": "2026-11-24",
+      "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена пресс-масленки (не мажется палец платформы рыхлителя)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023177"
+    },
+    {
       "asset": "DZ002",
       "defect": "DD-00017391",
       "raised": "2026-11-24",
@@ -18938,19 +18951,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023173"
     },
     {
-      "asset": "TK154",
-      "defect": "DD-00017371",
-      "raised": "2026-11-24",
-      "system": "TK154.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Прокачка подвесок",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023157"
-    },
-    {
       "asset": "DZ016",
       "defect": "DD-00017384",
       "raised": "2026-11-24",
@@ -18962,19 +18962,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023174"
-    },
-    {
-      "asset": "DZ009",
-      "defect": "DD-00017387",
-      "raised": "2026-11-24",
-      "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена пресс-масленки (не мажется палец платформы рыхлителя)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023177"
     },
     {
       "asset": "TK044",
@@ -19001,6 +18988,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023168"
+    },
+    {
+      "asset": "TK154",
+      "defect": "DD-00017371",
+      "raised": "2026-11-24",
+      "system": "TK154.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Прокачка подвесок",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023157"
     },
     {
       "asset": "LV016",
