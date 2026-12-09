@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T06:58:11+00:00",
+  "generated": "2026-12-09T07:13:02+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7069,19 +7069,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024432"
     },
     {
-      "asset": "TK021",
-      "defect": "DD-00018260",
-      "raised": "2026-12-09",
-      "system": "TK021.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Отказ сигнала заднего хода",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
-      "wo": "WO-024370"
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00018298",
       "raised": "2026-12-09",
@@ -7288,6 +7275,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-024384"
+    },
+    {
+      "asset": "TK021",
+      "defect": "DD-00018260",
+      "raised": "2026-12-09",
+      "system": "TK021.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Отказ сигнала заднего хода",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-024370"
     },
     {
       "asset": "WE001",
@@ -12516,19 +12516,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX002",
-      "defect": "DD-00018257",
-      "raised": "2026-12-02",
-      "system": "EX002.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ковш №15 трещина режущей кромки (сквозная) демонтаж с EX002. Сварочные работы трещин по режущей кромки. Полная футеровка режущей кромки",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Parilov",
-      "regBy": "Парилов Сергей Михайлович",
-      "wo": "WO-024368"
-    },
-    {
       "asset": "GE106",
       "defect": "DD-00017899",
       "raised": "2026-12-02",
@@ -12683,6 +12670,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-024076"
+    },
+    {
+      "asset": "EX002",
+      "defect": "DD-00018257",
+      "raised": "2026-12-02",
+      "system": "EX002.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ковш №15 трещина режущей кромки (сквозная) демонтаж с EX002. Сварочные работы трещин по режущей кромки. Полная футеровка режущей кромки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024368"
     },
     {
       "asset": "DZ008",
