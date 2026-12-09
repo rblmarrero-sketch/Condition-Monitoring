@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T11:38:00+00:00",
+  "generated": "2026-12-09T11:57:39+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6744,19 +6744,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024428"
     },
     {
-      "asset": "TK033",
-      "defect": "DD-00018308",
-      "raised": "2026-12-09",
-      "system": "TK033.HS.TIP (Tipping System / Система подъема кузова)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Диагностика и ремонт отказа подъема кузова",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024437"
-    },
-    {
       "asset": "EX024",
       "defect": "DD-00018261",
       "raised": "2026-12-09",
@@ -7277,6 +7264,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024408"
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00018262",
+      "raised": "2026-12-09",
+      "system": "TK033.DRS.CLU (Clutch / Сцепление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка торм. жидкости через возд. контур ПГУ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024373"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00018308",
+      "raised": "2026-12-09",
+      "system": "TK033.HS.TIP (Tipping System / Система подъема кузова)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Диагностика и ремонт отказа подъема кузова",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024437"
+    },
+    {
       "asset": "EX021",
       "defect": "DD-00018280",
       "raised": "2026-12-09",
@@ -7405,19 +7418,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024436"
-    },
-    {
-      "asset": "TK033",
-      "defect": "DD-00018262",
-      "raised": "2026-12-09",
-      "system": "TK033.DRS.CLU (Clutch / Сцепление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка торм. жидкости через возд. контур ПГУ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024373"
     },
     {
       "asset": "GR015",
