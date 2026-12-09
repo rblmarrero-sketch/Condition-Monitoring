@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T02:15:56+00:00",
+  "generated": "2026-12-09T02:27:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6848,19 +6848,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ019",
-      "defect": "DD-00018296",
-      "raised": "2026-12-09",
-      "system": "DZ019.AU.CS (Control System / Система управления)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Требуется замена джойстика управления отвалом/Замена ремней генератора",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK006",
       "defect": "DD-00018295",
       "raised": "2026-12-09",
@@ -6965,6 +6952,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024370"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00018297",
+      "raised": "2026-12-09",
+      "system": "EX010.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Замена коронок ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024425"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00018294",
       "raised": "2026-12-09",
@@ -6976,6 +6976,19 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-024422"
+    },
+    {
+      "asset": "DZ019",
+      "defect": "DD-00018296",
+      "raised": "2026-12-09",
+      "system": "DZ019.AU.CS (Control System / Система управления)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется замена джойстика управления отвалом/Замена ремней генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024424"
     },
     {
       "asset": "CR004",
@@ -17963,6 +17976,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023228"
     },
     {
+      "asset": "EX022",
+      "defect": "DD-00017395",
+      "raised": "2026-11-24",
+      "system": "EX022.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещина адаптера коронки ковша",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023192"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017412",
       "raised": "2026-11-24",
@@ -18208,19 +18234,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023157"
-    },
-    {
-      "asset": "EX022",
-      "defect": "DD-00017395",
-      "raised": "2026-11-24",
-      "system": "EX022.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещина адаптера коронки ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023192"
     },
     {
       "asset": "DZ016",
@@ -24086,6 +24099,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023704"
     },
     {
+      "asset": "DZ020",
+      "defect": "DD-00016935",
+      "raised": "2026-11-15",
+      "system": "DZ020.CH.BL (Blade / Отвал)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Отломилась подножка на брусе отвала для подъема в кабину",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023227"
+    },
+    {
       "asset": "TK148",
       "defect": "DD-00016956",
       "raised": "2026-11-15",
@@ -24123,19 +24149,6 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-022595"
-    },
-    {
-      "asset": "DZ020",
-      "defect": "DD-00016935",
-      "raised": "2026-11-15",
-      "system": "DZ020.CH.BL (Blade / Отвал)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Отломилась подножка на брусе отвала для подъема в кабину",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023227"
     },
     {
       "asset": "TK124",
@@ -54751,19 +54764,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": null
-    },
-    {
-      "asset": "DZ009",
-      "defect": "DD-00014013",
-      "raised": "2026-10-04",
-      "system": "DZ009.CH.FR (Frame / Рама)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Разрушение подножки на толкающем брусе",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-019020"
     },
     {
       "asset": "DZ009",
@@ -113808,15 +113808,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "PCNF",
+      "cmmsStatus": "In progress",
+      "open": false,
       "planStart": "2026-12-09",
       "planStartDt": "2026-12-09T00:00:00",
       "planEnd": "2026-12-09",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-09",
+      "actualStartDt": "2026-12-09T00:00:00",
+      "actualEnd": "2026-12-09"
     },
     {
       "equip": "EX017",
