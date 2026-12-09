@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T03:17:30.939Z",
+  "generated": "2026-12-09T03:33:09.721Z",
   "source": "https://script.google.com/macros/s/AKfycbwWJ1vb-OjP0VQPcrnoEB8PkuFyhk86mecIrkcomSVFqE5ddJynSwSheuskNGMcwLGf/exec?action=index&slim=1",
-  "pairsSeen": 583,
+  "pairsSeen": 585,
   "hist": {
     "FC|TK028": {
       "d": "2026-08-01"
@@ -295,7 +295,7 @@
       "d": "2026-11-04"
     },
     "MP|TK118": {
-      "d": "2026-11-05"
+      "d": "2026-12-09"
     },
     "TB|TK118": {
       "d": "2026-09-18"
@@ -806,6 +806,9 @@
     },
     "TB|TK146": {
       "d": "2026-12-07"
+    },
+    "FC|EX010": {
+      "d": "2026-12-09"
     }
   }
 }
