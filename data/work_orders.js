@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T11:22:48+00:00",
+  "generated": "2026-12-09T11:38:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6744,6 +6744,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024428"
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00018308",
+      "raised": "2026-12-09",
+      "system": "TK033.HS.TIP (Tipping System / Система подъема кузова)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Диагностика и ремонт отказа подъема кузова",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024437"
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00018261",
       "raised": "2026-12-09",
@@ -7043,19 +7056,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD003",
-      "defect": "DD-00018318",
-      "raised": "2026-12-09",
-      "system": "CD003.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Излом фланца карданного вала",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": null
-    },
-    {
       "asset": "DZ001",
       "defect": "DD-00018277",
       "raised": "2026-12-09",
@@ -7290,6 +7290,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024401"
     },
     {
+      "asset": "CD003",
+      "defect": "DD-00018318",
+      "raised": "2026-12-09",
+      "system": "CD003.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Излом фланца карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024547"
+    },
+    {
       "asset": "CR004",
       "defect": "DD-00018317",
       "raised": "2026-12-09",
@@ -7379,19 +7392,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024377"
-    },
-    {
-      "asset": "TK033",
-      "defect": "DD-00018308",
-      "raised": "2026-12-09",
-      "system": "TK033.HS.TIP (Tipping System / Система подъема кузова)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Диагностика и ремонт отказа подъема кузова",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024437"
     },
     {
       "asset": "CN002",
