@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T20:48:17+00:00",
+  "generated": "2026-12-09T21:03:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7855,7 +7855,7 @@ window.CM_WO_DATA = {
       "system": "EX001.ELS.LIG (Head Lighting System / Система головного освещения)",
       "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
       "descr": "Ремонт электроцепи рабочего освещения",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -8733,6 +8733,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024259"
     },
     {
+      "asset": "TK032",
+      "defect": "DD-00018178",
+      "raised": "2026-12-07",
+      "system": "TK032.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки ДТ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024283"
+    },
+    {
       "asset": "TK042",
       "defect": "DD-00018156",
       "raised": "2026-12-07",
@@ -9134,19 +9147,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024286"
-    },
-    {
-      "asset": "TK032",
-      "defect": "DD-00018178",
-      "raised": "2026-12-07",
-      "system": "TK032.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки ДТ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024283"
     },
     {
       "asset": "GR004",
@@ -10098,6 +10098,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024200"
     },
     {
+      "asset": "CN020",
+      "defect": "DD-00018163",
+      "raised": "2026-12-05",
+      "system": "CN020.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отогрев пмематических линий",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024263"
+    },
+    {
       "asset": "GR001",
       "defect": "DD-00018019",
       "raised": "2026-12-05",
@@ -10694,19 +10707,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024325"
-    },
-    {
-      "asset": "CN020",
-      "defect": "DD-00018163",
-      "raised": "2026-12-05",
-      "system": "CN020.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Отогрев пмематических линий",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024263"
     },
     {
       "asset": "DR007",
@@ -11500,6 +11500,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024063"
+    },
+    {
+      "asset": "CO009",
+      "defect": "DD-00017947",
+      "raised": "2026-12-03",
+      "system": "CO009.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отсутствует давление на выходе с компрессора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024040"
     },
     {
       "asset": "TK122",
@@ -12306,19 +12319,6 @@ window.CM_WO_DATA = {
       "by": "Ilshat Sabitov",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-024034"
-    },
-    {
-      "asset": "CO009",
-      "defect": "DD-00017947",
-      "raised": "2026-12-03",
-      "system": "CO009.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Отсутствует давление на выходе с компрессора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024040"
     },
     {
       "asset": "TK010",
@@ -13140,6 +13140,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024368"
     },
     {
+      "asset": "LS037",
+      "defect": "DD-00017833",
+      "raised": "2026-12-01",
+      "system": "LS037.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Нестабильный свет от световых прожекторов.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023756"
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00017788",
       "raised": "2026-12-01",
@@ -13866,19 +13879,6 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-023774"
-    },
-    {
-      "asset": "LS037",
-      "defect": "DD-00017833",
-      "raised": "2026-12-01",
-      "system": "LS037.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Нестабильный свет от световых прожекторов.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023756"
     },
     {
       "asset": "TK148",
@@ -198117,9 +198117,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-16",
-      "planStartDt": "2026-12-16T00:00:00",
-      "planEnd": "2026-12-16",
+      "planStart": "2026-12-18",
+      "planStartDt": "2026-12-18T00:00:00",
+      "planEnd": "2026-12-18",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
