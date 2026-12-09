@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T12:12:57+00:00",
+  "generated": "2026-12-09T12:27:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6742,6 +6742,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024428"
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00018319",
+      "raised": "2026-12-09",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Коронка утеря, ковш №24",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024548"
     },
     {
       "asset": "EX024",
@@ -54936,19 +54949,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK107",
-      "defect": "DD-00014044",
-      "raised": "2026-10-04",
-      "system": "TK107.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Течь масла из коробки передач",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK107",
       "defect": "DD-00014045",
       "raised": "2026-10-04",
       "system": "TK107.DRS.FD (Final Drives / Конечные передачи)",
@@ -54998,6 +54998,19 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": null
+    },
+    {
+      "asset": "TK107",
+      "defect": "DD-00014044",
+      "raised": "2026-10-04",
+      "system": "TK107.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Течь масла из коробки передач",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-022705"
     },
     {
       "asset": "DZ009",
