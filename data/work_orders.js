@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T21:18:13+00:00",
+  "generated": "2026-12-09T21:32:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 551,
+  "duplicateRowsCollapsed": 552,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -7095,6 +7095,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024560"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00018298",
+      "raised": "2026-12-09",
+      "system": "EX005.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ремонт выключателя ЦСС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024427"
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00018261",
       "raised": "2026-12-09",
@@ -7498,19 +7511,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024558"
     },
     {
-      "asset": "EX005",
-      "defect": "DD-00018298",
-      "raised": "2026-12-09",
-      "system": "EX005.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Ремонт выключателя ЦСС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024427"
-    },
-    {
       "asset": "TK092",
       "defect": "DD-00018330",
       "raised": "2026-12-09",
@@ -7860,6 +7860,45 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024332"
+    },
+    {
+      "asset": "EX004",
+      "defect": "DD-00018230",
+      "raised": "2026-12-08",
+      "system": "EX004.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отказ блокировки поворота платфомы (самопроизвольный ход)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024358"
+    },
+    {
+      "asset": "TK042",
+      "defect": "DD-00018239",
+      "raised": "2026-12-08",
+      "system": "TK042.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Патрубок расширительного бака порыв",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024360"
+    },
+    {
+      "asset": "EX006",
+      "defect": "DD-00018212",
+      "raised": "2026-12-08",
+      "system": "EX006.CH.CRW (Crawler Chassis / Гусеничное шасси)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Монтаж и фиксация пальца гусеничной ленты с применениес сварочных работ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024321"
     },
     {
       "asset": "GR015",
@@ -8382,32 +8421,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK042",
-      "defect": "DD-00018239",
-      "raised": "2026-12-08",
-      "system": "TK042.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Патрубок расширительного бака порыв",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024360"
-    },
-    {
-      "asset": "EX004",
-      "defect": "DD-00018230",
-      "raised": "2026-12-08",
-      "system": "EX004.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Отказ блокировки поворота платфомы (самопроизвольный ход)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024358"
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00018227",
       "raised": "2026-12-08",
@@ -8497,19 +8510,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024322"
-    },
-    {
-      "asset": "EX006",
-      "defect": "DD-00018212",
-      "raised": "2026-12-08",
-      "system": "EX006.CH.CRW (Crawler Chassis / Гусеничное шасси)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Монтаж и фиксация пальца гусеничной ленты с применениес сварочных работ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024321"
     },
     {
       "asset": "TK035",
@@ -20732,19 +20732,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023622"
     },
     {
-      "asset": "TK006",
-      "defect": "DD-00017251",
-      "raised": "2026-11-21",
-      "system": "TK006.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Передняя левая тупица периодический хруст",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-023433"
-    },
-    {
       "asset": "GR004",
       "defect": "DD-00017262",
       "raised": "2026-11-21",
@@ -20769,6 +20756,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023022"
+    },
+    {
+      "asset": "TK006",
+      "defect": "DD-00017251",
+      "raised": "2026-11-21",
+      "system": "TK006.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Передняя левая тупица периодический хруст",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023433"
     },
     {
       "asset": "CN014",
@@ -62122,19 +62122,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": "WO-023696"
-    },
-    {
-      "asset": "GR002",
-      "defect": "DD-00004869",
-      "raised": "2026-05-11",
-      "system": "GR002.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Разрушение крышки шкворня с правой стороны",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-022648"
     },
     {
       "asset": "EX016",
@@ -116797,15 +116784,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-06",
       "planStartDt": "2026-12-06T07:00:00",
       "planEnd": "2026-12-06",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-06",
+      "actualStartDt": "2026-12-06T07:00:00",
+      "actualEnd": "2026-12-06"
     },
     {
       "equip": "EX022",
@@ -136908,15 +136895,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-04",
       "planStartDt": "2026-12-04T00:00:00",
       "planEnd": "2026-12-04",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-04",
+      "actualStartDt": "2026-12-04T11:00:00",
+      "actualEnd": "2026-12-04"
     },
     {
       "equip": "GR015",
