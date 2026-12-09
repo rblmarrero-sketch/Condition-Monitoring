@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T20:18:17+00:00",
+  "generated": "2026-12-09T20:33:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7849,6 +7849,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024433"
     },
     {
+      "asset": "EX001",
+      "defect": "DD-00018218",
+      "raised": "2026-12-08",
+      "system": "EX001.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Ремонт электроцепи рабочего освещения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024332"
+    },
+    {
       "asset": "GR015",
       "defect": "DD-00018192",
       "raised": "2026-12-08",
@@ -8458,19 +8471,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024333"
-    },
-    {
-      "asset": "EX001",
-      "defect": "DD-00018218",
-      "raised": "2026-12-08",
-      "system": "EX001.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Ремонт электроцепи рабочего освещения",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024332"
     },
     {
       "asset": "GR004",
@@ -10748,6 +10748,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024111"
     },
     {
+      "asset": "LV086",
+      "defect": "DD-00018004",
+      "raised": "2026-12-04",
+      "system": "LV086.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена топливных форсунок",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024075"
+    },
+    {
       "asset": "CR005",
       "defect": "DD-00017965",
       "raised": "2026-12-04",
@@ -11422,19 +11435,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024196"
-    },
-    {
-      "asset": "LV086",
-      "defect": "DD-00018004",
-      "raised": "2026-12-04",
-      "system": "LV086.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена топливных форсунок",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024075"
     },
     {
       "asset": "EX015",
