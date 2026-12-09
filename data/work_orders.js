@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T19:43:26+00:00",
+  "generated": "2026-12-09T20:03:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6937,6 +6937,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024553"
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00018349",
+      "raised": "2026-12-10",
+      "system": "EX011.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронок",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024572"
     },
     {
       "asset": "TK091",
@@ -18444,6 +18457,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023230"
     },
     {
+      "asset": "TK154",
+      "defect": "DD-00017371",
+      "raised": "2026-11-24",
+      "system": "TK154.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Прокачка подвесок",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023157"
+    },
+    {
       "asset": "TK159",
       "defect": "DD-00017393",
       "raised": "2026-11-24",
@@ -18988,19 +19014,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023168"
-    },
-    {
-      "asset": "TK154",
-      "defect": "DD-00017371",
-      "raised": "2026-11-24",
-      "system": "TK154.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Прокачка подвесок",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023157"
     },
     {
       "asset": "LV016",
@@ -141296,15 +141309,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-07",
       "planStartDt": "2026-12-07T00:00:00",
       "planEnd": "2026-12-07",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-07",
+      "actualStartDt": "2026-12-07T03:00:00",
+      "actualEnd": "2026-12-07"
     },
     {
       "equip": "LD006",
