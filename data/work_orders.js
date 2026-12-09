@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T15:42:45+00:00",
+  "generated": "2026-12-09T15:57:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6757,17 +6757,30 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BSL001",
+      "defect": "DD-00018335",
+      "raised": "2026-12-10",
+      "system": "IVECO AMT 633910 BSL001",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт крестовин карданного вала",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "LV045",
       "defect": "DD-00018333",
       "raised": "2026-12-10",
       "system": "LV045.OC.GL (Glass / Стекла)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Щётки стеклоочистителя не чистят стекло",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
-      "wo": null
+      "wo": "WO-024562"
     },
     {
       "asset": "TK016",
@@ -8993,6 +9006,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024265"
     },
     {
+      "asset": "CR006",
+      "defect": "DD-00018133",
+      "raised": "2026-12-06",
+      "system": "CR006.DRS.PG (Power Generator / Генератор)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Износ подшипника натяжителя генератора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024238"
+    },
+    {
       "asset": "CN012",
       "defect": "DD-00018077",
       "raised": "2026-12-06",
@@ -9773,6 +9799,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK096",
+      "defect": "DD-00018081",
+      "raised": "2026-12-06",
+      "system": "TK096.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска. Не поддаётся компютерной диагностике.",
+      "status": "Elimination scheduled",
+      "priority": "P1 Breakdown",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024206"
+    },
+    {
       "asset": "TK126",
       "defect": "DD-00018106",
       "raised": "2026-12-06",
@@ -9825,19 +9864,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024202"
     },
     {
-      "asset": "CR006",
-      "defect": "DD-00018133",
-      "raised": "2026-12-06",
-      "system": "CR006.DRS.PG (Power Generator / Генератор)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "Износ подшипника натяжителя генератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-024238"
-    },
-    {
       "asset": "DZ019",
       "defect": "DD-00018120",
       "raised": "2026-12-06",
@@ -9875,19 +9901,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-024221"
-    },
-    {
-      "asset": "TK096",
-      "defect": "DD-00018081",
-      "raised": "2026-12-06",
-      "system": "TK096.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Нет запуска. Не поддаётся компютерной диагностике.",
-      "status": "Elimination scheduled",
-      "priority": "P1 Breakdown",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024206"
     },
     {
       "asset": "EX005",
@@ -20119,6 +20132,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023043"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00018334",
+      "raised": "2026-11-21",
+      "system": "TK044.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Прогрев машины, запуск ДВС для перегона на РММ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024561"
     },
     {
       "asset": "BS007",
@@ -58069,19 +58095,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -58091,6 +58104,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
