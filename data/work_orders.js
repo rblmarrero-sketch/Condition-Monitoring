@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-09T01:42:58+00:00",
+  "generated": "2026-12-09T02:12:35+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 817,
@@ -6848,6 +6848,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00018296",
+      "raised": "2026-12-09",
+      "system": "DZ019.AU.CS (Control System / Система управления)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется замена джойстика управления отвалом/Замена ремней генератора",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK006",
       "defect": "DD-00018295",
       "raised": "2026-12-09",
@@ -8369,6 +8382,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024291"
     },
     {
+      "asset": "GR001",
+      "defect": "DD-00018171",
+      "raised": "2026-12-07",
+      "system": "GR001.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024278"
+    },
+    {
       "asset": "LV079",
       "defect": "DD-00018153",
       "raised": "2026-12-07",
@@ -8458,19 +8484,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024283"
-    },
-    {
-      "asset": "GR001",
-      "defect": "DD-00018171",
-      "raised": "2026-12-07",
-      "system": "GR001.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024278"
     },
     {
       "asset": "GR004",
@@ -9084,6 +9097,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024310"
     },
     {
+      "asset": "GE056",
+      "defect": "DD-00018097",
+      "raised": "2026-12-06",
+      "system": "GE056 ED400",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "1518512",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Amanzhan Kunaev",
+      "regBy": "Кунаев Аманжан",
+      "wo": "WO-024218"
+    },
+    {
       "asset": "DR007",
       "defect": "DD-00018072",
       "raised": "2026-12-06",
@@ -9407,19 +9433,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024206"
-    },
-    {
-      "asset": "GE056",
-      "defect": "DD-00018097",
-      "raised": "2026-12-06",
-      "system": "GE056 ED400",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "1518512",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Amanzhan Kunaev",
-      "regBy": "Кунаев Аманжан",
-      "wo": "WO-024218"
     },
     {
       "asset": "EX005",
