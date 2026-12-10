@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T10:23:24+00:00",
+  "generated": "2026-12-10T10:42:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7030,6 +7030,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024580"
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00018381",
+      "raised": "2026-12-10",
+      "system": "GR004.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена ламп в фарах",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024606"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00018356",
       "raised": "2026-12-10",
@@ -7054,6 +7067,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024562"
+    },
+    {
+      "asset": "WE001",
+      "defect": "DD-00018380",
+      "raised": "2026-12-10",
+      "system": "WE001.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска, АКБ не заряжается.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024605"
     },
     {
       "asset": "EX020",
@@ -8876,6 +8902,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024333"
     },
     {
+      "asset": "EX009",
+      "defect": "DD-00018210",
+      "raised": "2026-12-08",
+      "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла в районе поворотного редуктора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024319"
+    },
+    {
       "asset": "GR004",
       "defect": "DD-00018216",
       "raised": "2026-12-08",
@@ -9017,19 +9056,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024407"
-    },
-    {
-      "asset": "EX009",
-      "defect": "DD-00018210",
-      "raised": "2026-12-08",
-      "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла в районе поворотного редуктора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024319"
     },
     {
       "asset": "CR006",
@@ -58718,8 +58744,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58731,8 +58757,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
