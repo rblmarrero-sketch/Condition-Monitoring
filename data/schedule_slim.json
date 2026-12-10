@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T04:28:44+00:00",
+  "generated": "2026-12-10T04:43:14+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -1158,6 +1158,24 @@
       "wo": "WO-023823",
       "equip": "EX022",
       "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-20",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-20",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024592",
+      "equip": "LD005",
+      "cls": "LDR",
       "comp": "",
       "desc": "250h service",
       "priority": "P3 Planned (PM)",
@@ -3757,12 +3775,12 @@
       "type": "4000 Hours service Planned",
       "hours": 4000,
       "plan": "2026-12-06",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-06"
     },
     {
       "wo": "WO-023140",
@@ -30163,6 +30181,14 @@
       "p": "P4",
       "r": "2026-12-10",
       "x": "Требуется замена подрезных ножей, подъедает адаптеры (ножи приварены, не на болт"
+    },
+    {
+      "d": "DD-00018365",
+      "u": "EX007",
+      "s": "EX007.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-12-10",
+      "x": "Износ опорных катков."
     },
     {
       "d": "DD-00018344",
