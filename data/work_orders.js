@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T01:43:11+00:00",
+  "generated": "2026-12-10T01:58:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6926,6 +6926,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ018",
+      "defect": "DD-00018356",
+      "raised": "2026-12-10",
+      "system": "DZ018.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "некоррекная работа гидравлики ( падает отвал  )",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024578"
+    },
+    {
       "asset": "LV045",
       "defect": "DD-00018333",
       "raised": "2026-12-10",
@@ -7197,6 +7210,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024375"
+    },
+    {
+      "asset": "PU009",
+      "defect": "DD-00018264",
+      "raised": "2026-12-09",
+      "system": "PU009.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Проверка, запуск по заявке технологии",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Parilov",
+      "regBy": "Парилов Сергей Михайлович",
+      "wo": "WO-024374"
     },
     {
       "asset": "TK033",
@@ -7901,19 +7927,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024377"
     },
     {
-      "asset": "PU009",
-      "defect": "DD-00018264",
-      "raised": "2026-12-09",
-      "system": "PU009.DRS.ENG (Engine / Двигатель)",
-      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
-      "descr": "Проверка, запуск по заявке технологии",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Parilov",
-      "regBy": "Парилов Сергей Михайлович",
-      "wo": "WO-024374"
-    },
-    {
       "asset": "TK092",
       "defect": "DD-00018303",
       "raised": "2026-12-09",
@@ -7977,6 +7990,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024321"
+    },
+    {
+      "asset": "TK004",
+      "defect": "DD-00018207",
+      "raised": "2026-12-08",
+      "system": "TK004.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Тормозная система отсутствие торможения 3ей оси",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024316"
     },
     {
       "asset": "EX005",
@@ -8603,19 +8629,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024308"
     },
     {
-      "asset": "TK004",
-      "defect": "DD-00018207",
-      "raised": "2026-12-08",
-      "system": "TK004.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Тормозная система отсутствие торможения 3ей оси",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024316"
-    },
-    {
       "asset": "SR001",
       "defect": "DD-00018211",
       "raised": "2026-12-08",
@@ -8822,6 +8835,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024283"
+    },
+    {
+      "asset": "TK002",
+      "defect": "DD-00018258",
+      "raised": "2026-12-07",
+      "system": "TK002.DRS.PTO (Power Take-Off (PTO) / Коробка отбора мощности (КОМ)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Пневмоцилиндр включения КОМ ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Parilov",
+      "regBy": "Парилов Сергей Михайлович",
+      "wo": "WO-024369"
     },
     {
       "asset": "TK042",
@@ -9173,19 +9199,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
-    },
-    {
-      "asset": "TK002",
-      "defect": "DD-00018258",
-      "raised": "2026-12-07",
-      "system": "TK002.DRS.PTO (Power Take-Off (PTO) / Коробка отбора мощности (КОМ)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Пневмоцилиндр включения КОМ ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Parilov",
-      "regBy": "Парилов Сергей Михайлович",
-      "wo": "WO-024369"
     },
     {
       "asset": "TK126",
