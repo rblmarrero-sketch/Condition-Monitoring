@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T11:12:58+00:00",
+  "generated": "2026-12-10T11:32:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -8317,6 +8317,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024321"
     },
     {
+      "asset": "PU006",
+      "defect": "DD-00018223",
+      "raised": "2026-12-08",
+      "system": "PU006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "Нестабильная работа ДВС замена топливной форсунки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-024340"
+    },
+    {
       "asset": "TK004",
       "defect": "DD-00018207",
       "raised": "2026-12-08",
@@ -8861,19 +8874,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
-    },
-    {
-      "asset": "PU006",
-      "defect": "DD-00018223",
-      "raised": "2026-12-08",
-      "system": "PU006.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
-      "descr": "Нестабильная работа ДВС замена топливной форсунки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-024340"
     },
     {
       "asset": "TK110",
