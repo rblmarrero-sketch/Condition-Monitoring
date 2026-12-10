@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T22:28:08+00:00",
+  "generated": "2026-12-10T22:43:14+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7290,6 +7290,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024565"
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00018349",
+      "raised": "2026-12-10",
+      "system": "EX011.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронок",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024572"
+    },
+    {
       "asset": "TK005",
       "defect": "DD-00018342",
       "raised": "2026-12-10",
@@ -7875,6 +7888,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024600"
     },
     {
+      "asset": "LD007",
+      "defect": "DD-00018368",
+      "raised": "2026-12-10",
+      "system": "LD007.DRS.ENG.AIS Air Intake System / Система впуска воздуха",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Разрушение крышки воздушного фильтра",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024595"
+    },
+    {
       "asset": "CN020",
       "defect": "DD-00018372",
       "raised": "2026-12-10",
@@ -7914,19 +7940,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024553"
     },
     {
-      "asset": "LD007",
-      "defect": "DD-00018368",
-      "raised": "2026-12-10",
-      "system": "LD007.DRS.ENG.AIS Air Intake System / Система впуска воздуха",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Разрушение крышки воздушного фильтра",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024595"
-    },
-    {
       "asset": "TK091",
       "defect": "DD-00018348",
       "raised": "2026-12-10",
@@ -7938,19 +7951,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024571"
-    },
-    {
-      "asset": "EX011",
-      "defect": "DD-00018349",
-      "raised": "2026-12-10",
-      "system": "EX011.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена коронок",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024572"
     },
     {
       "asset": "CN014",
@@ -13374,6 +13374,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK085",
+      "defect": "DD-00017942",
+      "raised": "2026-12-03",
+      "system": "TK085.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Капитальный ремонт оборотного ДВС снятого с TK085",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-024034"
+    },
+    {
       "asset": "CN008",
       "defect": "DD-00017939",
       "raised": "2026-12-03",
@@ -13424,19 +13437,6 @@ window.CM_WO_DATA = {
       "by": "Ilshat Sabitov",
       "regBy": "Сабитов Ильшат Рашидович",
       "wo": "WO-024012"
-    },
-    {
-      "asset": "TK085",
-      "defect": "DD-00017942",
-      "raised": "2026-12-03",
-      "system": "TK085.DRS.ENG (Engine / Двигатель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Капитальный ремонт оборотного ДВС снятого с TK085",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-024034"
     },
     {
       "asset": "TK010",
