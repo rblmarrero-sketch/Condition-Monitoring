@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T02:13:12+00:00",
+  "generated": "2026-12-10T02:28:07+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6861,6 +6861,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00018359",
+      "raised": "2026-12-10",
+      "system": "EX011.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Высокий износ гусяничных лент",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "LD008",
       "defect": "DD-00018324",
       "raised": "2026-12-10",
@@ -6924,6 +6937,19 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
+    },
+    {
+      "asset": "TK114",
+      "defect": "DD-00018358",
+      "raised": "2026-12-10",
+      "system": "TK114.CH.BED (Bed / Кузов)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена оборотного кузова демонтаж/монтаж",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024580"
     },
     {
       "asset": "DZ018",
@@ -7225,6 +7251,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024374"
     },
     {
+      "asset": "TK119",
+      "defect": "DD-00018283",
+      "raised": "2026-12-09",
+      "system": "TK119.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Разрушение переднего левого карданного привода",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024408"
+    },
+    {
       "asset": "TK033",
       "defect": "DD-00018262",
       "raised": "2026-12-09",
@@ -7236,6 +7275,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024373"
+    },
+    {
+      "asset": "GE006",
+      "defect": "DD-00018278",
+      "raised": "2026-12-09",
+      "system": "GE006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
+      "descr": "Устранение отказа жалюзей теплоотводящего проема блок-контейнера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024386"
     },
     {
       "asset": "EX024",
@@ -7771,19 +7823,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024413"
     },
     {
-      "asset": "TK119",
-      "defect": "DD-00018283",
-      "raised": "2026-12-09",
-      "system": "TK119.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Разрушение переднего левого карданного привода",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024408"
-    },
-    {
       "asset": "CN002",
       "defect": "DD-00018307",
       "raised": "2026-12-09",
@@ -7847,19 +7886,6 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-024546"
-    },
-    {
-      "asset": "GE006",
-      "defect": "DD-00018278",
-      "raised": "2026-12-09",
-      "system": "GE006.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
-      "descr": "Устранение отказа жалюзей теплоотводящего проема блок-контейнера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024386"
     },
     {
       "asset": "DZ021",
@@ -10033,19 +10059,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV058",
-      "defect": "DD-00018082",
-      "raised": "2026-12-06",
-      "system": "LV058.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
-      "descr": "ДВС не  греется",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
       "asset": "LV053",
       "defect": "DD-00018107",
       "raised": "2026-12-06",
@@ -10056,6 +10069,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV058",
+      "defect": "DD-00018082",
+      "raised": "2026-12-06",
+      "system": "LV058.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
+      "descr": "ДВС не  греется",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
@@ -11255,6 +11281,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024086"
     },
     {
+      "asset": "TK084",
+      "defect": "DD-00017982",
+      "raised": "2026-12-04",
+      "system": "TK084.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Разборка / дефектовка ДВС",
+      "status": "In progress",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024063"
+    },
+    {
       "asset": "TK091",
       "defect": "DD-00018068",
       "raised": "2026-12-04",
@@ -11578,19 +11617,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024106"
-    },
-    {
-      "asset": "TK084",
-      "defect": "DD-00017982",
-      "raised": "2026-12-04",
-      "system": "TK084.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Разборка / дефектовка ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024063"
     },
     {
       "asset": "CO009",
@@ -32874,19 +32900,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK114",
-      "defect": "DD-00016291",
-      "raised": "2026-11-04",
-      "system": "TK114.CH.BED (Bed / Кузов)",
-      "defectType": "6.03 Structural crack / Трещина конструкции",
-      "descr": "Требуется футеровка кузова",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Besedovskiy",
-      "regBy": "Беседовский Роман Иванович",
-      "wo": null
-    },
-    {
       "asset": "EX004",
       "defect": "DD-00016273",
       "raised": "2026-11-04",
@@ -32924,6 +32937,19 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-021808"
+    },
+    {
+      "asset": "TK114",
+      "defect": "DD-00016291",
+      "raised": "2026-11-04",
+      "system": "TK114.CH.BED (Bed / Кузов)",
+      "defectType": "6.03 Structural crack / Трещина конструкции",
+      "descr": "Требуется футеровка кузова",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Besedovskiy",
+      "regBy": "Беседовский Роман Иванович",
+      "wo": "WO-024579"
     },
     {
       "asset": "LV012",
@@ -57002,19 +57028,6 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -57116,6 +57129,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -97627,6 +97653,25 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-12",
       "planStartDt": "2026-12-12T00:00:00",
       "planEnd": "2026-12-12",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ007",
+      "cls": "DOZ",
+      "woNumber": "WO-024582",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-20",
+      "planStartDt": "2026-12-20T00:00:00",
+      "planEnd": "2026-12-20",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
