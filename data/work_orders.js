@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T14:22:50+00:00",
+  "generated": "2026-12-10T14:37:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6731,17 +6731,56 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "DR008",
+      "defect": "DD-00018391",
+      "raised": "2026-12-11",
+      "system": "DR008.CH.MT (Mast / Мачта)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД гидромотора вращателя",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "DR008",
+      "defect": "DD-00018392",
+      "raised": "2026-12-11",
+      "system": "DR008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
+      "descr": "ДВС компрессора глохнет аварийно по высокой температуре компрессорного масла",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "DR008",
+      "defect": "DD-00018390",
+      "raised": "2026-12-11",
+      "system": "DR008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Подтеки масла с датчика в поддоне ДВС компрессора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "LV049",
       "defect": "DD-00018388",
       "raised": "2026-12-11",
       "system": "LV049.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
       "descr": "Потеря мощности",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
-      "wo": null
+      "wo": "WO-024613"
     },
     {
       "asset": "CR006",
@@ -6989,6 +7028,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024573"
+    },
+    {
+      "asset": "CN005",
+      "defect": "DD-00018389",
+      "raised": "2026-12-10",
+      "system": "CN005.OC.HE (Heating / Отопление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель жидкостный штатный кабины ремонт. Диагностика автономных отопителей",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024614"
     },
     {
       "asset": "TK006",
