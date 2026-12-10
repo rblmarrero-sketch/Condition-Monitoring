@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T20:08:47+00:00",
+  "generated": "2026-12-10T20:23:19+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -443,13 +443,13 @@ window.CM_WO_DATA = {
     "regBy": "Contact person initiator WR"
   },
   "cmDateFrom": {
-    "raised": 241,
+    "raised": 242,
     "detected": 0,
     "planStart": 0
   },
   "cmCauseFrom": {
     "wo": 151,
-    "wr": 90,
+    "wr": 91,
     "cert": 0,
     "none": 0
   },
@@ -462,6 +462,32 @@ window.CM_WO_DATA = {
     "Bekzhan"
   ],
   "cmWorkOrders": [
+    {
+      "date": "2026-12-11",
+      "dateFrom": "raised",
+      "raised": "2026-12-11",
+      "detected": "2026-12-11",
+      "planStart": null,
+      "closed": null,
+      "asset": "TK108",
+      "defect": "DD-00018424",
+      "requestNo": "DD-00018424",
+      "eqType": "TRUCK, ARTICULATED",
+      "system": "TK108.DRS.COO.RAD Radiator / Радиатор",
+      "priority": "P4 Planned (Repair)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "cause": "Поврежден прокладки",
+      "causeFrom": "wr",
+      "descr": "Течь правой секции радиатора.",
+      "status": "Registered",
+      "by": "Slam",
+      "byFull": "Slam Taganov",
+      "regBy": "Таганов Слам Джумамуратович",
+      "raisedBy": "ГДК Баимская",
+      "woNumber": null,
+      "maintType": null,
+      "planned": false
+    },
     {
       "date": "2026-12-07",
       "dateFrom": "raised",
@@ -6939,6 +6965,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX015",
+      "defect": "DD-00018427",
+      "raised": "2026-12-11",
+      "system": "EX015.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Устранение люфтов ковшевого пальца",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00018409",
       "raised": "2026-12-11",
@@ -7001,6 +7040,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV045",
+      "defect": "DD-00018426",
+      "raised": "2026-12-11",
+      "system": "LV045.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт правой рулевой тяги",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -7080,6 +7132,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024577"
+    },
+    {
+      "asset": "CN008",
+      "defect": "DD-00018370",
+      "raised": "2026-12-10",
+      "system": "CN008 RT100 TEREX",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой части автокрана",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024597"
     },
     {
       "asset": "EX010",
@@ -7576,6 +7641,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024580"
     },
     {
+      "asset": "CN002",
+      "defect": "DD-00018369",
+      "raised": "2026-12-10",
+      "system": "CN002.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой и механической части автокрана",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024596"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00018356",
       "raised": "2026-12-10",
@@ -7667,19 +7745,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024589"
     },
     {
-      "asset": "CN008",
-      "defect": "DD-00018370",
-      "raised": "2026-12-10",
-      "system": "CN008 RT100 TEREX",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Инспекция и дефектовка крановой части автокрана",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-024597"
-    },
-    {
       "asset": "CN023",
       "defect": "DD-00018373",
       "raised": "2026-12-10",
@@ -7730,19 +7795,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-024598"
-    },
-    {
-      "asset": "CN002",
-      "defect": "DD-00018369",
-      "raised": "2026-12-10",
-      "system": "CN002 SRC1200C SANY",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Инспекция и дефектовка крановой и механической части автокрана",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-024596"
     },
     {
       "asset": "EX003",
@@ -56219,6 +56271,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "TK108",
+      "defect": "DD-00013664",
+      "raised": "2026-09-29",
+      "system": "TK108.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка антифриза из-под головки 1 цилиндра",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
       "wo": null
     },
     {
