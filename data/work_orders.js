@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T11:47:49+00:00",
+  "generated": "2026-12-10T12:02:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6861,6 +6861,45 @@ window.CM_WO_DATA = {
       "wo": "WO-024607"
     },
     {
+      "asset": "DZ004",
+      "defect": "DD-00018367",
+      "raised": "2026-12-10",
+      "system": "DZ004.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Лопнул топливный фильтра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024594"
+    },
+    {
+      "asset": "DZ005",
+      "defect": "DD-00018326",
+      "raised": "2026-12-10",
+      "system": "DZ005.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
+      "descr": "Продольный разрыв ремня",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024554"
+    },
+    {
+      "asset": "LD001",
+      "defect": "DD-00018378",
+      "raised": "2026-12-10",
+      "system": "LD001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД ГЦ подъема стрелы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024603"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00018350",
       "raised": "2026-12-10",
@@ -7134,19 +7173,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024559"
     },
     {
-      "asset": "LD001",
-      "defect": "DD-00018378",
-      "raised": "2026-12-10",
-      "system": "LD001.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД ГЦ подъема стрелы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024603"
-    },
-    {
       "asset": "TK030",
       "defect": "DD-00018361",
       "raised": "2026-12-10",
@@ -7238,19 +7264,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024596"
     },
     {
-      "asset": "DZ005",
-      "defect": "DD-00018326",
-      "raised": "2026-12-10",
-      "system": "DZ005.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
-      "descr": "Продольный разрыв ремня",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024554"
-    },
-    {
       "asset": "EX003",
       "defect": "DD-00018325",
       "raised": "2026-12-10",
@@ -7275,19 +7288,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024595"
-    },
-    {
-      "asset": "DZ004",
-      "defect": "DD-00018367",
-      "raised": "2026-12-10",
-      "system": "DZ004.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Лопнул топливный фильтра",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024594"
     },
     {
       "asset": "TK091",
@@ -7561,6 +7561,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Parilov",
       "regBy": "Парилов Сергей Михайлович",
       "wo": "WO-024374"
+    },
+    {
+      "asset": "GR001",
+      "defect": "DD-00018316",
+      "raised": "2026-12-09",
+      "system": "GR001.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена ножей отвала",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024545"
     },
     {
       "asset": "TK119",
@@ -8003,19 +8016,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": null
-    },
-    {
-      "asset": "GR001",
-      "defect": "DD-00018316",
-      "raised": "2026-12-09",
-      "system": "GR001.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена ножей отвала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024545"
     },
     {
       "asset": "TK047",
@@ -19263,6 +19263,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023226"
     },
     {
+      "asset": "GR003",
+      "defect": "DD-00017380",
+      "raised": "2026-11-24",
+      "system": "GR003.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь регулятора ТНВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023168"
+    },
+    {
       "asset": "EX015",
       "defect": "DD-00017373",
       "raised": "2026-11-24",
@@ -19417,19 +19430,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024032"
-    },
-    {
-      "asset": "GR003",
-      "defect": "DD-00017380",
-      "raised": "2026-11-24",
-      "system": "GR003.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь регулятора ТНВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023168"
     },
     {
       "asset": "LV016",
