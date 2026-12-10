@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T06:24:19+00:00",
+  "generated": "2026-12-10T06:52:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6835,19 +6835,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024573"
     },
     {
-      "asset": "CN008",
-      "defect": "DD-00018370",
-      "raised": "2026-12-10",
-      "system": "CN008 RT100 TEREX",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Инспекция и дефектовка крановой части автокрана",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": null
-    },
-    {
       "asset": "TK006",
       "defect": "DD-00018352",
       "raised": "2026-12-10",
@@ -7056,6 +7043,84 @@ window.CM_WO_DATA = {
       "wo": "WO-024559"
     },
     {
+      "asset": "TK030",
+      "defect": "DD-00018361",
+      "raised": "2026-12-10",
+      "system": "TK030.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт крепления генератора зарядки АКБ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024589"
+    },
+    {
+      "asset": "CN008",
+      "defect": "DD-00018370",
+      "raised": "2026-12-10",
+      "system": "CN008 RT100 TEREX",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой части автокрана",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024597"
+    },
+    {
+      "asset": "CN023",
+      "defect": "DD-00018373",
+      "raised": "2026-12-10",
+      "system": "CN023 AC350-6 TEREX",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой части автокрана",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024601"
+    },
+    {
+      "asset": "CD004",
+      "defect": "DD-00018374",
+      "raised": "2026-12-10",
+      "system": "CD004.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Отогрев, запуск ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024600"
+    },
+    {
+      "asset": "CN020",
+      "defect": "DD-00018372",
+      "raised": "2026-12-10",
+      "system": "CN020 AC220-5 TEREX",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой части автокрана",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024599"
+    },
+    {
+      "asset": "CN013",
+      "defect": "DD-00018371",
+      "raised": "2026-12-10",
+      "system": "CN013 RT100 TEREX",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой части автокрана",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024598"
+    },
+    {
       "asset": "CN002",
       "defect": "DD-00018369",
       "raised": "2026-12-10",
@@ -7184,19 +7249,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024590"
-    },
-    {
-      "asset": "TK030",
-      "defect": "DD-00018361",
-      "raised": "2026-12-10",
-      "system": "TK030.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт крепления генератора зарядки АКБ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024589"
     },
     {
       "asset": "TR002",
@@ -101332,15 +101384,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-07",
-      "planStartDt": "2026-12-07T00:00:00",
-      "planEnd": "2026-12-07",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-08",
+      "planStartDt": "2026-12-08T00:00:00",
+      "planEnd": "2026-12-08",
+      "actualStart": "2026-12-08",
+      "actualStartDt": "2026-12-08T09:30:00",
+      "actualEnd": "2026-12-08"
     },
     {
       "equip": "DZ011",
@@ -105766,6 +105818,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-27",
       "actualStartDt": "2026-11-27T07:00:00",
       "actualEnd": "2026-11-27"
+    },
+    {
+      "equip": "EX004",
+      "cls": "EXC",
+      "woNumber": "WO-024526",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-14",
+      "planStartDt": "2026-12-14T00:00:00",
+      "planEnd": "2026-12-14",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "EX005",
@@ -110311,15 +110382,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-08",
       "planStartDt": "2026-12-08T00:00:00",
       "planEnd": "2026-12-08",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-08",
+      "actualStartDt": "2026-12-08T19:00:00",
+      "actualEnd": "2026-12-09"
     },
     {
       "equip": "EX011",

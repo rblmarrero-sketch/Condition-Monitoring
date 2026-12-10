@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T06:24:19+00:00",
+  "generated": "2026-12-10T06:52:54+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -155,18 +155,6 @@
           "INSP"
         ],
         "plan": "2026-12-12",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "EX010": [
-      {
-        "wo": "WO-022986",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-12-08",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1908,6 +1896,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024526",
+      "equip": "EX004",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-14",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-14",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023800",
       "equip": "EX021",
       "cls": "EXC",
@@ -3168,6 +3174,24 @@
       "completed": "2026-12-08"
     },
     {
+      "wo": "WO-023027",
+      "equip": "DZ011",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-08",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-08",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-08"
+    },
+    {
       "wo": "WO-022986",
       "equip": "EX010",
       "cls": "EXC",
@@ -3178,12 +3202,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-08",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-09"
     },
     {
       "wo": "WO-023974",
@@ -3382,24 +3406,6 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-12-08"
-    },
-    {
-      "wo": "WO-023027",
-      "equip": "DZ011",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-07",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-07",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
     },
     {
       "wo": "WO-023838",
@@ -10852,6 +10858,22 @@
       "x": "не достаточно освещения по периферии ПРМ"
     },
     {
+      "d": "DD-00018361",
+      "u": "TK030",
+      "s": "TK030.ELS.ALT (Alternator / Генератор)",
+      "p": "P2",
+      "r": "2026-12-10",
+      "x": "Ремонт крепления генератора зарядки АКБ"
+    },
+    {
+      "d": "DD-00018374",
+      "u": "CD004",
+      "s": "CD004.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-10",
+      "x": "Отогрев, запуск ДВС"
+    },
+    {
       "d": "DD-00018325",
       "u": "EX003",
       "s": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -10898,14 +10920,6 @@
       "p": "P2",
       "r": "2026-12-10",
       "x": "Устранение утечки воздуха"
-    },
-    {
-      "d": "DD-00018361",
-      "u": "TK030",
-      "s": "TK030.ELS.ALT (Alternator / Генератор)",
-      "p": "P2",
-      "r": "2026-12-10",
-      "x": "Ремонт крепления генератора зарядки АКБ"
     },
     {
       "d": "DD-00018360",
@@ -30092,14 +30106,6 @@
       "x": "Требуется резка болтов на ножах."
     },
     {
-      "d": "DD-00018370",
-      "u": "CN008",
-      "s": "CN008 RT100 TEREX",
-      "p": "P4",
-      "r": "2026-12-10",
-      "x": "Инспекция и дефектовка крановой части автокрана"
-    },
-    {
       "d": "DD-00018355",
       "u": "TK103",
       "s": "TK103.ELS (Electrical System / Электросистема)",
@@ -30186,6 +30192,38 @@
       "p": "P4",
       "r": "2026-12-10",
       "x": "некоррекная работа гидравлики ( падает отвал  )"
+    },
+    {
+      "d": "DD-00018370",
+      "u": "CN008",
+      "s": "CN008 RT100 TEREX",
+      "p": "P4",
+      "r": "2026-12-10",
+      "x": "Инспекция и дефектовка крановой части автокрана"
+    },
+    {
+      "d": "DD-00018373",
+      "u": "CN023",
+      "s": "CN023 AC350-6 TEREX",
+      "p": "P4",
+      "r": "2026-12-10",
+      "x": "Инспекция и дефектовка крановой части автокрана"
+    },
+    {
+      "d": "DD-00018372",
+      "u": "CN020",
+      "s": "CN020 AC220-5 TEREX",
+      "p": "P4",
+      "r": "2026-12-10",
+      "x": "Инспекция и дефектовка крановой части автокрана"
+    },
+    {
+      "d": "DD-00018371",
+      "u": "CN013",
+      "s": "CN013 RT100 TEREX",
+      "p": "P4",
+      "r": "2026-12-10",
+      "x": "Инспекция и дефектовка крановой части автокрана"
     },
     {
       "d": "DD-00018369",
