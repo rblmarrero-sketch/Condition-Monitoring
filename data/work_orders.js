@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T21:58:19+00:00",
+  "generated": "2026-12-10T22:13:06+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -14102,6 +14102,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX002",
+      "defect": "DD-00018257",
+      "raised": "2026-12-02",
+      "system": "EX002.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ковш №15 трещина режущей кромки (сквозная) демонтаж с EX002. Сварочные работы трещин по режущей кромки. Полная футеровка режущей кромки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024368"
+    },
+    {
       "asset": "GE106",
       "defect": "DD-00017899",
       "raised": "2026-12-02",
@@ -14243,19 +14256,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-024076"
-    },
-    {
-      "asset": "EX002",
-      "defect": "DD-00018257",
-      "raised": "2026-12-02",
-      "system": "EX002.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ковш №15 трещина режущей кромки (сквозная) демонтаж с EX002. Сварочные работы трещин по режущей кромки. Полная футеровка режущей кромки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024368"
     },
     {
       "asset": "LS037",
@@ -106650,9 +106650,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-14",
-      "planStartDt": "2026-12-14T00:00:00",
-      "planEnd": "2026-12-14",
+      "planStart": "2026-12-15",
+      "planStartDt": "2026-12-15T00:00:00",
+      "planEnd": "2026-12-15",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
