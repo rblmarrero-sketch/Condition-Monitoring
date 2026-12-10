@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T01:23:36+00:00",
+  "generated": "2026-12-10T01:43:11+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -10190,6 +10190,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "GR001",
+      "defect": "DD-00018063",
+      "raised": "2026-12-05",
+      "system": "GR001.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "замена ножей отвала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024190"
+    },
+    {
+      "asset": "GR001",
       "defect": "DD-00018019",
       "raised": "2026-12-05",
       "system": "GR001.ELS.LIG (Head Lighting System / Система головного освещения)",
@@ -10798,19 +10811,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024109"
-    },
-    {
-      "asset": "GR001",
-      "defect": "DD-00018063",
-      "raised": "2026-12-05",
-      "system": "GR001.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "замена ножей отвала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024190"
     },
     {
       "asset": "LD002",
