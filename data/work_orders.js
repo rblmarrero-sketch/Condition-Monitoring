@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T12:47:52+00:00",
+  "generated": "2026-12-10T13:07:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6731,6 +6731,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "CR006",
+      "defect": "DD-00018385",
+      "raised": "2026-12-11",
+      "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "6.02 Crack at weld / HAZ / Трещина по шву / зоне терм. влияния",
+      "descr": "Трещина сварочного шва защитной пластины над неподвижной щекой",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024610"
+    },
+    {
       "asset": "TK091",
       "defect": "DD-00018354",
       "raised": "2026-12-10",
@@ -6911,6 +6924,45 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024608"
+    },
+    {
+      "asset": "EX006",
+      "defect": "DD-00018384",
+      "raised": "2026-12-10",
+      "system": "EX006.CH.BUC (Bucket / Ковш)",
+      "defectType": "6.05 Loose/missing structural fasteners / Ослабленные/отсутствующие крепежи конструкции",
+      "descr": "Cтопорный болт ковшевого пальца излом",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024609"
+    },
+    {
+      "asset": "TK031",
+      "defect": "DD-00018386",
+      "raised": "2026-12-10",
+      "system": "TK031.OC.HE (Heating / Отопление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель воздушный ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024611"
+    },
+    {
+      "asset": "TK042",
+      "defect": "DD-00018387",
+      "raised": "2026-12-10",
+      "system": "TK042.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Кузов отсутствует подъем кузова",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024612"
     },
     {
       "asset": "GR016",
@@ -14206,6 +14258,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "SN001",
+      "defect": "DD-00017839",
+      "raised": "2026-12-01",
+      "system": "SN001.CH.CV (Conveyor / Конвейер)",
+      "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
+      "descr": "Заклинивание, износ роликов питающего конвейера, боковых конвейеров, отсевного конвейра",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023870"
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00017900",
       "raised": "2026-12-01",
@@ -14295,19 +14360,6 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-023774"
-    },
-    {
-      "asset": "SN001",
-      "defect": "DD-00017839",
-      "raised": "2026-12-01",
-      "system": "SN001.CH.CV (Conveyor / Конвейер)",
-      "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
-      "descr": "Заклинивание, износ роликов питающего конвейера, боковых конвейеров, отсевного конвейра",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-023870"
     },
     {
       "asset": "TK148",
