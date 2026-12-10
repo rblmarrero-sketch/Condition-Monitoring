@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T15:57:48+00:00",
+  "generated": "2026-12-10T16:12:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6757,6 +6757,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024618"
     },
     {
+      "asset": "TK143",
+      "defect": "DD-00018401",
+      "raised": "2026-12-11",
+      "system": "TK143.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка ОЖ (Утечка охлаждающей жидкости с радиатора охлаждения ДВС)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024622"
+    },
+    {
       "asset": "EX021",
       "defect": "DD-00018398",
       "raised": "2026-12-11",
@@ -6768,6 +6781,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024620"
+    },
+    {
+      "asset": "CR006",
+      "defect": "DD-00018385",
+      "raised": "2026-12-11",
+      "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "6.02 Crack at weld / HAZ / Трещина по шву / зоне терм. влияния",
+      "descr": "Трещина сварочного шва защитной пластины над неподвижной щекой",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024610"
     },
     {
       "asset": "DR008",
@@ -6872,19 +6898,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024613"
-    },
-    {
-      "asset": "CR006",
-      "defect": "DD-00018385",
-      "raised": "2026-12-11",
-      "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
-      "defectType": "6.02 Crack at weld / HAZ / Трещина по шву / зоне терм. влияния",
-      "descr": "Трещина сварочного шва защитной пластины над неподвижной щекой",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-024610"
     },
     {
       "asset": "TK091",
@@ -8239,19 +8252,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX006",
-      "defect": "DD-00018313",
-      "raised": "2026-12-09",
-      "system": "EX006.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы трещины ковша",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "TK047",
       "defect": "DD-00018331",
       "raised": "2026-12-09",
@@ -8328,6 +8328,19 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-024421"
+    },
+    {
+      "asset": "EX006",
+      "defect": "DD-00018313",
+      "raised": "2026-12-09",
+      "system": "EX006.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ковш №22 угловой адаптер излом (сварочные работы)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024623"
     },
     {
       "asset": "CR004",
@@ -58991,8 +59004,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59004,8 +59017,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
