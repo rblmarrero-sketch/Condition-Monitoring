@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T14:53:03+00:00",
+  "generated": "2026-12-10T15:07:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6732,6 +6732,19 @@ window.CM_WO_DATA = {
   "otherDefects": [
     {
       "asset": "DR008",
+      "defect": "DD-00018395",
+      "raised": "2026-12-11",
+      "system": "DR008.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена топливного насоса фена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024617"
+    },
+    {
+      "asset": "DR008",
       "defect": "DD-00018391",
       "raised": "2026-12-11",
       "system": "DR008.CH.MT (Mast / Мачта)",
@@ -6768,6 +6781,32 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "TK032",
+      "defect": "DD-00018394",
+      "raised": "2026-12-11",
+      "system": "TK032.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Корпус воздушного фильтра излом гофры",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX012",
+      "defect": "DD-00018393",
+      "raised": "2026-12-11",
+      "system": "EX012.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронок",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024615"
     },
     {
       "asset": "LV049",
@@ -23970,11 +24009,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00017041",
+      "defect": "DD-00017039",
       "raised": "2026-11-17",
-      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
+      "system": "EX009.HS.CV (Control Valves / Гидрораспределители)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка по гидроцелиндру подъема стрелы",
+      "descr": "Устранение утечки гидро распредилителя",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
@@ -23983,11 +24022,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00017039",
+      "defect": "DD-00017041",
       "raised": "2026-11-17",
-      "system": "EX009.HS.CV (Control Valves / Гидрораспределители)",
+      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки гидро распредилителя",
+      "descr": "Утечка по гидроцелиндру подъема стрелы",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
@@ -59746,11 +59785,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009555",
+      "defect": "DD-00009554",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "1.10 Rupture / Burst / Разрыв",
-      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": null,
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -59759,11 +59798,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009554",
+      "defect": "DD-00009555",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": null,
+      "defectType": "1.10 Rupture / Burst / Разрыв",
+      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
