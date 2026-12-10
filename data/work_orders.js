@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T03:28:51+00:00",
+  "generated": "2026-12-10T03:43:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7017,19 +7017,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024559"
     },
     {
-      "asset": "LV030",
-      "defect": "DD-00018351",
-      "raised": "2026-12-10",
-      "system": "LV030.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена стоек передних аммортизаторов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024574"
-    },
-    {
       "asset": "DZ005",
       "defect": "DD-00018326",
       "raised": "2026-12-10",
@@ -7069,6 +7056,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024572"
     },
     {
+      "asset": "TK030",
+      "defect": "DD-00018361",
+      "raised": "2026-12-10",
+      "system": "TK030.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт крепления генератора зарядки АКБ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024589"
+    },
+    {
       "asset": "TK091",
       "defect": "DD-00018348",
       "raised": "2026-12-10",
@@ -7082,6 +7082,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024571"
     },
     {
+      "asset": "TR002",
+      "defect": "DD-00018360",
+      "raised": "2026-12-10",
+      "system": "TR002.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт опоры",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024588"
+    },
+    {
       "asset": "TK033",
       "defect": "DD-00018347",
       "raised": "2026-12-10",
@@ -7093,6 +7106,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024570"
+    },
+    {
+      "asset": "LV030",
+      "defect": "DD-00018351",
+      "raised": "2026-12-10",
+      "system": "LV030.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена стоек передних аммортизаторов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024574"
     },
     {
       "asset": "CN012",
@@ -7340,6 +7366,32 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024564"
+    },
+    {
+      "asset": "WE001",
+      "defect": "DD-00018267",
+      "raised": "2026-12-09",
+      "system": "WE001.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024377"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00018284",
+      "raised": "2026-12-09",
+      "system": "EX008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "ДВС не развивает обороты, трудный запуск. Диагностика и ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024409"
     },
     {
       "asset": "EX024",
@@ -7914,19 +7966,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024384"
     },
     {
-      "asset": "EX008",
-      "defect": "DD-00018284",
-      "raised": "2026-12-09",
-      "system": "EX008.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "ДВС не развивает обороты, трудный запуск. Диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024409"
-    },
-    {
       "asset": "TK021",
       "defect": "DD-00018260",
       "raised": "2026-12-09",
@@ -7938,19 +7977,6 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-024370"
-    },
-    {
-      "asset": "WE001",
-      "defect": "DD-00018267",
-      "raised": "2026-12-09",
-      "system": "WE001.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Нет запуска",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024377"
     },
     {
       "asset": "TK092",
