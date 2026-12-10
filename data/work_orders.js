@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T09:52:51+00:00",
+  "generated": "2026-12-10T10:07:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6822,6 +6822,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024569"
     },
     {
+      "asset": "TK124",
+      "defect": "DD-00018379",
+      "raised": "2026-12-10",
+      "system": "TK124.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Протяжка хомута тормозного фильтра, доливка масла в КПП",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024604"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00018350",
       "raised": "2026-12-10",
@@ -6908,19 +6921,6 @@ window.CM_WO_DATA = {
       "descr": "Течь масла из под заливной горловины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "LD001",
-      "defect": "DD-00018378",
-      "raised": "2026-12-10",
-      "system": "LD001.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД ГЦ подъема стрелы",
-      "status": "Registered",
-      "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
@@ -7093,6 +7093,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024559"
+    },
+    {
+      "asset": "LD001",
+      "defect": "DD-00018378",
+      "raised": "2026-12-10",
+      "system": "LD001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД ГЦ подъема стрелы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024603"
     },
     {
       "asset": "TK030",
