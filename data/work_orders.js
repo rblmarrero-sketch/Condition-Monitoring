@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T17:27:41+00:00",
+  "generated": "2026-12-10T17:57:29+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6731,6 +6731,32 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "EX001",
+      "defect": "DD-00018412",
+      "raised": "2026-12-11",
+      "system": "EX001.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "ДВС доливка масла на угар (эксплуатация)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024630"
+    },
+    {
+      "asset": "GR004",
+      "defect": "DD-00018410",
+      "raised": "2026-12-11",
+      "system": "GR004.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Двойной уровень в КПП (Слили, контроль)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024629"
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00018395",
       "raised": "2026-12-11",
@@ -6884,6 +6910,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "TK106",
+      "defect": "DD-00018411",
+      "raised": "2026-12-11",
+      "system": "TK106.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД на фильтре трансмиссии",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -7326,6 +7365,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "EX001",
+      "defect": "DD-00018413",
+      "raised": "2026-12-10",
+      "system": "EX001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Гидравлические трубы на стреле замена уплотнений (потеет)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -24191,11 +24243,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00017039",
+      "defect": "DD-00017041",
       "raised": "2026-11-17",
-      "system": "EX009.HS.CV (Control Valves / Гидрораспределители)",
+      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки гидро распредилителя",
+      "descr": "Утечка по гидроцелиндру подъема стрелы",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
@@ -24204,11 +24256,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00017041",
+      "defect": "DD-00017039",
       "raised": "2026-11-17",
-      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
+      "system": "EX009.HS.CV (Control Valves / Гидрораспределители)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка по гидроцелиндру подъема стрелы",
+      "descr": "Устранение утечки гидро распредилителя",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
@@ -52427,11 +52479,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV050",
-      "defect": "DD-00014701",
+      "defect": "DD-00014699",
       "raised": "2026-10-14",
-      "system": "LV050.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка топлива",
+      "system": "LV050.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Зазор в шаровых пальцах.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -52440,11 +52492,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV050",
-      "defect": "DD-00014699",
+      "defect": "DD-00014701",
       "raised": "2026-10-14",
-      "system": "LV050.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Зазор в шаровых пальцах.",
+      "system": "LV050.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -59108,8 +59160,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59121,8 +59173,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
