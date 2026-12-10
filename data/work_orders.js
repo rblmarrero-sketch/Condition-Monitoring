@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T05:24:07+00:00",
+  "generated": "2026-12-10T05:39:37+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 558,
+  "duplicateRowsCollapsed": 559,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6835,6 +6835,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024573"
     },
     {
+      "asset": "CN002",
+      "defect": "DD-00018369",
+      "raised": "2026-12-10",
+      "system": "CN002 SRC1200C SANY",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой и механической части автокрана",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": null
+    },
+    {
       "asset": "TK006",
       "defect": "DD-00018352",
       "raised": "2026-12-10",
@@ -7301,6 +7314,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024552"
+    },
+    {
+      "asset": "TK111",
+      "defect": "DD-00018302",
+      "raised": "2026-12-09",
+      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потёря мощности /Ошибка L03",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024432"
     },
     {
       "asset": "GR016",
@@ -7808,19 +7834,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": null
-    },
-    {
-      "asset": "TK111",
-      "defect": "DD-00018302",
-      "raised": "2026-12-09",
-      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Потёря мощности /Ошибка L03",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024432"
     },
     {
       "asset": "GR001",
@@ -14025,19 +14038,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "SN001",
-      "defect": "DD-00017839",
-      "raised": "2026-12-01",
-      "system": "SN001.CH.CV (Conveyor / Конвейер)",
-      "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
-      "descr": "Заклинивание, износ роликов питающего конвейера, боковых конвейеров, отсевного конвейра",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-023870"
-    },
-    {
-      "asset": "SN001",
       "defect": "DD-00017838",
       "raised": "2026-12-01",
       "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
@@ -14113,6 +14113,19 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-023774"
+    },
+    {
+      "asset": "SN001",
+      "defect": "DD-00017839",
+      "raised": "2026-12-01",
+      "system": "SN001.CH.CV (Conveyor / Конвейер)",
+      "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
+      "descr": "Заклинивание, износ роликов питающего конвейера, боковых конвейеров, отсевного конвейра",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-023870"
     },
     {
       "asset": "TK148",
@@ -25594,6 +25607,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022932"
     },
     {
+      "asset": "GR015",
+      "defect": "DD-00016902",
+      "raised": "2026-11-14",
+      "system": "GR015.OC.HE (Heating / Отопление)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Не работает автономный отопитель",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-022655"
+    },
+    {
       "asset": "GE058",
       "defect": "DD-00016872",
       "raised": "2026-11-14",
@@ -25761,19 +25787,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-024423"
-    },
-    {
-      "asset": "GR015",
-      "defect": "DD-00016902",
-      "raised": "2026-11-14",
-      "system": "GR015.OC.HE (Heating / Отопление)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Не работает автономный отопитель",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-022655"
     },
     {
       "asset": "DZ022",
@@ -54595,19 +54608,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-024021"
-    },
-    {
-      "asset": "EX022",
-      "defect": "DD-00014156",
-      "raised": "2026-10-06",
-      "system": "EX022.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Устранение люфта рукоять-ковш",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023270"
     },
     {
       "asset": "LV094",
@@ -103248,9 +103248,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-11-30",
-      "planStartDt": "2026-11-30T00:00:00",
-      "planEnd": "2026-11-30",
+      "planStart": "2026-12-01",
+      "planStartDt": "2026-12-01T00:00:00",
+      "planEnd": "2026-12-01",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -194791,15 +194791,15 @@ window.CM_WO_DATA = {
         "TB"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-07",
       "planStartDt": "2026-12-07T00:00:00",
       "planEnd": "2026-12-08",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-07",
+      "actualStartDt": "2026-12-07T07:00:00",
+      "actualEnd": "2026-12-08"
     },
     {
       "equip": "TK146",
@@ -195441,7 +195441,7 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
+      "woStatus": "CNF",
       "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-12-08",
