@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T02:43:02+00:00",
+  "generated": "2026-12-10T02:57:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7290,6 +7290,58 @@ window.CM_WO_DATA = {
       "wo": "WO-024386"
     },
     {
+      "asset": "EX006",
+      "defect": "DD-00018285",
+      "raised": "2026-12-09",
+      "system": "EX006.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024413"
+    },
+    {
+      "asset": "LV108",
+      "defect": "DD-00018306",
+      "raised": "2026-12-09",
+      "system": "LV108.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки масла",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024435"
+    },
+    {
+      "asset": "TK133",
+      "defect": "DD-00018304",
+      "raised": "2026-12-09",
+      "system": "TK133.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки воздуха",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024434"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00018340",
+      "raised": "2026-12-09",
+      "system": "TK037.SS.SG (Steering Gearbox / Рулевой механизм)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "ГУР утечка насоса. ТРК выброс масла на коллектор",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024564"
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00018261",
       "raised": "2026-12-09",
@@ -7615,19 +7667,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK133",
-      "defect": "DD-00018304",
-      "raised": "2026-12-09",
-      "system": "TK133.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки воздуха",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024434"
-    },
-    {
       "asset": "TK111",
       "defect": "DD-00018302",
       "raised": "2026-12-09",
@@ -7641,19 +7680,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024432"
     },
     {
-      "asset": "LV108",
-      "defect": "DD-00018306",
-      "raised": "2026-12-09",
-      "system": "LV108.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки масла",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024435"
-    },
-    {
       "asset": "GR001",
       "defect": "DD-00018316",
       "raised": "2026-12-09",
@@ -7665,19 +7691,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024545"
-    },
-    {
-      "asset": "TK037",
-      "defect": "DD-00018340",
-      "raised": "2026-12-09",
-      "system": "TK037.SS.SG (Steering Gearbox / Рулевой механизм)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "ГУР утечка насоса. ТРК выброс масла на коллектор",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024564"
     },
     {
       "asset": "TK047",
@@ -7808,19 +7821,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024400"
-    },
-    {
-      "asset": "EX006",
-      "defect": "DD-00018285",
-      "raised": "2026-12-09",
-      "system": "EX006.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024413"
     },
     {
       "asset": "CN002",
@@ -102987,6 +102987,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ020",
+      "cls": "DOZ",
+      "woNumber": "WO-024584",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-19",
+      "planStartDt": "2026-12-19T00:00:00",
+      "planEnd": "2026-12-19",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ021",
       "cls": "DOZ",
       "woNumber": null,
@@ -109059,6 +109078,25 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-10",
       "planStartDt": "2026-12-10T00:00:00",
       "planEnd": "2026-12-10",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "EX009",
+      "cls": "EXC",
+      "woNumber": "WO-024585",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-19",
+      "planStartDt": "2026-12-19T00:00:00",
+      "planEnd": "2026-12-19",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -131658,6 +131696,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-25",
       "actualStartDt": "2026-11-25T20:00:00",
       "actualEnd": "2026-11-26"
+    },
+    {
+      "equip": "GR001",
+      "cls": "GRD",
+      "woNumber": "WO-024587",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-18",
+      "planStartDt": "2026-12-18T00:00:00",
+      "planEnd": "2026-12-18",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "GR002",
