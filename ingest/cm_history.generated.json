@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T07:13:17.057Z",
+  "generated": "2026-12-10T07:32:53.328Z",
   "source": "https://script.google.com/macros/s/AKfycbwWJ1vb-OjP0VQPcrnoEB8PkuFyhk86mecIrkcomSVFqE5ddJynSwSheuskNGMcwLGf/exec?action=index&slim=1",
-  "pairsSeen": 593,
+  "pairsSeen": 594,
   "hist": {
     "FC|TK028": {
       "d": "2026-08-01"
@@ -815,6 +815,9 @@
     },
     "INSP|EX002": {
       "d": "2026-12-09"
+    },
+    "INSP|TK108": {
+      "d": "2026-12-10"
     }
   }
 }
