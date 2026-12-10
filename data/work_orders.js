@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T20:23:19+00:00",
+  "generated": "2026-12-10T20:44:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -443,13 +443,13 @@ window.CM_WO_DATA = {
     "regBy": "Contact person initiator WR"
   },
   "cmDateFrom": {
-    "raised": 242,
+    "raised": 243,
     "detected": 0,
     "planStart": 0
   },
   "cmCauseFrom": {
     "wo": 151,
-    "wr": 91,
+    "wr": 92,
     "cert": 0,
     "none": 0
   },
@@ -462,6 +462,32 @@ window.CM_WO_DATA = {
     "Bekzhan"
   ],
   "cmWorkOrders": [
+    {
+      "date": "2026-12-11",
+      "dateFrom": "raised",
+      "raised": "2026-12-11",
+      "detected": "2026-12-11",
+      "planStart": null,
+      "closed": null,
+      "asset": "TK108",
+      "defect": "DD-00018425",
+      "requestNo": "DD-00018425",
+      "eqType": "TRUCK, ARTICULATED",
+      "system": "TK108.DRS.ENG (Engine / Двигатель)",
+      "priority": "P4 Planned (Repair)",
+      "defectType": "1.21 Erratic / unstable operation / Нестабильная работа / рывки",
+      "cause": "Неверная настройка",
+      "causeFrom": "wr",
+      "descr": "Некорректная работа двигателя (троит)",
+      "status": "Registered",
+      "by": "Slam",
+      "byFull": "Slam Taganov",
+      "regBy": "Таганов Слам Джумамуратович",
+      "raisedBy": "ГДК Баимская",
+      "woNumber": null,
+      "maintType": null,
+      "planned": false
+    },
     {
       "date": "2026-12-11",
       "dateFrom": "raised",
@@ -6939,6 +6965,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DR008",
+      "defect": "DD-00018430",
+      "raised": "2026-12-11",
+      "system": "DR008.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт отопителя кабины",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK032",
       "defect": "DD-00018394",
       "raised": "2026-12-11",
@@ -6978,6 +7017,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ014",
+      "defect": "DD-00018431",
+      "raised": "2026-12-11",
+      "system": "DZ014.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с ДВС",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00018409",
       "raised": "2026-12-11",
@@ -6988,19 +7040,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "GR009",
-      "defect": "DD-00018423",
-      "raised": "2026-12-11",
-      "system": "GR009.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не работает отопитель салона/Замена стартера",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7056,6 +7095,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV045",
+      "defect": "DD-00018429",
+      "raised": "2026-12-11",
+      "system": "LV045.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Изноc втулок стабилизатора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV045",
+      "defect": "DD-00018428",
+      "raised": "2026-12-11",
+      "system": "LV045.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Износ рессорных втулок",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "TK143",
       "defect": "DD-00018400",
       "raised": "2026-12-11",
@@ -7095,6 +7160,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024624"
     },
     {
+      "asset": "GR009",
+      "defect": "DD-00018423",
+      "raised": "2026-12-11",
+      "system": "GR009.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает отопитель салона/Замена стартера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024632"
+    },
+    {
       "asset": "EX012",
       "defect": "DD-00018393",
       "raised": "2026-12-11",
@@ -7132,19 +7210,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024577"
-    },
-    {
-      "asset": "CN008",
-      "defect": "DD-00018370",
-      "raised": "2026-12-10",
-      "system": "CN008 RT100 TEREX",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Инспекция и дефектовка крановой части автокрана",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-024597"
     },
     {
       "asset": "EX010",
@@ -7641,17 +7706,17 @@ window.CM_WO_DATA = {
       "wo": "WO-024580"
     },
     {
-      "asset": "CN002",
-      "defect": "DD-00018369",
+      "asset": "CN008",
+      "defect": "DD-00018370",
       "raised": "2026-12-10",
-      "system": "CN002.CH (Structure & Chassis / Рама и конструкция)",
+      "system": "CN008.CH (Structure & Chassis / Рама и конструкция)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Инспекция и дефектовка крановой и механической части автокрана",
+      "descr": "Инспекция и дефектовка крановой части автокрана",
       "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
-      "wo": "WO-024596"
+      "wo": "WO-024597"
     },
     {
       "asset": "DZ018",
@@ -7748,7 +7813,7 @@ window.CM_WO_DATA = {
       "asset": "CN023",
       "defect": "DD-00018373",
       "raised": "2026-12-10",
-      "system": "CN023 AC350-6 TEREX",
+      "system": "CN023.CH (Structure & Chassis / Рама и конструкция)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Инспекция и дефектовка крановой части автокрана",
       "status": "Elimination scheduled",
@@ -7774,7 +7839,7 @@ window.CM_WO_DATA = {
       "asset": "CN020",
       "defect": "DD-00018372",
       "raised": "2026-12-10",
-      "system": "CN020 AC220-5 TEREX",
+      "system": "CN020.CH (Structure & Chassis / Рама и конструкция)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Инспекция и дефектовка крановой части автокрана",
       "status": "Elimination scheduled",
@@ -7787,7 +7852,7 @@ window.CM_WO_DATA = {
       "asset": "CN013",
       "defect": "DD-00018371",
       "raised": "2026-12-10",
-      "system": "CN013 RT100 TEREX",
+      "system": "CN013.CH (Structure & Chassis / Рама и конструкция)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Инспекция и дефектовка крановой части автокрана",
       "status": "Elimination scheduled",
@@ -7899,6 +7964,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024590"
+    },
+    {
+      "asset": "CN002",
+      "defect": "DD-00018369",
+      "raised": "2026-12-10",
+      "system": "CN002.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой и механической части автокрана",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024596"
     },
     {
       "asset": "TR002",
@@ -8668,6 +8746,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024421"
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00018289",
+      "raised": "2026-12-09",
+      "system": "CR004.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Подтеки 2-x гидроцилиндров разгрузки чаши камеры дробления",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024417"
+    },
+    {
       "asset": "EX006",
       "defect": "DD-00018313",
       "raised": "2026-12-09",
@@ -8705,19 +8796,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-024419"
-    },
-    {
-      "asset": "CR004",
-      "defect": "DD-00018289",
-      "raised": "2026-12-09",
-      "system": "CR004.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Подтеки 2-x гидроцилиндров разгрузки чаши камеры дробления",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-024417"
     },
     {
       "asset": "EX025",
