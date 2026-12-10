@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T16:27:46+00:00",
+  "generated": "2026-12-10T16:42:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6874,6 +6874,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024621"
     },
     {
+      "asset": "TK023",
+      "defect": "DD-00018402",
+      "raised": "2026-12-11",
+      "system": "TK023.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Шпильки колес замена. Колодки тормозные замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024624"
+    },
+    {
       "asset": "EX012",
       "defect": "DD-00018393",
       "raised": "2026-12-11",
@@ -13504,6 +13517,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024255"
     },
     {
+      "asset": "LD015",
+      "defect": "DD-00017857",
+      "raised": "2026-12-02",
+      "system": "LD015.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена лобого стекла",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023773"
+    },
+    {
       "asset": "CR003",
       "defect": "DD-00017894",
       "raised": "2026-12-02",
@@ -13749,19 +13775,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-023872"
-    },
-    {
-      "asset": "LD015",
-      "defect": "DD-00017857",
-      "raised": "2026-12-02",
-      "system": "LD015.OC (Operator Cab / Кабина оператора)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена лобого стекла",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023773"
     },
     {
       "asset": "CN005",
@@ -21980,6 +21993,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023026"
     },
     {
+      "asset": "TK085",
+      "defect": "DD-00017210",
+      "raised": "2026-11-20",
+      "system": "TK085.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Заклинивание гидромуфты охлаждения ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023003"
+    },
+    {
       "asset": "TK035",
       "defect": "DD-00017211",
       "raised": "2026-11-20",
@@ -22004,19 +22030,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023008"
-    },
-    {
-      "asset": "TK085",
-      "defect": "DD-00017210",
-      "raised": "2026-11-20",
-      "system": "TK085.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Заклинивание гидромуфты охлаждения ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-023003"
     },
     {
       "asset": "TK106",
