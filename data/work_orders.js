@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T23:27:44+00:00",
+  "generated": "2026-12-10T23:42:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -201206,6 +201206,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-11-26"
     },
     {
+      "equip": "TK166",
+      "cls": "GEN",
+      "woNumber": "WO-024505",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-17",
+      "planStartDt": "2026-12-17T07:00:00",
+      "planEnd": "2026-12-17",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK167",
       "cls": "GEN",
       "woNumber": null,
@@ -201983,6 +202002,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-23",
       "actualStartDt": "2026-11-23T07:00:00",
       "actualEnd": "2026-11-23"
+    },
+    {
+      "equip": "TK168",
+      "cls": "GEN",
+      "woNumber": "WO-024504",
+      "maintType": "2000 Hours service Planned",
+      "hours": 2000,
+      "cmLabel": "2000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-16",
+      "planStartDt": "2026-12-16T07:00:00",
+      "planEnd": "2026-12-16",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "WE001",
