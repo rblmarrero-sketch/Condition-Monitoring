@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-10T22:57:54+00:00",
+  "generated": "2026-12-10T23:13:14+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6822,6 +6822,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024631"
     },
     {
+      "asset": "EX015",
+      "defect": "DD-00018427",
+      "raised": "2026-12-11",
+      "system": "EX015.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Устранение люфтов ковшевого пальца",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024633"
+    },
+    {
+      "asset": "DZ014",
+      "defect": "DD-00018431",
+      "raised": "2026-12-11",
+      "system": "DZ014.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024635"
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00018395",
       "raised": "2026-12-11",
@@ -7010,32 +7036,6 @@ window.CM_WO_DATA = {
       "system": "TK127.OC.HE (Heating / Отопление)",
       "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
       "descr": "Ремонт/диагностика отопителя кабины",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00018427",
-      "raised": "2026-12-11",
-      "system": "EX015.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Устранение люфтов ковшевого пальца",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "DZ014",
-      "defect": "DD-00018431",
-      "raised": "2026-12-11",
-      "system": "DZ014.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла с ДВС",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
@@ -7275,6 +7275,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024563"
+    },
+    {
+      "asset": "DZ004",
+      "defect": "DD-00018353",
+      "raised": "2026-12-10",
+      "system": "DZ004.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Демонтаж пальца крепления коронки рыхлителя с применением электродуговой сварки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024576"
     },
     {
       "asset": "TK068",
@@ -7758,6 +7771,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024580"
     },
     {
+      "asset": "EX020",
+      "defect": "DD-00018375",
+      "raised": "2026-12-10",
+      "system": "EX020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "P2 ГРМ Замена коромысла впускного клапана 5 цилиндра (излом)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024602"
+    },
+    {
       "asset": "CN008",
       "defect": "DD-00018370",
       "raised": "2026-12-10",
@@ -7810,19 +7836,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024605"
     },
     {
-      "asset": "EX020",
-      "defect": "DD-00018375",
-      "raised": "2026-12-10",
-      "system": "EX020.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "P2 ГРМ Замена коромысла впускного клапана 5 цилиндра (излом)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024602"
-    },
-    {
       "asset": "TK016",
       "defect": "DD-00018329",
       "raised": "2026-12-10",
@@ -7834,19 +7847,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024559"
-    },
-    {
-      "asset": "DZ004",
-      "defect": "DD-00018353",
-      "raised": "2026-12-10",
-      "system": "DZ004.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Демонтаж пальца крепления коронки рыхлителя с применением электродуговой сварки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024576"
     },
     {
       "asset": "TK030",
