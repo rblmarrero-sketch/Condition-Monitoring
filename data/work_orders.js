@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T08:16:05+00:00",
+  "generated": "2026-12-11T08:27:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -8083,19 +8083,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024602"
     },
     {
-      "asset": "DZ018",
-      "defect": "DD-00018356",
-      "raised": "2026-12-10",
-      "system": "DZ018.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "некоррекная работа гидравлики ( падает отвал  )",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024578"
-    },
-    {
       "asset": "LV045",
       "defect": "DD-00018333",
       "raised": "2026-12-10",
@@ -8107,6 +8094,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024562"
+    },
+    {
+      "asset": "DZ018",
+      "defect": "DD-00018356",
+      "raised": "2026-12-10",
+      "system": "DZ018.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "некоррекная работа гидравлики ( падает отвал  )",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024578"
     },
     {
       "asset": "WE001",
