@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T23:24:45+00:00",
+  "generated": "2026-12-11T23:52:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7030,6 +7030,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "SN003",
+      "defect": "DD-00018493",
+      "raised": "2026-12-12",
+      "system": "SN003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.17 Phase loss / imbalance / Потеря фазы / дисбаланс фаз",
+      "descr": "Повреждение питающего кабеля вибромотора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-024691"
+    },
+    {
       "asset": "EX021",
       "defect": "DD-00018492",
       "raised": "2026-12-12",
@@ -7210,6 +7223,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024631"
+    },
+    {
+      "asset": "TK032",
+      "defect": "DD-00018394",
+      "raised": "2026-12-11",
+      "system": "TK032.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Сигнализация. Зуммер заднего хода замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024616"
     },
     {
       "asset": "TK005",
@@ -7612,19 +7638,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "TK032",
-      "defect": "DD-00018394",
-      "raised": "2026-12-11",
-      "system": "TK032.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Корпус воздушного фильтра излом гофры",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -8159,6 +8172,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024572"
+    },
+    {
+      "asset": "CN012",
+      "defect": "DD-00018343",
+      "raised": "2026-12-10",
+      "system": "CN012.OC.HE (Heating / Отопление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель воздушный кабины оператора ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024567"
     },
     {
       "asset": "TK005",
@@ -8837,19 +8863,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024574"
     },
     {
-      "asset": "CN012",
-      "defect": "DD-00018343",
-      "raised": "2026-12-10",
-      "system": "CN012.OC.HE (Heating / Отопление)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Отопитель воздушный кабины оператора ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024567"
-    },
-    {
       "asset": "H13",
       "defect": "DD-00018299",
       "raised": "2026-12-09",
@@ -9004,6 +9017,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024555"
+    },
+    {
+      "asset": "TK021",
+      "defect": "DD-00018260",
+      "raised": "2026-12-09",
+      "system": "TK021.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Отказ сигнала заднего хода",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-024370"
     },
     {
       "asset": "EX005",
@@ -9719,19 +9745,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024385"
-    },
-    {
-      "asset": "TK021",
-      "defect": "DD-00018260",
-      "raised": "2026-12-09",
-      "system": "TK021.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Отказ сигнала заднего хода",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
-      "wo": "WO-024370"
     },
     {
       "asset": "TK092",
@@ -155046,6 +155059,29 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-11-27"
     },
     {
+      "equip": "TK027",
+      "cls": "HT",
+      "woNumber": "WO-024350",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection / Magnetic Plug",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-14",
+      "planStartDt": "2026-12-14T07:00:00",
+      "planEnd": "2026-12-14",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK029",
       "cls": "HT",
       "woNumber": null,
@@ -156419,6 +156455,30 @@ window.CM_WO_DATA = {
       "actualStart": "2026-10-31",
       "actualStartDt": "2026-10-31T00:00:00",
       "actualEnd": "2026-10-31"
+    },
+    {
+      "equip": "TK032",
+      "cls": "HT",
+      "woNumber": "WO-024349",
+      "maintType": "2000 Hours service Planned",
+      "hours": 2000,
+      "cmLabel": "Filter Cut / General Inspection / Magnetic Plug / Dump Body Liner",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "MP",
+        "TB"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-15",
+      "planStartDt": "2026-12-15T00:00:00",
+      "planEnd": "2026-12-15",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK033",
