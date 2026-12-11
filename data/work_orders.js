@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T15:37:44+00:00",
+  "generated": "2026-12-11T15:57:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6828,11 +6828,11 @@ window.CM_WO_DATA = {
       "system": "LV108.OC.GL (Glass / Стекла)",
       "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
       "descr": "Мотор стеклоочистителя вышел из строя",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
-      "wo": null
+      "wo": "WO-024664"
     },
     {
       "asset": "EX001",
@@ -6976,6 +6976,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024645"
+    },
+    {
+      "asset": "LV060",
+      "defect": "DD-00018455",
+      "raised": "2026-12-11",
+      "system": "LV060.DRS.PG (Power Generator / Генератор)",
+      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
+      "descr": "Нет зарядки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-024661"
     },
     {
       "asset": "DR008",
@@ -7355,6 +7368,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK085",
+      "defect": "DD-00018461",
+      "raised": "2026-12-11",
+      "system": "TK085.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Кабина лонжерон трещины сварочные работы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024666"
+    },
+    {
+      "asset": "TK127",
+      "defect": "DD-00018460",
+      "raised": "2026-12-11",
+      "system": "TK127.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "P2 ДВС потеря мощности. Диагностика ДВС. Датчик наддува ТРК замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024665"
+    },
+    {
       "asset": "TK043",
       "defect": "DD-00018453",
       "raised": "2026-12-11",
@@ -7366,19 +7405,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024660"
-    },
-    {
-      "asset": "LV060",
-      "defect": "DD-00018455",
-      "raised": "2026-12-11",
-      "system": "LV060.DRS.PG (Power Generator / Генератор)",
-      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
-      "descr": "Нет зарядки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
-      "wo": "WO-024661"
     },
     {
       "asset": "TK167",
@@ -22188,6 +22214,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK006",
+      "defect": "DD-00017251",
+      "raised": "2026-11-21",
+      "system": "TK006.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Передняя левая тупица периодический хруст",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023433"
+    },
+    {
       "asset": "DR007",
       "defect": "DD-00017235",
       "raised": "2026-11-21",
@@ -22225,19 +22264,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023022"
-    },
-    {
-      "asset": "TK006",
-      "defect": "DD-00017251",
-      "raised": "2026-11-21",
-      "system": "TK006.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Передняя левая тупица периодический хруст",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-023433"
     },
     {
       "asset": "CN014",
@@ -55702,6 +55728,19 @@ window.CM_WO_DATA = {
       "wo": "WO-019018"
     },
     {
+      "asset": "DZ014",
+      "defect": "DD-00013953",
+      "raised": "2026-10-03",
+      "system": "DZ014.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь жидкости из патрубка системы охлаждения ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-019029"
+    },
+    {
       "asset": "TK154",
       "defect": "DD-00013950",
       "raised": "2026-10-03",
@@ -55804,19 +55843,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": null
-    },
-    {
-      "asset": "DZ014",
-      "defect": "DD-00013953",
-      "raised": "2026-10-03",
-      "system": "DZ014.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь жидкости из патрубка системы охлаждения ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-019029"
     },
     {
       "asset": "DZ008",
@@ -56600,32 +56626,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ014",
-      "defect": "DD-00013071",
-      "raised": "2026-09-21",
-      "system": "DZ014.ELS (Electrical System / Электросистема)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Отсутсвует облицовка щитка приборов",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
-      "asset": "DZ014",
-      "defect": "DD-00013072",
-      "raised": "2026-09-21",
-      "system": "DZ014.OC (Operator Cab / Кабина оператора)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Отсутсуют резиновое покрытие пола кабины",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
-      "asset": "DZ014",
       "defect": "DD-00013073",
       "raised": "2026-09-21",
       "system": "DZ014.CH (Structure & Chassis / Рама и конструкция)",
@@ -56649,6 +56649,32 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-019636"
+    },
+    {
+      "asset": "DZ014",
+      "defect": "DD-00013071",
+      "raised": "2026-09-21",
+      "system": "DZ014.ELS (Electrical System / Электросистема)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Отсутсвует облицовка щитка приборов",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": null
+    },
+    {
+      "asset": "DZ014",
+      "defect": "DD-00013072",
+      "raised": "2026-09-21",
+      "system": "DZ014.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Отсутсуют резиновое покрытие пола кабины",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": null
     },
     {
       "asset": "GR012",
