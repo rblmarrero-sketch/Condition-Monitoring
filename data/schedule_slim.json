@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T01:33:10+00:00",
+  "generated": "2026-12-11T01:52:54+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -10702,6 +10702,22 @@
       "x": "Ремонт/диагностика отопителя кабины"
     },
     {
+      "d": "DD-00018435",
+      "u": "WE004",
+      "s": "WE004.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-11",
+      "x": "Отогрев, запуск ДВС"
+    },
+    {
+      "d": "EB-00000112",
+      "u": "CN020",
+      "s": null,
+      "p": "P1",
+      "r": "2026-12-11",
+      "x": "Inspection and defect assessment of the crane component of a mobile crane"
+    },
+    {
       "d": "DD-00018399",
       "u": "BS005",
       "s": "BS005.SS.SP (Steering Pump / Насос рулевого управления)",
@@ -10716,14 +10732,6 @@
       "p": "P2",
       "r": "2026-12-11",
       "x": "Замена стартера"
-    },
-    {
-      "d": "EB-00000112",
-      "u": "CN020",
-      "s": null,
-      "p": "P1",
-      "r": "2026-12-11",
-      "x": "Inspection and defect assessment of the crane component of a mobile crane"
     },
     {
       "d": "DD-00018433",
