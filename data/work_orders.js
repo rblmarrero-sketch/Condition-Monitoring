@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T18:02:51+00:00",
+  "generated": "2026-12-11T18:17:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6854,7 +6854,7 @@ window.CM_WO_DATA = {
       "system": "LV108.OC.GL (Glass / Стекла)",
       "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
       "descr": "Мотор стеклоочистителя вышел из строя",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
@@ -7067,6 +7067,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024669"
+    },
+    {
+      "asset": "DZ009",
+      "defect": "DD-00018470",
+      "raised": "2026-12-11",
+      "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Защиты на платформе рыхлителя сварочные работы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024674"
     },
     {
       "asset": "DR008",
