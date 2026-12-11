@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T06:40:33+00:00",
+  "generated": "2026-12-11T07:07:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6874,6 +6874,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024635"
     },
     {
+      "asset": "EX022",
+      "defect": "DD-00018436",
+      "raised": "2026-12-11",
+      "system": "EX022.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024645"
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00018395",
       "raised": "2026-12-11",
@@ -7327,19 +7340,6 @@ window.CM_WO_DATA = {
       "by": "Rickie Marrero",
       "regBy": "Rickie Marrero",
       "wo": "WO-024642"
-    },
-    {
-      "asset": "EX022",
-      "defect": "DD-00018436",
-      "raised": "2026-12-11",
-      "system": "EX022.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024645"
     },
     {
       "asset": "WE004",
@@ -8421,6 +8421,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024424"
     },
     {
+      "asset": "TK035",
+      "defect": "DD-00018327",
+      "raised": "2026-12-09",
+      "system": "TK035.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Клапанная крышка утечка масла. Замена прокладок",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024555"
+    },
+    {
       "asset": "EX005",
       "defect": "DD-00018298",
       "raised": "2026-12-09",
@@ -8965,19 +8978,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024557"
-    },
-    {
-      "asset": "TK035",
-      "defect": "DD-00018327",
-      "raised": "2026-12-09",
-      "system": "TK035.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Клапанная крышка утечка масла. Замена прокладок",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024555"
     },
     {
       "asset": "EX010",
