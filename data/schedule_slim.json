@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T04:04:20+00:00",
+  "generated": "2026-12-11T04:14:41+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -1107,6 +1107,24 @@
       "wo": "WO-023823",
       "equip": "EX022",
       "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-20",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-20",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024517",
+      "equip": "GR010",
+      "cls": "GRD",
       "comp": "",
       "desc": "250h service",
       "priority": "P3 Planned (PM)",
@@ -30050,6 +30068,14 @@
       "p": "P4",
       "r": "2026-12-11",
       "x": "Течь правой секции радиатора."
+    },
+    {
+      "d": "DD-00018441",
+      "u": "DZ018",
+      "s": "DZ018.CH (Structure & Chassis / Рама и конструкция)",
+      "p": "P4",
+      "r": "2026-12-11",
+      "x": "Пыльник левого пальца балансирной балки вышел из посадочного места."
     },
     {
       "d": "DD-00018439",

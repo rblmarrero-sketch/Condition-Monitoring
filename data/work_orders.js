@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T04:04:20+00:00",
+  "generated": "2026-12-11T04:14:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -443,13 +443,13 @@ window.CM_WO_DATA = {
     "regBy": "Contact person initiator WR"
   },
   "cmDateFrom": {
-    "raised": 243,
+    "raised": 244,
     "detected": 0,
     "planStart": 0
   },
   "cmCauseFrom": {
     "wo": 151,
-    "wr": 92,
+    "wr": 93,
     "cert": 0,
     "none": 0
   },
@@ -505,6 +505,32 @@ window.CM_WO_DATA = {
       "cause": "Поврежден прокладки",
       "causeFrom": "wr",
       "descr": "Течь правой секции радиатора.",
+      "status": "Registered",
+      "by": "Slam",
+      "byFull": "Slam Taganov",
+      "regBy": "Таганов Слам Джумамуратович",
+      "raisedBy": "ГДК Баимская",
+      "woNumber": null,
+      "maintType": null,
+      "planned": false
+    },
+    {
+      "date": "2026-12-11",
+      "dateFrom": "raised",
+      "raised": "2026-12-11",
+      "detected": "2026-12-11",
+      "planStart": null,
+      "closed": null,
+      "asset": "DZ018",
+      "defect": "DD-00018441",
+      "requestNo": "DD-00018441",
+      "eqType": "DOZER, TRACK TYPE",
+      "system": "DZ018.CH (Structure & Chassis / Рама и конструкция)",
+      "priority": "P4 Planned (Repair)",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "cause": "Поврежден уплотнения",
+      "causeFrom": "wr",
+      "descr": "Пыльник левого пальца балансирной балки вышел из посадочного места.",
       "status": "Registered",
       "by": "Slam",
       "byFull": "Slam Taganov",
@@ -135621,6 +135647,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-08-28",
       "actualStartDt": "2026-08-28T07:00:00",
       "actualEnd": "2026-08-28"
+    },
+    {
+      "equip": "GR010",
+      "cls": "GRD",
+      "woNumber": "WO-024517",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-20",
+      "planStartDt": "2026-12-20T07:00:00",
+      "planEnd": "2026-12-20",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "GR011",
