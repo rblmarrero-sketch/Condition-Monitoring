@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T03:39:08+00:00",
+  "generated": "2026-12-11T04:00:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6952,6 +6952,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024628"
     },
     {
+      "asset": "LV088",
+      "defect": "DD-00018439",
+      "raised": "2026-12-11",
+      "system": "LV088.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Пробуксовка сцепления.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00018391",
       "raised": "2026-12-11",
@@ -7001,6 +7014,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX022",
+      "defect": "DD-00018440",
+      "raised": "2026-12-11",
+      "system": "EX022.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена адаптеров коронок ковша",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -7173,6 +7199,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024646"
     },
     {
+      "asset": "CN020",
+      "defect": "EB-00000112",
+      "raised": "2026-12-11",
+      "system": null,
+      "defectType": null,
+      "descr": "Inspection and defect assessment of the crane component of a mobile crane",
+      "status": "Elimination scheduled",
+      "priority": "P1 Breakdown",
+      "by": "Rickie Marrero",
+      "regBy": "Rickie Marrero",
+      "wo": "WO-024642"
+    },
+    {
       "asset": "EX022",
       "defect": "DD-00018436",
       "raised": "2026-12-11",
@@ -7197,19 +7236,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024644"
-    },
-    {
-      "asset": "CN020",
-      "defect": "EB-00000112",
-      "raised": "2026-12-11",
-      "system": null,
-      "defectType": null,
-      "descr": "Inspection and defect assessment of the crane component of a mobile crane",
-      "status": "Elimination scheduled",
-      "priority": "P1 Breakdown",
-      "by": "Rickie Marrero",
-      "regBy": "Rickie Marrero",
-      "wo": "WO-024642"
     },
     {
       "asset": "BS005",
@@ -7667,19 +7693,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK006",
-      "defect": "DD-00018352",
-      "raised": "2026-12-10",
-      "system": "TK006.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена ступицы передняя левая",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": null
-    },
-    {
       "asset": "TK103",
       "defect": "DD-00018355",
       "raised": "2026-12-10",
@@ -7738,19 +7751,6 @@ window.CM_WO_DATA = {
       "system": "EX011.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь масла из под заливной горловины ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "LD008",
-      "defect": "DD-00018324",
-      "raised": "2026-12-10",
-      "system": "LD008.WE.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена подрезных ножей, подъедает адаптеры (ножи приварены, не на болтах)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
@@ -7886,6 +7886,32 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
+    },
+    {
+      "asset": "TK006",
+      "defect": "DD-00018352",
+      "raised": "2026-12-10",
+      "system": "TK006.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена ступицы передняя левая",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-024575"
+    },
+    {
+      "asset": "LD008",
+      "defect": "DD-00018324",
+      "raised": "2026-12-10",
+      "system": "LD008.WE.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется замена подрезных ножей, подъедает адаптеры (ножи приварены, не на болтах)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024647"
     },
     {
       "asset": "TK114",
@@ -8707,19 +8733,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK127",
-      "defect": "DD-00018279",
-      "raised": "2026-12-09",
-      "system": "TK127.OC.SE (Seat / Сиденье)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Ремонт сиденья",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "EX010",
       "defect": "DD-00018259",
       "raised": "2026-12-09",
@@ -8783,6 +8796,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": null
+    },
+    {
+      "asset": "TK127",
+      "defect": "DD-00018279",
+      "raised": "2026-12-09",
+      "system": "TK127.OC.SE (Seat / Сиденье)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт сиденья",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024648"
     },
     {
       "asset": "TK047",
@@ -9643,6 +9669,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX009",
+      "defect": "DD-00018210",
+      "raised": "2026-12-08",
+      "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла в районе поворотного редуктора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024319"
+    },
+    {
       "asset": "TK110",
       "defect": "DD-00018220",
       "raised": "2026-12-08",
@@ -9680,19 +9719,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024333"
-    },
-    {
-      "asset": "EX009",
-      "defect": "DD-00018210",
-      "raised": "2026-12-08",
-      "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла в районе поворотного редуктора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024319"
     },
     {
       "asset": "GR004",
@@ -59759,11 +59785,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009554",
+      "defect": "DD-00009555",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": null,
+      "defectType": "1.10 Rupture / Burst / Разрыв",
+      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -59772,11 +59798,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009555",
+      "defect": "DD-00009554",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "1.10 Rupture / Burst / Разрыв",
-      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": null,
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -145340,6 +145366,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-08-31",
       "actualStartDt": "2026-08-31T22:00:00",
       "actualEnd": "2026-09-01"
+    },
+    {
+      "equip": "LS001",
+      "cls": "GEN",
+      "woNumber": "WO-024515",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-19",
+      "planStartDt": "2026-12-19T07:00:00",
+      "planEnd": "2026-12-19",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "LS002",
