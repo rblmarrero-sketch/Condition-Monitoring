@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T00:27:56+00:00",
+  "generated": "2026-12-11T00:48:35+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -10684,6 +10684,14 @@
       "p": "P2",
       "r": "2026-12-11",
       "x": "Ремонт отопителя кабины"
+    },
+    {
+      "d": "EB-00000112",
+      "u": "CN020",
+      "s": null,
+      "p": "P1",
+      "r": "2026-12-11",
+      "x": "Inspection and defect assessment of the crane component of a mobile crane"
     },
     {
       "d": "DD-00018394",
