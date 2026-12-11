@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T10:10:52+00:00",
+  "generated": "2026-12-11T10:17:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7056,19 +7056,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DR008",
-      "defect": "DD-00018430",
-      "raised": "2026-12-11",
-      "system": "DR008.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Ремонт отопителя кабины",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "RB006",
       "defect": "DD-00018438",
       "raised": "2026-12-11",
@@ -7275,6 +7262,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "DR008",
+      "defect": "DD-00018430",
+      "raised": "2026-12-11",
+      "system": "DR008.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт отопителя кабины",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024634"
     },
     {
       "asset": "DZ019",
@@ -10553,6 +10553,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024238"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00018076",
+      "raised": "2026-12-06",
+      "system": "EX005.DRS.COO.THS (Thermostat / Термостат)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "греется ДВС",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024202"
+    },
+    {
       "asset": "DZ002",
       "defect": "DD-00018109",
       "raised": "2026-12-06",
@@ -11396,19 +11409,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024326"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00018076",
-      "raised": "2026-12-06",
-      "system": "EX005.DRS.COO.THS (Thermostat / Термостат)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "греется ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024202"
     },
     {
       "asset": "DZ019",
