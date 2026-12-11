@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T17:32:59+00:00",
+  "generated": "2026-12-11T17:47:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6848,6 +6848,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024670"
     },
     {
+      "asset": "LV108",
+      "defect": "DD-00018459",
+      "raised": "2026-12-12",
+      "system": "LV108.OC.GL (Glass / Стекла)",
+      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
+      "descr": "Мотор стеклоочистителя вышел из строя",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-024664"
+    },
+    {
+      "asset": "LD003",
+      "defect": "DD-00018468",
+      "raised": "2026-12-12",
+      "system": "LD003.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена фена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024672"
+    },
+    {
       "asset": "EX015",
       "defect": "DD-00018456",
       "raised": "2026-12-12",
@@ -6872,19 +6898,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
-    },
-    {
-      "asset": "LV108",
-      "defect": "DD-00018459",
-      "raised": "2026-12-12",
-      "system": "LV108.OC.GL (Glass / Стекла)",
-      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
-      "descr": "Мотор стеклоочистителя вышел из строя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
-      "wo": "WO-024664"
     },
     {
       "asset": "EX001",
@@ -7431,6 +7444,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "TK031",
+      "defect": "DD-00018469",
+      "raised": "2026-12-11",
+      "system": "TK031.DRS.CLU (Clutch / Сцепление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Cцепление отсутствует (жесткая педаль)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024673"
     },
     {
       "asset": "TK037",
@@ -55390,19 +55416,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK162",
-      "defect": "DD-00014083",
-      "raised": "2026-10-05",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с РК",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "GR001",
       "defect": "DD-00014145",
       "raised": "2026-10-05",
@@ -55656,6 +55669,19 @@ window.CM_WO_DATA = {
       "system": "LV158.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Требуется замена нижних и верхних шаровых опор, замена втулок и стоек стабилизатора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "TK162",
+      "defect": "DD-00014083",
+      "raised": "2026-10-05",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с РК",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -60135,6 +60161,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CR001",
+      "defect": "DD-00009554",
+      "raised": "2026-07-24",
+      "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Rinat Musaferov",
+      "regBy": "Мусаферов Ринат Искакович",
+      "wo": null
+    },
+    {
       "asset": "CN004.CH",
       "defect": "EB-00000070",
       "raised": "2026-07-24",
@@ -60154,19 +60193,6 @@ window.CM_WO_DATA = {
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
       "defectType": "1.10 Rupture / Burst / Разрыв",
       "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Rinat Musaferov",
-      "regBy": "Мусаферов Ринат Искакович",
-      "wo": null
-    },
-    {
-      "asset": "CR001",
-      "defect": "DD-00009554",
-      "raised": "2026-07-24",
-      "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": null,
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
