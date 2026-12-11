@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T22:39:38+00:00",
+  "generated": "2026-12-11T22:53:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6872,6 +6872,84 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024672"
+    },
+    {
+      "asset": "EX025",
+      "defect": "DD-00018488",
+      "raised": "2026-12-12",
+      "system": "EX025.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещина правого сигмента приводной звезды",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX025",
+      "defect": "DD-00018487",
+      "raised": "2026-12-12",
+      "system": "EX025.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещина в гусеничном траке",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX021",
+      "defect": "DD-00018490",
+      "raised": "2026-12-12",
+      "system": "EX021.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ опорных катков",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX022",
+      "defect": "DD-00018489",
+      "raised": "2026-12-12",
+      "system": "EX022.DRS.ENG.EXS Exhaust System / Система выпуска",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Отсутсвуют два болта крепления поддона ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX012",
+      "defect": "DD-00018486",
+      "raised": "2026-12-12",
+      "system": "EX012.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется замена шлангов смазки (рукоять-ковш/трапеции)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX015",
+      "defect": "DD-00018485",
+      "raised": "2026-12-12",
+      "system": "EX015.HS.CV.CVL Main Control Valve LH / Гидрораспределитель левый",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Постороний шум соленоида хода",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
     },
     {
       "asset": "EX010",
@@ -54766,19 +54844,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD010",
-      "defect": "DD-00014573",
-      "raised": "2026-10-11",
-      "system": "CD010  SR26-C5 SHANTUI",
-      "defectType": "2.03 Fatigue / Усталость материала",
-      "descr": "Разрушение (разрыв) резинометаллических амортизаторов подвески вальца",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Kuznetsov",
-      "regBy": "Кузнецов Александр Андреевич",
-      "wo": null
-    },
-    {
       "asset": "HX019",
       "defect": "DD-00014530",
       "raised": "2026-10-11",
@@ -54789,6 +54854,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "CD010",
+      "defect": "DD-00014573",
+      "raised": "2026-10-11",
+      "system": "CD010  SR26-C5 SHANTUI",
+      "defectType": "2.03 Fatigue / Усталость материала",
+      "descr": "Разрушение (разрыв) резинометаллических амортизаторов подвески вальца",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Kuznetsov",
+      "regBy": "Кузнецов Александр Андреевич",
       "wo": null
     },
     {
@@ -59239,6 +59317,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK010",
+      "defect": "DD-00010485",
+      "raised": "2026-08-09",
+      "system": "TK010.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь радиатора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "TK010",
       "defect": "DD-00010489",
       "raised": "2026-08-09",
       "system": "TK010.CH.HS (Hydraulic System / Гидравлическая система)",
@@ -59257,19 +59348,6 @@ window.CM_WO_DATA = {
       "system": "TK010.CH.SU (Suspension / Подвеска)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Износ передних амортизаторов",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "TK010",
-      "defect": "DD-00010485",
-      "raised": "2026-08-09",
-      "system": "TK010.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь радиатора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -82744,6 +82822,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-25",
       "actualStartDt": "2026-11-25T16:00:00",
       "actualEnd": "2026-11-25"
+    },
+    {
+      "equip": "CD003",
+      "cls": "GEN",
+      "woNumber": "WO-024537",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "1000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-20",
+      "planStartDt": "2026-12-20T07:00:00",
+      "planEnd": "2026-12-20",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "CD004",
@@ -115992,6 +116089,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-11-18"
     },
     {
+      "equip": "EX019",
+      "cls": "EXC",
+      "woNumber": "WO-024533",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-17",
+      "planStartDt": "2026-12-17T07:00:00",
+      "planEnd": "2026-12-17",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "EX020",
       "cls": "EXC",
       "woNumber": null,
@@ -124095,6 +124211,25 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-08",
       "planStartDt": "2026-12-08T00:00:00",
       "planEnd": "2026-12-08",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "GE031",
+      "cls": "GEN",
+      "woNumber": "WO-024534",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-19",
+      "planStartDt": "2026-12-19T07:00:00",
+      "planEnd": "2026-12-19",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -149091,6 +149226,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-02",
       "actualStartDt": "2026-12-02T19:00:00",
       "actualEnd": "2026-12-02"
+    },
+    {
+      "equip": "LS041",
+      "cls": "GEN",
+      "woNumber": "WO-024531",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-17",
+      "planStartDt": "2026-12-17T07:00:00",
+      "planEnd": "2026-12-17",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "LS043",

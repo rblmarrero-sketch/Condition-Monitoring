@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T22:39:38+00:00",
+  "generated": "2026-12-11T22:53:09+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -1096,6 +1096,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024537",
+      "equip": "CD003",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "1000h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-20",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-20",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024582",
       "equip": "DZ007",
       "cls": "DOZ",
@@ -1332,6 +1350,24 @@
     {
       "wo": "WO-022825",
       "equip": "GE012",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-19",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-19",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024534",
+      "equip": "GE031",
       "cls": "GEN",
       "comp": "",
       "desc": "250h service",
@@ -1618,9 +1654,45 @@
       "completed": ""
     },
     {
+      "wo": "WO-024533",
+      "equip": "EX019",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-17",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-022127",
       "equip": "GR008",
       "cls": "GRD",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-17",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024531",
+      "equip": "LS041",
+      "cls": "GEN",
       "comp": "",
       "desc": "250h service",
       "priority": "P3 Planned (PM)",
@@ -30454,6 +30526,54 @@
       "p": "P2",
       "r": "2026-10-12",
       "x": "Не исправна система пылеподавления"
+    },
+    {
+      "d": "DD-00018488",
+      "u": "EX025",
+      "s": "EX025.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-12-12",
+      "x": "Трещина правого сигмента приводной звезды"
+    },
+    {
+      "d": "DD-00018487",
+      "u": "EX025",
+      "s": "EX025.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-12-12",
+      "x": "Трещина в гусеничном траке"
+    },
+    {
+      "d": "DD-00018490",
+      "u": "EX021",
+      "s": "EX021.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-12-12",
+      "x": "Износ опорных катков"
+    },
+    {
+      "d": "DD-00018489",
+      "u": "EX022",
+      "s": "EX022.DRS.ENG.EXS Exhaust System / Система выпуска",
+      "p": "P4",
+      "r": "2026-12-12",
+      "x": "Отсутсвуют два болта крепления поддона ДВС"
+    },
+    {
+      "d": "DD-00018486",
+      "u": "EX012",
+      "s": "EX012.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "p": "P4",
+      "r": "2026-12-12",
+      "x": "Требуется замена шлангов смазки (рукоять-ковш/трапеции)"
+    },
+    {
+      "d": "DD-00018485",
+      "u": "EX015",
+      "s": "EX015.HS.CV.CVL Main Control Valve LH / Гидрораспределитель левый",
+      "p": "P4",
+      "r": "2026-12-12",
+      "x": "Постороний шум соленоида хода"
     },
     {
       "d": "DD-00018484",
