@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T18:37:54+00:00",
+  "generated": "2026-12-11T18:52:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6900,6 +6900,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ014",
+      "defect": "DD-00018472",
+      "raised": "2026-12-12",
+      "system": "DZ014.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Защита привода бортового редуктора сварочные работы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024676"
+    },
+    {
+      "asset": "DZ019",
+      "defect": "DD-00018471",
+      "raised": "2026-12-12",
+      "system": "DZ019.CH.BL (Blade / Отвал)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Огневые работы срез болтов ножей отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024675"
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00018412",
       "raised": "2026-12-11",
@@ -7261,6 +7287,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00018473",
+      "raised": "2026-12-11",
+      "system": "TK092.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Подъём кузова неисправен. Распределитель утечка",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -60174,19 +60213,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CR001",
-      "defect": "DD-00009554",
-      "raised": "2026-07-24",
-      "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Rinat Musaferov",
-      "regBy": "Мусаферов Ринат Искакович",
-      "wo": null
-    },
-    {
       "asset": "CN004.CH",
       "defect": "EB-00000070",
       "raised": "2026-07-24",
@@ -60197,6 +60223,19 @@ window.CM_WO_DATA = {
       "priority": "P1 Breakdown",
       "by": "Temir Marochko",
       "regBy": "Temir Marochko",
+      "wo": null
+    },
+    {
+      "asset": "CR001",
+      "defect": "DD-00009554",
+      "raised": "2026-07-24",
+      "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Rinat Musaferov",
+      "regBy": "Мусаферов Ринат Искакович",
       "wo": null
     },
     {
@@ -112200,7 +112239,7 @@ window.CM_WO_DATA = {
       "open": false,
       "planStart": "2026-11-11",
       "planStartDt": "2026-11-11T00:00:00",
-      "planEnd": "2026-11-11",
+      "planEnd": "2026-11-12",
       "actualStart": "2026-11-11",
       "actualStartDt": "2026-11-11T07:00:00",
       "actualEnd": "2026-11-11"
@@ -112219,7 +112258,7 @@ window.CM_WO_DATA = {
       "open": false,
       "planStart": "2026-11-11",
       "planStartDt": "2026-11-11T00:00:00",
-      "planEnd": "2026-11-12",
+      "planEnd": "2026-11-11",
       "actualStart": "2026-11-11",
       "actualStartDt": "2026-11-11T07:00:00",
       "actualEnd": "2026-11-11"
