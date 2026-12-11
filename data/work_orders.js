@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T01:03:02+00:00",
+  "generated": "2026-12-11T01:17:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7004,19 +7004,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CN020",
-      "defect": "EB-00000112",
-      "raised": "2026-12-11",
-      "system": null,
-      "defectType": null,
-      "descr": "Inspection and defect assessment of the crane component of a mobile crane",
-      "status": "Registered",
-      "priority": "P1 Breakdown",
-      "by": "Rickie Marrero",
-      "regBy": "Rickie Marrero",
-      "wo": null
-    },
-    {
       "asset": "TK032",
       "defect": "DD-00018394",
       "raised": "2026-12-11",
@@ -7186,6 +7173,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024638"
     },
     {
+      "asset": "CN020",
+      "defect": "EB-00000112",
+      "raised": "2026-12-11",
+      "system": null,
+      "defectType": null,
+      "descr": "Inspection and defect assessment of the crane component of a mobile crane",
+      "status": "Elimination scheduled",
+      "priority": "P1 Breakdown",
+      "by": "Rickie Marrero",
+      "regBy": "Rickie Marrero",
+      "wo": "WO-024642"
+    },
+    {
       "asset": "TK108",
       "defect": "DD-00018433",
       "raised": "2026-12-11",
@@ -7262,6 +7262,71 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024577"
+    },
+    {
+      "asset": "CN008",
+      "defect": "DD-00018370",
+      "raised": "2026-12-10",
+      "system": "CN008.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой части автокрана",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024597"
+    },
+    {
+      "asset": "CN023",
+      "defect": "DD-00018373",
+      "raised": "2026-12-10",
+      "system": "CN023.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой части автокрана",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024601"
+    },
+    {
+      "asset": "CN020",
+      "defect": "DD-00018372",
+      "raised": "2026-12-10",
+      "system": "CN020.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой части автокрана",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024599"
+    },
+    {
+      "asset": "CN013",
+      "defect": "DD-00018371",
+      "raised": "2026-12-10",
+      "system": "CN013.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой части автокрана",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024598"
+    },
+    {
+      "asset": "CN002",
+      "defect": "DD-00018369",
+      "raised": "2026-12-10",
+      "system": "CN002.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Инспекция и дефектовка крановой и механической части автокрана",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024596"
     },
     {
       "asset": "EX010",
@@ -7797,19 +7862,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024602"
     },
     {
-      "asset": "CN008",
-      "defect": "DD-00018370",
-      "raised": "2026-12-10",
-      "system": "CN008.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Инспекция и дефектовка крановой части автокрана",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-024597"
-    },
-    {
       "asset": "DZ018",
       "defect": "DD-00018356",
       "raised": "2026-12-10",
@@ -7875,19 +7927,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024589"
     },
     {
-      "asset": "CN023",
-      "defect": "DD-00018373",
-      "raised": "2026-12-10",
-      "system": "CN023.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Инспекция и дефектовка крановой части автокрана",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-024601"
-    },
-    {
       "asset": "CD004",
       "defect": "DD-00018374",
       "raised": "2026-12-10",
@@ -7912,32 +7951,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024595"
-    },
-    {
-      "asset": "CN020",
-      "defect": "DD-00018372",
-      "raised": "2026-12-10",
-      "system": "CN020.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Инспекция и дефектовка крановой части автокрана",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-024599"
-    },
-    {
-      "asset": "CN013",
-      "defect": "DD-00018371",
-      "raised": "2026-12-10",
-      "system": "CN013.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Инспекция и дефектовка крановой части автокрана",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-024598"
     },
     {
       "asset": "EX003",
@@ -8016,19 +8029,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024590"
-    },
-    {
-      "asset": "CN002",
-      "defect": "DD-00018369",
-      "raised": "2026-12-10",
-      "system": "CN002.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Инспекция и дефектовка крановой и механической части автокрана",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-024596"
     },
     {
       "asset": "TR002",
@@ -59707,11 +59707,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009555",
+      "defect": "DD-00009554",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "1.10 Rupture / Burst / Разрыв",
-      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": null,
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -59720,11 +59720,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009554",
+      "defect": "DD-00009555",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": null,
+      "defectType": "1.10 Rupture / Burst / Разрыв",
+      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
