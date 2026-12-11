@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T01:52:54+00:00",
+  "generated": "2026-12-11T02:29:38+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -255,6 +255,17 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "TK002": [
+      {
+        "wo": "WO-024509",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-20",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "TK003": [
       {
         "wo": "WO-018002",
@@ -286,6 +297,31 @@
           "TB"
         ],
         "plan": "2025-06-02",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024508",
+        "hours": 4000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP",
+          "TB"
+        ],
+        "plan": "2026-12-16",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK005": [
+      {
+        "wo": "WO-024507",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP"
+        ],
+        "plan": "2026-12-14",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1104,6 +1140,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024509",
+      "equip": "TK002",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-20",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-20",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023863",
       "equip": "TK104",
       "cls": "AT",
@@ -1608,6 +1662,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024508",
+      "equip": "TK004",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-16",
+      "type": "4000 Hours service Planned",
+      "hours": 4000,
+      "plan": "2026-12-16",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023856",
       "equip": "TK107",
       "cls": "AT",
@@ -2013,6 +2085,24 @@
       "raised": "2026-12-14",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-14",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024507",
+      "equip": "TK005",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-14",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
       "plan": "2026-12-14",
       "status": "Elimination scheduled",
       "request": "",
@@ -10702,6 +10792,22 @@
       "x": "Ремонт/диагностика отопителя кабины"
     },
     {
+      "d": "DD-00018437",
+      "u": "BS007",
+      "s": "BS007.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-11",
+      "x": "Замена ремня генератора"
+    },
+    {
+      "d": "DD-00018436",
+      "u": "EX022",
+      "s": "EX022.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-11",
+      "x": "Сварочные работы ковша"
+    },
+    {
       "d": "DD-00018435",
       "u": "WE004",
       "s": "WE004.DRS.ENG (Engine / Двигатель)",
@@ -11910,6 +12016,14 @@
       "x": "Износ подшипника натяжителя генератора"
     },
     {
+      "d": "DD-00018109",
+      "u": "DZ002",
+      "s": "DZ002.ELS (Electrical System / Электросистема)",
+      "p": "P2",
+      "r": "2026-12-06",
+      "x": "не работает освещение подсветка приборов"
+    },
+    {
       "d": "DD-00018077",
       "u": "CN012",
       "s": "CN012.OC.HE (Heating / Отопление)",
@@ -12252,14 +12366,6 @@
       "p": "P2",
       "r": "2026-12-06",
       "x": "Требуется замена коронки"
-    },
-    {
-      "d": "DD-00018109",
-      "u": "DZ002",
-      "s": "DZ002.ELS (Electrical System / Электросистема)",
-      "p": "P2",
-      "r": "2026-12-06",
-      "x": "не работает освещение подсветка приборов"
     },
     {
       "d": "DD-00018074",
