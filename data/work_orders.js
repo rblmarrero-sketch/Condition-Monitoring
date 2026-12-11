@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T10:47:48+00:00",
+  "generated": "2026-12-11T11:02:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6874,6 +6874,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024633"
     },
     {
+      "asset": "DR008",
+      "defect": "DD-00018430",
+      "raised": "2026-12-11",
+      "system": "DR008.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт отопителя кабины",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024634"
+    },
+    {
       "asset": "DZ014",
       "defect": "DD-00018431",
       "raised": "2026-12-11",
@@ -7262,19 +7275,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
-    },
-    {
-      "asset": "DR008",
-      "defect": "DD-00018430",
-      "raised": "2026-12-11",
-      "system": "DR008.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Ремонт отопителя кабины",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024634"
     },
     {
       "asset": "DZ019",
