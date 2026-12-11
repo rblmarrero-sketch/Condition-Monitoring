@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T07:38:36+00:00",
+  "generated": "2026-12-11T08:12:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7262,6 +7262,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "DZ019",
+      "defect": "DD-00018449",
+      "raised": "2026-12-11",
+      "system": "DZ019.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена ножей отвала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024656"
     },
     {
       "asset": "DZ019",
@@ -15715,11 +15728,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CN013",
-      "defect": "DD-00017755",
+      "defect": "DD-00017753",
       "raised": "2026-11-30",
       "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Самопроизвольное подруливание задней оси",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь сальника аутригера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -15728,11 +15741,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CN013",
-      "defect": "DD-00017753",
+      "defect": "DD-00017755",
       "raised": "2026-11-30",
       "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь сальника аутригера",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Самопроизвольное подруливание задней оси",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
