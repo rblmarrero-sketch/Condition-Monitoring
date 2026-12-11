@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T14:02:54+00:00",
+  "generated": "2026-12-11T14:17:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7316,19 +7316,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV060",
-      "defect": "DD-00018455",
-      "raised": "2026-12-11",
-      "system": "LV060.DRS.PG (Power Generator / Генератор)",
-      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
-      "descr": "Нет зарядки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
-      "wo": "WO-024661"
-    },
-    {
       "asset": "TK043",
       "defect": "DD-00018453",
       "raised": "2026-12-11",
@@ -7340,6 +7327,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024660"
+    },
+    {
+      "asset": "LV060",
+      "defect": "DD-00018455",
+      "raised": "2026-12-11",
+      "system": "LV060.DRS.PG (Power Generator / Генератор)",
+      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
+      "descr": "Нет зарядки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-024661"
     },
     {
       "asset": "EX010",
