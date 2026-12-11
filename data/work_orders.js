@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T08:58:02+00:00",
+  "generated": "2026-12-11T09:12:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -12776,6 +12776,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "FL008",
+      "defect": "DD-00018037",
+      "raised": "2026-12-04",
+      "system": "FL008.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
+      "descr": "Электрооборудование. Диагностика генератора. АКБ замена. Стоп-сигнал L ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024106"
+    },
+    {
       "asset": "CN001",
       "defect": "DD-00018069",
       "raised": "2026-12-04",
@@ -12826,19 +12839,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024064"
-    },
-    {
-      "asset": "FL008",
-      "defect": "DD-00018037",
-      "raised": "2026-12-04",
-      "system": "FL008.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
-      "descr": "Электрооборудование. Диагностика генератора. АКБ замена. Стоп-сигнал L ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024106"
     },
     {
       "asset": "CO009",
