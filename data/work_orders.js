@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T15:57:45+00:00",
+  "generated": "2026-12-11T16:49:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6809,6 +6809,32 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "TK003",
+      "defect": "DD-00018462",
+      "raised": "2026-12-12",
+      "system": "TK003.OC.MR (Multimedia / Radio / Мультимедиа / Радио)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Радиостанция ремонт. Пропадает питание рации",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024667"
+    },
+    {
+      "asset": "BS011",
+      "defect": "DD-00018463",
+      "raised": "2026-12-12",
+      "system": "BS011.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Освещение. Лампочки замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024668"
+    },
+    {
       "asset": "EX015",
       "defect": "DD-00018456",
       "raised": "2026-12-12",
@@ -6819,6 +6845,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "LV002",
+      "defect": "DD-00018465",
+      "raised": "2026-12-12",
+      "system": "LV002.DRS (Drive System / Система передачи)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт крестовины переднего карданного вала",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
@@ -6989,6 +7028,19 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-024661"
+    },
+    {
+      "asset": "TK091",
+      "defect": "DD-00018464",
+      "raised": "2026-12-11",
+      "system": "TK091.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Сигнализация. Сигнал заднего хода",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024669"
     },
     {
       "asset": "DR008",
@@ -7368,19 +7420,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK085",
-      "defect": "DD-00018461",
-      "raised": "2026-12-11",
-      "system": "TK085.OC (Operator Cab / Кабина оператора)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Кабина лонжерон трещины сварочные работы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024666"
-    },
-    {
       "asset": "TK127",
       "defect": "DD-00018460",
       "raised": "2026-12-11",
@@ -7394,17 +7433,17 @@ window.CM_WO_DATA = {
       "wo": "WO-024665"
     },
     {
-      "asset": "TK043",
-      "defect": "DD-00018453",
+      "asset": "TK085",
+      "defect": "DD-00018461",
       "raised": "2026-12-11",
-      "system": "TK043.DRS.ENG (Engine / Двигатель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "ТРК гофра прогорела. Шпилька левого колеса 3я ось излом замена",
+      "system": "TK085.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Кабина лонжерон трещины сварочные работы",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024660"
+      "wo": "WO-024666"
     },
     {
       "asset": "TK167",
@@ -7418,6 +7457,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024663"
+    },
+    {
+      "asset": "TK043",
+      "defect": "DD-00018453",
+      "raised": "2026-12-11",
+      "system": "TK043.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "ТРК гофра прогорела. Шпилька левого колеса 3я ось излом замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024660"
     },
     {
       "asset": "EX010",
@@ -8161,6 +8213,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK091",
+      "defect": "DD-00018348",
+      "raised": "2026-12-10",
+      "system": "TK091.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Блокировки мостов неисправны",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024571"
+    },
+    {
       "asset": "TK038",
       "defect": "DD-00018407",
       "raised": "2026-12-10",
@@ -8341,19 +8406,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024553"
-    },
-    {
-      "asset": "TK091",
-      "defect": "DD-00018348",
-      "raised": "2026-12-10",
-      "system": "TK091.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Блокировки мостов неисправны",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024571"
     },
     {
       "asset": "CN014",
@@ -13569,19 +13621,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK112",
-      "defect": "DD-00017901",
-      "raised": "2026-12-03",
-      "system": "TK112.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.15 Abnormal smoke / abnormal exhaust / Дымность / ненормальный выхлоп",
-      "descr": "Ревизия выхлопного тракта (газы проникают в кабину)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
       "asset": "EX003.CH",
       "defect": "EB-00000111",
       "raised": "2026-12-03",
@@ -13592,6 +13631,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
+      "asset": "TK112",
+      "defect": "DD-00017901",
+      "raised": "2026-12-03",
+      "system": "TK112.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.15 Abnormal smoke / abnormal exhaust / Дымность / ненормальный выхлоп",
+      "descr": "Ревизия выхлопного тракта (газы проникают в кабину)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -15065,11 +15117,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK091",
-      "defect": "DD-00017806",
+      "defect": "DD-00017807",
       "raised": "2026-12-01",
-      "system": "TK091.OC.CR (Cab ROPS / Защитный каркас ROPS)",
-      "defectType": "6.03 Structural crack / Трещина конструкции",
-      "descr": "Трщина бампера",
+      "system": "TK091.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Протяжка балансиров",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -15078,11 +15130,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK091",
-      "defect": "DD-00017807",
+      "defect": "DD-00017806",
       "raised": "2026-12-01",
-      "system": "TK091.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Протяжка балансиров",
+      "system": "TK091.OC.CR (Cab ROPS / Защитный каркас ROPS)",
+      "defectType": "6.03 Structural crack / Трещина конструкции",
+      "descr": "Трщина бампера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -55728,19 +55780,6 @@ window.CM_WO_DATA = {
       "wo": "WO-019018"
     },
     {
-      "asset": "DZ014",
-      "defect": "DD-00013953",
-      "raised": "2026-10-03",
-      "system": "DZ014.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь жидкости из патрубка системы охлаждения ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-019029"
-    },
-    {
       "asset": "TK154",
       "defect": "DD-00013950",
       "raised": "2026-10-03",
@@ -55843,6 +55882,19 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": null
+    },
+    {
+      "asset": "DZ014",
+      "defect": "DD-00013953",
+      "raised": "2026-10-03",
+      "system": "DZ014.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь жидкости из патрубка системы охлаждения ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-019029"
     },
     {
       "asset": "DZ008",
@@ -56626,32 +56678,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ014",
-      "defect": "DD-00013073",
-      "raised": "2026-09-21",
-      "system": "DZ014.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Отсутсвуют болты на защитных кожухах",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-019031"
-    },
-    {
-      "asset": "DZ014",
-      "defect": "DD-00013074",
-      "raised": "2026-09-21",
-      "system": "DZ014.OC.GL (Glass / Стекла)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Требуется замена заднего стекла",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-019636"
-    },
-    {
-      "asset": "DZ014",
       "defect": "DD-00013071",
       "raised": "2026-09-21",
       "system": "DZ014.ELS (Electrical System / Электросистема)",
@@ -56675,6 +56701,32 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": null
+    },
+    {
+      "asset": "DZ014",
+      "defect": "DD-00013074",
+      "raised": "2026-09-21",
+      "system": "DZ014.OC.GL (Glass / Стекла)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется замена заднего стекла",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-019636"
+    },
+    {
+      "asset": "DZ014",
+      "defect": "DD-00013073",
+      "raised": "2026-09-21",
+      "system": "DZ014.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Отсутсвуют болты на защитных кожухах",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-019031"
     },
     {
       "asset": "GR012",
@@ -59212,8 +59264,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59225,8 +59277,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -60071,11 +60123,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009554",
+      "defect": "DD-00009555",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": null,
+      "defectType": "1.10 Rupture / Burst / Разрыв",
+      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -60084,11 +60136,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009555",
+      "defect": "DD-00009554",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "1.10 Rupture / Burst / Разрыв",
-      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": null,
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -112083,7 +112135,7 @@ window.CM_WO_DATA = {
       "open": false,
       "planStart": "2026-11-11",
       "planStartDt": "2026-11-11T00:00:00",
-      "planEnd": "2026-11-12",
+      "planEnd": "2026-11-11",
       "actualStart": "2026-11-11",
       "actualStartDt": "2026-11-11T07:00:00",
       "actualEnd": "2026-11-11"
@@ -112102,7 +112154,7 @@ window.CM_WO_DATA = {
       "open": false,
       "planStart": "2026-11-11",
       "planStartDt": "2026-11-11T00:00:00",
-      "planEnd": "2026-11-11",
+      "planEnd": "2026-11-12",
       "actualStart": "2026-11-11",
       "actualStartDt": "2026-11-11T07:00:00",
       "actualEnd": "2026-11-11"
