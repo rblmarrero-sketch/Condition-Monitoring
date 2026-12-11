@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T23:07:53+00:00",
+  "generated": "2026-12-11T23:24:45+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -1348,6 +1348,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024539",
+      "equip": "FL001",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "1000h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-19",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-19",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-022825",
       "equip": "GE012",
       "cls": "GEN",
@@ -1663,6 +1681,24 @@
       "raised": "2026-12-17",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024538",
+      "equip": "GE058",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "2000h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-17",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
       "plan": "2026-12-17",
       "status": "Elimination scheduled",
       "request": "",
@@ -2014,6 +2050,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024540",
+      "equip": "CD006",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-15",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-15",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023832",
       "equip": "DZ004",
       "cls": "DOZ",
@@ -2113,6 +2167,24 @@
       "raised": "2026-12-15",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-15",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024541",
+      "equip": "GE109",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-15",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-15",
       "status": "Elimination scheduled",
       "request": "",
@@ -11008,6 +11080,14 @@
       "x": "Износ шламового рукава"
     },
     {
+      "d": "DD-00018492",
+      "u": "EX021",
+      "s": "EX021.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-12",
+      "x": "Требуется замена РВД"
+    },
+    {
       "d": "DD-00018482",
       "u": "EX002",
       "s": "EX002.DRS.ENG (Engine / Двигатель)",
@@ -11968,6 +12048,14 @@
       "x": "некорректная работа гидравлики ( падает отвал )"
     },
     {
+      "d": "DD-00018318",
+      "u": "CD003",
+      "s": "CD003.DRS.TRA (Transmission / Трансмиссия)",
+      "p": "P2",
+      "r": "2026-12-09",
+      "x": "Излом фланца карданного вала"
+    },
+    {
       "d": "DD-00018331",
       "u": "TK047",
       "s": "TK047.DRS.TRA (Transmission / Трансмиссия)",
@@ -12006,14 +12094,6 @@
       "p": "P2",
       "r": "2026-12-09",
       "x": "Диагностика и ремонт отказа подъема кузова"
-    },
-    {
-      "d": "DD-00018318",
-      "u": "CD003",
-      "s": "CD003.DRS.TRA (Transmission / Трансмиссия)",
-      "p": "P2",
-      "r": "2026-12-09",
-      "x": "Излом фланца карданного вала"
     },
     {
       "d": "DD-00018317",
@@ -30560,6 +30640,14 @@
       "x": "Отсутсвуют два болта крепления поддона ДВС"
     },
     {
+      "d": "DD-00018491",
+      "u": "TK122",
+      "s": "TK122.DRS.FUE (Fuel System / Топливная система)",
+      "p": "P4",
+      "r": "2026-12-12",
+      "x": "Потеря мощности ДВС/Плавают обороты"
+    },
+    {
       "d": "DD-00018486",
       "u": "EX012",
       "s": "EX012.CH.AL (Central Lubrication System / Централизованная система смазки)",
@@ -32096,20 +32184,20 @@
       "x": "Гидроцилиндр рулевой передний R утечка"
     },
     {
-      "d": "DD-00017901",
-      "u": "TK112",
-      "s": "TK112.DRS.ENG (Engine / Двигатель)",
-      "p": "P4",
-      "r": "2026-12-03",
-      "x": "Ревизия выхлопного тракта (газы проникают в кабину)"
-    },
-    {
       "d": "EB-00000111",
       "u": "EX003.CH",
       "s": null,
       "p": "P4",
       "r": "2026-12-03",
       "x": null
+    },
+    {
+      "d": "DD-00017901",
+      "u": "TK112",
+      "s": "TK112.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-12-03",
+      "x": "Ревизия выхлопного тракта (газы проникают в кабину)"
     },
     {
       "d": "DD-00017962",
