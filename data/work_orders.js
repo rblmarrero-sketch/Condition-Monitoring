@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-11T02:31:55+00:00",
+  "generated": "2026-12-11T02:42:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7004,6 +7004,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "RB006",
+      "defect": "DD-00018438",
+      "raised": "2026-12-11",
+      "system": "RB006.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Дефектовка и ремонт, низкая частота ударов",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "TK032",
       "defect": "DD-00018394",
       "raised": "2026-12-11",
@@ -8239,6 +8252,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024560"
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00018296",
+      "raised": "2026-12-09",
+      "system": "DZ019.AU.CS (Control System / Система управления)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется замена джойстика управления отвалом/Замена ремней генератора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024424"
+    },
+    {
       "asset": "EX005",
       "defect": "DD-00018298",
       "raised": "2026-12-09",
@@ -8809,19 +8835,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024425"
-    },
-    {
-      "asset": "DZ019",
-      "defect": "DD-00018296",
-      "raised": "2026-12-09",
-      "system": "DZ019.AU.CS (Control System / Система управления)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Требуется замена джойстика управления отвалом/Замена ремней генератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024424"
     },
     {
       "asset": "CR004",
@@ -59746,11 +59759,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009555",
+      "defect": "DD-00009554",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "1.10 Rupture / Burst / Разрыв",
-      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": null,
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -59759,11 +59772,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009554",
+      "defect": "DD-00009555",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": null,
+      "defectType": "1.10 Rupture / Burst / Разрыв",
+      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -146657,6 +146670,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-26",
       "actualStartDt": "2026-11-26T00:00:00",
       "actualEnd": "2026-11-26"
+    },
+    {
+      "equip": "LS012",
+      "cls": "GEN",
+      "woNumber": "WO-024514",
+      "maintType": "2000 Hours service Planned",
+      "hours": 2000,
+      "cmLabel": "2000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-18",
+      "planStartDt": "2026-12-18T07:00:00",
+      "planEnd": "2026-12-18",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "LS013",
