@@ -60,6 +60,21 @@ const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.spl
     ok('  two spellings of one listed reason are one row', R.skip || R.two === null || R.two >= 2, JSON.stringify(R));
     ok('  two spellings of one odd text are one row', R.skip || R.odd === null || (R.odd.length === 1), JSON.stringify(R.odd));
     ok('  an ended or cleared deferral explains nothing', R.skip || (R.ended && R.cleared), JSON.stringify(R));
+    const V = await p.evaluate(() => {
+      const U = (typeof ASSETS !== 'undefined' ? ASSETS : []).map(a => String(a.n).toUpperCase()).find(u => typeof cmUnitOK !== 'function' || cmUnitOK(u)) || 'TK146';
+      deferrals['MP|' + U] = { at: '2026-12-01T10:00:00Z', why: 'Нет транспорта до места работ', cleared: 0 };
+      deferrals['FC|' + U] = { at: '2026-12-02T10:00:00Z', why: 'нет транспорта до места работ.', cleared: 0 };
+      const el = document.createElement('div'); document.body.appendChild(el);
+      CMFlow.renderMiss(el);
+      const rows = [...el.querySelectorAll('#cmAllWhy tbody tr')].map(r => r.innerText);
+      const chips = el.querySelectorAll('[data-mper]').length;
+      const b90 = el.querySelector('[data-mper="90"]'); b90 && b90.click();
+      const after = el.querySelector('[data-mper="90"]') && el.querySelector('[data-mper="90"]').classList.contains('on');
+      delete deferrals['MP|' + U]; delete deferrals['FC|' + U]; localStorage.removeItem('cm_miss_days');
+      return { rows: rows.filter(t => /транспорта/i.test(t)), chips, after };
+    });
+    ok('every reason on record: two spellings are one row of 2 machine rounds', V.rows.length === 1 && /\b2\b/.test(V.rows[0]), JSON.stringify(V.rows));
+    ok('period chips present and a press switches the period', V.chips === 4 && V.after, JSON.stringify(V));
     ok('no page errors', errs.length === 0, errs.slice(0, 3).join(' | ') || 'none');
     await ctx.close();
   }

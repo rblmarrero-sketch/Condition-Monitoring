@@ -479,23 +479,49 @@
     });
     return out;
   }
+  /* CM_MISS_V3 (build 653): a period choice, and every reason on record under the table. */
+  var MISS_PERIODS = [30, 90, 365, 3650];
+  function missDays() { var v = 0; try { v = +localStorage.getItem('cm_miss_days'); } catch (e) {} return MISS_PERIODS.indexOf(v) >= 0 ? v : COMP_DAYS; }
+  function allReasons() {   /* every deferral still on file (the server keeps the latest per machine and round), by reason */
+    var m = (typeof deferrals !== 'undefined' && deferrals) || {}, by = {}, n = 0;
+    Object.keys(m).forEach(function (k) {
+      var x = m[k]; if (!x || x.cleared) return;
+      var w = whyNorm(x), ty = k.split('|')[0], u = k.split('|')[1] || '';
+      if (!u || !unitOk(String(u).toUpperCase())) return;
+      var e = by[w.k] || (by[w.k] = { n: 0, units: [], label: w.label, at: '', said: [] });
+      e.n++; n++; var tag = u + ' ' + ty; if (e.units.indexOf(tag) < 0) e.units.push(tag);
+      var at = String(x.at || '').slice(0, 10); if (at > e.at) e.at = at;
+      if (w.free && e.said.indexOf(w.free) < 0) e.said.push(w.free);
+    });
+    return { by: by, n: n };
+  }
   function renderMiss(el, days) {
     if (!el) return null; css();
+    if (!days) days = missDays();
     var s = missStats(days), D = days || COMP_DAYS, keys = Object.keys(s.by).sort(function (a, b) { return (b === 'none') - (a === 'none') || s.by[b].n - s.by[a].n; });
     var pct = function (n) { return s.miss ? Math.round(n / s.miss * 100) : 0; };
     el.className = 'section cmmiss';
     el.innerHTML = '<div class="secthd"><h2>' + E(L('Why scheduled rounds were not done', 'Почему плановые обходы не выполнены')) + tip(L('1C PM work orders whose plan date fell in the last ' + D + ' days with no CM round near it, by the reason recorded for the machine and round (Defer on the phone or here). Rounds done late are counted beside them.', 'Заказ-наряды ТО 1С с плановой датой за последние ' + D + ' дней без обхода МС рядом с ней, по причине, записанной для единицы и обхода (отложить на телефоне или здесь). Обходы, выполненные с опозданием, считаются отдельно.')) + '</h2>'
-      + '<span class="spacer"></span><span class="hint">' + E(L('last ', 'за ') + D + L(' days', ' дней')) + '</span></div>'
+      + '<span class="spacer"></span><span class="seg cmmper">' + MISS_PERIODS.map(function (d) { return '<button type="button" data-mper="' + d + '"' + (d === D ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + '>' + E(d >= 3650 ? L('All', 'Всё') : d === 365 ? L('Year', 'Год') : d + L(' days', ' дн.')) + '</button>'; }).join('') + '</span></div>'
       + '<div class="kpis cmcards" style="grid-template-columns:repeat(4,minmax(0,1fr))">'
       + card(L('Planned in 1C', 'Запланировано в 1С'), num(s.due), L('orders with a CM round', 'наряды с обходом МС'), L('1C PM work orders that resolve to a CM round, plan date in the period.', 'Наряды ТО 1С, которым соответствует обход МС, с плановой датой в периоде.'))
       + card(L('Done on time', 'Выполнено в срок'), num(s.done), s.due ? Math.round(s.done / s.due * 100) + '%' : '–', L('A CM round within the on-time window of the plan date.', 'Обход МС в пределах окна от плановой даты.'))
       + card(L('Done late', 'Выполнено с опозданием'), num(s.late), s.due ? Math.round(s.late / s.due * 100) + '%' : '–', L('A CM round after the on-time window.', 'Обход МС позже окна.'), s.late ? 'warnv' : '')
       + card(L('Not done', 'Не выполнено'), num(s.miss), s.due ? Math.round(s.miss / s.due * 100) + '%' : '–', L('No CM round near the plan date.', 'Обхода МС рядом с плановой датой нет.'), s.miss ? 'hot' : '')
       + '</div>'
-      + (s.miss ? '<div class="tblwrap"><table class="grid cmmisst"><thead><tr><th>' + E(L('Reason', 'Причина')) + '</th><th class="num">' + E(L('Orders', 'Наряды')) + '</th><th class="num">%</th><th style="width:34%"></th><th>' + E(L('Machines', 'Единицы')) + '</th></tr></thead><tbody>'
+      + ((s.miss ? '<div class="tblwrap"><table class="grid cmmisst"><thead><tr><th>' + E(L('Reason', 'Причина')) + '</th><th class="num">' + E(L('Orders', 'Наряды')) + '</th><th class="num">%</th><th style="width:34%"></th><th>' + E(L('Machines', 'Единицы')) + '</th></tr></thead><tbody>'
         + keys.map(function (k) { var e = s.by[k], lab = k === 'none' ? L('No reason recorded', 'Причина не указана') : (e.label || k);
           return '<tr' + (k === 'none' ? ' class="cmnone"' : '') + '><td' + (e.said && e.said.length ? ' title="' + E(e.said.join('\n')) + '"' : '') + '>' + E(lab) + '</td><td class="num"><b>' + e.n + '</b></td><td class="num">' + pct(e.n) + '%</td><td><span class="cmbar" style="width:' + pct(e.n) + '%"></span></td><td class="muted" title="' + E(e.units.join(', ')) + '">' + E(e.units.slice(0, 8).join(', ') + (e.units.length > 8 ? ' …' : '')) + '</td></tr>'; }).join('')
-        + '</tbody></table></div>' : '<div class="cmone">' + E(L('Every planned round of the period was done.', 'Все плановые обходы периода выполнены.')) + '</div>');
+        + '</tbody></table></div>' : '<div class="cmone">' + E(L('Every planned round of the period was done.', 'Все плановые обходы периода выполнены.')) + '</div>'))
+      + (function () {
+        var a = allReasons(), ks = Object.keys(a.by).sort(function (x, y) { return a.by[y].n - a.by[x].n; });
+        if (!a.n) return '';
+        return '<h3 style="margin:18px 0 6px;font-size:13px">' + E(L('Every reason on record', 'Все причины в базе')) + ' · ' + a.n + tip(L('Every deferral still on file, by reason, whatever the plan date. The server keeps the latest reason for each machine and round, so an older one that was replaced is not listed.', 'Все отсрочки, которые есть в базе, по причинам, независимо от плановой даты. Сервер хранит последнюю причину для каждой единицы и обхода, поэтому заменённые старые причины здесь не видны.')) + '</h3>'
+          + '<div class="tblwrap"><table class="grid cmmisst" id="cmAllWhy"><thead><tr><th>' + E(L('Reason', 'Причина')) + '</th><th class="num">' + E(L('Machine rounds', 'Обходы')) + '</th><th class="num">%</th><th style="width:34%"></th><th>' + E(L('Machines', 'Единицы')) + '</th><th>' + E(L('Latest', 'Последняя')) + '</th></tr></thead><tbody>'
+          + ks.map(function (k) { var e = a.by[k], pc = Math.round(e.n / a.n * 100), lab = k === 'none' ? L('No reason typed', 'Причина не указана') : (e.label || k);
+            return '<tr><td' + (e.said.length ? ' title="' + E(e.said.join('\n')) + '"' : '') + '>' + E(lab) + '</td><td class="num"><b>' + e.n + '</b></td><td class="num">' + pc + '%</td><td><span class="cmbar" style="width:' + pc + '%"></span></td><td class="muted" title="' + E(e.units.join(', ')) + '">' + E(e.units.slice(0, 8).join(', ') + (e.units.length > 8 ? ' …' : '')) + '</td><td class="muted">' + E(dmy(e.at)) + '</td></tr>'; }).join('')
+          + '</tbody></table></div>'; })();
+    el.querySelectorAll('[data-mper]').forEach(function (b) { b.onclick = function () { try { localStorage.setItem('cm_miss_days', b.getAttribute('data-mper')); } catch (e) {} renderMiss(el); }; });
     wireTips(el);
     return s;
   }
