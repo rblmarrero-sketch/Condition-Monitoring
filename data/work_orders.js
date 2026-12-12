@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T23:42:42+00:00",
+  "generated": "2026-12-12T23:57:38+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6848,19 +6848,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024818"
     },
     {
-      "asset": "BS013",
-      "defect": "DD-00018540",
-      "raised": "2026-12-13",
-      "system": "BS013.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
-      "descr": "Отсутсвие заряда АКБ. Генератор замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024819"
-    },
-    {
       "asset": "TK120",
       "defect": "DD-00018544",
       "raised": "2026-12-13",
@@ -6991,6 +6978,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024833"
     },
     {
+      "asset": "BS013",
+      "defect": "DD-00018540",
+      "raised": "2026-12-13",
+      "system": "BS013.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Отсутсвие заряда АКБ. Генератор замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024819"
+    },
+    {
       "asset": "DZ021",
       "defect": "DD-00018528",
       "raised": "2026-12-13",
@@ -7023,6 +7023,19 @@ window.CM_WO_DATA = {
       "system": "LD003.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Диагностика КПП/ Отсутствует движение",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK124",
+      "defect": "DD-00018559",
+      "raised": "2026-12-13",
+      "system": "TK124.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка антифриза/Требуется замена радиатора охлаждения ДВС",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
@@ -7251,19 +7264,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024687"
     },
     {
-      "asset": "EX007",
-      "defect": "DD-00018476",
-      "raised": "2026-12-12",
-      "system": "EX007.CH.IDL (Idlers / Направляющие колеса)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена натяжного колеса",
-      "status": "In progress",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024681"
-    },
-    {
       "asset": "EX002",
       "defect": "DD-00018482",
       "raised": "2026-12-12",
@@ -7288,6 +7288,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024678"
+    },
+    {
+      "asset": "EX007",
+      "defect": "DD-00018476",
+      "raised": "2026-12-12",
+      "system": "EX007.CH.IDL (Idlers / Направляющие колеса)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена натяжного колеса",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024681"
     },
     {
       "asset": "EX021",
@@ -7374,7 +7387,7 @@ window.CM_WO_DATA = {
       "system": "EX006.CH.BUC (Bucket / Ковш)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Монтаж шплинта на палец соединения ковш-рукоять",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -7420,17 +7433,17 @@ window.CM_WO_DATA = {
       "wo": "WO-024781"
     },
     {
-      "asset": "TK165",
-      "defect": "DD-00018505",
+      "asset": "EX019",
+      "defect": "DD-00018509",
       "raised": "2026-12-12",
-      "system": "TK165.BS (Braking System / Тормозная система)",
-      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
-      "descr": "Отогрев пневмолиний",
-      "status": "Elimination scheduled",
+      "system": "EX019.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена ковша",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024785"
+      "wo": "WO-024789"
     },
     {
       "asset": "GE038",
@@ -7446,17 +7459,17 @@ window.CM_WO_DATA = {
       "wo": "WO-024787"
     },
     {
-      "asset": "EX019",
-      "defect": "DD-00018509",
+      "asset": "TK165",
+      "defect": "DD-00018505",
       "raised": "2026-12-12",
-      "system": "EX019.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена ковша",
-      "status": "Elimination scheduled",
+      "system": "TK165.BS (Braking System / Тормозная система)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Отогрев пневмолиний",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024789"
+      "wo": "WO-024785"
     },
     {
       "asset": "GE012",
@@ -8466,7 +8479,7 @@ window.CM_WO_DATA = {
       "system": "TK167.BS.BPC (Brake Packs / Тормозные пакеты)",
       "defectType": "2.01 Wear / Износ",
       "descr": "P2 Колодки тормозные замена. Гидромотор СВН устранение утечки. Отопитель воздушный неисправен",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -82770,7 +82783,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-11-28T00:00:00",
       "planEnd": "2026-11-28",
       "actualStart": "2026-11-28",
-      "actualStartDt": "2026-11-28T00:00:00",
+      "actualStartDt": "2026-11-28T07:00:00",
       "actualEnd": "2026-11-28"
     },
     {
