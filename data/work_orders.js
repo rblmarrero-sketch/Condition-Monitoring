@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T14:02:48+00:00",
+  "generated": "2026-12-12T14:22:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6822,19 +6822,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024808"
     },
     {
-      "asset": "EX002",
-      "defect": "DD-00018482",
-      "raised": "2026-12-12",
-      "system": "EX002.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Нет запуска ДВС замена ТНВД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-024688"
-    },
-    {
       "asset": "LV108",
       "defect": "DD-00018459",
       "raised": "2026-12-12",
@@ -7028,6 +7015,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024681"
+    },
+    {
+      "asset": "EX002",
+      "defect": "DD-00018482",
+      "raised": "2026-12-12",
+      "system": "EX002.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска ДВС замена ТНВД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-024688"
     },
     {
       "asset": "EX010",
@@ -7366,6 +7366,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024807"
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00018529",
+      "raised": "2026-12-12",
+      "system": "DZ021.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поручни и ограждения сварочные работы (во время ТО)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024809"
     },
     {
       "asset": "DR011",
