@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T06:32:45+00:00",
+  "generated": "2026-12-12T06:47:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 607,
+  "duplicateRowsCollapsed": 601,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -448,8 +448,8 @@ window.CM_WO_DATA = {
     "planStart": 0
   },
   "cmCauseFrom": {
-    "wo": 152,
-    "wr": 92,
+    "wo": 154,
+    "wr": 90,
     "cert": 0,
     "none": 0
   },
@@ -623,7 +623,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-12-06",
       "detected": "2026-12-06",
-      "planStart": null,
+      "planStart": "2026-12-27",
       "closed": null,
       "asset": "EX011",
       "defect": "DD-00018131",
@@ -633,15 +633,15 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "cause": "Отсутствует крепеж",
-      "causeFrom": "wr",
+      "causeFrom": "wo",
       "descr": "Во многих местах жгуты электропроводки не закреплены в штатных клипсах.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-024795",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -649,7 +649,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-12-06",
       "detected": "2026-12-06",
-      "planStart": null,
+      "planStart": "2026-12-27",
       "closed": null,
       "asset": "EX011",
       "defect": "DD-00018126",
@@ -659,15 +659,15 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "cause": "Крепеж ослаблен",
-      "causeFrom": "wr",
+      "causeFrom": "wo",
       "descr": "Ослаблен  крепеж напорной линии.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-024796",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -7004,19 +7004,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024681"
     },
     {
-      "asset": "EX010",
-      "defect": "DD-00018474",
-      "raised": "2026-12-12",
-      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка гидравлики /разГерметизация РВД",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024678"
-    },
-    {
       "asset": "EX002",
       "defect": "DD-00018482",
       "raised": "2026-12-12",
@@ -7028,6 +7015,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-024688"
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00018474",
+      "raised": "2026-12-12",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка гидравлики /разГерметизация РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024678"
     },
     {
       "asset": "EX021",
@@ -8902,6 +8902,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024600"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00018339",
+      "raised": "2026-12-10",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД ковшевого ГЦ",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024793"
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00018377",
+      "raised": "2026-12-10",
+      "system": "EX011.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла из под заливной горловины ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024794"
+    },
+    {
       "asset": "BSL001",
       "defect": "DD-00018335",
       "raised": "2026-12-10",
@@ -9020,19 +9046,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX011",
-      "defect": "DD-00018377",
-      "raised": "2026-12-10",
-      "system": "EX011.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла из под заливной горловины ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "EX011",
       "defect": "DD-00018359",
       "raised": "2026-12-10",
       "system": "EX011.CH.UC (Undercarriage / Ходовая часть)",
@@ -9042,19 +9055,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00018339",
-      "raised": "2026-12-10",
-      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД ковшевого ГЦ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -9799,6 +9799,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024385"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00018259",
+      "raised": "2026-12-09",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь пилотного РВД 209-62-43111",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024792"
+    },
+    {
       "asset": "LV024",
       "defect": "DD-00018422",
       "raised": "2026-12-09",
@@ -9835,19 +9848,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00018259",
-      "raised": "2026-12-09",
-      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь пилотного РВД 209-62-43111",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -10462,19 +10462,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024333"
     },
     {
-      "asset": "CN002",
-      "defect": "DD-00018222",
-      "raised": "2026-12-08",
-      "system": "CN002.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена прокладок выхлопного коллектора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024337"
-    },
-    {
       "asset": "TK110",
       "defect": "DD-00018220",
       "raised": "2026-12-08",
@@ -10707,6 +10694,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024319"
+    },
+    {
+      "asset": "CN002",
+      "defect": "DD-00018222",
+      "raised": "2026-12-08",
+      "system": "CN002.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена прокладок выхлопного коллектора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024337"
     },
     {
       "asset": "TK143",
@@ -42156,6 +42156,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023408"
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00015677",
+      "raised": "2026-10-26",
+      "system": "EX011.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка по РВД сочленения стрела/рукоять",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-024797"
+    },
+    {
       "asset": "DR011",
       "defect": "DD-00015722",
       "raised": "2026-10-26",
@@ -42179,19 +42192,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "EX011",
-      "defect": "DD-00015677",
-      "raised": "2026-10-26",
-      "system": "EX011.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка по РВД сочленения стрела/рукоять",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
       "wo": null
     },
     {
@@ -46134,6 +46134,32 @@ window.CM_WO_DATA = {
       "wo": "WO-022906"
     },
     {
+      "asset": "TK032",
+      "defect": "DD-00015367",
+      "raised": "2026-10-22",
+      "system": "TK032.OC.DO (Doors / Двери)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Требуется регулировка замка двери с правой стороны (плохо закрывается)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-024454"
+    },
+    {
+      "asset": "TK032",
+      "defect": "DD-00015366",
+      "raised": "2026-10-22",
+      "system": "TK032.OC.SE (Seat / Сиденье)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Сиденье не держит, спускает",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-024455"
+    },
+    {
       "asset": "TK144",
       "defect": "DD-00015350",
       "raised": "2026-10-22",
@@ -46222,32 +46248,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK032",
-      "defect": "DD-00015366",
-      "raised": "2026-10-22",
-      "system": "TK032.OC.SE (Seat / Сиденье)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Сиденье не держит, спускает",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "TK032",
-      "defect": "DD-00015367",
-      "raised": "2026-10-22",
-      "system": "TK032.OC.DO (Doors / Двери)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Требуется регулировка замка двери с правой стороны (плохо закрывается)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
@@ -112751,6 +112751,25 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-16",
       "planStartDt": "2026-12-16T00:00:00",
       "planEnd": "2026-12-16",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "EX011",
+      "cls": "EXC",
+      "woNumber": "WO-024731",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-27",
+      "planStartDt": "2026-12-27T00:00:00",
+      "planEnd": "2026-12-27",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
