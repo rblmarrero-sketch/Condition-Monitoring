@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T19:28:00+00:00",
+  "generated": "2026-12-12T20:02:36+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -978,17 +978,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "TK150": [
-      {
-        "wo": "WO-023811",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-10",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "TK151": [
       {
         "wo": "WO-023801",
@@ -1066,18 +1055,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "TK157": [
-      {
-        "wo": "WO-023782",
-        "hours": 500,
-        "types": [
-          "LUBE",
-          "MP"
-        ],
-        "plan": "2026-12-13",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "TK158": [
       {
         "wo": "WO-020999",
@@ -1086,18 +1063,6 @@
           "MP"
         ],
         "plan": "2026-12-12",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK159": [
-      {
-        "wo": "WO-023781",
-        "hours": 500,
-        "types": [
-          "LUBE",
-          "MP"
-        ],
-        "plan": "2026-12-09",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -3275,24 +3240,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023782",
-      "equip": "TK157",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Lubrication / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-13",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-13",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023820",
       "equip": "DZ007",
       "cls": "DOZ",
@@ -3887,24 +3834,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023811",
-      "equip": "TK150",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-10",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-10",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023990",
       "equip": "CN010",
       "cls": "CRN",
@@ -4167,12 +4096,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-09",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-10"
     },
     {
       "wo": "WO-024003",
@@ -5041,6 +4970,24 @@
     {
       "wo": "WO-023264",
       "equip": "TK154",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Lubrication / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-05",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-05",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-06"
+    },
+    {
+      "wo": "WO-023782",
+      "equip": "TK157",
       "cls": "HT",
       "comp": "",
       "desc": "Lubrication / Magnetic Plug",
@@ -11587,6 +11534,14 @@
       "p": "P2",
       "r": "2026-12-13",
       "x": "Нет запуска отопителей в кунге"
+    },
+    {
+      "d": "DD-00018550",
+      "u": "DZ002",
+      "s": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Разгерметизация РВД перекоса отвала"
     },
     {
       "d": "DD-00018459",
