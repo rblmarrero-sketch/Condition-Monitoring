@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T17:32:49+00:00",
+  "generated": "2026-12-12T17:47:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 603,
+  "duplicateRowsCollapsed": 604,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6926,6 +6926,45 @@ window.CM_WO_DATA = {
       "wo": "WO-024819"
     },
     {
+      "asset": "TK120",
+      "defect": "DD-00018544",
+      "raised": "2026-12-13",
+      "system": "TK120.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД ГЦ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024822"
+    },
+    {
+      "asset": "TK152",
+      "defect": "DD-00018542",
+      "raised": "2026-12-13",
+      "system": "TK152.DRS.TRA Transmission / Трансмиссия",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка по КПП",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024820"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00018543",
+      "raised": "2026-12-13",
+      "system": "TK033.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.05 Misalignment / incorrect adjustment / Несоосность / неправильная регулировка",
+      "descr": "Cтопор ограничитель кузова ушел в обратную сторону",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024821"
+    },
+    {
       "asset": "LD006",
       "defect": "DD-00018533",
       "raised": "2026-12-13",
@@ -6949,19 +6988,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "TK152",
-      "defect": "DD-00018542",
-      "raised": "2026-12-13",
-      "system": "TK152.DRS.TRA Transmission / Трансмиссия",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка по КПП",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -7548,6 +7574,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024817"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00018545",
+      "raised": "2026-12-12",
+      "system": "TK044.DRS.DSH (Driveshafts / Карданные валы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Карданный вал срез болтов хвостовика",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024823"
     },
     {
       "asset": "DR011",
@@ -10436,6 +10475,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00018203",
+      "raised": "2026-12-08",
+      "system": "EX010.DRS.ENG (Engine / Двигатель)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "Требуется замена датчика уровня антифриза (зависает)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "GR015",
       "defect": "DD-00018192",
       "raised": "2026-12-08",
@@ -11174,19 +11226,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00018203",
-      "raised": "2026-12-08",
-      "system": "EX010.DRS.ENG (Engine / Двигатель)",
-      "defectType": "3.06 Sensor failure / Отказ датчика",
-      "descr": "Требуется замена датчика уровня антифриза (зависает)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
