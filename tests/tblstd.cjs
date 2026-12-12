@@ -78,8 +78,8 @@ const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.spl
 
     console.log('-- why planned rounds were not done');
     const M = await p.evaluate(() => { showTab('planact', true); const el = document.getElementById('paMiss'); const s = CMFlow.missStats();
-      return { shown: !!(el && el.offsetParent), due: s.due, parts: s.done + s.late + s.miss, rows: el ? el.querySelectorAll('tbody tr').length : 0, none: el ? !!el.querySelector('tr.cmnone') : false, txt: el ? el.textContent.slice(0, 80) : '' }; });
-    ok('Plan vs Actual says why planned rounds were not done', M.shown && M.due === M.parts && (M.due === 0 || M.rows >= 1), JSON.stringify(M));
+      return { shown: !!(el && el.offsetParent), due: s.due, parts: s.done + s.late + s.miss, rows: el ? el.querySelectorAll('tbody tr').length : 0, none: el ? !!el.querySelector('tr.cmnone') : false, txt: el ? el.textContent.slice(0, 80) : '', empty: !!(el && /No reason on record|Для этой выборки/.test(el.textContent)) }; });
+    ok('Plan vs Actual says why planned rounds were not done', M.shown && M.due === M.parts && (M.rows >= 1 || M.empty), JSON.stringify(M));
     const M2 = await p.evaluate(() => { const t0 = DUE.today(), d0 = new Date(t0 + 'T00:00:00Z'); d0.setUTCDate(d0.getUTCDate() - 30); const from = d0.toISOString().slice(0, 10);
       const r = paRows().find(x => x.info && x.info.types && x.info.types.length && !x.heldOff && x.w && x.w.planStart && String(x.w.planStart) >= from && String(x.w.planStart) <= t0 && x.status !== 'ontime' && x.status !== 'early' && x.status !== 'late'); if (!r) return { skip: true };
       const u = String(r.w.equip).toUpperCase(), ty = r.info.types[0];
