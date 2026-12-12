@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T03:35:10+00:00",
+  "generated": "2026-12-12T03:49:39+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 601,
+  "duplicateRowsCollapsed": 602,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -7374,7 +7374,7 @@ window.CM_WO_DATA = {
       "system": "TK023.BS.BPC (Brake Packs / Тормозные пакеты)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Шпильки колес замена. Колодки тормозные замена",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -8187,19 +8187,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024574"
     },
     {
-      "asset": "TK033",
-      "defect": "DD-00018347",
-      "raised": "2026-12-10",
-      "system": "TK033.DRS.ENG (Engine / Двигатель)",
-      "defectType": "6.05 Loose/missing structural fasteners / Ослабленные/отсутствующие крепежи конструкции",
-      "descr": "Патрубок интеркуллера ослабление креплений хомутов (слетел)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024570"
-    },
-    {
       "asset": "TR002",
       "defect": "DD-00018360",
       "raised": "2026-12-10",
@@ -8705,6 +8692,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024590"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00018347",
+      "raised": "2026-12-10",
+      "system": "TK033.DRS.ENG (Engine / Двигатель)",
+      "defectType": "6.05 Loose/missing structural fasteners / Ослабленные/отсутствующие крепежи конструкции",
+      "descr": "Патрубок интеркуллера ослабление креплений хомутов (слетел)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024570"
     },
     {
       "asset": "BSL001",
@@ -22006,6 +22006,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023051"
     },
     {
+      "asset": "TK027",
+      "defect": "DD-00017269",
+      "raised": "2026-11-21",
+      "system": "TK027.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла из-под крышки клапанов",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024444"
+    },
+    {
       "asset": "GR004",
       "defect": "DD-00017265",
       "raised": "2026-11-21",
@@ -22474,6 +22487,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023433"
     },
     {
+      "asset": "TK027",
+      "defect": "DD-00017264",
+      "raised": "2026-11-21",
+      "system": "TK027.BS.TV (Treadle Valve / Педальный тормозной клапан)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Не работает горный тормоз",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024445"
+    },
+    {
+      "asset": "TK027",
+      "defect": "DD-00017263",
+      "raised": "2026-11-21",
+      "system": "TK027.SS.RES (Steering Reservoir / Бачок гидроусилителя)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка из-под крышек рулевых бачков",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024446"
+    },
+    {
       "asset": "LV124",
       "defect": "DD-00017246",
       "raised": "2026-11-21",
@@ -22644,50 +22683,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK027",
-      "defect": "DD-00017269",
-      "raised": "2026-11-21",
-      "system": "TK027.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла из-под крышки клапанов",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK027",
       "defect": "DD-00017247",
       "raised": "2026-11-21",
       "system": "TK027.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Замена подушек ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK027",
-      "defect": "DD-00017264",
-      "raised": "2026-11-21",
-      "system": "TK027.BS.TV (Treadle Valve / Педальный тормозной клапан)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Не работает горный тормоз",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK027",
-      "defect": "DD-00017263",
-      "raised": "2026-11-21",
-      "system": "TK027.SS.RES (Steering Reservoir / Бачок гидроусилителя)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка из-под крышек рулевых бачков",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -57302,23 +57302,23 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ008",
-      "defect": "DD-00011830",
-      "raised": "2026-08-31",
-      "system": "DZ008.OC.SE (Seat / Сиденье)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Диагностика/ремонт натяжителя гусеницы",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
-      "asset": "DZ008",
       "defect": "DD-00011828",
       "raised": "2026-08-31",
       "system": "DZ008.CH.TEN (Track Tension System / Натяжение гусениц)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика/ремонт натяжителя гусеницы",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-017107"
+    },
+    {
+      "asset": "DZ008",
+      "defect": "DD-00011830",
+      "raised": "2026-08-31",
+      "system": "DZ008.OC.SE (Seat / Сиденье)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
       "descr": "Диагностика/ремонт натяжителя гусеницы",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
@@ -58204,11 +58204,11 @@ window.CM_WO_DATA = {
       "system": "DZ008.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Предельный износ отбойников кареток опорных роликов",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
-      "wo": null
+      "wo": "WO-017110"
     },
     {
       "asset": "DZ008",
@@ -58217,11 +58217,11 @@ window.CM_WO_DATA = {
       "system": "DZ008.CH.BL (Blade / Отвал)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Чрезмерный люфт в шарнирах соединения брус - отвал",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
-      "wo": null
+      "wo": "WO-017108"
     },
     {
       "asset": "DZ008",
@@ -91983,9 +91983,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-22",
-      "planStartDt": "2026-12-22T09:00:00",
-      "planEnd": "2026-12-22",
+      "planStart": "2026-12-23",
+      "planStartDt": "2026-12-23T09:00:00",
+      "planEnd": "2026-12-23",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -94273,9 +94273,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-21",
-      "planStartDt": "2026-12-21T00:00:00",
-      "planEnd": "2026-12-21",
+      "planStart": "2026-12-23",
+      "planStartDt": "2026-12-23T00:00:00",
+      "planEnd": "2026-12-23",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -94292,9 +94292,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-30",
-      "planStartDt": "2026-12-30T00:00:00",
-      "planEnd": "2026-12-30",
+      "planStart": "2026-12-31",
+      "planStartDt": "2026-12-31T00:00:00",
+      "planEnd": "2026-12-31",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -99671,6 +99671,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-08",
       "actualStartDt": "2026-12-08T14:00:00",
       "actualEnd": "2026-12-08"
+    },
+    {
+      "equip": "DZ008",
+      "cls": "DOZ",
+      "woNumber": "WO-024747",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-21",
+      "planStartDt": "2026-12-21T00:00:00",
+      "planEnd": "2026-12-21",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "DZ009",

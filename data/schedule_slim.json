@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T03:35:10+00:00",
+  "generated": "2026-12-12T03:49:39+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -1077,11 +1077,11 @@
   },
   "rtwOpen": [
     {
-      "wo": "WO-016283",
-      "equip": "TK039",
-      "cls": "HT",
+      "wo": "WO-024772",
+      "equip": "DZ003",
+      "cls": "DOZ",
       "comp": "",
-      "desc": "Magnetic Plug",
+      "desc": "500h service",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-31",
       "type": "500 Hours service Planned",
@@ -1095,16 +1095,16 @@
       "completed": ""
     },
     {
-      "wo": "WO-024772",
-      "equip": "DZ003",
-      "cls": "DOZ",
+      "wo": "WO-016283",
+      "equip": "TK039",
+      "cls": "HT",
       "comp": "",
-      "desc": "500h service",
+      "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
-      "raised": "2026-12-30",
+      "raised": "2026-12-31",
       "type": "500 Hours service Planned",
       "hours": 500,
-      "plan": "2026-12-30",
+      "plan": "2026-12-31",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1209,10 +1209,28 @@
       "comp": "",
       "desc": "250h service",
       "priority": "P3 Planned (PM)",
-      "raised": "2026-12-22",
+      "raised": "2026-12-23",
       "type": "250 Hours service Planned",
       "hours": 250,
-      "plan": "2026-12-22",
+      "plan": "2026-12-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023836",
+      "equip": "DZ003",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-23",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-23",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1275,8 +1293,8 @@
       "completed": ""
     },
     {
-      "wo": "WO-023836",
-      "equip": "DZ003",
+      "wo": "WO-024753",
+      "equip": "DZ005",
       "cls": "DOZ",
       "comp": "",
       "desc": "250h service",
@@ -1293,15 +1311,15 @@
       "completed": ""
     },
     {
-      "wo": "WO-024753",
-      "equip": "DZ005",
+      "wo": "WO-024747",
+      "equip": "DZ008",
       "cls": "DOZ",
       "comp": "",
-      "desc": "250h service",
+      "desc": "500h service",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-21",
-      "type": "250 Hours service Planned",
-      "hours": 250,
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-21",
       "status": "Elimination scheduled",
       "request": "",
@@ -11785,14 +11803,6 @@
       "x": "Замена стоек передних аммортизаторов"
     },
     {
-      "d": "DD-00018347",
-      "u": "TK033",
-      "s": "TK033.DRS.ENG (Engine / Двигатель)",
-      "p": "P2",
-      "r": "2026-12-10",
-      "x": "Патрубок интеркуллера ослабление креплений хомутов (слетел)"
-    },
-    {
       "d": "DD-00018360",
       "u": "TR002",
       "s": "TR002.CH (Structure & Chassis / Рама и конструкция)",
@@ -12047,6 +12057,14 @@
       "p": "P2",
       "r": "2026-12-10",
       "x": "Устранение утечки воздуха"
+    },
+    {
+      "d": "DD-00018347",
+      "u": "TK033",
+      "s": "TK033.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-10",
+      "x": "Патрубок интеркуллера ослабление креплений хомутов (слетел)"
     },
     {
       "d": "DD-00018337",
@@ -34145,6 +34163,14 @@
       "x": "Диагностика и ремонт топливной системы"
     },
     {
+      "d": "DD-00017269",
+      "u": "TK027",
+      "s": "TK027.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-11-21",
+      "x": "Утечка масла из-под крышки клапанов"
+    },
+    {
       "d": "DD-00017265",
       "u": "GR004",
       "s": "GR004.HS.CYL (Cylinders / Гидроцилиндры)",
@@ -34223,6 +34249,22 @@
       "p": "P4",
       "r": "2026-11-21",
       "x": "Передняя левая тупица периодический хруст"
+    },
+    {
+      "d": "DD-00017264",
+      "u": "TK027",
+      "s": "TK027.BS.TV (Treadle Valve / Педальный тормозной клапан)",
+      "p": "P4",
+      "r": "2026-11-21",
+      "x": "Не работает горный тормоз"
+    },
+    {
+      "d": "DD-00017263",
+      "u": "TK027",
+      "s": "TK027.SS.RES (Steering Reservoir / Бачок гидроусилителя)",
+      "p": "P4",
+      "r": "2026-11-21",
+      "x": "Утечка из-под крышек рулевых бачков"
     },
     {
       "d": "DD-00017246",
@@ -34329,36 +34371,12 @@
       "x": "Цилиндр болтается на пальцах"
     },
     {
-      "d": "DD-00017269",
-      "u": "TK027",
-      "s": "TK027.DRS.ENG (Engine / Двигатель)",
-      "p": "P4",
-      "r": "2026-11-21",
-      "x": "Утечка масла из-под крышки клапанов"
-    },
-    {
       "d": "DD-00017247",
       "u": "TK027",
       "s": "TK027.DRS.ENG (Engine / Двигатель)",
       "p": "P4",
       "r": "2026-11-21",
       "x": "Замена подушек ДВС"
-    },
-    {
-      "d": "DD-00017264",
-      "u": "TK027",
-      "s": "TK027.BS.TV (Treadle Valve / Педальный тормозной клапан)",
-      "p": "P4",
-      "r": "2026-11-21",
-      "x": "Не работает горный тормоз"
-    },
-    {
-      "d": "DD-00017263",
-      "u": "TK027",
-      "s": "TK027.SS.RES (Steering Reservoir / Бачок гидроусилителя)",
-      "p": "P4",
-      "r": "2026-11-21",
-      "x": "Утечка из-под крышек рулевых бачков"
     },
     {
       "d": "DD-00017267",
