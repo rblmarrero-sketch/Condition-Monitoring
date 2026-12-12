@@ -435,6 +435,32 @@
      (no round within the Plan vs Actual window), by the reason recorded for them: the deferral made on the phone or at a
      desk for that machine and round (TERMS.WHY keys, else the words typed), and "No reason recorded" for the rest. Rounds
      walked late are counted beside them, not as a reason. ---- */
+  /* CM_MISS_V2 (build 652, Rickie 12.12 "check the reasons and the free text below, and ensure everything is in dashboard").
+     Two things hid real reasons. (1) A deferral with no end date stays in force until a round is walked, but it was only
+     read when it was made within COMP_DAYS before the plan date: CN009, GR008, TK004, TK005 had their reasons recorded in
+     September and October and printed "No reason recorded". It now covers every order planned after it was made, until
+     its own end (until / pm / cleared). (2) The free words people typed were counted one spelling at a time ("Не подлежит
+     инспекции." and "не подлежит к инспекции" were two rows): a text that says what a listed reason says is counted under
+     that reason (whyNorm), and the rest are grouped by their words with punctuation and case ignored. */
+  var WHY_WORDS = [
+    ['pmnight', /ночн|в\s+ночь|night/i], ['notgiven', /не\s+предостав|не\s+выдан|not\s+(given|released|provided)/i],
+    ['repair', /ремонт|repair/i], ['noscope', /не\s+подлеж|не\s+актуальн|нет\s+в\s+график|бензов|бензав|not\s+(subject|applicable|in\s+scope)/i],
+    ['dup', /дубл|duplicate/i]
+  ];
+  function whyNorm(d) {
+    if (!d) return { k: 'none', label: '' };
+    var lang_ = typeof lang !== 'undefined' ? lang : 'en', free = String(d.why || '').trim(), key = d.whyKey || '';
+    if (!key && free) for (var i = 0; i < WHY_WORDS.length; i++) if (WHY_WORDS[i][1].test(free)) { key = WHY_WORDS[i][0]; break; }
+    if (key && window.TERMS && TERMS.whyLabel && TERMS.whyLabel(key, lang_)) return { k: key, label: TERMS.whyLabel(key, lang_), free: d.whyKey ? '' : free };
+    var norm = free.toLowerCase().replace(/[.,;:!?"'()]+/g, ' ').replace(/\s+/g, ' ').trim();
+    return norm ? { k: 'txt:' + norm, label: free } : { k: 'none', label: '' };
+  }
+  function deferHolds(x, p) {   /* does this deferral still stand on the plan date p? */
+    if (!x || x.cleared) return false;
+    if (x.until && String(x.until) < p) return false;
+    if (x.pm && String(x.pm) <= p) return false;
+    return true;
+  }
   function missStats(days) {
     var t0 = today(), from = addD(t0, -(days || COMP_DAYS)), m = (typeof deferrals !== 'undefined' && deferrals) || {};
     var out = { due: 0, done: 0, late: 0, miss: 0, by: {} };
@@ -445,11 +471,11 @@
       if (r.status === 'late') { out.late++; return; }
       out.miss++;
       var u = String(r.w.equip || '').toUpperCase(), d = null;
-      (r.info.types || []).some(function (ty) { var x = m[ty + '|' + u]; if (x && !x.cleared && String(x.at || '').slice(0, 10) >= addD(p, -COMP_DAYS)) { d = x; return true; } return false; });
-      var k = d ? (d.whyKey || ('txt:' + String(d.why || '').trim().toLowerCase())) : 'none';
-      if (k === 'txt:') k = 'none';
-      var e = out.by[k] || (out.by[k] = { n: 0, units: [], label: d ? ((window.TERMS && TERMS.whyText) ? TERMS.whyText(d.whyKey, d.why, typeof lang !== 'undefined' ? lang : 'en') : (d.why || '')) : '' });
+      (r.info.types || []).some(function (ty) { var x = m[ty + '|' + u]; if (deferHolds(x, p)) { d = x; return true; } return false; });
+      var w = whyNorm(d), k = w.k;
+      var e = out.by[k] || (out.by[k] = { n: 0, units: [], label: w.label, said: [] });
       e.n++; if (e.units.indexOf(u) < 0) e.units.push(u);
+      if (d && w.free && e.said.indexOf(w.free) < 0) e.said.push(w.free);
     });
     return out;
   }
@@ -468,7 +494,7 @@
       + '</div>'
       + (s.miss ? '<div class="tblwrap"><table class="grid cmmisst"><thead><tr><th>' + E(L('Reason', 'Причина')) + '</th><th class="num">' + E(L('Orders', 'Наряды')) + '</th><th class="num">%</th><th style="width:34%"></th><th>' + E(L('Machines', 'Единицы')) + '</th></tr></thead><tbody>'
         + keys.map(function (k) { var e = s.by[k], lab = k === 'none' ? L('No reason recorded', 'Причина не указана') : (e.label || k);
-          return '<tr' + (k === 'none' ? ' class="cmnone"' : '') + '><td>' + E(lab) + '</td><td class="num"><b>' + e.n + '</b></td><td class="num">' + pct(e.n) + '%</td><td><span class="cmbar" style="width:' + pct(e.n) + '%"></span></td><td class="muted" title="' + E(e.units.join(', ')) + '">' + E(e.units.slice(0, 8).join(', ') + (e.units.length > 8 ? ' …' : '')) + '</td></tr>'; }).join('')
+          return '<tr' + (k === 'none' ? ' class="cmnone"' : '') + '><td' + (e.said && e.said.length ? ' title="' + E(e.said.join('\n')) + '"' : '') + '>' + E(lab) + '</td><td class="num"><b>' + e.n + '</b></td><td class="num">' + pct(e.n) + '%</td><td><span class="cmbar" style="width:' + pct(e.n) + '%"></span></td><td class="muted" title="' + E(e.units.join(', ')) + '">' + E(e.units.slice(0, 8).join(', ') + (e.units.length > 8 ? ' …' : '')) + '</td></tr>'; }).join('')
         + '</tbody></table></div>' : '<div class="cmone">' + E(L('Every planned round of the period was done.', 'Все плановые обходы периода выполнены.')) + '</div>');
     wireTips(el);
     return s;
