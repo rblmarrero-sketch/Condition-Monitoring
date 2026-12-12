@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T09:12:43+00:00",
+  "generated": "2026-12-12T09:27:59+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7264,6 +7264,58 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV071",
+      "defect": "DD-00018518",
+      "raised": "2026-12-12",
+      "system": "LV071.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт ходовой части.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV058",
+      "defect": "DD-00018516",
+      "raised": "2026-12-12",
+      "system": "LV058.BS (Braking System / Тормозная система)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Заедание тросов ручника",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": null
+    },
+    {
+      "asset": "LV049",
+      "defect": "DD-00018520",
+      "raised": "2026-12-12",
+      "system": "LV049.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "неисправность теплообменника ЕГР",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV049",
+      "defect": "DD-00018519",
+      "raised": "2026-12-12",
+      "system": "LV049.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт ходовой",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "LV014",
       "defect": "DD-00018513",
       "raised": "2026-12-12",
@@ -7361,6 +7413,19 @@ window.CM_WO_DATA = {
       "system": "TK091.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
       "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
       "descr": "Установка доп освещения заднего хода.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "CN010",
+      "defect": "DD-00018517",
+      "raised": "2026-12-12",
+      "system": "CN010.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка с сальника заднего редуктора.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -12087,19 +12152,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV053",
-      "defect": "DD-00018107",
-      "raised": "2026-12-06",
-      "system": "LV053.OC (Operator Cab / Кабина оператора)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Деформация переднего крыла, правой двери.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "LV058",
       "defect": "DD-00018082",
       "raised": "2026-12-06",
@@ -12110,6 +12162,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "LV053",
+      "defect": "DD-00018107",
+      "raised": "2026-12-06",
+      "system": "LV053.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Деформация переднего крыла, правой двери.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
