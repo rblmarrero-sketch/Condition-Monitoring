@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T12:42:48+00:00",
+  "generated": "2026-12-12T12:57:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7121,19 +7121,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024779"
     },
     {
-      "asset": "LV108",
-      "defect": "DD-00018501",
-      "raised": "2026-12-12",
-      "system": "LV108.SS.SP (Steering Pump / Насос рулевого управления)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024780"
-    },
-    {
       "asset": "TK035",
       "defect": "DD-00018502",
       "raised": "2026-12-12",
@@ -7251,19 +7238,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024799"
     },
     {
-      "asset": "LV058",
-      "defect": "DD-00018516",
-      "raised": "2026-12-12",
-      "system": "LV058.BS (Braking System / Тормозная система)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Заедание тросов ручника",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024800"
-    },
-    {
       "asset": "TK120",
       "defect": "DD-00018521",
       "raised": "2026-12-12",
@@ -7329,6 +7303,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024806"
     },
     {
+      "asset": "LV108",
+      "defect": "DD-00018501",
+      "raised": "2026-12-12",
+      "system": "LV108.SS.SP (Steering Pump / Насос рулевого управления)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024780"
+    },
+    {
       "asset": "LV029",
       "defect": "DD-00018523",
       "raised": "2026-12-12",
@@ -7340,6 +7327,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024804"
+    },
+    {
+      "asset": "LV058",
+      "defect": "DD-00018516",
+      "raised": "2026-12-12",
+      "system": "LV058.BS (Braking System / Тормозная система)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Заедание тросов ручника",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024800"
     },
     {
       "asset": "DR011",
