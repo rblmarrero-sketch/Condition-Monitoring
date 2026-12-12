@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T08:37:45+00:00",
+  "generated": "2026-12-12T08:57:38+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7368,6 +7368,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CN010",
+      "defect": "DD-00018515",
+      "raised": "2026-12-12",
+      "system": "CN010.SS (Steering System / Рулевая система)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещина бачка ГУРа",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00018507",
       "raised": "2026-12-12",
@@ -7959,7 +7972,7 @@ window.CM_WO_DATA = {
       "system": "TK167.BS.BPC (Brake Packs / Тормозные пакеты)",
       "defectType": "2.01 Wear / Износ",
       "descr": "P2 Колодки тормозные замена. Гидромотор СВН устранение утечки. Отопитель воздушный неисправен",
-      "status": "Elimination scheduled",
+      "status": "In progress",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
