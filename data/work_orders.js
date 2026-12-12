@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T11:40:42+00:00",
+  "generated": "2026-12-12T11:52:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7062,7 +7062,7 @@ window.CM_WO_DATA = {
       "system": "TK005.DRS.DSH (Driveshafts / Карданные валы)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Разрушение кардана замена кардан КПП-РКПП",
-      "status": "Elimination scheduled",
+      "status": "In progress",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -8967,19 +8967,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024647"
     },
     {
-      "asset": "TK006",
-      "defect": "DD-00018352",
-      "raised": "2026-12-10",
-      "system": "TK006.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена ступицы передняя левая",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-024575"
-    },
-    {
       "asset": "GR001",
       "defect": "DD-00018344",
       "raised": "2026-12-10",
@@ -9121,6 +9108,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024794"
+    },
+    {
+      "asset": "TK006",
+      "defect": "DD-00018352",
+      "raised": "2026-12-10",
+      "system": "TK006.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена ступицы передняя левая",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-024575"
     },
     {
       "asset": "BSL001",
