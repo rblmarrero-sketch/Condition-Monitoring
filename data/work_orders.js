@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T19:07:58+00:00",
+  "generated": "2026-12-12T19:28:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7394,19 +7394,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024789"
     },
     {
-      "asset": "SN001",
-      "defect": "DD-00018506",
-      "raised": "2026-12-12",
-      "system": "SN001.CONV.BEL (Conveyor Belt / Конвейерная лента)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "порыв ленты питателя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-024786"
-    },
-    {
       "asset": "GE012",
       "defect": "DD-00018511",
       "raised": "2026-12-12",
@@ -7613,6 +7600,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024824"
+    },
+    {
+      "asset": "SN001",
+      "defect": "DD-00018506",
+      "raised": "2026-12-12",
+      "system": "SN001.CONV.BEL (Conveyor Belt / Конвейерная лента)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "порыв ленты питателя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024786"
     },
     {
       "asset": "DR011",
