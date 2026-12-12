@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T23:12:41+00:00",
+  "generated": "2026-12-12T23:27:39+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7043,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK166",
+      "defect": "DD-00018558",
+      "raised": "2026-12-13",
+      "system": "TK166.CH.TK (Tank / бак)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка счетчика учета топлива замена",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00018555",
       "raised": "2026-12-13",
@@ -7342,19 +7355,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024777"
     },
     {
-      "asset": "EX006",
-      "defect": "DD-00018500",
-      "raised": "2026-12-12",
-      "system": "EX006.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Монтаж шплинта на палец соединения ковш-рукоять",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024779"
-    },
-    {
       "asset": "TK032",
       "defect": "DD-00018499",
       "raised": "2026-12-12",
@@ -7368,17 +7368,17 @@ window.CM_WO_DATA = {
       "wo": "WO-024778"
     },
     {
-      "asset": "TK035",
-      "defect": "DD-00018502",
+      "asset": "EX006",
+      "defect": "DD-00018500",
       "raised": "2026-12-12",
-      "system": "TK035.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки воздуха",
+      "system": "EX006.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Монтаж шплинта на палец соединения ковш-рукоять",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024781"
+      "wo": "WO-024779"
     },
     {
       "asset": "TK168",
@@ -7405,6 +7405,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024783"
+    },
+    {
+      "asset": "TK035",
+      "defect": "DD-00018502",
+      "raised": "2026-12-12",
+      "system": "TK035.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки воздуха",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024781"
     },
     {
       "asset": "TK165",
@@ -7537,19 +7550,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024806"
     },
     {
-      "asset": "LV108",
-      "defect": "DD-00018501",
-      "raised": "2026-12-12",
-      "system": "LV108.SS.SP (Steering Pump / Насос рулевого управления)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024780"
-    },
-    {
       "asset": "LV029",
       "defect": "DD-00018523",
       "raised": "2026-12-12",
@@ -7574,6 +7574,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024800"
+    },
+    {
+      "asset": "LV108",
+      "defect": "DD-00018501",
+      "raised": "2026-12-12",
+      "system": "LV108.SS.SP (Steering Pump / Насос рулевого управления)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024780"
     },
     {
       "asset": "TK122",
@@ -82757,7 +82770,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-11-28T00:00:00",
       "planEnd": "2026-11-28",
       "actualStart": "2026-11-28",
-      "actualStartDt": "2026-11-28T07:00:00",
+      "actualStartDt": "2026-11-28T00:00:00",
       "actualEnd": "2026-11-28"
     },
     {
