@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T22:42:57+00:00",
+  "generated": "2026-12-12T22:57:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6965,6 +6965,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024830"
     },
     {
+      "asset": "TK169",
+      "defect": "DD-00018556",
+      "raised": "2026-12-13",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK169 PNEUMATIC",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "утечка воздуха замена четырехконтурного клапана",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-024832"
+    },
+    {
+      "asset": "DZ012",
+      "defect": "DD-00018557",
+      "raised": "2026-12-13",
+      "system": "DZ012.CH.BL (Blade / Отвал)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с перекоса отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024833"
+    },
+    {
       "asset": "DZ021",
       "defect": "DD-00018528",
       "raised": "2026-12-13",
@@ -7014,19 +7040,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "TK169",
-      "defect": "DD-00018556",
-      "raised": "2026-12-13",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK169 PNEUMATIC",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "утечка воздуха замена четырехконтурного клапана",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
       "wo": null
     },
     {
@@ -7439,7 +7452,7 @@ window.CM_WO_DATA = {
       "system": "GE012.DRS.ENG (Engine / Двигатель)",
       "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
       "descr": "Отогрев, запуск",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -9233,7 +9246,7 @@ window.CM_WO_DATA = {
       "system": "TK038.CH.BY (Dump Body / Самосвальный кузов)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Кузов отсутствует подъем кузова. Распределитель утечка воздуха",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -10280,6 +10293,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024792"
     },
     {
+      "asset": "TK006",
+      "defect": "DD-00018310",
+      "raised": "2026-12-09",
+      "system": "TK006.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Передняя левая тупица периодический хруст",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024438"
+    },
+    {
       "asset": "LV024",
       "defect": "DD-00018422",
       "raised": "2026-12-09",
@@ -10355,19 +10381,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK006",
-      "defect": "DD-00018310",
-      "raised": "2026-12-09",
-      "system": "TK006.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Передняя левая тупица периодический хруст",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
       "wo": null
     },
     {
@@ -15454,6 +15467,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023762"
     },
     {
+      "asset": "BS013",
+      "defect": "DD-00017872",
+      "raised": "2026-12-02",
+      "system": "BS013.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Лом колесных шпилек.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024474"
+    },
+    {
       "asset": "DZ011",
       "defect": "DD-00017874",
       "raised": "2026-12-02",
@@ -15542,19 +15568,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "BS013",
-      "defect": "DD-00017872",
-      "raised": "2026-12-02",
-      "system": "BS013.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Лом колесных шпилек.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -17547,6 +17560,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023920"
     },
     {
+      "asset": "BS006",
+      "defect": "DD-00017717",
+      "raised": "2026-11-29",
+      "system": "BS006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с ТКР",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024470"
+    },
+    {
       "asset": "GR004",
       "defect": "DD-00017721",
       "raised": "2026-11-29",
@@ -17605,19 +17631,6 @@ window.CM_WO_DATA = {
       "system": "BS008.OC.DO (Doors / Двери)",
       "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "descr": "Излом газлифта двери",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "BS006",
-      "defect": "DD-00017717",
-      "raised": "2026-11-29",
-      "system": "BS006.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с ТКР",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -29312,6 +29325,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024335"
     },
     {
+      "asset": "BS006",
+      "defect": "DD-00016754",
+      "raised": "2026-11-12",
+      "system": "BS006.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Монтажные работы: фены в кунге-переоборудовать забор воздуха из салона (при заборе с улицы, выхлопные газы попадают в салон, т.к. заборник р",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024469"
+    },
+    {
       "asset": "LV066",
       "defect": "DD-00016749",
       "raised": "2026-11-12",
@@ -29396,19 +29422,6 @@ window.CM_WO_DATA = {
       "system": "BS011.BS.RCH (Brake Chambers / Тормозные камеры)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Ревизия тормозной системы (стояночный тормоз срабатывает не сразу, ТС немного катится, потом останавливается)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "BS006",
-      "defect": "DD-00016754",
-      "raised": "2026-11-12",
-      "system": "BS006.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Монтажные работы: фены в кунге-переоборудовать забор воздуха из салона (при заборе с улицы, выхлопные газы попадают в салон, т.к. заборник р",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -54766,6 +54779,19 @@ window.CM_WO_DATA = {
       "wo": "WO-019947"
     },
     {
+      "asset": "BS006",
+      "defect": "DD-00014559",
+      "raised": "2026-10-11",
+      "system": "BS006.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт в шлицевой части карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": "WO-024471"
+    },
+    {
       "asset": "LV032",
       "defect": "DD-00014560",
       "raised": "2026-10-11",
@@ -54828,19 +54854,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "BS006",
-      "defect": "DD-00014559",
-      "raised": "2026-10-11",
-      "system": "BS006.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт в шлицевой части карданного вала",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
@@ -58900,6 +58913,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BS006",
+      "defect": "DD-00010613",
+      "raised": "2026-08-11",
+      "system": "BS006.OC.SE (Seat / Сиденье)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуются сварочные работы крепления сиденья в КУНГе",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-024472"
+    },
+    {
       "asset": "TK162",
       "defect": "DD-00010649",
       "raised": "2026-08-11",
@@ -58997,19 +59023,6 @@ window.CM_WO_DATA = {
       "system": "EX006.OC.AC (Air Conditioning / Кондиционирование)",
       "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
       "descr": "Требуется замена ремня кондиционера",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "BS006",
-      "defect": "DD-00010613",
-      "raised": "2026-08-11",
-      "system": "BS006.OC.SE (Seat / Сиденье)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Требуются сварочные работы крепления сиденья в КУНГе",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -59940,12 +59953,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX002",
-      "defect": "DD-00009830",
+      "asset": "EX003",
+      "defect": "DD-00009814",
       "raised": "2026-07-29",
-      "system": "EX002.HS.MP (Hydraulic Pumps / Гидронасосы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Масляное запотевание насоса",
+      "system": "EX003.OC.GL (Glass / Стекла)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещина стекла",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -59953,12 +59966,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX003",
-      "defect": "DD-00009814",
+      "asset": "EX002",
+      "defect": "DD-00009830",
       "raised": "2026-07-29",
-      "system": "EX003.OC.GL (Glass / Стекла)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещина стекла",
+      "system": "EX002.HS.MP (Hydraulic Pumps / Гидронасосы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Масляное запотевание насоса",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
