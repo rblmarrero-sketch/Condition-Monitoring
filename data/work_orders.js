@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T02:37:57+00:00",
+  "generated": "2026-12-12T02:58:22+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7049,7 +7049,7 @@ window.CM_WO_DATA = {
       "system": "SN003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
       "defectType": "4.17 Phase loss / imbalance / Потеря фазы / дисбаланс фаз",
       "descr": "Повреждение питающего кабеля вибромотора",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
@@ -7452,7 +7452,7 @@ window.CM_WO_DATA = {
       "system": "CD003.ELS.STM (Starter Motor / Стартер)",
       "defectType": "4.16 Starter motor fault / Неисправность стартера",
       "descr": "Замена стартера",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -7543,7 +7543,7 @@ window.CM_WO_DATA = {
       "system": "BS007.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
       "descr": "Замена ремня генератора",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -8902,6 +8902,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024428"
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00018277",
+      "raised": "2026-12-09",
+      "system": "DZ001.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется диагностика ходовой части /через мерный люфт балансирной балки",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK092",
       "defect": "DD-00018303",
       "raised": "2026-12-09",
@@ -9558,7 +9571,7 @@ window.CM_WO_DATA = {
       "system": "PU010.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка антифриза Замена радиатора ремонт корпуса воздушных фильтров",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -9614,19 +9627,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ001",
-      "defect": "DD-00018277",
-      "raised": "2026-12-09",
-      "system": "DZ001.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется диагностика ходовой части /через мерный люфт балансирной балки",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -10657,6 +10657,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DR008",
+      "defect": "DD-00018165",
+      "raised": "2026-12-07",
+      "system": "DR008.CH.BOO (Boom / Стрела)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт плавающего адаптера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024265"
+    },
+    {
+      "asset": "DR008",
+      "defect": "DD-00018166",
+      "raised": "2026-12-07",
+      "system": "DR008.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Диагностика/ремонт ЦСС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024266"
+    },
+    {
       "asset": "TK032",
       "defect": "DD-00018178",
       "raised": "2026-12-07",
@@ -10748,19 +10774,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024261"
     },
     {
-      "asset": "DR008",
-      "defect": "DD-00018165",
-      "raised": "2026-12-07",
-      "system": "DR008.CH.BOO (Boom / Стрела)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Ремонт плавающего адаптера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024265"
-    },
-    {
       "asset": "SN003",
       "defect": "DD-00018164",
       "raised": "2026-12-07",
@@ -10785,19 +10798,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024260"
-    },
-    {
-      "asset": "DR008",
-      "defect": "DD-00018166",
-      "raised": "2026-12-07",
-      "system": "DR008.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Диагностика/ремонт ЦСС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024266"
     },
     {
       "asset": "GR004",
@@ -17696,11 +17696,11 @@ window.CM_WO_DATA = {
       "system": "BS014.BS.PU (Pneumatic Control / Пневмоуправление)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка воздуха.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
+      "wo": "WO-024439"
     },
     {
       "asset": "BS002",
@@ -38919,6 +38919,19 @@ window.CM_WO_DATA = {
       "wo": "WO-021295"
     },
     {
+      "asset": "TK005",
+      "defect": "DD-00015933",
+      "raised": "2026-10-30",
+      "system": "TK005.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Диагностика ходовой части (вибрации по кабине)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024440"
+    },
+    {
       "asset": "TK162",
       "defect": "DD-00015939",
       "raised": "2026-10-30",
@@ -39007,19 +39020,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "TK005",
-      "defect": "DD-00015933",
-      "raised": "2026-10-30",
-      "system": "TK005.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Диагностика ходовой части (вибрации по кабине)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
       "wo": null
     },
     {
@@ -55936,6 +55936,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00013667",
+      "raised": "2026-09-30",
+      "system": "DZ001.CH.BL (Blade/Отвал)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется ремонт-регулировка брусьев, укосин отвала",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": null
+    },
+    {
       "asset": "EX007",
       "defect": "DD-00013728",
       "raised": "2026-09-30",
@@ -55985,19 +55998,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ001",
-      "defect": "DD-00013667",
-      "raised": "2026-09-30",
-      "system": "DZ001.CH.BL (Blade/Отвал)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется ремонт-регулировка брусьев, укосин отвала",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
       "wo": null
     },
     {
@@ -56638,19 +56638,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK047",
-      "defect": "DD-00012958",
-      "raised": "2026-09-19",
-      "system": "TK047.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Не работает блокировка",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Сабитов Ильшат Рашидович",
-      "wo": "WO-017533"
-    },
-    {
       "asset": "DR008",
       "defect": "DD-00012915",
       "raised": "2026-09-19",
@@ -56662,6 +56649,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024264"
+    },
+    {
+      "asset": "TK047",
+      "defect": "DD-00012958",
+      "raised": "2026-09-19",
+      "system": "TK047.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Не работает блокировка",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
+      "wo": "WO-017533"
     },
     {
       "asset": "GR008",
@@ -91959,6 +91959,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ001",
+      "cls": "DOZ",
+      "woNumber": "WO-024696",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-22",
+      "planStartDt": "2026-12-22T09:00:00",
+      "planEnd": "2026-12-22",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ002",
       "cls": "DOZ",
       "woNumber": null,
@@ -107769,6 +107788,29 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-26",
       "actualStartDt": "2026-11-26T00:00:00",
       "actualEnd": "2026-11-26"
+    },
+    {
+      "equip": "EX006",
+      "cls": "EXC",
+      "woNumber": "WO-024535",
+      "maintType": "4000 Hours service Planned",
+      "hours": 4000,
+      "cmLabel": "Filter Cut / General Inspection / Undercarriage",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "UC"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-21",
+      "planStartDt": "2026-12-21T07:00:00",
+      "planEnd": "2026-12-22",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "EX007",

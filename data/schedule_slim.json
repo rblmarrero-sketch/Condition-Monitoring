@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T02:37:57+00:00",
+  "generated": "2026-12-12T02:58:22+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -153,6 +153,19 @@
           "INSP"
         ],
         "plan": "2026-12-12",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "EX006": [
+      {
+        "wo": "WO-024535",
+        "hours": 4000,
+        "types": [
+          "FC",
+          "INSP",
+          "UC"
+        ],
+        "plan": "2026-12-21",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1092,6 +1105,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024696",
+      "equip": "DZ001",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-22",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-22",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023836",
       "equip": "DZ003",
       "cls": "DOZ",
@@ -1138,6 +1169,24 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-22",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024535",
+      "equip": "EX006",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "4000 Hours service Planned",
+      "hours": 4000,
+      "plan": "2026-12-21",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -30900,6 +30949,14 @@
       "x": "test"
     },
     {
+      "d": "DD-00018277",
+      "u": "DZ001",
+      "s": "DZ001.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-12-09",
+      "x": "Требуется диагностика ходовой части /через мерный люфт балансирной балки"
+    },
+    {
       "d": "DD-00018276",
       "u": "DZ021",
       "s": "DZ021.HS.CV (Control Valves / Гидрораспределители)",
@@ -31010,14 +31067,6 @@
       "p": "P4",
       "r": "2026-12-09",
       "x": "Тросик стояночной тормозной системы подклинивает"
-    },
-    {
-      "d": "DD-00018277",
-      "u": "DZ001",
-      "s": "DZ001.CH.UC (Undercarriage / Ходовая часть)",
-      "p": "P4",
-      "r": "2026-12-09",
-      "x": "Требуется диагностика ходовой части /через мерный люфт балансирной балки"
     },
     {
       "d": "DD-00018259",
@@ -37756,6 +37805,14 @@
       "x": "износ футеровки приемного бункера камеры дробления"
     },
     {
+      "d": "DD-00015933",
+      "u": "TK005",
+      "s": "TK005.CH.SU (Suspension / Подвеска)",
+      "p": "P4",
+      "r": "2026-10-30",
+      "x": "Диагностика ходовой части (вибрации по кабине)"
+    },
+    {
       "d": "DD-00015939",
       "u": "TK162",
       "s": "TRUCK, WATER URAL 4672M1-20, TK162 AXLES OldNumber (UT162)",
@@ -37810,14 +37867,6 @@
       "p": "P4",
       "r": "2026-10-30",
       "x": "Переодическая ошибка Е04"
-    },
-    {
-      "d": "DD-00015933",
-      "u": "TK005",
-      "s": "TK005.CH.SU (Suspension / Подвеска)",
-      "p": "P4",
-      "r": "2026-10-30",
-      "x": "Диагностика ходовой части (вибрации по кабине)"
     },
     {
       "d": "DD-00015942",
