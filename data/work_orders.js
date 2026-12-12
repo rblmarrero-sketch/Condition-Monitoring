@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T02:07:58+00:00",
+  "generated": "2026-12-12T02:22:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 597,
+  "duplicateRowsCollapsed": 599,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6809,6 +6809,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "DZ021",
+      "defect": "DD-00018480",
+      "raised": "2026-12-12",
+      "system": "DZ021.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.08 Fuse blown / Перегорел предохранитель",
+      "descr": "сгорел главный предохранитель",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024685"
+    },
+    {
       "asset": "LV108",
       "defect": "DD-00018459",
       "raised": "2026-12-12",
@@ -7002,19 +7015,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-024688"
-    },
-    {
-      "asset": "DZ021",
-      "defect": "DD-00018480",
-      "raised": "2026-12-12",
-      "system": "DZ021.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.08 Fuse blown / Перегорел предохранитель",
-      "descr": "сгорел главный предохранитель",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024685"
     },
     {
       "asset": "EX010",
@@ -7517,7 +7517,7 @@ window.CM_WO_DATA = {
       "system": "WE004.DRS.ENG (Engine / Двигатель)",
       "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
       "descr": "Отогрев, запуск ДВС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -8213,19 +8213,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024609"
     },
     {
-      "asset": "TK044",
-      "defect": "DD-00018362",
-      "raised": "2026-12-10",
-      "system": "TK044.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки воздуха",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024590"
-    },
-    {
       "asset": "EX021",
       "defect": "DD-00018364",
       "raised": "2026-12-10",
@@ -8367,19 +8354,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024556"
-    },
-    {
-      "asset": "TK030",
-      "defect": "DD-00018361",
-      "raised": "2026-12-10",
-      "system": "TK030.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт крепления генератора зарядки АКБ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024589"
     },
     {
       "asset": "DZ004",
@@ -8692,6 +8666,32 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024567"
+    },
+    {
+      "asset": "TK030",
+      "defect": "DD-00018361",
+      "raised": "2026-12-10",
+      "system": "TK030.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт крепления генератора зарядки АКБ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024589"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00018362",
+      "raised": "2026-12-10",
+      "system": "TK044.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки воздуха",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024590"
     },
     {
       "asset": "BSL001",
@@ -19094,17 +19094,17 @@ window.CM_WO_DATA = {
       "wo": "WO-023440"
     },
     {
-      "asset": "DR008",
-      "defect": "DD-00017517",
+      "asset": "TK156",
+      "defect": "DD-00017526",
       "raised": "2026-11-26",
-      "system": "DR008.CH.MT (Mast / Мачта)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Требуется ремонт плавающего адаптера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
+      "system": "TK156.DRS (Drive System / Система передачи)",
+      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
+      "descr": "Отказ КПП/Отсутсвует переключение передач",
+      "status": "Completed",
+      "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023623"
+      "wo": "WO-023316"
     },
     {
       "asset": "DR008",
@@ -19118,19 +19118,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023627"
-    },
-    {
-      "asset": "TK156",
-      "defect": "DD-00017526",
-      "raised": "2026-11-26",
-      "system": "TK156.DRS (Drive System / Система передачи)",
-      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
-      "descr": "Отказ КПП/Отсутсвует переключение передач",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023316"
     },
     {
       "asset": "GR004",
@@ -19235,6 +19222,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-023427"
+    },
+    {
+      "asset": "DR008",
+      "defect": "DD-00017517",
+      "raised": "2026-11-26",
+      "system": "DR008.CH.MT (Mast / Мачта)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется ремонт плавающего адаптера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023623"
     },
     {
       "asset": "DR008",
@@ -156717,6 +156717,29 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-11-29"
     },
     {
+      "equip": "TK033",
+      "cls": "HT",
+      "woNumber": "WO-024351",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection / Magnetic Plug",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-17",
+      "planStartDt": "2026-12-17T00:00:00",
+      "planEnd": "2026-12-17",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK034",
       "cls": "HT",
       "woNumber": null,
@@ -157567,6 +157590,29 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-11-27"
     },
     {
+      "equip": "TK035",
+      "cls": "HT",
+      "woNumber": "WO-024348",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection / Magnetic Plug",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-18",
+      "planStartDt": "2026-12-18T00:00:00",
+      "planEnd": "2026-12-18",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK036",
       "cls": "HT",
       "woNumber": null,
@@ -157919,6 +157965,27 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-24",
       "actualStartDt": "2026-11-24T07:00:00",
       "actualEnd": "2026-11-25"
+    },
+    {
+      "equip": "TK036",
+      "cls": "HT",
+      "woNumber": "WO-024347",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-19",
+      "planStartDt": "2026-12-19T00:00:00",
+      "planEnd": "2026-12-19",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK037",
@@ -158544,6 +158611,27 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-24",
       "actualStartDt": "2026-11-24T19:00:00",
       "actualEnd": "2026-11-25"
+    },
+    {
+      "equip": "TK038",
+      "cls": "HT",
+      "woNumber": "WO-024346",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-17",
+      "planStartDt": "2026-12-17T00:00:00",
+      "planEnd": "2026-12-17",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK039",
@@ -161679,7 +161767,7 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-15",
@@ -191029,6 +191117,27 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-07",
       "actualStartDt": "2026-12-07T19:00:00",
       "actualEnd": "2026-12-08"
+    },
+    {
+      "equip": "TK125",
+      "cls": "AT",
+      "woNumber": "WO-024716",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-14",
+      "planStartDt": "2026-12-14T00:00:00",
+      "planEnd": "2026-12-14",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK126",

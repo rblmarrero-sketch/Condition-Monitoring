@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T02:07:58+00:00",
+  "generated": "2026-12-12T02:22:45+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -387,6 +387,19 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "TK033": [
+      {
+        "wo": "WO-024351",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP"
+        ],
+        "plan": "2026-12-17",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "TK034": [
       {
         "wo": "WO-023891",
@@ -397,6 +410,30 @@
           "MP"
         ],
         "plan": "2026-12-09",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK035": [
+      {
+        "wo": "WO-024348",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP"
+        ],
+        "plan": "2026-12-18",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK036": [
+      {
+        "wo": "WO-024347",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-19",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -411,6 +448,17 @@
           "TB"
         ],
         "plan": "2026-12-07",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK038": [
+      {
+        "wo": "WO-024346",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-17",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -769,6 +817,17 @@
           "INSP",
           "MP",
           "TB"
+        ],
+        "plan": "2026-12-14",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK125": [
+      {
+        "wo": "WO-024716",
+        "hours": 500,
+        "types": [
+          "MP"
         ],
         "plan": "2026-12-14",
         "priority": "P3 Planned (PM)"
@@ -1501,6 +1560,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024347",
+      "equip": "TK036",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-19",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-19",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023851",
       "equip": "TK109",
       "cls": "AT",
@@ -1618,6 +1695,24 @@
       "raised": "2026-12-18",
       "type": "2000 Hours service Planned",
       "hours": 2000,
+      "plan": "2026-12-18",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024348",
+      "equip": "TK035",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-18",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
       "plan": "2026-12-18",
       "status": "Elimination scheduled",
       "request": "",
@@ -1762,6 +1857,42 @@
       "raised": "2026-12-17",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024351",
+      "equip": "TK033",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-17",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024346",
+      "equip": "TK038",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-17",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-17",
       "status": "Elimination scheduled",
       "request": "",
@@ -2554,6 +2685,24 @@
       "raised": "2026-12-14",
       "type": "8000 Hours service Planned",
       "hours": 8000,
+      "plan": "2026-12-14",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024716",
+      "equip": "TK125",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-14",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-14",
       "status": "Elimination scheduled",
       "request": "",
@@ -10935,6 +11084,14 @@
   ],
   "firDefects": [
     {
+      "d": "DD-00018480",
+      "u": "DZ021",
+      "s": "DZ021.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "p": "P2",
+      "r": "2026-12-12",
+      "x": "сгорел главный предохранитель"
+    },
+    {
       "d": "DD-00018459",
       "u": "LV108",
       "s": "LV108.OC.GL (Glass / Стекла)",
@@ -11029,14 +11186,6 @@
       "p": "P2",
       "r": "2026-12-12",
       "x": "Нет запуска ДВС замена ТНВД"
-    },
-    {
-      "d": "DD-00018480",
-      "u": "DZ021",
-      "s": "DZ021.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "p": "P2",
-      "r": "2026-12-12",
-      "x": "сгорел главный предохранитель"
     },
     {
       "d": "DD-00018474",
@@ -11487,14 +11636,6 @@
       "x": "Cтопорный болт ковшевого пальца излом"
     },
     {
-      "d": "DD-00018362",
-      "u": "TK044",
-      "s": "TK044.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "p": "P2",
-      "r": "2026-12-10",
-      "x": "Устранение утечки воздуха"
-    },
-    {
       "d": "DD-00018367",
       "u": "DZ004",
       "s": "DZ004.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
@@ -11557,14 +11698,6 @@
       "p": "P2",
       "r": "2026-12-10",
       "x": "Зависает датчик уровня антифриза, требуется замена, на складе нет."
-    },
-    {
-      "d": "DD-00018361",
-      "u": "TK030",
-      "s": "TK030.ELS.ALT (Alternator / Генератор)",
-      "p": "P2",
-      "r": "2026-12-10",
-      "x": "Ремонт крепления генератора зарядки АКБ"
     },
     {
       "d": "DD-00018353",
@@ -11725,6 +11858,22 @@
       "p": "P2",
       "r": "2026-12-10",
       "x": "Отопитель воздушный кабины оператора ремонт"
+    },
+    {
+      "d": "DD-00018361",
+      "u": "TK030",
+      "s": "TK030.ELS.ALT (Alternator / Генератор)",
+      "p": "P2",
+      "r": "2026-12-10",
+      "x": "Ремонт крепления генератора зарядки АКБ"
+    },
+    {
+      "d": "DD-00018362",
+      "u": "TK044",
+      "s": "TK044.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "p": "P2",
+      "r": "2026-12-10",
+      "x": "Устранение утечки воздуха"
     },
     {
       "d": "DD-00018337",
@@ -32999,14 +33148,6 @@
       "x": "Износ ножей ковша"
     },
     {
-      "d": "DD-00017517",
-      "u": "DR008",
-      "s": "DR008.CH.MT (Mast / Мачта)",
-      "p": "P4",
-      "r": "2026-11-26",
-      "x": "Требуется ремонт плавающего адаптера"
-    },
-    {
       "d": "DD-00017519",
       "u": "DR008",
       "s": "DR008.OC.GL (Glass / Стекла)",
@@ -33045,6 +33186,14 @@
       "p": "P4",
       "r": "2026-11-26",
       "x": "Демонтаж радиатора ОЖ"
+    },
+    {
+      "d": "DD-00017517",
+      "u": "DR008",
+      "s": "DR008.CH.MT (Mast / Мачта)",
+      "p": "P4",
+      "r": "2026-11-26",
+      "x": "Требуется ремонт плавающего адаптера"
     },
     {
       "d": "DD-00017520",
