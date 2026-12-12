@@ -67,14 +67,14 @@ const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.spl
       const el = document.createElement('div'); document.body.appendChild(el);
       CMFlow.renderMiss(el);
       const rows = [...el.querySelectorAll('#cmAllWhy tbody tr')].map(r => r.innerText);
-      const chips = el.querySelectorAll('[data-mper]').length;
-      const b90 = el.querySelector('[data-mper="90"]'); b90 && b90.click();
-      const after = el.querySelector('[data-mper="90"]') && el.querySelector('[data-mper="90"]').classList.contains('on');
-      delete deferrals['MP|' + U]; delete deferrals['FC|' + U]; localStorage.removeItem('cm_miss_days');
-      return { rows: rows.filter(t => /транспорта/i.test(t)), chips, after };
+      const label = (el.querySelector('.hint') || {}).textContent || '';
+      const fc = document.getElementById('fClass'); const asset = ASSET_BY[U]; let hid = null;
+      if (fc && asset && asset.cls) { fc.value = asset.cls; const o = document.createElement('div'); document.body.appendChild(o); CMFlow.renderMiss(o); const same = /транспорта/i.test(o.textContent); const other = [...fc.options].map(x => x.value).find(v => v && v !== asset.cls); fc.value = other || asset.cls; const o2 = document.createElement('div'); document.body.appendChild(o2); CMFlow.renderMiss(o2); hid = { same, other: !!other, gone: !/транспорта/i.test(o2.textContent) }; fc.value = ''; }
+      delete deferrals['MP|' + U]; delete deferrals['FC|' + U]; 
+      return { rows: rows.filter(t => /транспорта/i.test(t)), label, hid };
     });
     ok('every reason on record: two spellings are one row of 2 machine rounds', V.rows.length === 1 && /\b2\b/.test(V.rows[0]), JSON.stringify(V.rows));
-    ok('period chips present and a press switches the period', V.chips === 4 && V.after, JSON.stringify(V));
+    ok('the panel says what it shows, and follows the class filter', /Showing|Показано/.test(V.label) && (!V.hid || (V.hid.same && (!V.hid.other || V.hid.gone))), JSON.stringify(V));
     ok('no page errors', errs.length === 0, errs.slice(0, 3).join(' | ') || 'none');
     await ctx.close();
   }
