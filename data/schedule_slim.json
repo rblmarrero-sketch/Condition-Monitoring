@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T05:58:07+00:00",
+  "generated": "2026-12-12T06:30:21+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -155,6 +155,32 @@
           "UC"
         ],
         "plan": "2026-12-13",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "DZ021": [
+      {
+        "wo": "WO-024737",
+        "hours": 4000,
+        "types": [
+          "FC",
+          "INSP",
+          "UC"
+        ],
+        "plan": "2026-12-23",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "DZ022": [
+      {
+        "wo": "WO-024740",
+        "hours": 4000,
+        "types": [
+          "FC",
+          "INSP",
+          "UC"
+        ],
+        "plan": "2026-12-25",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1203,9 +1229,63 @@
       "completed": ""
     },
     {
+      "wo": "WO-024746",
+      "equip": "DZ019",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024740",
+      "equip": "DZ022",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "4000 Hours service Planned",
+      "hours": 4000,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024582",
       "equip": "DZ007",
       "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-24",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-24",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024732",
+      "equip": "EX010",
+      "cls": "EXC",
       "comp": "",
       "desc": "250h service",
       "priority": "P3 Planned (PM)",
@@ -1266,6 +1346,24 @@
       "raised": "2026-12-23",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024737",
+      "equip": "DZ021",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-23",
+      "type": "4000 Hours service Planned",
+      "hours": 4000,
       "plan": "2026-12-23",
       "status": "Elimination scheduled",
       "request": "",
@@ -8220,7 +8318,7 @@
       "defType": "",
       "cause": "",
       "pmStatus": "complete",
-      "completed": "2026-11-17"
+      "completed": "2026-12-03"
     },
     {
       "wo": "WO-021986",
@@ -11303,14 +11401,6 @@
   ],
   "firDefects": [
     {
-      "d": "DD-00018480",
-      "u": "DZ021",
-      "s": "DZ021.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "p": "P2",
-      "r": "2026-12-12",
-      "x": "сгорел главный предохранитель"
-    },
-    {
       "d": "DD-00018459",
       "u": "LV108",
       "s": "LV108.OC.GL (Glass / Стекла)",
@@ -11381,6 +11471,14 @@
       "p": "P2",
       "r": "2026-12-12",
       "x": "Устранение утечек"
+    },
+    {
+      "d": "DD-00018480",
+      "u": "DZ021",
+      "s": "DZ021.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "p": "P2",
+      "r": "2026-12-12",
+      "x": "сгорел главный предохранитель"
     },
     {
       "d": "DD-00018483",
@@ -11503,12 +11601,28 @@
       "x": "Отогрев пневмолиний"
     },
     {
+      "d": "DD-00018509",
+      "u": "EX019",
+      "s": "EX019.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-12",
+      "x": "Замена ковша"
+    },
+    {
       "d": "DD-00018506",
       "u": "SN001",
       "s": "SN001.CONV.BEL (Conveyor Belt / Конвейерная лента)",
       "p": "P2",
       "r": "2026-12-12",
       "x": "порыв ленты питателя"
+    },
+    {
+      "d": "DD-00018511",
+      "u": "GE012",
+      "s": "GE012.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-12",
+      "x": "Отогрев, запуск"
     },
     {
       "d": "DD-00018478",
@@ -30719,6 +30833,14 @@
       "x": "Диагностика АКПП, поиск причины неисправности"
     },
     {
+      "d": "DD-00018508",
+      "u": "GE038",
+      "s": "GE038.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-12-12",
+      "x": "Течь масла из-под крышки клапанов, попадание масла на АКБ"
+    },
+    {
       "d": "DD-00018465",
       "u": "LV002",
       "s": "LV002.CH.SU (Suspension / Подвеска)",
@@ -30757,6 +30879,14 @@
       "p": "P4",
       "r": "2026-12-12",
       "x": "Потеря мощности ДВС/Плавают обороты"
+    },
+    {
+      "d": "DD-00018510",
+      "u": "TK091",
+      "s": "TK091.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "p": "P4",
+      "r": "2026-12-12",
+      "x": "Установка доп освещения заднего хода."
     },
     {
       "d": "DD-00018507",
@@ -31223,14 +31353,6 @@
       "x": "Требуется диагностика ходовой части /через мерный люфт балансирной балки"
     },
     {
-      "d": "DD-00018276",
-      "u": "DZ021",
-      "s": "DZ021.HS.CV (Control Valves / Гидрораспределители)",
-      "p": "P4",
-      "r": "2026-12-09",
-      "x": "Некорректно работает управление отвалом"
-    },
-    {
       "d": "DD-00018280",
       "u": "EX021",
       "s": "EX021.CH.BUC (Bucket / Ковш)",
@@ -31309,6 +31431,14 @@
       "p": "P4",
       "r": "2026-12-09",
       "x": "Ремонт сиденья"
+    },
+    {
+      "d": "DD-00018276",
+      "u": "DZ021",
+      "s": "DZ021.HS.CV (Control Valves / Гидрораспределители)",
+      "p": "P4",
+      "r": "2026-12-09",
+      "x": "Некорректно работает управление отвалом"
     },
     {
       "d": "DD-00018422",

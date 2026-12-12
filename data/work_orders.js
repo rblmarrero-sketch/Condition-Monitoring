@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-12T05:58:07+00:00",
+  "generated": "2026-12-12T06:30:21+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 604,
+  "duplicateRowsCollapsed": 607,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6809,19 +6809,6 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
-      "asset": "DZ021",
-      "defect": "DD-00018480",
-      "raised": "2026-12-12",
-      "system": "DZ021.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.08 Fuse blown / Перегорел предохранитель",
-      "descr": "сгорел главный предохранитель",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024685"
-    },
-    {
       "asset": "LV108",
       "defect": "DD-00018459",
       "raised": "2026-12-12",
@@ -6976,6 +6963,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024686"
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00018480",
+      "raised": "2026-12-12",
+      "system": "DZ021.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.08 Fuse blown / Перегорел предохранитель",
+      "descr": "сгорел главный предохранитель",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024685"
     },
     {
       "asset": "EX023",
@@ -7186,6 +7186,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024785"
     },
     {
+      "asset": "GE038",
+      "defect": "DD-00018508",
+      "raised": "2026-12-12",
+      "system": "GE038.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла из-под крышки клапанов, попадание масла на АКБ",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-024787"
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00018509",
+      "raised": "2026-12-12",
+      "system": "EX019.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024789"
+    },
+    {
       "asset": "SN001",
       "defect": "DD-00018506",
       "raised": "2026-12-12",
@@ -7197,6 +7223,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024786"
+    },
+    {
+      "asset": "GE012",
+      "defect": "DD-00018511",
+      "raised": "2026-12-12",
+      "system": "GE012.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Отогрев, запуск",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024790"
     },
     {
       "asset": "DR011",
@@ -7287,6 +7326,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK091",
+      "defect": "DD-00018510",
+      "raised": "2026-12-12",
+      "system": "TK091.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Установка доп освещения заднего хода.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -9214,19 +9266,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024383"
     },
     {
-      "asset": "DZ021",
-      "defect": "DD-00018276",
-      "raised": "2026-12-09",
-      "system": "DZ021.HS.CV (Control Valves / Гидрораспределители)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Некорректно работает управление отвалом",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024385"
-    },
-    {
       "asset": "CR004",
       "defect": "DD-00018317",
       "raised": "2026-12-09",
@@ -9745,6 +9784,19 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-024370"
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00018276",
+      "raised": "2026-12-09",
+      "system": "DZ021.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Некорректно работает управление отвалом",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024385"
     },
     {
       "asset": "LV024",
@@ -60188,11 +60240,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009555",
+      "defect": "DD-00009554",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "1.10 Rupture / Burst / Разрыв",
-      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": null,
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -60201,11 +60253,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009554",
+      "defect": "DD-00009555",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": null,
+      "defectType": "1.10 Rupture / Burst / Разрыв",
+      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -86081,9 +86133,9 @@ window.CM_WO_DATA = {
       "planStart": "2026-11-17",
       "planStartDt": "2026-11-17T00:00:00",
       "planEnd": "2026-11-17",
-      "actualStart": "2026-11-17",
-      "actualStartDt": "2026-11-17T00:00:00",
-      "actualEnd": "2026-11-17"
+      "actualStart": "2026-12-02",
+      "actualStartDt": "2026-12-02T19:00:00",
+      "actualEnd": "2026-12-03"
     },
     {
       "equip": "CN014",
@@ -103830,6 +103882,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ019",
+      "cls": "DOZ",
+      "woNumber": "WO-024746",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-25",
+      "planStartDt": "2026-12-25T00:00:00",
+      "planEnd": "2026-12-25",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ020",
       "cls": "DOZ",
       "woNumber": null,
@@ -104249,6 +104320,29 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ021",
+      "cls": "DOZ",
+      "woNumber": "WO-024737",
+      "maintType": "4000 Hours service Planned",
+      "hours": 4000,
+      "cmLabel": "Filter Cut / General Inspection / Undercarriage",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "UC"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-23",
+      "planStartDt": "2026-12-23T00:00:00",
+      "planEnd": "2026-12-24",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ022",
       "cls": "DOZ",
       "woNumber": null,
@@ -104343,6 +104437,29 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-15",
       "planStartDt": "2026-12-15T09:00:00",
       "planEnd": "2026-12-15",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ022",
+      "cls": "DOZ",
+      "woNumber": "WO-024740",
+      "maintType": "4000 Hours service Planned",
+      "hours": 4000,
+      "cmLabel": "Filter Cut / General Inspection / Undercarriage",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "UC"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-25",
+      "planStartDt": "2026-12-25T00:00:00",
+      "planEnd": "2026-12-26",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -111463,6 +111580,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-08",
       "actualStartDt": "2026-12-08T19:00:00",
       "actualEnd": "2026-12-09"
+    },
+    {
+      "equip": "EX010",
+      "cls": "EXC",
+      "woNumber": "WO-024732",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-24",
+      "planStartDt": "2026-12-24T00:00:00",
+      "planEnd": "2026-12-24",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "EX011",
