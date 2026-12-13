@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T04:03:05+00:00",
+  "generated": "2026-12-13T04:18:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 525,
+  "duplicateRowsCollapsed": 529,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -7056,6 +7056,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024840"
     },
     {
+      "asset": "TK031",
+      "defect": "DD-00018566",
+      "raised": "2026-12-13",
+      "system": "TK031.SS.SG (Steering Gearbox / Рулевой механизм)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена рулевого механизма",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024842"
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00018567",
+      "raised": "2026-12-13",
+      "system": "EX019.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка масла в редуктор поворота",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024843"
+    },
+    {
       "asset": "DZ021",
       "defect": "DD-00018528",
       "raised": "2026-12-13",
@@ -7381,19 +7407,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024681"
     },
     {
-      "asset": "EX021",
-      "defect": "DD-00018492",
-      "raised": "2026-12-12",
-      "system": "EX021.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024690"
-    },
-    {
       "asset": "SN003",
       "defect": "DD-00018493",
       "raised": "2026-12-12",
@@ -7418,6 +7431,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-024692"
+    },
+    {
+      "asset": "EX021",
+      "defect": "DD-00018492",
+      "raised": "2026-12-12",
+      "system": "EX021.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024690"
     },
     {
       "asset": "TK158",
@@ -49397,6 +49423,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV120",
+      "defect": "DD-00015139",
+      "raised": "2026-10-19",
+      "system": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
+      "descr": "Горит check",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
       "asset": "TK059",
       "defect": "DD-00015111",
       "raised": "2026-10-19",
@@ -49416,19 +49455,6 @@ window.CM_WO_DATA = {
       "system": "PU006.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
       "defectType": "4.01 Short circuiting / Короткое замыкание",
       "descr": "не исправен тахометр",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "LV120",
-      "defect": "DD-00015139",
-      "raised": "2026-10-19",
-      "system": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
-      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
-      "descr": "Горит check",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -80635,8 +80661,8 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "PCNF",
-      "cmmsStatus": "In progress",
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-12-01",
       "planStartDt": "2026-12-01T00:00:00",
@@ -84204,15 +84230,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-08",
       "planStartDt": "2026-12-08T00:00:00",
       "planEnd": "2026-12-08",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-08",
+      "actualStartDt": "2026-12-08T07:00:00",
+      "actualEnd": "2026-12-08"
     },
     {
       "equip": "CN005",
@@ -85778,15 +85804,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "PCNF",
+      "cmmsStatus": "In progress",
+      "open": false,
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-11",
+      "actualStartDt": "2026-12-11T00:00:00",
+      "actualEnd": "2026-12-11"
     },
     {
       "equip": "CN015",
@@ -102281,8 +102307,8 @@ window.CM_WO_DATA = {
         "UC"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
@@ -132300,15 +132326,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-11",
+      "actualStartDt": "2026-12-11T08:00:00",
+      "actualEnd": "2026-12-11"
     },
     {
       "equip": "GR004",
@@ -155474,15 +155500,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-09",
       "planStartDt": "2026-12-09T00:00:00",
       "planEnd": "2026-12-09",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-09",
+      "actualStartDt": "2026-12-09T07:00:00",
+      "actualEnd": "2026-12-09"
     },
     {
       "equip": "TK035",
@@ -167450,9 +167476,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-11",
-      "planStartDt": "2026-12-11T00:00:00",
-      "planEnd": "2026-12-11",
+      "planStart": "2026-12-10",
+      "planStartDt": "2026-12-10T00:00:00",
+      "planEnd": "2026-12-10",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -184107,15 +184133,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-11",
+      "actualStartDt": "2026-12-11T11:30:00",
+      "actualEnd": "2026-12-11"
     },
     {
       "equip": "TK122",

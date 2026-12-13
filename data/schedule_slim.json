@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T04:03:05+00:00",
+  "generated": "2026-12-13T04:18:01+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -31,17 +31,6 @@
           "INSP"
         ],
         "plan": "2026-12-09",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "CN014": [
-      {
-        "wo": "WO-023985",
-        "hours": 4000,
-        "types": [
-          "INSP"
-        ],
-        "plan": "2026-12-11",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -256,18 +245,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "GR003": [
-      {
-        "wo": "WO-023834",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-12-11",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "GR005": [
       {
         "wo": "WO-022126",
@@ -427,19 +404,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "TK034": [
-      {
-        "wo": "WO-023891",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-09",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "TK035": [
       {
         "wo": "WO-024348",
@@ -588,7 +552,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-11",
+        "plan": "2026-12-10",
         "priority": "P3 Planned (PM)"
       },
       {
@@ -747,17 +711,6 @@
           "MP"
         ],
         "plan": "2026-12-15",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK121": [
-      {
-        "wo": "WO-023844",
-        "hours": 500,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-11",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -3262,12 +3215,30 @@
       "type": "4000 Hours service Planned",
       "hours": 4000,
       "plan": "2026-12-11",
-      "status": "Elimination scheduled",
+      "status": "In progress",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
+      "pmStatus": "inprogress",
       "completed": ""
+    },
+    {
+      "wo": "WO-019358",
+      "equip": "DZ014",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-11",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
+      "plan": "2026-12-11",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-023816",
@@ -3334,12 +3305,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-11",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-11"
     },
     {
       "wo": "WO-023789",
@@ -3347,24 +3318,6 @@
       "cls": "LDR",
       "comp": "",
       "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-11",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-11",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023857",
-      "equip": "TK106",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-11",
       "type": "250 Hours service Planned",
@@ -3388,12 +3341,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-11",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-11"
     },
     {
       "wo": "WO-023142",
@@ -3567,6 +3520,24 @@
       "raised": "2026-12-10",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-10",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023857",
+      "equip": "TK106",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-10",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2026-12-10",
       "status": "Elimination scheduled",
       "request": "",
@@ -3784,12 +3755,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-09",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-09"
     },
     {
       "wo": "WO-023135",
@@ -3910,12 +3881,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-08",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-08"
     },
     {
       "wo": "WO-023825",
@@ -5314,12 +5285,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-01",
-      "status": "In progress",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "inprogress",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-01"
     },
     {
       "wo": "WO-023340",
@@ -11106,6 +11077,22 @@
       "x": "Отказ контактора главного конвейера"
     },
     {
+      "d": "DD-00018566",
+      "u": "TK031",
+      "s": "TK031.SS.SG (Steering Gearbox / Рулевой механизм)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Замена рулевого механизма"
+    },
+    {
+      "d": "DD-00018567",
+      "u": "EX019",
+      "s": "EX019.DRS.SW (Swing Drive / Привод поворота)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Доливка масла в редуктор поворота"
+    },
+    {
       "d": "DD-00018528",
       "u": "DZ021",
       "s": "DZ021.OC.HE (Heating / Отопление)",
@@ -11266,14 +11253,6 @@
       "x": "Замена натяжного колеса"
     },
     {
-      "d": "DD-00018492",
-      "u": "EX021",
-      "s": "EX021.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-12-12",
-      "x": "Требуется замена РВД"
-    },
-    {
       "d": "DD-00018493",
       "u": "SN003",
       "s": "SN003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
@@ -11288,6 +11267,14 @@
       "p": "P2",
       "r": "2026-12-12",
       "x": "Разрушение кардана замена кардан КПП-РКПП"
+    },
+    {
+      "d": "DD-00018492",
+      "u": "EX021",
+      "s": "EX021.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-12",
+      "x": "Требуется замена РВД"
     },
     {
       "d": "DD-00018495",
@@ -39802,6 +39789,14 @@
       "x": "двойная блокировка задних дверей"
     },
     {
+      "d": "DD-00015139",
+      "u": "LV120",
+      "s": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "p": "P4",
+      "r": "2026-10-19",
+      "x": "Горит check"
+    },
+    {
       "d": "DD-00015111",
       "u": "TK059",
       "s": "TK059.ELS.PH (Preheater / Предпусковой подогреватель)",
@@ -39816,14 +39811,6 @@
       "p": "P4",
       "r": "2026-10-19",
       "x": "не исправен тахометр"
-    },
-    {
-      "d": "DD-00015139",
-      "u": "LV120",
-      "s": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
-      "p": "P4",
-      "r": "2026-10-19",
-      "x": "Горит check"
     },
     {
       "d": "DD-00015166",
