@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T20:42:59+00:00",
+  "generated": "2026-12-13T21:12:32+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 557,
+  "duplicateRowsCollapsed": 558,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6926,6 +6926,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CN014",
+      "defect": "DD-00018615",
+      "raised": "2026-12-14",
+      "system": "CN014.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Посторонний шум в КПП",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "TK159",
       "defect": "DD-00018531",
       "raised": "2026-12-13",
@@ -7140,7 +7153,7 @@ window.CM_WO_DATA = {
       "system": "TK166.CH.TK (Tank / бак)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Поломка счетчика учета топлива замена",
-      "status": "Elimination scheduled",
+      "status": "In progress",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -7589,6 +7602,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024871"
     },
     {
+      "asset": "TK122",
+      "defect": "DD-00018575",
+      "raised": "2026-12-13",
+      "system": "TK122.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД за кабиной",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024883"
+    },
+    {
+      "asset": "LD007",
+      "defect": "DD-00018588",
+      "raised": "2026-12-13",
+      "system": "LD007.WE.BUC (Bucket / Ковш)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Высокий износ подпятников и межзубьевой защиты",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024884"
+    },
+    {
       "asset": "GR012",
       "defect": "DD-00018576",
       "raised": "2026-12-13",
@@ -7625,19 +7664,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LD007",
-      "defect": "DD-00018588",
-      "raised": "2026-12-13",
-      "system": "LD007.WE.BUC (Bucket / Ковш)",
-      "defectType": "2.06 Abrasive wear / Абразивный износ",
-      "descr": "Высокий износ подпятников и межзубьевой защиты",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -7703,19 +7729,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK122",
-      "defect": "DD-00018575",
-      "raised": "2026-12-13",
-      "system": "TK122.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД за кабиной",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -143699,6 +143712,25 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "LD007",
+      "cls": "LDR",
+      "woNumber": "WO-024885",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "MACH",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-23",
+      "planStartDt": "2026-12-23T00:00:00",
+      "planEnd": "2026-12-23",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
