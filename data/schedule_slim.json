@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T03:42:54+00:00",
+  "generated": "2026-12-13T04:03:05+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -20,17 +20,6 @@
           "INSP"
         ],
         "plan": "2026-11-16",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "CN009": [
-      {
-        "wo": "WO-023335",
-        "hours": 1000,
-        "types": [
-          "INSP"
-        ],
-        "plan": "2026-11-30",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -116,19 +105,6 @@
           "UC"
         ],
         "plan": "2026-12-16",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "DZ014": [
-      {
-        "wo": "WO-019358",
-        "hours": 2000,
-        "types": [
-          "FC",
-          "INSP",
-          "UC"
-        ],
-        "plan": "2026-12-11",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -569,17 +545,6 @@
           "MP"
         ],
         "plan": "2026-12-21",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK103": [
-      {
-        "wo": "WO-023859",
-        "hours": 500,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-12",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -3207,12 +3172,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-12",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-12"
     },
     {
       "wo": "WO-023801",
@@ -3296,24 +3261,6 @@
       "raised": "2026-12-11",
       "type": "4000 Hours service Planned",
       "hours": 4000,
-      "plan": "2026-12-11",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-019358",
-      "equip": "DZ014",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection / Undercarriage",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-11",
-      "type": "2000 Hours service Planned",
-      "hours": 2000,
       "plan": "2026-12-11",
       "status": "Elimination scheduled",
       "request": "",
@@ -4953,12 +4900,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-03",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-01"
     },
     {
       "wo": "WO-023213",
@@ -5529,12 +5476,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-11-30",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-03"
     },
     {
       "wo": "WO-021977",
@@ -11127,6 +11074,14 @@
       "x": "Доливка технических жидкостей"
     },
     {
+      "d": "DD-00018565",
+      "u": "GE009",
+      "s": "GE009.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Замена топливного фильтра"
+    },
+    {
       "d": "DD-00018550",
       "u": "DZ002",
       "s": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -11143,20 +11098,20 @@
       "x": "Замена бачка ГУР"
     },
     {
-      "d": "DD-00018528",
-      "u": "DZ021",
-      "s": "DZ021.OC.HE (Heating / Отопление)",
-      "p": "P2",
-      "r": "2026-12-13",
-      "x": "Неисправен мотор отопителя"
-    },
-    {
       "d": "DD-00018564",
       "u": "SN003",
       "s": "SN003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
       "p": "P2",
       "r": "2026-12-13",
       "x": "Отказ контактора главного конвейера"
+    },
+    {
+      "d": "DD-00018528",
+      "u": "DZ021",
+      "s": "DZ021.OC.HE (Heating / Отопление)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Неисправен мотор отопителя"
     },
     {
       "d": "DD-00018551",
@@ -11341,6 +11296,14 @@
       "p": "P2",
       "r": "2026-12-12",
       "x": "Ошибки КПП/Отказ переключения скоростей"
+    },
+    {
+      "d": "DD-00018496",
+      "u": "EX010",
+      "s": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-12",
+      "x": "Течь РВД/Требуется изготовление"
     },
     {
       "d": "DD-00018497",
@@ -11541,14 +11504,6 @@
       "p": "P2",
       "r": "2026-12-12",
       "x": "Износ шламового рукава"
-    },
-    {
-      "d": "DD-00018496",
-      "u": "EX010",
-      "s": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-12-12",
-      "x": "Течь РВД/Требуется изготовление"
     },
     {
       "d": "DD-00018427",
