@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T04:37:50+00:00",
+  "generated": "2026-12-13T04:57:55+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -230,18 +230,6 @@
           "INSP"
         ],
         "plan": "2026-08-01",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "EX025": [
-      {
-        "wo": "WO-023802",
-        "hours": 2000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-12-10",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -523,19 +511,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "TK105": [
-      {
-        "wo": "WO-023135",
-        "hours": 4000,
-        "types": [
-          "INSP",
-          "MP",
-          "TB"
-        ],
-        "plan": "2026-12-09",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "TK106": [
       {
         "wo": "WO-024330",
@@ -789,21 +764,6 @@
           "MP"
         ],
         "plan": "2026-12-15",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK151": [
-      {
-        "wo": "WO-023801",
-        "hours": 4000,
-        "types": [
-          "FC",
-          "INSP",
-          "LUBE",
-          "MP",
-          "TB"
-        ],
-        "plan": "2026-12-12",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -2999,12 +2959,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-12",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-12"
     },
     {
       "wo": "WO-023983",
@@ -3143,12 +3103,12 @@
       "type": "4000 Hours service Planned",
       "hours": 4000,
       "plan": "2026-12-12",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-023994",
@@ -3251,12 +3211,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-11",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-11"
     },
     {
       "wo": "WO-023977",
@@ -3329,6 +3289,24 @@
       "cause": "",
       "pmStatus": "open",
       "completed": ""
+    },
+    {
+      "wo": "WO-023135",
+      "equip": "TK105",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-11",
+      "type": "4000 Hours service Planned",
+      "hours": 4000,
+      "plan": "2026-12-11",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-12"
     },
     {
       "wo": "WO-023844",
@@ -3467,12 +3445,12 @@
       "type": "2000 Hours service Planned",
       "hours": 2000,
       "plan": "2026-12-10",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-11"
     },
     {
       "wo": "WO-023989",
@@ -3665,12 +3643,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-09",
-      "status": "In progress",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "inprogress",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-09"
     },
     {
       "wo": "WO-023993",
@@ -3763,24 +3741,6 @@
       "completed": "2026-12-09"
     },
     {
-      "wo": "WO-023135",
-      "equip": "TK105",
-      "cls": "AT",
-      "comp": "",
-      "desc": "General Inspection / Magnetic Plug / Dump Body Liner",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-09",
-      "type": "4000 Hours service Planned",
-      "hours": 4000,
-      "plan": "2026-12-09",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023847",
       "equip": "TK118",
       "cls": "AT",
@@ -3863,12 +3823,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-08",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-09"
     },
     {
       "wo": "WO-023991",
@@ -4079,12 +4039,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-07",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-08"
     },
     {
       "wo": "WO-023999",
@@ -4115,12 +4075,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-07",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-08"
     },
     {
       "wo": "WO-023839",
@@ -11091,6 +11051,22 @@
       "p": "P2",
       "r": "2026-12-13",
       "x": "Доливка масла в редуктор поворота"
+    },
+    {
+      "d": "DD-00018568",
+      "u": "EX016",
+      "s": "EX016.ELS.ALT (Alternator / Генератор)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Ремень генератора, натяжка."
+    },
+    {
+      "d": "DD-00018569",
+      "u": "EX015",
+      "s": "EX015.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Установка креплений бокореза ковша"
     },
     {
       "d": "DD-00018528",
