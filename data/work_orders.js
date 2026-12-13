@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T13:58:15+00:00",
+  "generated": "2026-12-13T14:27:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6757,6 +6757,32 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "DZ007",
+      "defect": "DD-00018597",
+      "raised": "2026-12-14",
+      "system": "DZ007.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Протяжка болтов замка гусеничной ленты",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024872"
+    },
+    {
+      "asset": "TK118",
+      "defect": "DD-00018578",
+      "raised": "2026-12-13",
+      "system": "TK118.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД цилиндра подъёма кузова",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024857"
+    },
+    {
       "asset": "TK159",
       "defect": "DD-00018531",
       "raised": "2026-12-13",
@@ -7186,19 +7212,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024856"
     },
     {
-      "asset": "TK118",
-      "defect": "DD-00018578",
-      "raised": "2026-12-13",
-      "system": "TK118.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД цилиндра подъёма кузова",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024857"
-    },
-    {
       "asset": "LV025",
       "defect": "DD-00018573",
       "raised": "2026-12-13",
@@ -7223,19 +7236,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024861"
-    },
-    {
-      "asset": "TK112",
-      "defect": "DD-00018581",
-      "raised": "2026-12-13",
-      "system": "TK112.DRS.ENG (Engine / Двигатель)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Ошибка датчика давления наддува",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024859"
     },
     {
       "asset": "LV009",
@@ -7355,6 +7355,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024867"
     },
     {
+      "asset": "TK112",
+      "defect": "DD-00018581",
+      "raised": "2026-12-13",
+      "system": "TK112.DRS.ENG (Engine / Двигатель)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Ошибка датчика давления наддува",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024859"
+    },
+    {
       "asset": "CN019",
       "defect": "DD-00018594",
       "raised": "2026-12-13",
@@ -7430,6 +7443,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "EX002",
+      "defect": "DD-00018598",
+      "raised": "2026-12-13",
+      "system": "EX002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Гидравлические трубы на рукояти замена уплотнений (потеет)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
