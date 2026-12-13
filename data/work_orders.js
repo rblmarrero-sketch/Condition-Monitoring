@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T15:42:43+00:00",
+  "generated": "2026-12-13T15:57:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6783,6 +6783,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024873"
     },
     {
+      "asset": "TK030",
+      "defect": "DD-00018601",
+      "raised": "2026-12-14",
+      "system": "TK030.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива с трубки под кабиной. Отогрев машины для эвакуации на РММ для ТОиР",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024874"
+    },
+    {
       "asset": "TK159",
       "defect": "DD-00018531",
       "raised": "2026-12-13",
@@ -7030,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024819"
     },
     {
+      "asset": "TK031",
+      "defect": "DD-00018566",
+      "raised": "2026-12-13",
+      "system": "TK031.SS.SG (Steering Gearbox / Рулевой механизм)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена рулевого механизма",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024842"
+    },
+    {
       "asset": "EX020",
       "defect": "DD-00018560",
       "raised": "2026-12-13",
@@ -7093,19 +7119,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tatarkin",
       "regBy": "Татаркин Сергей Юрьевич",
       "wo": "WO-024840"
-    },
-    {
-      "asset": "TK031",
-      "defect": "DD-00018566",
-      "raised": "2026-12-13",
-      "system": "TK031.SS.SG (Steering Gearbox / Рулевой механизм)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена рулевого механизма",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024842"
     },
     {
       "asset": "EX019",
@@ -7387,7 +7400,7 @@ window.CM_WO_DATA = {
       "system": "TK112.DRS.ENG (Engine / Двигатель)",
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Ошибка датчика давления наддува",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -7612,6 +7625,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "CD010",
+      "defect": "DD-00018602",
+      "raised": "2026-12-13",
+      "system": "CD010.CH.STR (Superstructure / Надстройка)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Очиститель (скребок) необходим ремонт или замена обоих скребков",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
