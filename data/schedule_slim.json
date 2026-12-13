@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T21:27:58+00:00",
+  "generated": "2026-12-13T21:57:39+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -4582,12 +4582,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-05",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-05"
     },
     {
       "wo": "WO-023852",
