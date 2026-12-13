@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T02:40:40+00:00",
+  "generated": "2026-12-13T02:57:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6926,19 +6926,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024829"
     },
     {
-      "asset": "TK035",
-      "defect": "DD-00018554",
-      "raised": "2026-12-13",
-      "system": "TK035.DRS.FUE.INJ Injectors / Форсунки",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Замена форсунки шестого цилиндра",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024830"
-    },
-    {
       "asset": "TK169",
       "defect": "DD-00018556",
       "raised": "2026-12-13",
@@ -6963,6 +6950,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024833"
+    },
+    {
+      "asset": "TK035",
+      "defect": "DD-00018554",
+      "raised": "2026-12-13",
+      "system": "TK035.DRS.FUE.INJ Injectors / Форсунки",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Замена форсунки шестого цилиндра",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024830"
     },
     {
       "asset": "GR015",
@@ -7092,6 +7092,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
+      "asset": "DZ019",
+      "defect": "DD-00018562",
+      "raised": "2026-12-13",
+      "system": "DZ019.ELS.TC (Transmission Control / Управление трансмиссией)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Пропало движение /Пропало освещение",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
