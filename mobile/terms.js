@@ -130,6 +130,11 @@
     { k: "pmlate",    en: "PM done later than scheduled",    ru: "ТО выполнено позже графика" },
     /* Asked for 15.11.2026. */
     { k: "noscope",   en: "Not in the scope of condition monitoring", ru: "Не входит в объём мониторинга состояния" },
+    /* Asked for 13.12.2026: the four wordings people kept typing by hand (16, 3, 3 and 2 times on record). */
+    { k: "obsolete",  en: "No longer relevant",              ru: "Больше не актуально" },
+    { k: "oilchg",    en: "Oil change in progress",          ru: "Идёт замена масла" },
+    { k: "done",      en: "Already inspected or done",       ru: "Уже осмотрено или выполнено" },
+    { k: "notsched",  en: "Not in the schedule",             ru: "Нет в графике" },
   ];
   T.WHY = WHY;
   /* The label for a key, in a language. Empty for a reason nobody chose from

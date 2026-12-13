@@ -444,7 +444,10 @@
      that reason (whyNorm), and the rest are grouped by their words with punctuation and case ignored. */
   var WHY_WORDS = [
     ['pmnight', /ночн|в\s+ночь|night/i], ['notgiven', /не\s+предостав|не\s+выдан|not\s+(given|released|provided)/i],
-    ['repair', /ремонт|repair/i], ['noscope', /не\s+подлеж|не\s+актуальн|нет\s+в\s+график|бензов|бензав|not\s+(subject|applicable|in\s+scope)/i],
+    ['repair', /ремонт|repair/i], ['oilchg', /(меня|замен)[а-яё]*\s+(\S+\s+)?масл|oil\s+(is\s+being\s+)?chang/i],
+    ['obsolete', /не\s+актуальн|no\s+longer\s+(relevant|needed)/i], ['notsched', /нет\s+в\s+график|not\s+in\s+(the\s+)?schedule/i],
+    ['done', /проинспектир|уже\s+(осмотр|выполн)|выполнен[оа]|already\s+(inspected|done)/i],
+    ['noscope', /не\s+подлеж|бензов|бензав|not\s+(subject|applicable|in\s+scope)/i],
     ['dup', /дубл|duplicate/i]
   ];
   function whyNorm(d) {
@@ -515,6 +518,6 @@
     return a;
   }
 
-  window.CMFlow = { fresh: function () { latestCache = null; baseAllCache = null; linkCache = { k: '', m: null }; }, missStats: missStats, renderMiss: renderMiss, find1C: find1C, staleDefects: staleDefects, base: base, renderFail: renderFail, renderMachine: renderMachine, syncChecks: syncChecks, dmy: dmy, renderFind: renderFind, inOneC: inOneC, compare: compare, plan: plan, dueRow: dueRow, owner1C: owner1C, warm: warm, deferOn: deferOn, comp: comp, flow: flow, stage: stage, isFind: function (r, i) { return sevOf(r, i) >= 3; }, defectOf: defectOf, render: render, cond: cond,
+  window.CMFlow = { whyNorm: whyNorm, fresh: function () { latestCache = null; baseAllCache = null; linkCache = { k: '', m: null }; }, missStats: missStats, renderMiss: renderMiss, find1C: find1C, staleDefects: staleDefects, base: base, renderFail: renderFail, renderMachine: renderMachine, syncChecks: syncChecks, dmy: dmy, renderFind: renderFind, inOneC: inOneC, compare: compare, plan: plan, dueRow: dueRow, owner1C: owner1C, warm: warm, deferOn: deferOn, comp: comp, flow: flow, stage: stage, isFind: function (r, i) { return sevOf(r, i) >= 3; }, defectOf: defectOf, render: render, cond: cond,
                     LINK_DAYS: LINK_DAYS, COMP_DAYS: COMP_DAYS, L: L };
 })();
