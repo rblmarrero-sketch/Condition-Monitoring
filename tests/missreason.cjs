@@ -59,6 +59,12 @@ const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.spl
     ok('an old open-ended deferral still gives the reason (not "No reason recorded")', R.skip || (R.c1 === 1 && R.gone), JSON.stringify(R));
     ok('  two spellings of one listed reason are one row', R.skip || R.two === null || R.two >= 2, JSON.stringify(R));
     ok('  two spellings of one odd text are one row', R.skip || R.odd === null || (R.odd.length === 1), JSON.stringify(R.odd));
+    const W = await p.evaluate(() => { const t = {
+      'не актуально': 'obsolete', 'Не актуально.выполнено': 'obsolete', 'Меняется масло': 'oilchg', 'Меняют масло на ТО': 'oilchg',
+      'Проинспектирована 15.09.26': 'done', 'Нет в графики': 'notsched', 'Не подлежит инспекции.': 'noscope', 'Выполнили ТО в ночь': 'pmnight' };
+      const bad = []; for (const k in t) { const r = CMFlow.whyNorm({ why: k, whyKey: '' }); if (r.k !== t[k]) bad.push(k + ' -> ' + r.k); }
+      return { bad, ru: CMFlow.whyNorm({ why: '', whyKey: 'oilchg' }).label }; });
+    ok('  the four new reasons are read out of the free words people typed', W.bad.length === 0, JSON.stringify(W.bad));
     ok('  an ended or cleared deferral explains nothing', R.skip || (R.ended && R.cleared), JSON.stringify(R));
     const V = await p.evaluate(() => {
       const U = (typeof ASSETS !== 'undefined' ? ASSETS : []).map(a => String(a.n).toUpperCase()).find(u => typeof cmUnitOK !== 'function' || cmUnitOK(u)) || 'TK146';
