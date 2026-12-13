@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T05:42:59+00:00",
+  "generated": "2026-12-13T06:18:05+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -20,17 +20,6 @@
           "INSP"
         ],
         "plan": "2026-11-16",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "CN010": [
-      {
-        "wo": "WO-023990",
-        "hours": 4000,
-        "types": [
-          "INSP"
-        ],
-        "plan": "2026-12-09",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -206,18 +195,6 @@
           "INSP"
         ],
         "plan": "2026-12-17",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "EX020": [
-      {
-        "wo": "WO-023981",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-12-10",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -915,6 +892,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024727",
+      "equip": "EX015",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-28",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-28",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024738",
       "equip": "DZ011",
       "cls": "DOZ",
@@ -1059,6 +1054,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024726",
+      "equip": "EX021",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-24",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-24",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024329",
       "equip": "TK106",
       "cls": "AT",
@@ -1158,6 +1171,24 @@
       "raised": "2026-12-22",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-22",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-023823",
+      "equip": "EX022",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-22",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2026-12-22",
       "status": "Elimination scheduled",
       "request": "",
@@ -1284,24 +1315,6 @@
       "raised": "2026-12-20",
       "type": "500 Hours service Planned",
       "hours": 500,
-      "plan": "2026-12-20",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023823",
-      "equip": "EX022",
-      "cls": "EXC",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-20",
-      "type": "250 Hours service Planned",
-      "hours": 250,
       "plan": "2026-12-20",
       "status": "Elimination scheduled",
       "request": "",
@@ -3427,12 +3440,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-10",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-11"
     },
     {
       "wo": "WO-023802",
@@ -3571,12 +3584,12 @@
       "type": "4000 Hours service Planned",
       "hours": 4000,
       "plan": "2026-12-09",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-12"
     },
     {
       "wo": "WO-023828",
@@ -3661,12 +3674,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-09",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-10"
     },
     {
       "wo": "WO-023986",
@@ -10989,14 +11002,6 @@
       "x": "Поломка счетчика учета топлива замена"
     },
     {
-      "d": "DD-00018561",
-      "u": "GR015",
-      "s": "GR015.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-12-13",
-      "x": "Утечка с рукава высокого давления"
-    },
-    {
       "d": "DD-00018540",
       "u": "BS013",
       "s": "BS013.ELS.ALT (Alternator / Генератор)",
@@ -11021,12 +11026,12 @@
       "x": "Замена топливного фильтра"
     },
     {
-      "d": "DD-00018550",
-      "u": "DZ002",
-      "s": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "d": "DD-00018561",
+      "u": "GR015",
+      "s": "GR015.HS.DL (Hydraulic Lines / Гидролинии)",
       "p": "P2",
       "r": "2026-12-13",
-      "x": "Разгерметизация РВД перекоса отвала"
+      "x": "Утечка с рукава высокого давления"
     },
     {
       "d": "DD-00018563",
@@ -11069,12 +11074,52 @@
       "x": "Ремень генератора, натяжка."
     },
     {
+      "d": "DD-00018550",
+      "u": "DZ002",
+      "s": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Разгерметизация РВД перекоса отвала"
+    },
+    {
       "d": "DD-00018569",
       "u": "EX015",
       "s": "EX015.CH.BUC (Bucket / Ковш)",
       "p": "P2",
       "r": "2026-12-13",
       "x": "Установка креплений бокореза ковша"
+    },
+    {
+      "d": "DD-00018570",
+      "u": "TK091",
+      "s": "Fuel Filters / Топливные фильтры",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Устранение утечки ДТ"
+    },
+    {
+      "d": "DD-00018571",
+      "u": "EX005",
+      "s": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Замена РВД г/ц ковша"
+    },
+    {
+      "d": "DD-00018572",
+      "u": "TK010",
+      "s": "TK010.CH (Structure & Chassis / Рама и конструкция)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Сварочные работы кронштейнов крепления крыльев"
+    },
+    {
+      "d": "DD-00018573",
+      "u": "LV025",
+      "s": "LV025.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Замена рулевых наконечников"
     },
     {
       "d": "DD-00018528",
@@ -30269,6 +30314,14 @@
       "x": "Течь РВД аутригера"
     },
     {
+      "d": "DD-00018490",
+      "u": "EX021",
+      "s": "EX021.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-12-12",
+      "x": "Износ опорных катков"
+    },
+    {
       "d": "DD-00018456",
       "u": "EX015",
       "s": "EX015.CH.BUC (Bucket / Ковш)",
@@ -30293,6 +30346,14 @@
       "x": "Двигатель не развивает мощность"
     },
     {
+      "d": "DD-00018491",
+      "u": "TK122",
+      "s": "TK122.DRS.FUE (Fuel System / Топливная система)",
+      "p": "P4",
+      "r": "2026-12-12",
+      "x": "Потеря мощности ДВС/Плавают обороты"
+    },
+    {
       "d": "DD-00018498",
       "u": "TK149",
       "s": "TK149.DRS.TRA (Transmission / Трансмиссия)",
@@ -30315,6 +30376,14 @@
       "p": "P4",
       "r": "2026-12-12",
       "x": "Неисправность гидросистемы."
+    },
+    {
+      "d": "DD-00018486",
+      "u": "EX012",
+      "s": "EX012.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "p": "P4",
+      "r": "2026-12-12",
+      "x": "Требуется замена шлангов смазки (рукоять-ковш/трапеции)"
     },
     {
       "d": "DD-00018549",
@@ -30381,22 +30450,6 @@
       "x": "Постороний шум соленоида хода"
     },
     {
-      "d": "DD-00018486",
-      "u": "EX012",
-      "s": "EX012.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "p": "P4",
-      "r": "2026-12-12",
-      "x": "Требуется замена шлангов смазки (рукоять-ковш/трапеции)"
-    },
-    {
-      "d": "DD-00018491",
-      "u": "TK122",
-      "s": "TK122.DRS.FUE (Fuel System / Топливная система)",
-      "p": "P4",
-      "r": "2026-12-12",
-      "x": "Потеря мощности ДВС/Плавают обороты"
-    },
-    {
       "d": "DD-00018510",
       "u": "TK091",
       "s": "TK091.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
@@ -30435,14 +30488,6 @@
       "p": "P4",
       "r": "2026-12-12",
       "x": "Отсутсвуют два болта крепления поддона ДВС"
-    },
-    {
-      "d": "DD-00018490",
-      "u": "EX021",
-      "s": "EX021.CH.UC (Undercarriage / Ходовая часть)",
-      "p": "P4",
-      "r": "2026-12-12",
-      "x": "Износ опорных катков"
     },
     {
       "d": "DD-00018487",
@@ -33541,6 +33586,14 @@
       "x": "Износ пальцев крепления отсевного конвейера к раме грохота"
     },
     {
+      "d": "DD-00017378",
+      "u": "EX012",
+      "s": "EX012.CH.BUC (Bucket / Ковш)",
+      "p": "P4",
+      "r": "2026-11-24",
+      "x": "Замена бокорезов ковша"
+    },
+    {
       "d": "DD-00017427",
       "u": "GE106",
       "s": "GE106.DRS.ENG (Engine / Двигатель)",
@@ -33611,14 +33664,6 @@
       "p": "P4",
       "r": "2026-11-24",
       "x": "Течь опорного катка (передний-левый)"
-    },
-    {
-      "d": "DD-00017378",
-      "u": "EX012",
-      "s": "EX012.CH.BUC (Bucket / Ковш)",
-      "p": "P4",
-      "r": "2026-11-24",
-      "x": "Замена бокорезов ковша"
     },
     {
       "d": "DD-00017422",
@@ -34381,14 +34426,6 @@
       "x": "Замена ДУТ (№ДУКЭП-Т-315-24/0,3-565)"
     },
     {
-      "d": "DD-00017091",
-      "u": "BS005",
-      "s": "BS005.SS.SG (Steering Gearbox / Рулевой механизм)",
-      "p": "P4",
-      "r": "2026-11-18",
-      "x": "Люфт рулевого механизма"
-    },
-    {
       "d": "DD-00017094",
       "u": "BS005",
       "s": "BS005.ELS.WH (Wiring Harness / Жгут проводов)",
@@ -34419,6 +34456,14 @@
       "p": "P4",
       "r": "2026-11-18",
       "x": "Утечка масла из-под клапанной крышки 8 цилиндра"
+    },
+    {
+      "d": "DD-00017091",
+      "u": "BS005",
+      "s": "BS005.SS.SG (Steering Gearbox / Рулевой механизм)",
+      "p": "P4",
+      "r": "2026-11-18",
+      "x": "Люфт рулевого механизма"
     },
     {
       "d": "DD-00017099",

@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T05:42:59+00:00",
+  "generated": "2026-12-13T06:18:05+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 531,
+  "duplicateRowsCollapsed": 532,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6978,19 +6978,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024834"
     },
     {
-      "asset": "GR015",
-      "defect": "DD-00018561",
-      "raised": "2026-12-13",
-      "system": "GR015.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка с рукава высокого давления",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024837"
-    },
-    {
       "asset": "BS013",
       "defect": "DD-00018540",
       "raised": "2026-12-13",
@@ -7030,17 +7017,17 @@ window.CM_WO_DATA = {
       "wo": "WO-024841"
     },
     {
-      "asset": "DZ002",
-      "defect": "DD-00018550",
+      "asset": "GR015",
+      "defect": "DD-00018561",
       "raised": "2026-12-13",
-      "system": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "system": "GR015.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Разгерметизация РВД перекоса отвала",
-      "status": "Elimination scheduled",
+      "descr": "Утечка с рукава высокого давления",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024826"
+      "wo": "WO-024837"
     },
     {
       "asset": "CN014",
@@ -7108,6 +7095,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024844"
     },
     {
+      "asset": "DZ002",
+      "defect": "DD-00018550",
+      "raised": "2026-12-13",
+      "system": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Разгерметизация РВД перекоса отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024826"
+    },
+    {
       "asset": "EX015",
       "defect": "DD-00018569",
       "raised": "2026-12-13",
@@ -7119,6 +7119,58 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024845"
+    },
+    {
+      "asset": "TK091",
+      "defect": "DD-00018570",
+      "raised": "2026-12-13",
+      "system": "Fuel Filters / Топливные фильтры",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки ДТ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024846"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00018571",
+      "raised": "2026-12-13",
+      "system": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД г/ц ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024847"
+    },
+    {
+      "asset": "TK010",
+      "defect": "DD-00018572",
+      "raised": "2026-12-13",
+      "system": "TK010.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы кронштейнов крепления крыльев",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024849"
+    },
+    {
+      "asset": "LV025",
+      "defect": "DD-00018573",
+      "raised": "2026-12-13",
+      "system": "LV025.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена рулевых наконечников",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024850"
     },
     {
       "asset": "DZ021",
@@ -7207,6 +7259,19 @@ window.CM_WO_DATA = {
       "descr": "Течь РВД на распределитель",
       "status": "Registered",
       "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX021",
+      "defect": "DD-00018490",
+      "raised": "2026-12-12",
+      "system": "EX021.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ опорных катков",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -7431,6 +7496,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024681"
+    },
+    {
+      "asset": "TK122",
+      "defect": "DD-00018491",
+      "raised": "2026-12-12",
+      "system": "TK122.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности ДВС/Плавают обороты",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024689"
     },
     {
       "asset": "SN003",
@@ -7849,6 +7927,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024823"
     },
     {
+      "asset": "EX012",
+      "defect": "DD-00018486",
+      "raised": "2026-12-12",
+      "system": "EX012.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется замена шлангов смазки (рукоять-ковш/трапеции)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024848"
+    },
+    {
       "asset": "DR011",
       "defect": "DD-00018478",
       "raised": "2026-12-12",
@@ -7966,32 +8057,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX012",
-      "defect": "DD-00018486",
-      "raised": "2026-12-12",
-      "system": "EX012.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена шлангов смазки (рукоять-ковш/трапеции)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK122",
-      "defect": "DD-00018491",
-      "raised": "2026-12-12",
-      "system": "TK122.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Потеря мощности ДВС/Плавают обороты",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK091",
       "defect": "DD-00018510",
       "raised": "2026-12-12",
@@ -8050,19 +8115,6 @@ window.CM_WO_DATA = {
       "system": "EX022.DRS.ENG.EXS Exhaust System / Система выпуска",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "Отсутсвуют два болта крепления поддона ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX021",
-      "defect": "DD-00018490",
-      "raised": "2026-12-12",
-      "system": "EX021.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ опорных катков",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -21460,6 +21512,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023226"
     },
     {
+      "asset": "EX012",
+      "defect": "DD-00017378",
+      "raised": "2026-11-24",
+      "system": "EX012.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена бокорезов ковша",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023165"
+    },
+    {
       "asset": "GE106",
       "defect": "DD-00017427",
       "raised": "2026-11-24",
@@ -21570,19 +21635,6 @@ window.CM_WO_DATA = {
       "system": "EX015.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
       "descr": "Течь опорного катка (передний-левый)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX012",
-      "defect": "DD-00017378",
-      "raised": "2026-11-24",
-      "system": "EX012.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена бокорезов ковша",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -25335,19 +25387,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "BS005",
-      "defect": "DD-00017091",
-      "raised": "2026-11-18",
-      "system": "BS005.SS.SG (Steering Gearbox / Рулевой механизм)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт рулевого механизма",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "BS005",
       "defect": "DD-00017094",
       "raised": "2026-11-18",
       "system": "BS005.ELS.WH (Wiring Harness / Жгут проводов)",
@@ -25392,6 +25431,19 @@ window.CM_WO_DATA = {
       "system": "BS005.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла из-под клапанной крышки 8 цилиндра",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "BS005",
+      "defect": "DD-00017091",
+      "raised": "2026-11-18",
+      "system": "BS005.SS.SG (Steering Gearbox / Рулевой механизм)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт рулевого механизма",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -85085,15 +85137,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-09",
       "planStartDt": "2026-12-09T00:00:00",
       "planEnd": "2026-12-09",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-11",
+      "actualStartDt": "2026-12-11T23:00:00",
+      "actualEnd": "2026-12-12"
     },
     {
       "equip": "CN011",
@@ -113972,6 +114024,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "EX015",
+      "cls": "EXC",
+      "woNumber": "WO-024727",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-28",
+      "planStartDt": "2026-12-28T09:00:00",
+      "planEnd": "2026-12-28",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "EX016",
       "cls": "EXC",
       "woNumber": null,
@@ -115740,15 +115811,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-10",
       "planStartDt": "2026-12-10T00:00:00",
       "planEnd": "2026-12-10",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-10",
+      "actualStartDt": "2026-12-10T07:00:00",
+      "actualEnd": "2026-12-11"
     },
     {
       "equip": "EX021",
@@ -116261,6 +116332,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "EX021",
+      "cls": "EXC",
+      "woNumber": "WO-024726",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-24",
+      "planStartDt": "2026-12-24T09:00:00",
+      "planEnd": "2026-12-24",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "EX022",
       "cls": "EXC",
       "woNumber": null,
@@ -116750,9 +116840,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-20",
-      "planStartDt": "2026-12-20T00:00:00",
-      "planEnd": "2026-12-20",
+      "planStart": "2026-12-22",
+      "planStartDt": "2026-12-22T00:00:00",
+      "planEnd": "2026-12-22",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -118277,15 +118367,15 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-09",
       "planStartDt": "2026-12-09T00:00:00",
       "planEnd": "2026-12-09",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-09",
+      "actualStartDt": "2026-12-09T19:00:00",
+      "actualEnd": "2026-12-10"
     },
     {
       "equip": "FL003",
