@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T23:32:46+00:00",
+  "generated": "2026-12-13T23:47:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 561,
+  "duplicateRowsCollapsed": 562,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6900,6 +6900,58 @@ window.CM_WO_DATA = {
       "wo": "WO-024894"
     },
     {
+      "asset": "GE009",
+      "defect": "DD-00018622",
+      "raised": "2026-12-14",
+      "system": "GE009.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка ДТ, устранение",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024898"
+    },
+    {
+      "asset": "LV030",
+      "defect": "DD-00018623",
+      "raised": "2026-12-14",
+      "system": "LV030 HILUX 2.5 TOYOTA",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не запускается ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-024899"
+    },
+    {
+      "asset": "PU010",
+      "defect": "EB-00000113",
+      "raised": "2026-12-14",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Pavel Lefrank",
+      "wo": "WO-024901"
+    },
+    {
+      "asset": "DZ014",
+      "defect": "DD-00018624",
+      "raised": "2026-12-14",
+      "system": "DZ014.OC.DO (Doors / Двери)",
+      "defectType": "2.15 Brittle fracture / embrittlement / Хрупкое разрушение / охрупчивание",
+      "descr": "Не работает замок двери",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "LD002",
       "defect": "DD-00018608",
       "raised": "2026-12-14",
@@ -7712,11 +7764,11 @@ window.CM_WO_DATA = {
       "system": "GR012.CH.BL (Blade / Отвал)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Требуется замена ножей отвала",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
+      "wo": "WO-024902"
     },
     {
       "asset": "EX002",
@@ -14661,6 +14713,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024064"
     },
     {
+      "asset": "GR012",
+      "defect": "DD-00017978",
+      "raised": "2026-12-04",
+      "system": "GR012.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "течь масла с редуктора привода поворота",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024903"
+    },
+    {
       "asset": "BS015",
       "defect": "DD-00018155",
       "raised": "2026-12-04",
@@ -14693,19 +14758,6 @@ window.CM_WO_DATA = {
       "system": "DR009.PS.CO (Air Compressor / Воздушный компрессор)",
       "defectType": "3.06 Sensor failure / Отказ датчика",
       "descr": "Неверные показатели температуры компрессорного масла",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "GR012",
-      "defect": "DD-00017978",
-      "raised": "2026-12-04",
-      "system": "GR012.DRS.SW (Swing Drive / Привод поворота)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "течь масла с редуктора привода поворота",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -15468,6 +15520,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX003",
+      "defect": "DD-00017960",
+      "raised": "2026-12-03",
+      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД по стреле запотевание",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX003",
       "defect": "DD-00017959",
       "raised": "2026-12-03",
       "system": "EX003.HS.CV (Control Valves / Гидрораспределители)",
@@ -15525,19 +15590,6 @@ window.CM_WO_DATA = {
       "system": "EX001.HS.CYL (Cylinders / Гидроцилиндры)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Гидроцилиндр ковша утечка",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00017960",
-      "raised": "2026-12-03",
-      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "РВД по стреле запотевание",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -58172,19 +58224,6 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -58286,6 +58325,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58992,19 +59044,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000078",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Sergey Gulin",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000079",
       "raised": "2026-08-13",
       "system": null,
@@ -59014,6 +59053,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000078",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Sergey Gulin",
       "wo": null
     },
     {
@@ -136591,6 +136643,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-03",
       "actualStartDt": "2026-12-03T09:30:00",
       "actualEnd": "2026-12-04"
+    },
+    {
+      "equip": "GR012",
+      "cls": "GRD",
+      "woNumber": "WO-024724",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-28",
+      "planStartDt": "2026-12-28T00:00:00",
+      "planEnd": "2026-12-28",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "GR013",
