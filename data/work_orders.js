@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T02:07:48+00:00",
+  "generated": "2026-12-13T02:37:35+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6900,19 +6900,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024825"
     },
     {
-      "asset": "DZ002",
-      "defect": "DD-00018550",
-      "raised": "2026-12-13",
-      "system": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Разгерметизация РВД перекоса отвала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024826"
-    },
-    {
       "asset": "LD005",
       "defect": "DD-00018552",
       "raised": "2026-12-13",
@@ -6978,6 +6965,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024833"
     },
     {
+      "asset": "GR015",
+      "defect": "DD-00018561",
+      "raised": "2026-12-13",
+      "system": "GR015.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка с рукава высокого давления",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024837"
+    },
+    {
       "asset": "BS013",
       "defect": "DD-00018540",
       "raised": "2026-12-13",
@@ -7002,6 +7002,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024836"
+    },
+    {
+      "asset": "DZ002",
+      "defect": "DD-00018550",
+      "raised": "2026-12-13",
+      "system": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Разгерметизация РВД перекоса отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024826"
     },
     {
       "asset": "DZ021",
@@ -7353,6 +7366,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-024692"
+    },
+    {
+      "asset": "TK158",
+      "defect": "DD-00018495",
+      "raised": "2026-12-12",
+      "system": "TK158.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Ошибки КПП/Отказ переключения скоростей",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024693"
     },
     {
       "asset": "DZ020",
@@ -7961,19 +7987,6 @@ window.CM_WO_DATA = {
       "descr": "Трещина правого сигмента приводной звезды",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK158",
-      "defect": "DD-00018495",
-      "raised": "2026-12-12",
-      "system": "TK158.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Ошибки КПП/Отказ переключения скоростей",
-      "status": "Registered",
-      "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -11001,7 +11014,7 @@ window.CM_WO_DATA = {
       "system": "CR004.CH.CV (Conveyor / Конвейер)",
       "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
       "descr": "Износ подшипника ведущего барабана главного конвейера",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
@@ -17878,7 +17891,7 @@ window.CM_WO_DATA = {
       "system": "DR010.OC.FS (Fire Suppression / Система пожаротушения)",
       "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
       "descr": "Установка системы пожаротушения",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
