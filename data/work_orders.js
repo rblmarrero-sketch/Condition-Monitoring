@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T19:27:50+00:00",
+  "generated": "2026-12-13T19:59:13+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -8447,6 +8447,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024854"
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00018507",
+      "raised": "2026-12-12",
+      "system": "DZ019.CH.CRW (Crawler Chassis / Гусеничное шасси)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Шиповка грунтозацепов гусеничной ленты",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Boyko",
+      "regBy": "Бойко Сергей Владимирович",
+      "wo": "WO-024881"
+    },
+    {
       "asset": "DR011",
       "defect": "DD-00018478",
       "raised": "2026-12-12",
@@ -8600,19 +8613,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ019",
-      "defect": "DD-00018507",
-      "raised": "2026-12-12",
-      "system": "DZ019.CH.CRW (Crawler Chassis / Гусеничное шасси)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Шиповка грунтозацепов гусеничной ленты",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Boyko",
-      "regBy": "Бойко Сергей Владимирович",
       "wo": null
     },
     {
