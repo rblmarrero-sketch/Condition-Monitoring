@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T05:14:52+00:00",
+  "generated": "2026-12-13T05:27:59+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -897,24 +897,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024738",
-      "equip": "DZ011",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-30",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-30",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024771",
       "equip": "DZ002",
       "cls": "DOZ",
@@ -925,6 +907,24 @@
       "type": "2000 Hours service Planned",
       "hours": 2000,
       "plan": "2026-12-28",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024738",
+      "equip": "DZ011",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-27",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-27",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1113,6 +1113,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024753",
+      "equip": "DZ005",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-23",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024737",
       "equip": "DZ021",
       "cls": "DOZ",
@@ -1177,24 +1195,6 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-22",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-024753",
-      "equip": "DZ005",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-21",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-21",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -3949,12 +3949,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-08",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-08"
     },
     {
       "wo": "WO-023996",
@@ -10981,6 +10981,14 @@
       "x": "Замена форсунки шестого цилиндра"
     },
     {
+      "d": "DD-00018558",
+      "u": "TK166",
+      "s": "TK166.CH.TK (Tank / бак)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Поломка счетчика учета топлива замена"
+    },
+    {
       "d": "DD-00018561",
       "u": "GR015",
       "s": "GR015.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -11091,14 +11099,6 @@
       "p": "P2",
       "r": "2026-12-13",
       "x": "Утечка антифриза/Требуется замена радиатора охлаждения ДВС"
-    },
-    {
-      "d": "DD-00018558",
-      "u": "TK166",
-      "s": "TK166.CH.TK (Tank / бак)",
-      "p": "P2",
-      "r": "2026-12-13",
-      "x": "Поломка счетчика учета топлива замена"
     },
     {
       "d": "DD-00018562",

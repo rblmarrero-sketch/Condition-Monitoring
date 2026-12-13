@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T05:14:52+00:00",
+  "generated": "2026-12-13T05:27:59+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6965,6 +6965,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024830"
     },
     {
+      "asset": "TK166",
+      "defect": "DD-00018558",
+      "raised": "2026-12-13",
+      "system": "TK166.CH.TK (Tank / бак)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка счетчика учета топлива замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-024834"
+    },
+    {
       "asset": "GR015",
       "defect": "DD-00018561",
       "raised": "2026-12-13",
@@ -7101,7 +7114,7 @@ window.CM_WO_DATA = {
       "system": "EX015.CH.BUC (Bucket / Ковш)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "Установка креплений бокореза ковша",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -7170,19 +7183,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "TK166",
-      "defect": "DD-00018558",
-      "raised": "2026-12-13",
-      "system": "TK166.CH.TK (Tank / бак)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Поломка счетчика учета топлива замена",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
       "wo": null
     },
     {
@@ -96059,9 +96059,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-21",
-      "planStartDt": "2026-12-21T09:00:00",
-      "planEnd": "2026-12-21",
+      "planStart": "2026-12-23",
+      "planStartDt": "2026-12-23T09:00:00",
+      "planEnd": "2026-12-23",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -101683,9 +101683,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-30",
-      "planStartDt": "2026-12-30T00:00:00",
-      "planEnd": "2026-12-30",
+      "planStart": "2026-12-27",
+      "planStartDt": "2026-12-27T00:00:00",
+      "planEnd": "2026-12-27",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -114513,7 +114513,7 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "PCNF",
+      "woStatus": "CNF",
       "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-12-09",
@@ -129316,15 +129316,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-08",
       "planStartDt": "2026-12-08T00:00:00",
       "planEnd": "2026-12-08",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-08",
+      "actualStartDt": "2026-12-08T01:00:00",
+      "actualEnd": "2026-12-08"
     },
     {
       "equip": "GE100",
@@ -195634,7 +195634,7 @@ window.CM_WO_DATA = {
         "TB"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
+      "woStatus": "CNF",
       "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-12-12",
