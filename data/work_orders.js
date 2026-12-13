@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T22:00:50+00:00",
+  "generated": "2026-12-13T22:27:33+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6861,6 +6861,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024886"
     },
     {
+      "asset": "TK165",
+      "defect": "DD-00018617",
+      "raised": "2026-12-14",
+      "system": "TK165.CH.TK (Tank / бак)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Неисправность топливного пистолета маленького ,замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-024890"
+    },
+    {
       "asset": "LD002",
       "defect": "DD-00018608",
       "raised": "2026-12-14",
@@ -7095,19 +7108,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024825"
     },
     {
-      "asset": "LD005",
-      "defect": "DD-00018552",
-      "raised": "2026-12-13",
-      "system": "LD005.WE.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ коронок ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024828"
-    },
-    {
       "asset": "LD006",
       "defect": "DD-00018553",
       "raised": "2026-12-13",
@@ -7132,6 +7132,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024808"
+    },
+    {
+      "asset": "LD005",
+      "defect": "DD-00018552",
+      "raised": "2026-12-13",
+      "system": "LD005.WE.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ коронок ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024828"
     },
     {
       "asset": "TK169",
@@ -8486,6 +8499,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024881"
     },
     {
+      "asset": "GR003",
+      "defect": "DD-00018484",
+      "raised": "2026-12-12",
+      "system": "GR003.CH.BL (Blade / Отвал)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт среднего отвала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024889"
+    },
+    {
       "asset": "DR011",
       "defect": "DD-00018478",
       "raised": "2026-12-12",
@@ -8574,19 +8600,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "GR003",
-      "defect": "DD-00018484",
-      "raised": "2026-12-12",
-      "system": "GR003.CH.BL (Blade / Отвал)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт среднего отвала",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -9877,19 +9890,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024619"
     },
     {
-      "asset": "EX020",
-      "defect": "DD-00018375",
-      "raised": "2026-12-10",
-      "system": "EX020.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "P2 ГРМ Замена коромысла впускного клапана 5 цилиндра (излом)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024602"
-    },
-    {
       "asset": "TK114",
       "defect": "DD-00018358",
       "raised": "2026-12-10",
@@ -10109,6 +10109,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-024575"
+    },
+    {
+      "asset": "EX020",
+      "defect": "DD-00018375",
+      "raised": "2026-12-10",
+      "system": "EX020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "P2 ГРМ Замена коромысла впускного клапана 5 цилиндра (излом)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024602"
     },
     {
       "asset": "BSL001",
@@ -132954,6 +132967,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-11"
     },
     {
+      "equip": "GR003",
+      "cls": "GRD",
+      "woNumber": "WO-024721",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-29",
+      "planStartDt": "2026-12-29T00:00:00",
+      "planEnd": "2026-12-29",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GR004",
       "cls": "GRD",
       "woNumber": null,
@@ -133378,9 +133410,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-22",
-      "planStartDt": "2026-12-22T00:00:00",
-      "planEnd": "2026-12-22",
+      "planStart": "2026-12-16",
+      "planStartDt": "2026-12-16T00:00:00",
+      "planEnd": "2026-12-16",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
