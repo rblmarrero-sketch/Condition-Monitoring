@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T02:07:12.293Z",
+  "generated": "2026-12-13T02:40:04.174Z",
   "source": "https://script.google.com/macros/s/AKfycbwWJ1vb-OjP0VQPcrnoEB8PkuFyhk86mecIrkcomSVFqE5ddJynSwSheuskNGMcwLGf/exec?action=index&slim=1",
-  "pairsSeen": 608,
+  "pairsSeen": 611,
   "hist": {
     "FC|TK028": {
       "d": "2026-08-01"
@@ -64,7 +64,7 @@
       "d": "2026-10-05"
     },
     "TB|TK108": {
-      "d": "2026-08-17"
+      "d": "2026-12-13"
     },
     "TB|TK101": {
       "d": "2026-11-04"
@@ -517,7 +517,7 @@
       "d": "2026-11-14"
     },
     "UC|DZ018": {
-      "d": "2026-10-09"
+      "d": "2026-12-13"
     },
     "INSP|CN013": {
       "d": "2026-10-09"
@@ -547,7 +547,7 @@
       "d": "2026-11-24"
     },
     "INSP|DZ012": {
-      "d": "2026-10-13"
+      "d": "2026-12-13"
     },
     "FC|DZ012": {
       "d": "2026-10-15"
