@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T06:41:45+00:00",
+  "generated": "2026-12-13T06:52:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 532,
+  "duplicateRowsCollapsed": 534,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -7173,6 +7173,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024850"
     },
     {
+      "asset": "CD005",
+      "defect": "DD-00018574",
+      "raised": "2026-12-13",
+      "system": "CD005.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена лобового стекла",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024855"
+    },
+    {
       "asset": "DZ021",
       "defect": "DD-00018528",
       "raised": "2026-12-13",
@@ -7940,6 +7953,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024848"
     },
     {
+      "asset": "EX022",
+      "defect": "DD-00018489",
+      "raised": "2026-12-12",
+      "system": "EX022.DRS.ENG.EXS Exhaust System / Система выпуска",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Отсутсвуют два болта крепления поддона ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024854"
+    },
+    {
       "asset": "DR011",
       "defect": "DD-00018478",
       "raised": "2026-12-12",
@@ -8106,19 +8132,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Boyko",
       "regBy": "Бойко Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX022",
-      "defect": "DD-00018489",
-      "raised": "2026-12-12",
-      "system": "EX022.DRS.ENG.EXS Exhaust System / Система выпуска",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Отсутсвуют два болта крепления поддона ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -25387,6 +25400,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "BS005",
+      "defect": "DD-00017091",
+      "raised": "2026-11-18",
+      "system": "BS005.SS.SG (Steering Gearbox / Рулевой механизм)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт рулевого механизма",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "BS005",
       "defect": "DD-00017094",
       "raised": "2026-11-18",
       "system": "BS005.ELS.WH (Wiring Harness / Жгут проводов)",
@@ -25431,19 +25457,6 @@ window.CM_WO_DATA = {
       "system": "BS005.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла из-под клапанной крышки 8 цилиндра",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "BS005",
-      "defect": "DD-00017091",
-      "raised": "2026-11-18",
-      "system": "BS005.SS.SG (Steering Gearbox / Рулевой механизм)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт рулевого механизма",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -55143,6 +55156,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX023",
+      "defect": "DD-00014207",
+      "raised": "2026-10-06",
+      "system": "EX023.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Изготовление рукавов высокого давления",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "GR001",
       "defect": "DD-00014146",
       "raised": "2026-10-05",
@@ -55520,6 +55546,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX022",
+      "defect": "DD-00014033",
+      "raised": "2026-10-04",
+      "system": "EX022.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Залом 2-х болтов крепления поддона ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": null
+    },
+    {
       "asset": "DZ009",
       "defect": "DD-00014014",
       "raised": "2026-10-04",
@@ -55617,19 +55656,6 @@ window.CM_WO_DATA = {
       "system": "DZ018.CH.FR (Frame / Рама)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Чрезмерный люфт центрального шарнира балансирной балки",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX022",
-      "defect": "DD-00014033",
-      "raised": "2026-10-04",
-      "system": "EX022.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Залом 2-х болтов крепления поддона ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
@@ -62693,6 +62719,19 @@ window.CM_WO_DATA = {
       "priority": "P1 Breakdown",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
+      "wo": null
+    },
+    {
+      "asset": "EX023",
+      "defect": "DD-00004153",
+      "raised": "2026-04-29",
+      "system": "EX023.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Не подаётся смазка от насоса к смазываемым шарнирным соединениям",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
       "wo": null
     },
     {
@@ -104898,15 +104937,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-12",
       "planStartDt": "2026-12-12T00:00:00",
       "planEnd": "2026-12-12",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-11",
+      "actualStartDt": "2026-12-11T07:00:00",
+      "actualEnd": "2026-12-11"
     },
     {
       "equip": "EX003",
@@ -192176,15 +192215,15 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-10",
       "planStartDt": "2026-12-10T00:00:00",
       "planEnd": "2026-12-10",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-10",
+      "actualStartDt": "2026-12-10T21:00:00",
+      "actualEnd": "2026-12-11"
     },
     {
       "equip": "TK134",
