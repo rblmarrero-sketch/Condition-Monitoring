@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T20:02:12+00:00",
+  "generated": "2026-12-13T20:13:05+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -656,21 +656,23 @@
     ],
     "TK122": [
       {
-        "wo": "WO-023140",
-        "hours": 500,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-06",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-023843",
         "hours": 250,
         "types": [
           "MP"
         ],
         "plan": "2026-12-16",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024712",
+        "hours": 8000,
+        "types": [
+          "INSP",
+          "MP",
+          "TB"
+        ],
+        "plan": "2026-12-28",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -871,6 +873,24 @@
       "raised": "2026-12-28",
       "type": "2000 Hours service Planned",
       "hours": 2000,
+      "plan": "2026-12-28",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024712",
+      "equip": "TK122",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-28",
+      "type": "8000 Hours service Planned",
+      "hours": 8000,
       "plan": "2026-12-28",
       "status": "Elimination scheduled",
       "request": "",
@@ -4372,24 +4392,6 @@
       "completed": "2026-12-06"
     },
     {
-      "wo": "WO-023140",
-      "equip": "TK122",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-06",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-06",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023388",
       "equip": "TK135",
       "cls": "GEN",
@@ -4604,6 +4606,24 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-12-05"
+    },
+    {
+      "wo": "WO-023140",
+      "equip": "TK122",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-05",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-05",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-06"
     },
     {
       "wo": "WO-021959",
@@ -31820,6 +31840,14 @@
       "x": "ДВС не  греется"
     },
     {
+      "d": "DD-00018105",
+      "u": "TK122",
+      "s": "TK122.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-12-06",
+      "x": "Утечка масла с бортовых редукторов первого моста"
+    },
+    {
       "d": "DD-00018083",
       "u": "LV133",
       "s": "LV133.ELS.PH (Preheater / Предпусковой подогреватель)",
@@ -31866,14 +31894,6 @@
       "p": "P4",
       "r": "2026-12-06",
       "x": "Неисправность смазчика"
-    },
-    {
-      "d": "DD-00018105",
-      "u": "TK122",
-      "s": "TK122.CH.UC (Undercarriage / Ходовая часть)",
-      "p": "P4",
-      "r": "2026-12-06",
-      "x": "Утечка масла с бортовых редукторов первого моста"
     },
     {
       "d": "DD-00018099",
