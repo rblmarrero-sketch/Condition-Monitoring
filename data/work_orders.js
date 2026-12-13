@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-13T13:12:41+00:00",
+  "generated": "2026-12-13T13:42:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7329,6 +7329,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024866"
     },
     {
+      "asset": "TK088",
+      "defect": "DD-00018593",
+      "raised": "2026-12-13",
+      "system": "TK088.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка ОЖ, доливка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024868"
+    },
+    {
       "asset": "EX019",
       "defect": "DD-00018592",
       "raised": "2026-12-13",
@@ -7340,6 +7353,45 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024867"
+    },
+    {
+      "asset": "CN019",
+      "defect": "DD-00018594",
+      "raised": "2026-12-13",
+      "system": "CN019.OC.HE (Heating / Отопление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель основной отказ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024869"
+    },
+    {
+      "asset": "CN024",
+      "defect": "DD-00018595",
+      "raised": "2026-12-13",
+      "system": "CN024.OC.HE (Heating / Отопление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель основной отказ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024870"
+    },
+    {
+      "asset": "EX025",
+      "defect": "DD-00018555",
+      "raised": "2026-12-13",
+      "system": "EX025.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД на распределитель",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024831"
     },
     {
       "asset": "DZ021",
@@ -7365,6 +7417,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "CD003",
+      "defect": "DD-00018596",
+      "raised": "2026-12-13",
+      "system": "CD003.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "ДВС потеря мощности. Отопитель основной отказ",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -7491,19 +7556,6 @@ window.CM_WO_DATA = {
       "system": "DZ019.ELS.TC (Transmission Control / Управление трансмиссией)",
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Пропало движение /Пропало освещение",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX025",
-      "defect": "DD-00018555",
-      "raised": "2026-12-13",
-      "system": "EX025.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД на распределитель",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
@@ -11568,19 +11620,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR006",
-      "defect": "DD-00018238",
-      "raised": "2026-12-08",
-      "system": "CR006.FEED.FUN (Feeder Funnel / Воронка питателя)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Ремонт бункера питателя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-024406"
-    },
-    {
-      "asset": "CR006",
       "defect": "DD-00018231",
       "raised": "2026-12-08",
       "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
@@ -11617,6 +11656,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024410"
+    },
+    {
+      "asset": "CR006",
+      "defect": "DD-00018238",
+      "raised": "2026-12-08",
+      "system": "CR006.FEED.FUN (Feeder Funnel / Воронка питателя)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт бункера питателя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024406"
     },
     {
       "asset": "TK143",
