@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T03:12:46+00:00",
+  "generated": "2026-12-13T03:28:02+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -485,20 +485,6 @@
           "MP"
         ],
         "plan": "2026-12-19",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK037": [
-      {
-        "wo": "WO-023893",
-        "hours": 4000,
-        "types": [
-          "FC",
-          "INSP",
-          "MP",
-          "TB"
-        ],
-        "plan": "2026-12-07",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -4193,12 +4179,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-07",
-      "status": "In progress",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "inprogress",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-07"
     },
     {
       "wo": "WO-023982",
@@ -4283,12 +4269,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-07",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-08"
     },
     {
       "wo": "WO-022126",
@@ -4355,12 +4341,12 @@
       "type": "4000 Hours service Planned",
       "hours": 4000,
       "plan": "2026-12-07",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-07"
     },
     {
       "wo": "WO-023853",
@@ -11149,12 +11135,28 @@
       "x": "Разгерметизация РВД перекоса отвала"
     },
     {
+      "d": "DD-00018563",
+      "u": "CN014",
+      "s": "CN014.SS (Steering System / Рулевая система)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Замена бачка ГУР"
+    },
+    {
       "d": "DD-00018528",
       "u": "DZ021",
       "s": "DZ021.OC.HE (Heating / Отопление)",
       "p": "P2",
       "r": "2026-12-13",
       "x": "Неисправен мотор отопителя"
+    },
+    {
+      "d": "DD-00018564",
+      "u": "SN003",
+      "s": "SN003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "Отказ контактора главного конвейера"
     },
     {
       "d": "DD-00018551",
@@ -39845,14 +39847,6 @@
       "x": "двойная блокировка задних дверей"
     },
     {
-      "d": "DD-00015139",
-      "u": "LV120",
-      "s": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
-      "p": "P4",
-      "r": "2026-10-19",
-      "x": "Горит check"
-    },
-    {
       "d": "DD-00015111",
       "u": "TK059",
       "s": "TK059.ELS.PH (Preheater / Предпусковой подогреватель)",
@@ -39867,6 +39861,14 @@
       "p": "P4",
       "r": "2026-10-19",
       "x": "не исправен тахометр"
+    },
+    {
+      "d": "DD-00015139",
+      "u": "LV120",
+      "s": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "p": "P4",
+      "r": "2026-10-19",
+      "x": "Горит check"
     },
     {
       "d": "DD-00015166",
