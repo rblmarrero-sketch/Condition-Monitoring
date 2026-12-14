@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T06:08:27+00:00",
+  "generated": "2026-12-14T06:22:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -2807,7 +2807,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-20",
       "detected": "2026-10-20",
-      "planStart": null,
+      "planStart": "2026-12-29",
       "closed": null,
       "asset": "TK112",
       "defect": "DD-00015238",
@@ -2819,13 +2819,13 @@ window.CM_WO_DATA = {
       "cause": "Поврежден шкива",
       "causeFrom": "wo",
       "descr": "Износ шкива.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-023130",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -6731,19 +6731,6 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
-      "asset": "LV028",
-      "defect": "DD-00018635",
-      "raised": "2026-12-14",
-      "system": "LV028.OC.HE (Heating / Отопление)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "не работает отопитель",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-024918"
-    },
-    {
       "asset": "TK027",
       "defect": "DD-00018603",
       "raised": "2026-12-14",
@@ -6820,6 +6807,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024915"
+    },
+    {
+      "asset": "LV028",
+      "defect": "DD-00018635",
+      "raised": "2026-12-14",
+      "system": "LV028.OC.HE (Heating / Отопление)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "не работает отопитель",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-024918"
     },
     {
       "asset": "TK130",
@@ -7212,6 +7212,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK088",
+      "defect": "DD-00018641",
+      "raised": "2026-12-14",
+      "system": "TK088.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка антифриза.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "CN019",
       "defect": "DD-00018638",
       "raised": "2026-12-14",
@@ -7244,6 +7257,19 @@ window.CM_WO_DATA = {
       "system": "CN005.OC (Operator Cab / Кабина оператора)",
       "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
       "descr": "не работае звуковой сигнал в кабине крановщика",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
+      "asset": "CN013",
+      "defect": "DD-00018640",
+      "raised": "2026-12-14",
+      "system": "CN013.ELS (Electrical System / Электросистема)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "не работает задний правый габарит не работает передний левый габарит",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Viktor Nizhebovskiy",
@@ -22734,6 +22760,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023113"
     },
     {
+      "asset": "TK112",
+      "defect": "DD-00017339",
+      "raised": "2026-11-23",
+      "system": "TK112.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Люфт заднего хвостовика среднего моста",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023131"
+    },
+    {
       "asset": "TK117",
       "defect": "DD-00017346",
       "raised": "2026-11-23",
@@ -23056,19 +23095,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Vladimir Ladik",
       "regBy": "Ладик Владимир Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK112",
-      "defect": "DD-00017339",
-      "raised": "2026-11-23",
-      "system": "TK112.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Люфт заднего хвостовика среднего моста",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
       "wo": null
     },
     {
@@ -25009,6 +25035,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022888"
     },
     {
+      "asset": "TK112",
+      "defect": "DD-00017155",
+      "raised": "2026-11-19",
+      "system": "TK112.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка выхлопных газов",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023132"
+    },
+    {
       "asset": "TK016",
       "defect": "DD-00017115",
       "raised": "2026-11-19",
@@ -25483,19 +25522,6 @@ window.CM_WO_DATA = {
       "system": "TK120.ELS.WH (Wiring Harness / Жгут проводов)",
       "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
       "descr": "не работает экран заднего хода",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": null
-    },
-    {
-      "asset": "TK112",
-      "defect": "DD-00017155",
-      "raised": "2026-11-19",
-      "system": "TK112.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка выхлопных газов",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Dmitriy Stepanenko",
@@ -41194,6 +41220,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022257"
     },
     {
+      "asset": "TK111",
+      "defect": "DD-00015882",
+      "raised": "2026-10-29",
+      "system": "TK111.CH.BED (Bed / Кузов)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Оторвано крепление брызговика кузова",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-024921"
+    },
+    {
       "asset": "DR011",
       "defect": "DD-00015883",
       "raised": "2026-10-29",
@@ -41239,19 +41278,6 @@ window.CM_WO_DATA = {
       "system": "TK111.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Диагностика течи масла с сальника коренного",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": null
-    },
-    {
-      "asset": "TK111",
-      "defect": "DD-00015882",
-      "raised": "2026-10-29",
-      "system": "TK111.CH.BED (Bed / Кузов)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Оторвано крепление брызговика кузова",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Dmitriy Stepanenko",
@@ -172831,6 +172857,28 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "TK111",
+      "cls": "AT",
+      "woNumber": "WO-024723",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "General Inspection / Magnetic Plug",
+      "cmTypes": [
+        "INSP",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-30",
+      "planStartDt": "2026-12-30T00:00:00",
+      "planEnd": "2026-12-30",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK112",
       "cls": "AT",
       "woNumber": null,
@@ -174024,6 +174072,27 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-18",
       "planStartDt": "2026-12-18T00:00:00",
       "planEnd": "2026-12-18",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK112",
+      "cls": "AT",
+      "woNumber": "WO-024764",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-29",
+      "planStartDt": "2026-12-29T18:00:00",
+      "planEnd": "2026-12-29",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
