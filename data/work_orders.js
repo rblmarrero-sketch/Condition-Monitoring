@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T12:12:43+00:00",
+  "generated": "2026-12-14T12:27:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6913,6 +6913,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024925"
     },
     {
+      "asset": "SN003",
+      "defect": "DD-00018649",
+      "raised": "2026-12-14",
+      "system": "SN003.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Износ подшипников обводного ролика ремня привода генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024926"
+    },
+    {
       "asset": "TK030",
       "defect": "DD-00018601",
       "raised": "2026-12-14",
@@ -7170,19 +7183,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
-      "wo": null
-    },
-    {
-      "asset": "SN003",
-      "defect": "DD-00018649",
-      "raised": "2026-12-14",
-      "system": "SN003.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Износ подшипников обводного ролика ремня привода генератора",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
       "wo": null
     },
     {
