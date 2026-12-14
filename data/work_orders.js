@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T14:32:52+00:00",
+  "generated": "2026-12-14T14:47:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6744,6 +6744,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024927"
     },
     {
+      "asset": "TK112",
+      "defect": "DD-00018651",
+      "raised": "2026-12-15",
+      "system": "TK112.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Диагностика электросистемы ДВС (Чистка впускного коллектора)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024928"
+    },
+    {
+      "asset": "TK111",
+      "defect": "DD-00018652",
+      "raised": "2026-12-15",
+      "system": "TK111.DRS.ENG (Engine / Двигатель)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Замена датчика наддува",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024929"
+    },
+    {
       "asset": "TK027",
       "defect": "DD-00018603",
       "raised": "2026-12-14",
@@ -7088,7 +7114,7 @@ window.CM_WO_DATA = {
       "system": "GR008.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Лопнули РВД наклона колёс",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
