@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T03:37:51+00:00",
+  "generated": "2026-12-14T04:07:50+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -485,6 +485,17 @@
           "MP"
         ],
         "plan": "2026-12-20",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK105": [
+      {
+        "wo": "WO-024744",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-23",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1281,6 +1292,24 @@
       "raised": "2026-12-23",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024744",
+      "equip": "TK105",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-23",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2026-12-23",
       "status": "Elimination scheduled",
       "request": "",
@@ -10740,6 +10769,22 @@
       "x": "Замена энергоаккумулятора заднего моста"
     },
     {
+      "d": "DD-00018629",
+      "u": "CR002",
+      "s": "CR002.ELS.ALT (Alternator / Генератор)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "Замена генератора ДВС"
+    },
+    {
+      "d": "DD-00018630",
+      "u": "EX006",
+      "s": "EX006.CH.TRK (Tracks / Гусеницы)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "Монтаж и фиксация пальца гусеничной ленты"
+    },
+    {
       "d": "DD-00018597",
       "u": "DZ007",
       "s": "DZ007.CH.TRK (Tracks / Гусеницы)",
@@ -10882,14 +10927,6 @@
       "p": "P2",
       "r": "2026-12-14",
       "x": "Требуется перенести отопитель"
-    },
-    {
-      "d": "DD-00018629",
-      "u": "CR002",
-      "s": "CR002.ELS.ALT (Alternator / Генератор)",
-      "p": "P2",
-      "r": "2026-12-14",
-      "x": "Замена генератора ДВС"
     },
     {
       "d": "DD-00018618",
