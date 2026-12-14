@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T09:07:39+00:00",
+  "generated": "2026-12-14T09:22:38+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6744,19 +6744,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024875"
     },
     {
-      "asset": "TK168",
-      "defect": "DD-00018627",
-      "raised": "2026-12-14",
-      "system": "TK168.BS.RCH (Brake Chambers / Тормозные камеры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена энергоаккумулятора заднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024906"
-    },
-    {
       "asset": "CR002",
       "defect": "DD-00018629",
       "raised": "2026-12-14",
@@ -6859,6 +6846,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024916"
+    },
+    {
+      "asset": "TK168",
+      "defect": "DD-00018627",
+      "raised": "2026-12-14",
+      "system": "TK168.BS.RCH (Brake Chambers / Тормозные камеры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена энергоаккумулятора заднего моста",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024906"
     },
     {
       "asset": "TK030",
