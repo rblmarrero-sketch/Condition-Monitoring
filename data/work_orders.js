@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T03:07:47+00:00",
+  "generated": "2026-12-14T03:22:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 568,
+  "duplicateRowsCollapsed": 570,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6880,7 +6880,7 @@ window.CM_WO_DATA = {
       "system": "DZ014.OC.HE (Heating / Отопление)",
       "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
       "descr": "Не работает дополнительный отопитель кабины",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -6988,6 +6988,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "CR002",
+      "defect": "DD-00018629",
+      "raised": "2026-12-14",
+      "system": "CR002.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
+      "descr": "Замена генератора ДВС",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
       "wo": null
     },
     {
@@ -7270,7 +7283,7 @@ window.CM_WO_DATA = {
       "system": "LD006.WE.BUC (Bucket / Ковш)",
       "defectType": "2.01 Wear / Износ",
       "descr": "высокий износ коронок",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -7556,7 +7569,7 @@ window.CM_WO_DATA = {
       "system": "CD005.OC (Operator Cab / Кабина оператора)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Замена лобового стекла",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -8154,7 +8167,7 @@ window.CM_WO_DATA = {
       "system": "EX002.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
       "descr": "Нет запуска ДВС замена ТНВД",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -8421,6 +8434,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024799"
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00018522",
+      "raised": "2026-12-12",
+      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД гидроцилиндра ковша утечка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024802"
+    },
+    {
       "asset": "TK120",
       "defect": "DD-00018521",
       "raised": "2026-12-12",
@@ -8445,19 +8471,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-024803"
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00018522",
-      "raised": "2026-12-12",
-      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "РВД гидроцилиндра ковша утечка",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024802"
     },
     {
       "asset": "CN012",
@@ -8590,19 +8603,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024823"
     },
     {
-      "asset": "EX020",
-      "defect": "DD-00018546",
-      "raised": "2026-12-12",
-      "system": "EX020.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "РВД рукояти утечка, изготовление замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024824"
-    },
-    {
       "asset": "SN001",
       "defect": "DD-00018506",
       "raised": "2026-12-12",
@@ -8614,6 +8614,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024786"
+    },
+    {
+      "asset": "EX020",
+      "defect": "DD-00018546",
+      "raised": "2026-12-12",
+      "system": "EX020.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД рукояти утечка, изготовление замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024824"
     },
     {
       "asset": "EX012",
@@ -9305,6 +9318,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024659"
     },
     {
+      "asset": "TK043",
+      "defect": "DD-00018453",
+      "raised": "2026-12-11",
+      "system": "TK043.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "ТРК гофра прогорела. Шпилька левого колеса 3я ось излом замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024660"
+    },
+    {
       "asset": "LV060",
       "defect": "DD-00018455",
       "raised": "2026-12-11",
@@ -9316,19 +9342,6 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-024661"
-    },
-    {
-      "asset": "TK043",
-      "defect": "DD-00018453",
-      "raised": "2026-12-11",
-      "system": "TK043.DRS.ENG (Engine / Двигатель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "ТРК гофра прогорела. Шпилька левого колеса 3я ось излом замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024660"
     },
     {
       "asset": "TK122",
@@ -9692,6 +9705,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK103",
+      "defect": "DD-00018355",
+      "raised": "2026-12-10",
+      "system": "TK103.ELS (Electrical System / Электросистема)",
+      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
+      "descr": "Требуется замена аккумуляторов",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -10433,19 +10459,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "TK103",
-      "defect": "DD-00018355",
-      "raised": "2026-12-10",
-      "system": "TK103.ELS (Electrical System / Электросистема)",
-      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
-      "descr": "Требуется замена аккумуляторов",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
