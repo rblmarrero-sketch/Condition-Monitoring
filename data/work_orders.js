@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T22:37:53+00:00",
+  "generated": "2026-12-14T22:52:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6887,6 +6887,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024946"
     },
     {
+      "asset": "EX007",
+      "defect": "DD-00018670",
+      "raised": "2026-12-15",
+      "system": "EX007.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024947"
+    },
+    {
+      "asset": "DZ004",
+      "defect": "DD-00018671",
+      "raised": "2026-12-15",
+      "system": "DZ004.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с РВД рыхлителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024948"
+    },
+    {
       "asset": "DZ001",
       "defect": "DD-00018667",
       "raised": "2026-12-15",
@@ -7329,19 +7355,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024898"
     },
     {
-      "asset": "EX011",
-      "defect": "DD-00018618",
-      "raised": "2026-12-14",
-      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется замена и изготовление РВД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024891"
-    },
-    {
       "asset": "GR008",
       "defect": "DD-00018620",
       "raised": "2026-12-14",
@@ -7392,6 +7405,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024900"
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00018618",
+      "raised": "2026-12-14",
+      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена и изготовление РВД",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024891"
     },
     {
       "asset": "EX010",
@@ -17527,7 +17553,7 @@ window.CM_WO_DATA = {
       "system": "CR003.FEED.PNF (Pan Feeder / Вибропитатель)",
       "defectType": "7.11 Screen exciter / vibration drive fault / Отказ возбудителя / вибропривода грохота",
       "descr": "Диагностика гидравлической линии, привода стола питателя (некорректная работа)",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
@@ -17540,7 +17566,7 @@ window.CM_WO_DATA = {
       "system": "SN001.CH.SCN (Screen / Грохот)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Излом витков пружин грохота, потеря упругости пружин, деформация ограничительных подушек грохота",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
@@ -17553,7 +17579,7 @@ window.CM_WO_DATA = {
       "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
       "defectType": "6.04 Structural deformation / Деформация конструкции",
       "descr": "Неисправен механизм фиксации боковых конвейеров",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
@@ -17579,7 +17605,7 @@ window.CM_WO_DATA = {
       "system": "SN001.CH.CV (Conveyor / Конвейер)",
       "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
       "descr": "Заклинивание, износ роликов питающего конвейера, боковых конвейеров, отсевного конвейра",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
@@ -58693,19 +58719,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -58715,6 +58728,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -189719,7 +189745,7 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
+      "woStatus": "CNF",
       "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-12-13",
