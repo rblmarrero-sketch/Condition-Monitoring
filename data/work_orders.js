@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T08:37:46+00:00",
+  "generated": "2026-12-14T08:52:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6861,6 +6861,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024916"
     },
     {
+      "asset": "TK030",
+      "defect": "DD-00018601",
+      "raised": "2026-12-14",
+      "system": "TK030.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива с трубки под кабиной. Отогрев машины для эвакуации на РММ для ТОиР",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024874"
+    },
+    {
       "asset": "DZ007",
       "defect": "DD-00018597",
       "raised": "2026-12-14",
@@ -6885,19 +6898,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024873"
-    },
-    {
-      "asset": "TK030",
-      "defect": "DD-00018601",
-      "raised": "2026-12-14",
-      "system": "TK030.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка топлива с трубки под кабиной. Отогрев машины для эвакуации на РММ для ТОиР",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024874"
     },
     {
       "asset": "DR008",
@@ -23566,6 +23566,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024444"
     },
     {
+      "asset": "TK027",
+      "defect": "DD-00017247",
+      "raised": "2026-11-21",
+      "system": "TK027.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена подушек ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024447"
+    },
+    {
+      "asset": "TK027",
+      "defect": "DD-00017264",
+      "raised": "2026-11-21",
+      "system": "TK027.BS.TV (Treadle Valve / Педальный тормозной клапан)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Не работает горный тормоз",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024445"
+    },
+    {
       "asset": "GR004",
       "defect": "DD-00017265",
       "raised": "2026-11-21",
@@ -24022,19 +24048,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK027",
-      "defect": "DD-00017264",
-      "raised": "2026-11-21",
-      "system": "TK027.BS.TV (Treadle Valve / Педальный тормозной клапан)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Не работает горный тормоз",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024445"
-    },
-    {
-      "asset": "TK027",
       "defect": "DD-00017263",
       "raised": "2026-11-21",
       "system": "TK027.SS.RES (Steering Reservoir / Бачок гидроусилителя)",
@@ -24045,19 +24058,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024446"
-    },
-    {
-      "asset": "TK027",
-      "defect": "DD-00017247",
-      "raised": "2026-11-21",
-      "system": "TK027.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена подушек ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024447"
     },
     {
       "asset": "DR007",
