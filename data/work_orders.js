@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T02:23:08+00:00",
+  "generated": "2026-12-14T02:52:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 566,
+  "duplicateRowsCollapsed": 568,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6939,19 +6939,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024900"
     },
     {
-      "asset": "LV030",
-      "defect": "DD-00018623",
-      "raised": "2026-12-14",
-      "system": "LV030 HILUX 2.5 TOYOTA",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "не запускается ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-024899"
-    },
-    {
       "asset": "PU010",
       "defect": "EB-00000113",
       "raised": "2026-12-14",
@@ -6965,6 +6952,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024901"
     },
     {
+      "asset": "LV030",
+      "defect": "DD-00018623",
+      "raised": "2026-12-14",
+      "system": "LV030.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не запускается ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-024899"
+    },
+    {
       "asset": "CN023",
       "defect": "DD-00018625",
       "raised": "2026-12-14",
@@ -6975,6 +6975,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
+      "wo": null
+    },
+    {
+      "asset": "DZ002",
+      "defect": "DD-00018628",
+      "raised": "2026-12-14",
+      "system": "DZ002.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Требуется перенести отопитель",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -36013,7 +36026,7 @@ window.CM_WO_DATA = {
       "system": "CR002.HS.MP (Hydraulic Pumps / Гидронасосы)",
       "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
       "descr": "не коректная работа главного насоса",
-      "status": "Elimination scheduled",
+      "status": "In progress",
       "priority": "P4 Planned (Repair)",
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
@@ -143120,7 +143133,7 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "MACH",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-23",
