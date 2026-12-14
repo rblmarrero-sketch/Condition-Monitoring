@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T19:08:42+00:00",
+  "generated": "2026-12-14T19:37:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6796,19 +6796,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024931"
     },
     {
-      "asset": "CR007",
-      "defect": "DD-00018658",
-      "raised": "2026-12-15",
-      "system": "CR007.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "6.04 Structural deformation / Деформация конструкции",
-      "descr": "Отрыв лопасти вентилятора, механические повреждения лопастей вентилятора, механическое повреждение защитного кожуха вентилятора, вмятина мет",
-      "status": "Elimination scheduled",
-      "priority": "P1 Breakdown",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-024935"
-    },
-    {
       "asset": "TK118",
       "defect": "DD-00018660",
       "raised": "2026-12-15",
@@ -6859,6 +6846,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024942"
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00018658",
+      "raised": "2026-12-15",
+      "system": "CR007.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "6.04 Structural deformation / Деформация конструкции",
+      "descr": "Отрыв лопасти вентилятора, механические повреждения лопастей вентилятора, механическое повреждение защитного кожуха вентилятора, вмятина мет",
+      "status": "Elimination scheduled",
+      "priority": "P1 Breakdown",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024935"
     },
     {
       "asset": "TK027",
@@ -9084,19 +9084,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024823"
     },
     {
-      "asset": "SN001",
-      "defect": "DD-00018506",
-      "raised": "2026-12-12",
-      "system": "SN001.CONV.BEL (Conveyor Belt / Конвейерная лента)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "порыв ленты питателя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-024786"
-    },
-    {
       "asset": "EX020",
       "defect": "DD-00018546",
       "raised": "2026-12-12",
@@ -9108,6 +9095,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024824"
+    },
+    {
+      "asset": "SN001",
+      "defect": "DD-00018506",
+      "raised": "2026-12-12",
+      "system": "SN001.CONV.BEL (Conveyor Belt / Конвейерная лента)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "порыв ленты питателя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024786"
     },
     {
       "asset": "EX012",
