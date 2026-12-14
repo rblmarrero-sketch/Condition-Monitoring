@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T16:32:55+00:00",
+  "generated": "2026-12-14T16:52:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6770,19 +6770,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024929"
     },
     {
-      "asset": "TK112",
-      "defect": "DD-00018654",
-      "raised": "2026-12-15",
-      "system": "TK112.DRS.ENG (Engine / Двигатель)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Ошибка датчика давления наддува",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024931"
-    },
-    {
       "asset": "TK004",
       "defect": "DD-00018656",
       "raised": "2026-12-15",
@@ -6794,6 +6781,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024933"
+    },
+    {
+      "asset": "TK112",
+      "defect": "DD-00018654",
+      "raised": "2026-12-15",
+      "system": "TK112.DRS.ENG (Engine / Двигатель)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Ошибка датчика давления наддува",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024931"
     },
     {
       "asset": "TK027",
@@ -7002,6 +7002,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024923"
+    },
+    {
+      "asset": "TK031",
+      "defect": "DD-00018657",
+      "raised": "2026-12-14",
+      "system": "TK031.DRS.FUE.FIL Fuel Filters / Топливные фильтры",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Фильтр топливный утечка топлива с уплотнения",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024934"
     },
     {
       "asset": "TK030",
