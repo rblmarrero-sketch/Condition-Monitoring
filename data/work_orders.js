@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T01:35:41+00:00",
+  "generated": "2026-12-14T01:47:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 564,
+  "duplicateRowsCollapsed": 566,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6737,7 +6737,7 @@ window.CM_WO_DATA = {
       "system": "TK027.BS.SHO (Brake Shoes / Тормозные колодки)",
       "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "descr": "Колесо заклинивание третьей оси. Отопитель воздушный дополнительный ремонт. Отогрев и запуск для эвакуации на РММ для ТОиР",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -7079,6 +7079,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "DR007",
+      "defect": "DD-00018626",
+      "raised": "2026-12-14",
+      "system": "DR007.CH.MT (Mast / Мачта)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт сочленения мачты",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7563,6 +7576,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024861"
     },
     {
+      "asset": "TK085",
+      "defect": "DD-00018591",
+      "raised": "2026-12-13",
+      "system": "TK085.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "КПП отсутствует включение скоростей",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024866"
+    },
+    {
       "asset": "LV009",
       "defect": "DD-00018580",
       "raised": "2026-12-13",
@@ -7641,19 +7667,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024865"
     },
     {
-      "asset": "TK085",
-      "defect": "DD-00018591",
-      "raised": "2026-12-13",
-      "system": "TK085.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "КПП отсутствует включение скоростей",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024866"
-    },
-    {
       "asset": "TK088",
       "defect": "DD-00018593",
       "raised": "2026-12-13",
@@ -7673,7 +7686,7 @@ window.CM_WO_DATA = {
       "system": "EX019.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "РВД 3 шт. утечка, изготовление и замена",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -8538,6 +8551,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024817"
     },
     {
+      "asset": "TK044",
+      "defect": "DD-00018545",
+      "raised": "2026-12-12",
+      "system": "TK044.DRS.DSH (Driveshafts / Карданные валы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Карданный вал срез болтов хвостовика",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024823"
+    },
+    {
       "asset": "EX020",
       "defect": "DD-00018546",
       "raised": "2026-12-12",
@@ -8562,19 +8588,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024786"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00018545",
-      "raised": "2026-12-12",
-      "system": "TK044.DRS.DSH (Driveshafts / Карданные валы)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Карданный вал срез болтов хвостовика",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024823"
     },
     {
       "asset": "EX012",
