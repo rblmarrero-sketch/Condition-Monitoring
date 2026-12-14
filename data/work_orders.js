@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T11:42:41+00:00",
+  "generated": "2026-12-14T11:57:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6874,19 +6874,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024922"
     },
     {
-      "asset": "TK044",
-      "defect": "DD-00018643",
-      "raised": "2026-12-14",
-      "system": "TK044.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Патрубок интеркуллера ослабление креплений хомутов (слетел). Ремонт домкрата поднятия кабины",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024923"
-    },
-    {
       "asset": "TK126",
       "defect": "DD-00018644",
       "raised": "2026-12-14",
@@ -6898,6 +6885,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024924"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00018643",
+      "raised": "2026-12-14",
+      "system": "TK044.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Патрубок интеркуллера ослабление креплений хомутов (слетел). Ремонт домкрата поднятия кабины",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024923"
     },
     {
       "asset": "LV042",
@@ -7170,6 +7170,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
+      "wo": null
+    },
+    {
+      "asset": "SN003",
+      "defect": "DD-00018649",
+      "raised": "2026-12-14",
+      "system": "SN003.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Износ подшипников обводного ролика ремня привода генератора",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
       "wo": null
     },
     {
@@ -8042,6 +8055,45 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024902"
+    },
+    {
+      "asset": "LV034",
+      "defect": "DD-00018648",
+      "raised": "2026-12-13",
+      "system": "LV034.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Патрубок интеркулера трещины",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV034",
+      "defect": "DD-00018647",
+      "raised": "2026-12-13",
+      "system": "LV034.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Втулки стабилизатора износ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV034",
+      "defect": "DD-00018646",
+      "raised": "2026-12-13",
+      "system": "LV034.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Стойки стабилизатора (линки) износ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
     },
     {
       "asset": "EX002",
