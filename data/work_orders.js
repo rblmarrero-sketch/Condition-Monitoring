@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T21:47:51+00:00",
+  "generated": "2026-12-14T22:22:32+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6874,6 +6874,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024945"
     },
     {
+      "asset": "EX019",
+      "defect": "DD-00018669",
+      "raised": "2026-12-15",
+      "system": "EX019.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт ковша с заменой изношеных элементов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024946"
+    },
+    {
       "asset": "DZ001",
       "defect": "DD-00018667",
       "raised": "2026-12-15",
@@ -6884,19 +6897,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX019",
-      "defect": "DD-00018669",
-      "raised": "2026-12-15",
-      "system": "EX019.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Ремонт ковша с заменой изношеных элементов",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -102881,15 +102881,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-13",
       "planStartDt": "2026-12-13T00:00:00",
       "planEnd": "2026-12-13",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-13",
+      "actualStartDt": "2026-12-13T07:00:00",
+      "actualEnd": "2026-12-13"
     },
     {
       "equip": "DZ017",
@@ -103224,15 +103224,15 @@ window.CM_WO_DATA = {
         "UC"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-13",
-      "planStartDt": "2026-12-13T00:00:00",
-      "planEnd": "2026-12-14",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-12",
+      "planStartDt": "2026-12-12T00:00:00",
+      "planEnd": "2026-12-13",
+      "actualStart": "2026-12-12",
+      "actualStartDt": "2026-12-12T19:00:00",
+      "actualEnd": "2026-12-13"
     },
     {
       "equip": "DZ019",
@@ -144742,15 +144742,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-14",
-      "planStartDt": "2026-12-14T09:00:00",
-      "planEnd": "2026-12-14",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-13",
+      "planStartDt": "2026-12-13T09:00:00",
+      "planEnd": "2026-12-13",
+      "actualStart": "2026-12-13",
+      "actualStartDt": "2026-12-13T03:00:00",
+      "actualEnd": "2026-12-13"
     },
     {
       "equip": "LD009",
@@ -175622,15 +175622,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-13",
       "planStartDt": "2026-12-13T00:00:00",
       "planEnd": "2026-12-13",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-13",
+      "actualStartDt": "2026-12-13T19:30:00",
+      "actualEnd": "2026-12-13"
     },
     {
       "equip": "TK114",
@@ -179988,15 +179988,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-13",
-      "planStartDt": "2026-12-13T00:00:00",
-      "planEnd": "2026-12-13",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-12",
+      "planStartDt": "2026-12-12T00:00:00",
+      "planEnd": "2026-12-12",
+      "actualStart": "2026-12-14",
+      "actualStartDt": "2026-12-14T00:00:00",
+      "actualEnd": "2026-12-14"
     },
     {
       "equip": "TK118",
@@ -189720,14 +189720,14 @@ window.CM_WO_DATA = {
       ],
       "priority": "P3 Planned (PM)",
       "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-14",
-      "planStartDt": "2026-12-14T00:00:00",
-      "planEnd": "2026-12-14",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-13",
+      "planStartDt": "2026-12-13T00:00:00",
+      "planEnd": "2026-12-13",
+      "actualStart": "2026-12-13",
+      "actualStartDt": "2026-12-13T19:00:00",
+      "actualEnd": "2026-12-13"
     },
     {
       "equip": "TK126",

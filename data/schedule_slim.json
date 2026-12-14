@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T21:47:51+00:00",
+  "generated": "2026-12-14T22:22:32+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -83,19 +83,6 @@
           "UC"
         ],
         "plan": "2026-12-16",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "DZ018": [
-      {
-        "wo": "WO-023817",
-        "hours": 6000,
-        "types": [
-          "FC",
-          "INSP",
-          "UC"
-        ],
-        "plan": "2026-12-13",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -653,17 +640,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "TK113": [
-      {
-        "wo": "WO-023864",
-        "hours": 500,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-13",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "TK114": [
       {
         "wo": "WO-023858",
@@ -684,17 +660,6 @@
           "MP"
         ],
         "plan": "2026-12-18",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK117": [
-      {
-        "wo": "WO-023865",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-13",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -763,17 +728,6 @@
           "INSP",
           "MP",
           "TB"
-        ],
-        "plan": "2026-12-14",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK125": [
-      {
-        "wo": "WO-024716",
-        "hours": 500,
-        "types": [
-          "MP"
         ],
         "plan": "2026-12-14",
         "priority": "P3 Planned (PM)"
@@ -3005,24 +2959,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023788",
-      "equip": "LD008",
-      "cls": "LDR",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-14",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-14",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024507",
       "equip": "TK005",
       "cls": "HT",
@@ -3077,24 +3013,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024716",
-      "equip": "TK125",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-14",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-14",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023784",
       "equip": "TK152",
       "cls": "HT",
@@ -3123,30 +3041,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-13",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023817",
-      "equip": "DZ018",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection / Undercarriage",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-13",
-      "type": "6000 Hours service Planned",
-      "hours": 6000,
-      "plan": "2026-12-13",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-023988",
@@ -3219,6 +3119,24 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-12-14"
+    },
+    {
+      "wo": "WO-023788",
+      "equip": "LD008",
+      "cls": "LDR",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-13",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-13",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-023894",
@@ -3303,30 +3221,30 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-13",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
-      "wo": "WO-023865",
-      "equip": "TK117",
+      "wo": "WO-024716",
+      "equip": "TK125",
       "cls": "AT",
       "comp": "",
       "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-13",
-      "type": "250 Hours service Planned",
-      "hours": 250,
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-13",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-023820",
@@ -3345,6 +3263,24 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-12-12"
+    },
+    {
+      "wo": "WO-023817",
+      "equip": "DZ018",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-12",
+      "type": "6000 Hours service Planned",
+      "hours": 6000,
+      "plan": "2026-12-12",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-023983",
@@ -3471,6 +3407,24 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-12-12"
+    },
+    {
+      "wo": "WO-023865",
+      "equip": "TK117",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-12",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-12",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-14"
     },
     {
       "wo": "WO-023801",
@@ -11051,20 +11005,20 @@
       "x": "Плохой контакт в цепи запуска главного конвейера"
     },
     {
-      "d": "DD-00018667",
-      "u": "DZ001",
-      "s": "DZ001.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-12-15",
-      "x": "Утечка РВД гидролинии отвала"
-    },
-    {
       "d": "DD-00018669",
       "u": "EX019",
       "s": "EX019.CH.BUC (Bucket / Ковш)",
       "p": "P2",
       "r": "2026-12-15",
       "x": "Ремонт ковша с заменой изношеных элементов"
+    },
+    {
+      "d": "DD-00018667",
+      "u": "DZ001",
+      "s": "DZ001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Утечка РВД гидролинии отвала"
     },
     {
       "d": "DD-00018603",
