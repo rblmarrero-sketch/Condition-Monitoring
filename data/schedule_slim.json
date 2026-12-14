@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T00:03:08+00:00",
+  "generated": "2026-12-14T00:32:32+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -219,6 +219,18 @@
           "INSP"
         ],
         "plan": "2026-12-15",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "GR015": [
+      {
+        "wo": "WO-024766",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP"
+        ],
+        "plan": "2026-12-27",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -846,6 +858,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024718",
+      "equip": "GR008",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-31",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-31",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-016283",
       "equip": "TK039",
       "cls": "HT",
@@ -864,8 +894,8 @@
       "completed": ""
     },
     {
-      "wo": "WO-024718",
-      "equip": "GR008",
+      "wo": "WO-024721",
+      "equip": "GR003",
       "cls": "GRD",
       "comp": "",
       "desc": "500h service",
@@ -874,24 +904,6 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-30",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-024721",
-      "equip": "GR003",
-      "cls": "GRD",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-29",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-29",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -990,6 +1002,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024766",
+      "equip": "GR015",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-27",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-27",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024758",
       "equip": "DZ004",
       "cls": "DOZ",
@@ -1053,6 +1083,24 @@
       "raised": "2026-12-25",
       "type": "4000 Hours service Planned",
       "hours": 4000,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024717",
+      "equip": "GR014",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2026-12-25",
       "status": "Elimination scheduled",
       "request": "",
@@ -40056,14 +40104,6 @@
       "x": "Диагностика и ремонт системы подогрева ДЭС"
     },
     {
-      "d": "DD-00014981",
-      "u": "GR015",
-      "s": "GR015.DRS.SW (Swing Drive / Привод поворота)",
-      "p": "P4",
-      "r": "2026-10-17",
-      "x": "Течь масла из редуктора поворота рамы отвала"
-    },
-    {
       "d": "DD-00014972",
       "u": "CR003",
       "s": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
@@ -40158,6 +40198,14 @@
       "p": "P4",
       "r": "2026-10-17",
       "x": "Течь масла из РВД от коробки передач до теплообменника"
+    },
+    {
+      "d": "DD-00014981",
+      "u": "GR015",
+      "s": "GR015.DRS.SW (Swing Drive / Привод поворота)",
+      "p": "P4",
+      "r": "2026-10-17",
+      "x": "Течь масла из редуктора поворота рамы отвала"
     },
     {
       "d": "DD-00014962",

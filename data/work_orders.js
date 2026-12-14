@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T00:03:08+00:00",
+  "generated": "2026-12-14T00:32:32+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -51269,19 +51269,6 @@ window.CM_WO_DATA = {
       "wo": "WO-020081"
     },
     {
-      "asset": "GR015",
-      "defect": "DD-00014981",
-      "raised": "2026-10-17",
-      "system": "GR015.DRS.SW (Swing Drive / Привод поворота)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла из редуктора поворота рамы отвала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-020324"
-    },
-    {
       "asset": "CR003",
       "defect": "DD-00014972",
       "raised": "2026-10-17",
@@ -51891,6 +51878,19 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": "WO-020991"
+    },
+    {
+      "asset": "GR015",
+      "defect": "DD-00014981",
+      "raised": "2026-10-17",
+      "system": "GR015.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла из редуктора поворота рамы отвала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-020324"
     },
     {
       "asset": "LS048",
@@ -132172,9 +132172,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-29",
-      "planStartDt": "2026-12-29T00:00:00",
-      "planEnd": "2026-12-29",
+      "planStart": "2026-12-30",
+      "planStartDt": "2026-12-30T00:00:00",
+      "planEnd": "2026-12-30",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -133858,9 +133858,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-30",
-      "planStartDt": "2026-12-30T00:00:00",
-      "planEnd": "2026-12-30",
+      "planStart": "2026-12-31",
+      "planStartDt": "2026-12-31T00:00:00",
+      "planEnd": "2026-12-31",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -136266,6 +136266,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "GR014",
+      "cls": "GRD",
+      "woNumber": "WO-024717",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-25",
+      "planStartDt": "2026-12-25T00:00:00",
+      "planEnd": "2026-12-25",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GR015",
       "cls": "GRD",
       "woNumber": null,
@@ -136460,6 +136479,28 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-14",
       "planStartDt": "2026-12-14T00:00:00",
       "planEnd": "2026-12-14",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "GR015",
+      "cls": "GRD",
+      "woNumber": "WO-024766",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection",
+      "cmTypes": [
+        "FC",
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-27",
+      "planStartDt": "2026-12-27T00:00:00",
+      "planEnd": "2026-12-27",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
