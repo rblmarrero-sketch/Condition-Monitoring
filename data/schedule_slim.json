@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T23:14:21+00:00",
+  "generated": "2026-12-14T23:28:27+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -574,7 +574,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-30",
+        "plan": "2026-12-28",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -637,6 +637,17 @@
           "MP"
         ],
         "plan": "2026-12-29",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK113": [
+      {
+        "wo": "WO-024767",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-23",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -943,24 +954,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024704",
-      "equip": "TK109",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-30",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-30",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024723",
       "equip": "TK111",
       "cls": "AT",
@@ -1038,6 +1031,24 @@
       "cls": "GRD",
       "comp": "",
       "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-28",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-28",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024704",
+      "equip": "TK109",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-28",
       "type": "500 Hours service Planned",
@@ -1431,6 +1442,24 @@
     {
       "wo": "WO-024744",
       "equip": "TK105",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-23",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024767",
+      "equip": "TK113",
       "cls": "AT",
       "comp": "",
       "desc": "Magnetic Plug",
@@ -10925,14 +10954,6 @@
       "x": "Генератор замена посторонний шум, отсутствие заряда АКБ"
     },
     {
-      "d": "DD-00018651",
-      "u": "TK112",
-      "s": "TK112.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
-      "p": "P2",
-      "r": "2026-12-15",
-      "x": "Диагностика электросистемы ДВС (Чистка впускного коллектора)"
-    },
-    {
       "d": "DD-00018652",
       "u": "TK111",
       "s": "TK111.DRS.ENG (Engine / Двигатель)",
@@ -11027,6 +11048,30 @@
       "p": "P2",
       "r": "2026-12-15",
       "x": "Утечка масла с РВД рыхлителя"
+    },
+    {
+      "d": "DD-00018672",
+      "u": "EX012",
+      "s": "EX012.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Сварка межзубьевой защиты"
+    },
+    {
+      "d": "DD-00018673",
+      "u": "GR012",
+      "s": "GR012.CH.BL (Blade / Отвал)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Замена ножей отвала"
+    },
+    {
+      "d": "DD-00018651",
+      "u": "TK112",
+      "s": "TK112.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Диагностика электросистемы ДВС (Чистка впускного коллектора)"
     },
     {
       "d": "DD-00018667",
@@ -40293,14 +40338,6 @@
       "x": "двойная блокировка задних дверей"
     },
     {
-      "d": "DD-00015139",
-      "u": "LV120",
-      "s": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
-      "p": "P4",
-      "r": "2026-10-19",
-      "x": "Горит check"
-    },
-    {
       "d": "DD-00015111",
       "u": "TK059",
       "s": "TK059.ELS.PH (Preheater / Предпусковой подогреватель)",
@@ -40315,6 +40352,14 @@
       "p": "P4",
       "r": "2026-10-19",
       "x": "не исправен тахометр"
+    },
+    {
+      "d": "DD-00015139",
+      "u": "LV120",
+      "s": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "p": "P4",
+      "r": "2026-10-19",
+      "x": "Горит check"
     },
     {
       "d": "DD-00015166",
