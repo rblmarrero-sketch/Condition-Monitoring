@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T04:37:56+00:00",
+  "generated": "2026-12-14T04:57:57+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -524,7 +524,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-24",
+        "plan": "2026-12-21",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1193,24 +1193,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024329",
-      "equip": "TK106",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-24",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-24",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024696",
       "equip": "DZ001",
       "cls": "DOZ",
@@ -1436,6 +1418,24 @@
       "raised": "2026-12-21",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024329",
+      "equip": "TK106",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-21",
       "status": "Elimination scheduled",
       "request": "",
@@ -10793,6 +10793,22 @@
       "x": "Сварка мезубьевой защиты"
     },
     {
+      "d": "DD-00018633",
+      "u": "BS005",
+      "s": "BS005.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "Устранение утечки ДТ"
+    },
+    {
+      "d": "DD-00018634",
+      "u": "TK135",
+      "s": "TK135.ELS (Electrical System / Электросистема)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "Замена АКБ"
+    },
+    {
       "d": "DD-00018597",
       "u": "DZ007",
       "s": "DZ007.CH.TRK (Tracks / Гусеницы)",
@@ -10935,6 +10951,14 @@
       "p": "P2",
       "r": "2026-12-14",
       "x": "плохой контакт разьема"
+    },
+    {
+      "d": "DD-00018635",
+      "u": "LV028",
+      "s": "LV028.OC.HE (Heating / Отопление)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "не работает отопитель"
     },
     {
       "d": "DD-00018628",
@@ -30545,6 +30569,14 @@
       "x": "Пыльник левого пальца балансирной балки вышел из посадочного места."
     },
     {
+      "d": "DD-00018411",
+      "u": "TK106",
+      "s": "TK106.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P4",
+      "r": "2026-12-11",
+      "x": "Течь РВД на фильтре трансмиссии"
+    },
+    {
       "d": "DD-00018393",
       "u": "EX012",
       "s": "EX012.CH.BUC (Bucket / Ковш)",
@@ -30671,14 +30703,6 @@
       "p": "P4",
       "r": "2026-12-11",
       "x": "Требуется сварочные работы гофры выпускного коллектора"
-    },
-    {
-      "d": "DD-00018411",
-      "u": "TK106",
-      "s": "TK106.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P4",
-      "r": "2026-12-11",
-      "x": "Течь РВД на фильтре трансмиссии"
     },
     {
       "d": "DD-00018454",

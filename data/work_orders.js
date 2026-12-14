@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T04:37:56+00:00",
+  "generated": "2026-12-14T04:57:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6796,6 +6796,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024913"
     },
     {
+      "asset": "BS005",
+      "defect": "DD-00018633",
+      "raised": "2026-12-14",
+      "system": "BS005.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки ДТ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024915"
+    },
+    {
+      "asset": "TK135",
+      "defect": "DD-00018634",
+      "raised": "2026-12-14",
+      "system": "TK135.ELS (Electrical System / Электросистема)",
+      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
+      "descr": "Замена АКБ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024916"
+    },
+    {
       "asset": "DZ007",
       "defect": "DD-00018597",
       "raised": "2026-12-14",
@@ -7023,6 +7049,19 @@ window.CM_WO_DATA = {
       "system": "CN023.ELS.WH (Wiring Harness / Жгут проводов)",
       "defectType": "4.02 Open circuit / Разрыв цепи",
       "descr": "плохой контакт разьема",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": null
+    },
+    {
+      "asset": "LV028",
+      "defect": "DD-00018635",
+      "raised": "2026-12-14",
+      "system": "LV028.OC.HE (Heating / Отопление)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "не работает отопитель",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Yuriy Novikov",
@@ -8902,6 +8941,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK106",
+      "defect": "DD-00018411",
+      "raised": "2026-12-11",
+      "system": "TK106.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД на фильтре трансмиссии",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024917"
+    },
+    {
       "asset": "EX015",
       "defect": "DD-00018427",
       "raised": "2026-12-11",
@@ -9640,19 +9692,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK106",
-      "defect": "DD-00018411",
-      "raised": "2026-12-11",
-      "system": "TK106.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД на фильтре трансмиссии",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -14258,19 +14297,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024095"
     },
     {
-      "asset": "TK084",
-      "defect": "DD-00017982",
-      "raised": "2026-12-04",
-      "system": "TK084.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Разборка / дефектовка ДВС",
-      "status": "In progress",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024063"
-    },
-    {
       "asset": "TK134",
       "defect": "DD-00018027",
       "raised": "2026-12-04",
@@ -14282,6 +14308,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024100"
+    },
+    {
+      "asset": "TK084",
+      "defect": "DD-00017982",
+      "raised": "2026-12-04",
+      "system": "TK084.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Разборка / дефектовка ДВС",
+      "status": "In progress",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024063"
     },
     {
       "asset": "TK119",
@@ -57418,19 +57457,6 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -57532,6 +57558,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -167601,9 +167640,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-24",
-      "planStartDt": "2026-12-24T00:00:00",
-      "planEnd": "2026-12-24",
+      "planStart": "2026-12-21",
+      "planStartDt": "2026-12-21T00:00:00",
+      "planEnd": "2026-12-21",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
