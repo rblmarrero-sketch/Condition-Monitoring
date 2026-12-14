@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T20:32:53+00:00",
+  "generated": "2026-12-14T21:02:32+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -4679,8 +4679,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-09-28",
       "detected": "2026-09-28",
-      "planStart": "2026-12-14",
-      "closed": null,
+      "planStart": "2026-12-13",
+      "closed": "2026-12-13",
       "asset": "DZ018",
       "defect": "DD-00013585",
       "requestNo": "DD-00013585",
@@ -4691,7 +4691,7 @@ window.CM_WO_DATA = {
       "cause": "Поврежден шланга/линии",
       "causeFrom": "wo",
       "descr": "Зафиксирована утечка охлаждающей жидкости в месте штуцерного соединения гибкого шланга контура охлаждения (просачивание антифриза из-под червячного хомута с образованием потёков на несущих конструкциях).",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
@@ -7134,6 +7134,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024912"
     },
     {
+      "asset": "CD010",
+      "defect": "DD-00018613",
+      "raised": "2026-12-14",
+      "system": "CD010.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Очиститель (скребок) вальца крепежные работы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024879"
+    },
+    {
       "asset": "TK030",
       "defect": "DD-00018601",
       "raised": "2026-12-14",
@@ -7210,19 +7223,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024878"
-    },
-    {
-      "asset": "CD010",
-      "defect": "DD-00018613",
-      "raised": "2026-12-14",
-      "system": "CD010.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Очиститель (скребок) вальца крепежные работы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024879"
     },
     {
       "asset": "EX016",
@@ -14128,19 +14128,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024174"
     },
     {
-      "asset": "LD002",
-      "defect": "DD-00018043",
-      "raised": "2026-12-05",
-      "system": "LD002.OC.SE (Seat / Сиденье)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Ремонт сиденья оператора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024111"
-    },
-    {
       "asset": "TK032",
       "defect": "DD-00018065",
       "raised": "2026-12-05",
@@ -14594,6 +14581,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024190"
+    },
+    {
+      "asset": "LD002",
+      "defect": "DD-00018043",
+      "raised": "2026-12-05",
+      "system": "LD002.OC.SE (Seat / Сиденье)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт сиденья оператора",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024111"
     },
     {
       "asset": "LV160",
@@ -22480,7 +22480,7 @@ window.CM_WO_DATA = {
       "system": "DZ016.DRS.ENG (Engine / Двигатель)",
       "defectType": "4.01 Short circuiting / Короткое замыкание",
       "descr": "Отопитель салона не работает",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -22675,7 +22675,7 @@ window.CM_WO_DATA = {
       "system": "DZ016.DRS.EXH (Exhaust System / Система выпуска)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь масла с выпускного коллектора",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -26920,19 +26920,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022694"
     },
     {
-      "asset": "TK101",
-      "defect": "DD-00017019",
-      "raised": "2026-11-17",
-      "system": "TK101.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Дефектовка, ремонт ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-022695"
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00017021",
       "raised": "2026-11-17",
@@ -27204,6 +27191,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-022711"
+    },
+    {
+      "asset": "TK101",
+      "defect": "DD-00017019",
+      "raised": "2026-11-17",
+      "system": "TK101.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Дефектовка, ремонт ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-022695"
     },
     {
       "asset": "LV067",
@@ -32048,7 +32048,7 @@ window.CM_WO_DATA = {
       "system": "DZ016.DRS.FD (Final Drives / Конечные передачи)",
       "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
       "descr": "Критичный износ защиты бортовых",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Kiselev",
       "regBy": "Киселев Алексей Александрович",
@@ -51704,7 +51704,7 @@ window.CM_WO_DATA = {
       "system": "DZ016.OC.HE (Heating / Отопление)",
       "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
       "descr": "Не работает датчик темпиратуры ДВС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
@@ -55024,19 +55024,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-019271"
-    },
-    {
-      "asset": "DZ016",
-      "defect": "DD-00014374",
-      "raised": "2026-10-08",
-      "system": "DZ016.CH.BL (Blade / Отвал)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Износ ножей отвала .Остаток 20%",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-022604"
     },
     {
       "asset": "PU007",
