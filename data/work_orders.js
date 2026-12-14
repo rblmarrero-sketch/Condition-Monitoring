@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T20:12:45+00:00",
+  "generated": "2026-12-14T20:32:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6887,26 +6887,13 @@ window.CM_WO_DATA = {
       "wo": "WO-024911"
     },
     {
-      "asset": "EX006",
-      "defect": "DD-00018630",
-      "raised": "2026-12-14",
-      "system": "EX006.CH.TRK (Tracks / Гусеницы)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Монтаж и фиксация пальца гусеничной ленты",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024912"
-    },
-    {
       "asset": "EX012",
       "defect": "DD-00018631",
       "raised": "2026-12-14",
       "system": "EX012.CH.BUC (Bucket / Ковш)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Сварка мезубьевой защиты",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -7132,6 +7119,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024943"
+    },
+    {
+      "asset": "EX006",
+      "defect": "DD-00018630",
+      "raised": "2026-12-14",
+      "system": "EX006.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Монтаж и фиксация пальца гусеничной ленты",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024912"
     },
     {
       "asset": "TK030",
@@ -21180,7 +21180,7 @@ window.CM_WO_DATA = {
       "system": "DR008.OC.HE (Heating / Отопление)",
       "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
       "descr": "Диагностика отопителя кабины",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -22662,7 +22662,7 @@ window.CM_WO_DATA = {
       "system": "GR003.DRS.FUE (Fuel System / Топливная система)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь регулятора ТНВД",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
