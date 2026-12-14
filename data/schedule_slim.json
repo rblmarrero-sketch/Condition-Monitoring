@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T00:35:53+00:00",
+  "generated": "2026-12-14T00:48:39+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -948,6 +948,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024759",
+      "equip": "GR016",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-28",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-28",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024712",
       "equip": "TK122",
       "cls": "AT",
@@ -1353,6 +1371,24 @@
       "raised": "2026-12-21",
       "type": "4000 Hours service Planned",
       "hours": 4000,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024736",
+      "equip": "GR016",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2026-12-21",
       "status": "Elimination scheduled",
       "request": "",
@@ -10814,6 +10850,14 @@
       "p": "P2",
       "r": "2026-12-14",
       "x": null
+    },
+    {
+      "d": "DD-00018625",
+      "u": "CN023",
+      "s": "CN023.ELS.WH (Wiring Harness / Жгут проводов)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "плохой контакт разьема"
     },
     {
       "d": "DD-00018624",
