@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T21:02:32+00:00",
+  "generated": "2026-12-14T21:20:25+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6861,6 +6861,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024935"
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00018667",
+      "raised": "2026-12-15",
+      "system": "DZ001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка РВД гидролинии отвала",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK027",
       "defect": "DD-00018603",
       "raised": "2026-12-14",
@@ -6937,19 +6950,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024919"
-    },
-    {
-      "asset": "TK004",
-      "defect": "DD-00018637",
-      "raised": "2026-12-14",
-      "system": "TK004.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки ДТ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024920"
     },
     {
       "asset": "TK168",
@@ -7134,6 +7134,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024912"
     },
     {
+      "asset": "TK004",
+      "defect": "DD-00018637",
+      "raised": "2026-12-14",
+      "system": "TK004.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки ДТ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024920"
+    },
+    {
       "asset": "CD010",
       "defect": "DD-00018613",
       "raised": "2026-12-14",
@@ -7264,6 +7277,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024886"
     },
     {
+      "asset": "GE009",
+      "defect": "DD-00018622",
+      "raised": "2026-12-14",
+      "system": "GE009.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка ДТ, устранение",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024898"
+    },
+    {
       "asset": "EX011",
       "defect": "DD-00018618",
       "raised": "2026-12-14",
@@ -7303,17 +7329,17 @@ window.CM_WO_DATA = {
       "wo": "WO-024894"
     },
     {
-      "asset": "GE009",
-      "defect": "DD-00018622",
+      "asset": "PU010",
+      "defect": "EB-00000113",
       "raised": "2026-12-14",
-      "system": "GE009.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка ДТ, устранение",
-      "status": "Elimination scheduled",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024898"
+      "regBy": "Pavel Lefrank",
+      "wo": "WO-024901"
     },
     {
       "asset": "DZ014",
@@ -7327,19 +7353,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024900"
-    },
-    {
-      "asset": "PU010",
-      "defect": "EB-00000113",
-      "raised": "2026-12-14",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Pavel Lefrank",
-      "wo": "WO-024901"
     },
     {
       "asset": "EX010",
@@ -7959,7 +7972,7 @@ window.CM_WO_DATA = {
       "system": "Fuel Filters / Топливные фильтры",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Устранение утечки ДТ",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -8042,19 +8055,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024857"
-    },
-    {
-      "asset": "LV155",
-      "defect": "DD-00018583",
-      "raised": "2026-12-13",
-      "system": "LV155.OC.HE (Heating / Отопление)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Отопитель салона ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024861"
     },
     {
       "asset": "TK085",
@@ -8146,6 +8146,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024865"
+    },
+    {
+      "asset": "LV155",
+      "defect": "DD-00018583",
+      "raised": "2026-12-13",
+      "system": "LV155.OC.HE (Heating / Отопление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель салона ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024861"
     },
     {
       "asset": "TK088",
@@ -9909,7 +9922,7 @@ window.CM_WO_DATA = {
       "system": "TK031.DRS.CLU (Clutch / Сцепление)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Cцепление отсутствует (жесткая педаль)",
-      "status": "Elimination scheduled",
+      "status": "In progress",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -27199,7 +27212,7 @@ window.CM_WO_DATA = {
       "system": "TK101.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Дефектовка, ремонт ДВС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
@@ -55819,19 +55832,6 @@ window.CM_WO_DATA = {
       "wo": "WO-019018"
     },
     {
-      "asset": "TK107",
-      "defect": "DD-00014044",
-      "raised": "2026-10-04",
-      "system": "TK107.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Течь масла из коробки передач",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-022705"
-    },
-    {
       "asset": "EX009",
       "defect": "DD-00014008",
       "raised": "2026-10-04",
@@ -57847,19 +57847,6 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -57961,6 +57948,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
