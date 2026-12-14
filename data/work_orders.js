@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T02:02:46+00:00",
+  "generated": "2026-12-14T02:23:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6744,6 +6744,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024875"
     },
     {
+      "asset": "TK168",
+      "defect": "DD-00018627",
+      "raised": "2026-12-14",
+      "system": "TK168.BS.RCH (Brake Chambers / Тормозные камеры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена энергоаккумулятора заднего моста",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024906"
+    },
+    {
       "asset": "DZ007",
       "defect": "DD-00018597",
       "raised": "2026-12-14",
@@ -6913,6 +6926,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024898"
     },
     {
+      "asset": "DZ014",
+      "defect": "DD-00018624",
+      "raised": "2026-12-14",
+      "system": "DZ014.OC.DO (Doors / Двери)",
+      "defectType": "2.15 Brittle fracture / embrittlement / Хрупкое разрушение / охрупчивание",
+      "descr": "Не работает замок двери",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024900"
+    },
+    {
       "asset": "LV030",
       "defect": "DD-00018623",
       "raised": "2026-12-14",
@@ -6949,19 +6975,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
-      "wo": null
-    },
-    {
-      "asset": "DZ014",
-      "defect": "DD-00018624",
-      "raised": "2026-12-14",
-      "system": "DZ014.OC.DO (Doors / Двери)",
-      "defectType": "2.15 Brittle fracture / embrittlement / Хрупкое разрушение / охрупчивание",
-      "descr": "Не работает замок двери",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7511,6 +7524,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024849"
     },
     {
+      "asset": "LV025",
+      "defect": "DD-00018573",
+      "raised": "2026-12-13",
+      "system": "LV025.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена рулевых наконечников",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024850"
+    },
+    {
       "asset": "CD005",
       "defect": "DD-00018574",
       "raised": "2026-12-13",
@@ -7548,19 +7574,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024857"
-    },
-    {
-      "asset": "LV025",
-      "defect": "DD-00018573",
-      "raised": "2026-12-13",
-      "system": "LV025.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена рулевых наконечников",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024850"
     },
     {
       "asset": "LV155",
@@ -8154,7 +8167,7 @@ window.CM_WO_DATA = {
       "system": "EX007.CH.IDL (Idlers / Направляющие колеса)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Замена натяжного колеса",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -8557,7 +8570,7 @@ window.CM_WO_DATA = {
       "system": "TK044.DRS.DSH (Driveshafts / Карданные валы)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Карданный вал срез болтов хвостовика",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -32575,6 +32588,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK101",
+      "defect": "DD-00016522",
+      "raised": "2026-11-08",
+      "system": "TK101.DRS.FUE.FIL Fuel Filters / Топливные фильтры",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "ошибка по датчику распредвала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-021964"
+    },
+    {
       "asset": "DZ003",
       "defect": "DD-00016542",
       "raised": "2026-11-08",
@@ -33210,19 +33236,6 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-022400"
-    },
-    {
-      "asset": "TK101",
-      "defect": "DD-00016522",
-      "raised": "2026-11-08",
-      "system": "TK101.DRS.FUE.FIL Fuel Filters / Топливные фильтры",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "ошибка по датчику распредвала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-021964"
     },
     {
       "asset": "LD007",
