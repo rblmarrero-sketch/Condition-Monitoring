@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T05:46:56+00:00",
+  "generated": "2026-12-14T06:08:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6731,6 +6731,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "LV028",
+      "defect": "DD-00018635",
+      "raised": "2026-12-14",
+      "system": "LV028.OC.HE (Heating / Отопление)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "не работает отопитель",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-024918"
+    },
+    {
       "asset": "TK027",
       "defect": "DD-00018603",
       "raised": "2026-12-14",
@@ -6807,19 +6820,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024915"
-    },
-    {
-      "asset": "LV028",
-      "defect": "DD-00018635",
-      "raised": "2026-12-14",
-      "system": "LV028.OC.HE (Heating / Отопление)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "не работает отопитель",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-024918"
     },
     {
       "asset": "TK130",
@@ -7212,6 +7212,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CN019",
+      "defect": "DD-00018638",
+      "raised": "2026-12-14",
+      "system": "CN019.CH.BOO (Boom / Стрела)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "При смоткен основного барабана запутался кабель, сработал концевик, канат провисает.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
       "asset": "CN014",
       "defect": "DD-00018615",
       "raised": "2026-12-14",
@@ -7222,6 +7235,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "CN005",
+      "defect": "DD-00018639",
+      "raised": "2026-12-14",
+      "system": "CN005.OC (Operator Cab / Кабина оператора)",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": "не работае звуковой сигнал в кабине крановщика",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
       "wo": null
     },
     {
@@ -11489,6 +11515,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024333"
     },
     {
+      "asset": "TK110",
+      "defect": "DD-00018220",
+      "raised": "2026-12-08",
+      "system": "TK110.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ремонт передних бортовых редукторов (правый/левый)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024336"
+    },
+    {
       "asset": "GR015",
       "defect": "DD-00018192",
       "raised": "2026-12-08",
@@ -11864,19 +11903,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024332"
-    },
-    {
-      "asset": "TK110",
-      "defect": "DD-00018220",
-      "raised": "2026-12-08",
-      "system": "TK110.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Ремонт передних бортовых редукторов (правый/левый)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024336"
     },
     {
       "asset": "PU006",
@@ -13413,19 +13439,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024243"
     },
     {
-      "asset": "TK126",
-      "defect": "DD-00018106",
-      "raised": "2026-12-06",
-      "system": "TK126.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ двух подушек кузова",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024338"
-    },
-    {
       "asset": "TK096",
       "defect": "DD-00018081",
       "raised": "2026-12-06",
@@ -13437,6 +13450,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024206"
+    },
+    {
+      "asset": "TK126",
+      "defect": "DD-00018106",
+      "raised": "2026-12-06",
+      "system": "TK126.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ двух подушек кузова",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024338"
     },
     {
       "asset": "DZ002",
@@ -172527,6 +172553,28 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "TK110",
+      "cls": "AT",
+      "woNumber": "WO-024734",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "General Inspection / Magnetic Plug",
+      "cmTypes": [
+        "INSP",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-26",
+      "planStartDt": "2026-12-26T00:00:00",
+      "planEnd": "2026-12-26",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK111",
       "cls": "AT",
       "woNumber": null,
@@ -190510,6 +190558,28 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-15",
       "planStartDt": "2026-12-15T00:00:00",
       "planEnd": "2026-12-15",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK126",
+      "cls": "AT",
+      "woNumber": "WO-024725",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "General Inspection / Magnetic Plug",
+      "cmTypes": [
+        "INSP",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-28",
+      "planStartDt": "2026-12-28T00:00:00",
+      "planEnd": "2026-12-28",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
