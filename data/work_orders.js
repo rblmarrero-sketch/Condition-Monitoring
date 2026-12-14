@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T13:15:33+00:00",
+  "generated": "2026-12-14T13:27:59+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6861,19 +6861,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024906"
     },
     {
-      "asset": "TK006",
-      "defect": "DD-00018642",
-      "raised": "2026-12-14",
-      "system": "TK006.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "утечка воздуха с перекидки на прицеп",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024922"
-    },
-    {
       "asset": "TK126",
       "defect": "DD-00018644",
       "raised": "2026-12-14",
@@ -6919,11 +6906,24 @@ window.CM_WO_DATA = {
       "system": "SN003.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
       "descr": "Износ подшипников обводного ролика ремня привода генератора",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-024926"
+    },
+    {
+      "asset": "TK006",
+      "defect": "DD-00018642",
+      "raised": "2026-12-14",
+      "system": "TK006.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "утечка воздуха с перекидки на прицеп",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024922"
     },
     {
       "asset": "TK030",
