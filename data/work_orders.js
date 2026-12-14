@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-14T15:02:44+00:00",
+  "generated": "2026-12-14T15:17:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6965,6 +6965,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024922"
     },
     {
+      "asset": "TK088",
+      "defect": "DD-00018653",
+      "raised": "2026-12-14",
+      "system": "TK088.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Расширительный бак утечка ОЖ замена. Бампер задний (отбойник) сварочные работы. Фара заднего хода замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024930"
+    },
+    {
       "asset": "TK030",
       "defect": "DD-00018601",
       "raised": "2026-12-14",
@@ -9298,7 +9311,7 @@ window.CM_WO_DATA = {
       "system": "EX012.CH.BUC (Bucket / Ковш)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Замена коронок",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -9558,7 +9571,7 @@ window.CM_WO_DATA = {
       "system": "DZ019.CH.BL (Blade / Отвал)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Замена ножей отвала",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
