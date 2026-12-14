@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T05:13:45+00:00",
+  "generated": "2026-12-14T05:44:38+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -538,6 +538,15 @@
         ],
         "plan": "2026-12-16",
         "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024705",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-25",
+        "priority": "P3 Planned (PM)"
       }
     ],
     "TK108": [
@@ -551,6 +560,15 @@
         ],
         "plan": "2026-12-13",
         "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024708",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-24",
+        "priority": "P3 Planned (PM)"
       }
     ],
     "TK109": [
@@ -561,6 +579,15 @@
           "MP"
         ],
         "plan": "2026-12-19",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024704",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-30",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -923,6 +950,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024704",
+      "equip": "TK109",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-30",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-30",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024771",
       "equip": "DZ002",
       "cls": "DOZ",
@@ -1139,6 +1184,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024705",
+      "equip": "TK107",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024582",
       "equip": "DZ007",
       "cls": "DOZ",
@@ -1180,6 +1243,24 @@
       "cls": "EXC",
       "comp": "",
       "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-24",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-24",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024708",
+      "equip": "TK108",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-24",
       "type": "250 Hours service Planned",
@@ -10801,12 +10882,36 @@
       "x": "Устранение утечки ДТ"
     },
     {
+      "d": "DD-00018635",
+      "u": "LV028",
+      "s": "LV028.OC.HE (Heating / Отопление)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "не работает отопитель"
+    },
+    {
+      "d": "DD-00018636",
+      "u": "TK130",
+      "s": "EMERGENCY EQUIPMENT, FIRE-TRUCK IVECO CURSOR, TK130 ENGINE OldNumber (ET003)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "Доливка масла ДВС"
+    },
+    {
       "d": "DD-00018634",
       "u": "TK135",
       "s": "TK135.ELS (Electrical System / Электросистема)",
       "p": "P2",
       "r": "2026-12-14",
       "x": "Замена АКБ"
+    },
+    {
+      "d": "DD-00018637",
+      "u": "TK004",
+      "s": "TK004.DRS.FUE (Fuel System / Топливная система)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "Устранение утечки ДТ"
     },
     {
       "d": "DD-00018597",
@@ -10929,6 +11034,14 @@
       "x": null
     },
     {
+      "d": "DD-00018619",
+      "u": "EX010",
+      "s": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "Течь РВД/Требуется изготовление"
+    },
+    {
       "d": "DD-00018623",
       "u": "LV030",
       "s": "LV030.ELS.ALT (Alternator / Генератор)",
@@ -10953,14 +11066,6 @@
       "x": "плохой контакт разьема"
     },
     {
-      "d": "DD-00018635",
-      "u": "LV028",
-      "s": "LV028.OC.HE (Heating / Отопление)",
-      "p": "P2",
-      "r": "2026-12-14",
-      "x": "не работает отопитель"
-    },
-    {
       "d": "DD-00018628",
       "u": "DZ002",
       "s": "DZ002.OC.HE (Heating / Отопление)",
@@ -10975,14 +11080,6 @@
       "p": "P2",
       "r": "2026-12-14",
       "x": "Требуется замена и изготовление РВД"
-    },
-    {
-      "d": "DD-00018619",
-      "u": "EX010",
-      "s": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-12-14",
-      "x": "Течь РВД/Требуется изготовление"
     },
     {
       "d": "DD-00018626",
@@ -31153,6 +31250,14 @@
       "x": "Утечка масла с теплообменника."
     },
     {
+      "d": "DD-00018219",
+      "u": "TK107",
+      "s": "TK107.DRS.FD (Final Drives / Конечные передачи)",
+      "p": "P4",
+      "r": "2026-12-08",
+      "x": "Ремонт переднего правого бортового редуктора"
+    },
+    {
       "d": "DD-00018228",
       "u": "CR006",
       "s": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
@@ -31223,14 +31328,6 @@
       "p": "P4",
       "r": "2026-12-08",
       "x": "Утечка масла со средней-левой бортовой передачи"
-    },
-    {
-      "d": "DD-00018219",
-      "u": "TK107",
-      "s": "TK107.DRS.FD (Final Drives / Конечные передачи)",
-      "p": "P4",
-      "r": "2026-12-08",
-      "x": "Ремонт переднего правого бортового редуктора"
     },
     {
       "d": "DD-00018220",
