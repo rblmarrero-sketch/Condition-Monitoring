@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T02:43:08+00:00",
+  "generated": "2026-12-15T02:58:05+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7082,6 +7082,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024918"
     },
     {
+      "asset": "TK135",
+      "defect": "DD-00018634",
+      "raised": "2026-12-14",
+      "system": "TK135.ELS (Electrical System / Электросистема)",
+      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
+      "descr": "Замена АКБ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024916"
+    },
+    {
       "asset": "TK130",
       "defect": "DD-00018636",
       "raised": "2026-12-14",
@@ -7210,19 +7223,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024936"
-    },
-    {
-      "asset": "TK135",
-      "defect": "DD-00018634",
-      "raised": "2026-12-14",
-      "system": "TK135.ELS (Electrical System / Электросистема)",
-      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
-      "descr": "Замена АКБ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024916"
     },
     {
       "asset": "EX020",
@@ -8382,19 +8382,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024859"
     },
     {
-      "asset": "CN019",
-      "defect": "DD-00018594",
-      "raised": "2026-12-13",
-      "system": "CN019.OC.HE (Heating / Отопление)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Отопитель основной отказ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024869"
-    },
-    {
       "asset": "CN024",
       "defect": "DD-00018595",
       "raised": "2026-12-13",
@@ -8419,6 +8406,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024871"
+    },
+    {
+      "asset": "CN019",
+      "defect": "DD-00018594",
+      "raised": "2026-12-13",
+      "system": "CN019.OC.HE (Heating / Отопление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель основной отказ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024869"
     },
     {
       "asset": "EX025",
@@ -8869,7 +8869,7 @@ window.CM_WO_DATA = {
       "system": "TK005.DRS.DSH (Driveshafts / Карданные валы)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Разрушение кардана замена кардан КПП-РКПП",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -9110,26 +9110,13 @@ window.CM_WO_DATA = {
       "wo": "WO-024806"
     },
     {
-      "asset": "LV029",
-      "defect": "DD-00018523",
-      "raised": "2026-12-12",
-      "system": "LV029.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.01 Short circuiting / Короткое замыкание",
-      "descr": "ДВС остановка после запуска. Диагностика ДВС. Генератор замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024804"
-    },
-    {
       "asset": "LV058",
       "defect": "DD-00018516",
       "raised": "2026-12-12",
       "system": "LV058.BS (Braking System / Тормозная система)",
       "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "descr": "Заедание тросов ручника",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
@@ -9173,6 +9160,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-024803"
+    },
+    {
+      "asset": "LV029",
+      "defect": "DD-00018523",
+      "raised": "2026-12-12",
+      "system": "LV029.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.01 Short circuiting / Короткое замыкание",
+      "descr": "ДВС остановка после запуска. Диагностика ДВС. Генератор замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024804"
     },
     {
       "asset": "TK122",
@@ -11151,19 +11151,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024400"
     },
     {
-      "asset": "TK092",
-      "defect": "DD-00018303",
-      "raised": "2026-12-09",
-      "system": "TK092.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена пневматической трубки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024433"
-    },
-    {
       "asset": "EX024",
       "defect": "DD-00018261",
       "raised": "2026-12-09",
@@ -11292,6 +11279,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Parilov",
       "regBy": "Парилов Сергей Михайлович",
       "wo": "WO-024383"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00018303",
+      "raised": "2026-12-09",
+      "system": "TK092.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена пневматической трубки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024433"
     },
     {
       "asset": "CR004",
