@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T10:10:32+00:00",
+  "generated": "2026-12-15T10:22:48+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -57,6 +57,19 @@
           "UC"
         ],
         "plan": "2026-12-26",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "DZ007": [
+      {
+        "wo": "WO-025003",
+        "hours": 4000,
+        "types": [
+          "FC",
+          "INSP",
+          "UC"
+        ],
+        "plan": "2026-12-30",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1179,6 +1192,24 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-31",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025003",
+      "equip": "DZ007",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-30",
+      "type": "4000 Hours service Planned",
+      "hours": 4000,
+      "plan": "2026-12-30",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -11391,6 +11422,14 @@
       "p": "P2",
       "r": "2026-12-15",
       "x": "Замена рулевых наконекчников"
+    },
+    {
+      "d": "DD-00018700",
+      "u": "TK091",
+      "s": "TK091.DRS.FUE (Fuel System / Топливная система)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Отогрев и запуск ДВС. Утечка топлива поиск утечки. АКБ замена. Диагностика старт"
     },
     {
       "d": "DD-00018680",
