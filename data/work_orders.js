@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T07:58:01+00:00",
+  "generated": "2026-12-15T08:13:12+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 573,
+  "duplicateRowsCollapsed": 574,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -24269,19 +24269,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK027",
-      "defect": "DD-00017269",
-      "raised": "2026-11-21",
-      "system": "TK027.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла из-под крышки клапанов",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024444"
-    },
-    {
-      "asset": "TK027",
       "defect": "DD-00017247",
       "raised": "2026-11-21",
       "system": "TK027.DRS.ENG (Engine / Двигатель)",
@@ -24773,6 +24760,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024446"
+    },
+    {
+      "asset": "TK027",
+      "defect": "DD-00017269",
+      "raised": "2026-11-21",
+      "system": "TK027.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла из-под крышки клапанов",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024444"
     },
     {
       "asset": "DR007",
@@ -41246,6 +41246,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX009",
+      "defect": "DD-00015866",
+      "raised": "2026-10-29",
+      "system": "EX009.OC.FS (Fire Suppression / Система пожаротушения)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "КТХ-5",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-022631"
+    },
+    {
       "asset": "TK106",
       "defect": "DD-00015899",
       "raised": "2026-10-29",
@@ -41907,19 +41920,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-021177"
-    },
-    {
-      "asset": "EX009",
-      "defect": "DD-00015866",
-      "raised": "2026-10-29",
-      "system": "EX009.OC.FS (Fire Suppression / Система пожаротушения)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "КТХ-5",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-022631"
     },
     {
       "asset": "DZ022",
@@ -172515,9 +172515,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-26",
-      "planStartDt": "2026-12-26T00:00:00",
-      "planEnd": "2026-12-26",
+      "planStart": "2026-12-25",
+      "planStartDt": "2026-12-25T00:00:00",
+      "planEnd": "2026-12-25",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -189516,9 +189516,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-29",
-      "planStartDt": "2026-12-29T09:00:00",
-      "planEnd": "2026-12-29",
+      "planStart": "2026-12-30",
+      "planStartDt": "2026-12-30T09:00:00",
+      "planEnd": "2026-12-30",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

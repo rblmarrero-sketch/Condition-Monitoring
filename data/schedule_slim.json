@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T07:58:01+00:00",
+  "generated": "2026-12-15T08:13:12+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -595,7 +595,7 @@
           "INSP",
           "MP"
         ],
-        "plan": "2026-12-26",
+        "plan": "2026-12-25",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -829,7 +829,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-29",
+        "plan": "2026-12-30",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1195,6 +1195,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024698",
+      "equip": "TK125",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-30",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-30",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024970",
       "equip": "TK153",
       "cls": "HT",
@@ -1222,24 +1240,6 @@
       "raised": "2026-12-29",
       "type": "500 Hours service Planned",
       "hours": 500,
-      "plan": "2026-12-29",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-024698",
-      "equip": "TK125",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-29",
-      "type": "250 Hours service Planned",
-      "hours": 250,
       "plan": "2026-12-29",
       "status": "Elimination scheduled",
       "request": "",
@@ -1501,24 +1501,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024734",
-      "equip": "TK110",
-      "cls": "AT",
-      "comp": "",
-      "desc": "General Inspection / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-26",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
-      "plan": "2026-12-26",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024755",
       "equip": "TK114",
       "cls": "AT",
@@ -1618,6 +1600,24 @@
       "raised": "2026-12-25",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024734",
+      "equip": "TK110",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
       "plan": "2026-12-25",
       "status": "Elimination scheduled",
       "request": "",
@@ -34503,14 +34503,6 @@
       "x": "Неисправность ДВС"
     },
     {
-      "d": "DD-00017269",
-      "u": "TK027",
-      "s": "TK027.DRS.ENG (Engine / Двигатель)",
-      "p": "P4",
-      "r": "2026-11-21",
-      "x": "Утечка масла из-под крышки клапанов"
-    },
-    {
       "d": "DD-00017247",
       "u": "TK027",
       "s": "TK027.DRS.ENG (Engine / Двигатель)",
@@ -34605,6 +34597,14 @@
       "p": "P4",
       "r": "2026-11-21",
       "x": "Утечка из-под крышек рулевых бачков"
+    },
+    {
+      "d": "DD-00017269",
+      "u": "TK027",
+      "s": "TK027.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-11-21",
+      "x": "Утечка масла из-под крышки клапанов"
     },
     {
       "d": "DD-00017235",
@@ -38327,6 +38327,14 @@
       "x": "Износ футировки отвала и брусьев"
     },
     {
+      "d": "DD-00015866",
+      "u": "EX009",
+      "s": "EX009.OC.FS (Fire Suppression / Система пожаротушения)",
+      "p": "P4",
+      "r": "2026-10-29",
+      "x": "КТХ-5"
+    },
+    {
       "d": "DD-00015864",
       "u": "LV041",
       "s": "LV041.ELS.AS (Alarm System / Система сигнализации)",
@@ -38341,14 +38349,6 @@
       "p": "P4",
       "r": "2026-10-29",
       "x": "Монтаж и подключения розетки 220В"
-    },
-    {
-      "d": "DD-00015866",
-      "u": "EX009",
-      "s": "EX009.OC.FS (Fire Suppression / Система пожаротушения)",
-      "p": "P4",
-      "r": "2026-10-29",
-      "x": "КТХ-5"
     },
     {
       "d": "DD-00015865",
