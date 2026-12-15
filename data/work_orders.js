@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T16:37:46+00:00",
+  "generated": "2026-12-15T17:07:26+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6796,6 +6796,58 @@ window.CM_WO_DATA = {
       "wo": "WO-025061"
     },
     {
+      "asset": "TK099",
+      "defect": "DD-00018716",
+      "raised": "2026-12-16",
+      "system": "TK099.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Кронштейн подкрылка сварочные работы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025063"
+    },
+    {
+      "asset": "DZ009",
+      "defect": "DD-00018717",
+      "raised": "2026-12-16",
+      "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещина защиты рыхлителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025064"
+    },
+    {
+      "asset": "TK115",
+      "defect": "DD-00018718",
+      "raised": "2026-12-16",
+      "system": "TK115.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД ГЦ подъема кузова",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK115",
+      "defect": "DD-00018719",
+      "raised": "2026-12-16",
+      "system": "TK115.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Прокачать гидроаккумуляторы",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "DZ001",
       "defect": "DD-00018667",
       "raised": "2026-12-15",
@@ -8824,19 +8876,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024859"
     },
     {
-      "asset": "CN024",
-      "defect": "DD-00018595",
-      "raised": "2026-12-13",
-      "system": "CN024.OC.HE (Heating / Отопление)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Отопитель основной отказ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024870"
-    },
-    {
       "asset": "CD003",
       "defect": "DD-00018596",
       "raised": "2026-12-13",
@@ -8913,6 +8952,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024902"
+    },
+    {
+      "asset": "CN024",
+      "defect": "DD-00018595",
+      "raised": "2026-12-13",
+      "system": "CN024.OC.HE (Heating / Отопление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Отопитель основной отказ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024870"
     },
     {
       "asset": "LV034",
@@ -41343,7 +41395,7 @@ window.CM_WO_DATA = {
       "system": "TK032.CH.FR (Frame / Рама)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Требуется замена бампера",
-      "status": "Elimination scheduled",
+      "status": "In progress",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -85988,7 +86040,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-10-27T00:00:00",
       "planEnd": "2026-10-27",
       "actualStart": "2026-10-27",
-      "actualStartDt": "2026-10-27T07:00:00",
+      "actualStartDt": "2026-10-27T00:00:00",
       "actualEnd": "2026-10-27"
     },
     {
