@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T17:07:26+00:00",
+  "generated": "2026-12-15T17:25:22+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6731,6 +6731,32 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "EX025",
+      "defect": "DD-00018721",
+      "raised": "2026-12-16",
+      "system": "EX025.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025066"
+    },
+    {
+      "asset": "EX007",
+      "defect": "DD-00018722",
+      "raised": "2026-12-16",
+      "system": "EX007.OC.HE (Heating / Отопление)",
+      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
+      "descr": "Отопитель кабины. Электродвигатель отопителя отказ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025067"
+    },
+    {
       "asset": "TK126",
       "defect": "DD-00018708",
       "raised": "2026-12-16",
@@ -6820,6 +6846,45 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025064"
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00018720",
+      "raised": "2026-12-16",
+      "system": "EX011.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка тех жидкостей",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025065"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00018723",
+      "raised": "2026-12-16",
+      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "РВД ковша утечка, изготовление и замена",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LD002",
+      "defect": "DD-00018724",
+      "raised": "2026-12-16",
+      "system": "LD002.DRS.CS (Cooling System / Система охлаждения)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка ОЖ",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
     },
     {
       "asset": "TK115",
@@ -60474,11 +60539,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV001",
-      "defect": "DD-00008893",
+      "defect": "DD-00008895",
       "raised": "2026-07-14",
       "system": "LV001.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена подвесного подшипника",
+      "descr": "Рекомендация по заменен раздаточной коробки",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -60487,11 +60552,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV001",
-      "defect": "DD-00008895",
+      "defect": "DD-00008893",
       "raised": "2026-07-14",
       "system": "LV001.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Рекомендация по заменен раздаточной коробки",
+      "descr": "Требуется замена подвесного подшипника",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -86040,7 +86105,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-10-27T00:00:00",
       "planEnd": "2026-10-27",
       "actualStart": "2026-10-27",
-      "actualStartDt": "2026-10-27T00:00:00",
+      "actualStartDt": "2026-10-27T07:00:00",
       "actualEnd": "2026-10-27"
     },
     {
