@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T23:07:50+00:00",
+  "generated": "2026-12-15T23:22:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -1014,7 +1014,7 @@ window.CM_WO_DATA = {
       "raised": "2026-11-27",
       "detected": "2026-11-27",
       "planStart": "2026-12-07",
-      "closed": null,
+      "closed": "2026-12-07",
       "asset": "DZ008",
       "defect": "DD-00017589",
       "requestNo": "DD-00017589",
@@ -1025,7 +1025,7 @@ window.CM_WO_DATA = {
       "cause": "Фитинг/штуцер ослаб",
       "causeFrom": "wo",
       "descr": "Течь РВД рыхлителя.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
@@ -1040,7 +1040,7 @@ window.CM_WO_DATA = {
       "raised": "2026-11-27",
       "detected": "2026-11-27",
       "planStart": "2026-12-07",
-      "closed": null,
+      "closed": "2026-12-07",
       "asset": "DZ008",
       "defect": "DD-00017587",
       "requestNo": "DD-00017587",
@@ -1051,7 +1051,7 @@ window.CM_WO_DATA = {
       "cause": "Отсутствует крепеж",
       "causeFrom": "wo",
       "descr": "Патрубок системы впуска соскочил с посадочного места; ослаблен хомут крепления.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
@@ -7361,7 +7361,7 @@ window.CM_WO_DATA = {
       "system": "LV014.ELS.ALT (Alternator / Генератор)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Генератор замена посторонний шум, отсутствие заряда АКБ",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -7992,6 +7992,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024919"
     },
     {
+      "asset": "TK168",
+      "defect": "DD-00018627",
+      "raised": "2026-12-14",
+      "system": "TK168.BS.RCH (Brake Chambers / Тормозные камеры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена энергоаккумулятора заднего моста",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024906"
+    },
+    {
       "asset": "BS014",
       "defect": "DD-00018632",
       "raised": "2026-12-14",
@@ -8003,19 +8016,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-024914"
-    },
-    {
-      "asset": "TK168",
-      "defect": "DD-00018627",
-      "raised": "2026-12-14",
-      "system": "TK168.BS.RCH (Brake Chambers / Тормозные камеры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена энергоаккумулятора заднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024906"
     },
     {
       "asset": "EX010",
@@ -20309,7 +20309,7 @@ window.CM_WO_DATA = {
       "system": "DR009.OC.FS (Fire Suppression / Система пожаротушения)",
       "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
       "descr": "Установка системы пожаротушения",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
@@ -31099,7 +31099,7 @@ window.CM_WO_DATA = {
       "system": "DZ008.OC.HE (Heating / Отопление)",
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Не исправен отопитель кабины",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
@@ -56794,19 +56794,6 @@ window.CM_WO_DATA = {
       "wo": "WO-018053"
     },
     {
-      "asset": "LV042",
-      "defect": "DD-00013423",
-      "raised": "2026-09-25",
-      "system": "LV042.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена 4 шин",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-018150"
-    },
-    {
       "asset": "EX003",
       "defect": "DD-00013384",
       "raised": "2026-09-25",
@@ -56844,6 +56831,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-022639"
+    },
+    {
+      "asset": "LV042",
+      "defect": "DD-00013423",
+      "raised": "2026-09-25",
+      "system": "LV042.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется замена 4 шин",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-018150"
     },
     {
       "asset": "LV130",
@@ -57728,19 +57728,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023655"
-    },
-    {
-      "asset": "DZ008",
-      "defect": "DD-00011828",
-      "raised": "2026-08-31",
-      "system": "DZ008.CH.TEN (Track Tension System / Натяжение гусениц)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Диагностика/ремонт натяжителя гусеницы",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-017107"
     },
     {
       "asset": "DZ008",

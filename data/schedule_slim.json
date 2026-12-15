@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T23:07:50+00:00",
+  "generated": "2026-12-15T23:22:58+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -7269,12 +7269,12 @@
       "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "hours": null,
       "plan": "2026-12-07",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "DD-00017589",
       "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "cause": "Фитинг/штуцер ослаб",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-07"
     },
     {
       "wo": "WO-023634",
@@ -7287,12 +7287,12 @@
       "type": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "hours": null,
       "plan": "2026-12-07",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "DD-00017587",
       "defType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "cause": "Отсутствует крепеж",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-07"
     },
     {
       "wo": "WO-022830",
@@ -12029,20 +12029,20 @@
       "x": "Доливка масла ДВС"
     },
     {
-      "d": "DD-00018632",
-      "u": "BS014",
-      "s": "BS014.CH.STR (Superstructure / Надстройка)",
-      "p": "P2",
-      "r": "2026-12-14",
-      "x": "замена ремней безопасности замена в кунге"
-    },
-    {
       "d": "DD-00018627",
       "u": "TK168",
       "s": "TK168.BS.RCH (Brake Chambers / Тормозные камеры)",
       "p": "P2",
       "r": "2026-12-14",
       "x": "Замена энергоаккумулятора заднего моста"
+    },
+    {
+      "d": "DD-00018632",
+      "u": "BS014",
+      "s": "BS014.CH.STR (Superstructure / Надстройка)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "замена ремней безопасности замена в кунге"
     },
     {
       "d": "DD-00018644",
