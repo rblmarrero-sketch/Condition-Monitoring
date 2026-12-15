@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T18:37:50+00:00",
+  "generated": "2026-12-15T18:52:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6835,6 +6835,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025072"
     },
     {
+      "asset": "TK034",
+      "defect": "DD-00018728",
+      "raised": "2026-12-16",
+      "system": "TK034.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Освещение. Фары отказ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025073"
+    },
+    {
       "asset": "TK126",
       "defect": "DD-00018708",
       "raised": "2026-12-16",
@@ -6859,6 +6872,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025056"
+    },
+    {
+      "asset": "TK043",
+      "defect": "DD-00018730",
+      "raised": "2026-12-16",
+      "system": "TK043.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Цепь борта, трещина борта сварочные работы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025074"
     },
     {
       "asset": "TK118",
@@ -6939,6 +6965,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025065"
     },
     {
+      "asset": "CD003",
+      "defect": "DD-00018729",
+      "raised": "2026-12-16",
+      "system": "CD003.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена крыжки бензобака",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "TK115",
       "defect": "DD-00018718",
       "raised": "2026-12-16",
@@ -6962,6 +7001,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00018731",
+      "raised": "2026-12-16",
+      "system": "TK044.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Нет сцепления",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
@@ -7173,19 +7225,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024931"
     },
     {
-      "asset": "TK060",
-      "defect": "DD-00018702",
-      "raised": "2026-12-15",
-      "system": "TK060.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Дозирующий клапан заклинил",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
-      "wo": "WO-025041"
-    },
-    {
       "asset": "TK037",
       "defect": "DD-00018686",
       "raised": "2026-12-15",
@@ -7379,6 +7418,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025054"
+    },
+    {
+      "asset": "TK060",
+      "defect": "DD-00018702",
+      "raised": "2026-12-15",
+      "system": "TK060.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Дозирующий клапан заклинил",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-025041"
     },
     {
       "asset": "EX021",
@@ -114852,7 +114904,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-12-09T00:00:00",
       "planEnd": "2026-12-09",
       "actualStart": "2026-12-09",
-      "actualStartDt": "2026-12-09T13:00:00",
+      "actualStartDt": "2026-12-09T00:00:00",
       "actualEnd": "2026-12-09"
     },
     {
