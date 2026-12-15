@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T05:03:10+00:00",
+  "generated": "2026-12-15T05:17:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7160,6 +7160,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024919"
     },
     {
+      "asset": "BS014",
+      "defect": "DD-00018632",
+      "raised": "2026-12-14",
+      "system": "BS014.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "замена ремней безопасности замена в кунге",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-024914"
+    },
+    {
       "asset": "TK168",
       "defect": "DD-00018627",
       "raised": "2026-12-14",
@@ -7574,19 +7587,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024892"
-    },
-    {
-      "asset": "BS014",
-      "defect": "DD-00018632",
-      "raised": "2026-12-14",
-      "system": "BS014.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "замена ремней безопасности замена в кунге",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": null
     },
     {
       "asset": "CN023",
@@ -194912,6 +194912,27 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-15",
       "planStartDt": "2026-12-15T00:00:00",
       "planEnd": "2026-12-15",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK147",
+      "cls": "HT",
+      "woNumber": "WO-024964",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-28",
+      "planStartDt": "2026-12-28T00:00:00",
+      "planEnd": "2026-12-28",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

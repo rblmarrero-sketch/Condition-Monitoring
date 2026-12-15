@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T05:03:10+00:00",
+  "generated": "2026-12-15T05:17:55+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -886,6 +886,15 @@
         ],
         "plan": "2026-12-15",
         "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024964",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-28",
+        "priority": "P3 Planned (PM)"
       }
     ],
     "TK152": [
@@ -1233,6 +1242,24 @@
       "raised": "2026-12-28",
       "type": "1000 Hours service Planned",
       "hours": 1000,
+      "plan": "2026-12-28",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024964",
+      "equip": "TK147",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-28",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2026-12-28",
       "status": "Elimination scheduled",
       "request": "",
@@ -11252,6 +11279,14 @@
       "x": "Доливка масла ДВС"
     },
     {
+      "d": "DD-00018632",
+      "u": "BS014",
+      "s": "BS014.CH.STR (Superstructure / Надстройка)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "замена ремней безопасности замена в кунге"
+    },
+    {
       "d": "DD-00018627",
       "u": "TK168",
       "s": "TK168.BS.RCH (Brake Chambers / Тормозные камеры)",
@@ -11506,14 +11541,6 @@
       "p": "P2",
       "r": "2026-12-14",
       "x": "Течь РВД/Требуется изготовление"
-    },
-    {
-      "d": "DD-00018632",
-      "u": "BS014",
-      "s": "BS014.CH.STR (Superstructure / Надстройка)",
-      "p": "P2",
-      "r": "2026-12-14",
-      "x": "замена ремней безопасности замена в кунге"
     },
     {
       "d": "DD-00018625",
