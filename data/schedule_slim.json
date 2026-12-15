@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T22:03:06+00:00",
+  "generated": "2026-12-15T22:23:07+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -874,7 +874,7 @@
           "INSP",
           "MP"
         ],
-        "plan": "2026-12-28",
+        "plan": "2026-12-27",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1096,7 +1096,7 @@
           "MP",
           "TB"
         ],
-        "plan": "2026-12-26",
+        "plan": "2026-12-28",
         "priority": "P3 Planned (PM)"
       }
     ]
@@ -1409,24 +1409,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024725",
-      "equip": "TK126",
-      "cls": "AT",
-      "comp": "",
-      "desc": "General Inspection / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-28",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
-      "plan": "2026-12-28",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024964",
       "equip": "TK147",
       "cls": "HT",
@@ -1436,6 +1418,24 @@
       "raised": "2026-12-28",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-28",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024975",
+      "equip": "TK161",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-28",
+      "type": "10000 Hours service Planned",
+      "hours": 10000,
       "plan": "2026-12-28",
       "status": "Elimination scheduled",
       "request": "",
@@ -1486,6 +1486,24 @@
       "cls": "GRD",
       "comp": "",
       "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-27",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-27",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024725",
+      "equip": "TK126",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-27",
       "type": "1000 Hours service Planned",
@@ -1573,24 +1591,6 @@
     {
       "wo": "WO-024998",
       "equip": "TK156",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-26",
-      "type": "10000 Hours service Planned",
-      "hours": 10000,
-      "plan": "2026-12-26",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-024975",
-      "equip": "TK161",
       "cls": "HT",
       "comp": "",
       "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
@@ -11563,6 +11563,14 @@
       "p": "P2",
       "r": "2026-12-16",
       "x": "Замена РВД ГЦ подьема кузова и тормозного"
+    },
+    {
+      "d": "DD-00018744",
+      "u": "EX004",
+      "s": "EX004.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-16",
+      "x": "износ коронок ковша замена"
     },
     {
       "d": "DD-00018732",
@@ -27197,20 +27205,20 @@
       "x": "Диагностика турбины"
     },
     {
-      "d": "DD-00015711",
-      "u": "LV.C006",
-      "s": "LIGHT VEHICLE, TOYOTA HILUX P813PK",
-      "p": "P2",
-      "r": "2026-10-26",
-      "x": "Вибрация ДВС"
-    },
-    {
       "d": "DD-00015714",
       "u": "LV.C006",
       "s": "LIGHT VEHICLE, TOYOTA HILUX P813PK",
       "p": "P2",
       "r": "2026-10-26",
       "x": "Пробуксовка сцепления (повышение оборотов без увеличения скорости)"
+    },
+    {
+      "d": "DD-00015711",
+      "u": "LV.C006",
+      "s": "LIGHT VEHICLE, TOYOTA HILUX P813PK",
+      "p": "P2",
+      "r": "2026-10-26",
+      "x": "Вибрация ДВС"
     },
     {
       "d": "DD-00015605",
@@ -31125,6 +31133,30 @@
       "x": "Долив масла в трансмиссию"
     },
     {
+      "d": "DD-00018748",
+      "u": "SN001",
+      "s": "SN001.CH.SCN (Screen / Грохот)",
+      "p": "P4",
+      "r": "2026-12-16",
+      "x": "Износ натяжителей верхнего ряда сит"
+    },
+    {
+      "d": "DD-00018745",
+      "u": "SN001",
+      "s": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
+      "p": "P4",
+      "r": "2026-12-16",
+      "x": "Абразивный износ стенок направляющего лотка левого бокового конвейера"
+    },
+    {
+      "d": "DD-00018747",
+      "u": "LV072",
+      "s": "LV072.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-12-16",
+      "x": "Автомобиль не запускается. Заморожен."
+    },
+    {
       "d": "DD-00018733",
       "u": "CR003",
       "s": "CR003.HS.CYL (Cylinders / Гидроцилиндры)",
@@ -31173,12 +31205,52 @@
       "x": "Прокачать гидроаккумуляторы"
     },
     {
+      "d": "DD-00018743",
+      "u": "TK084",
+      "s": "TK084.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-12-16",
+      "x": "Установка ДВС после ремонта"
+    },
+    {
       "d": "DD-00018731",
       "u": "TK044",
       "s": "TK044.DRS.TRA (Transmission / Трансмиссия)",
       "p": "P4",
       "r": "2026-12-16",
       "x": "Нет сцепления"
+    },
+    {
+      "d": "DD-00018741",
+      "u": "TK041",
+      "s": "TK041.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-12-16",
+      "x": "Замена ДВС"
+    },
+    {
+      "d": "DD-00018746",
+      "u": "TK040",
+      "s": "TK040.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-12-16",
+      "x": "Демонтаж ДВС в ремонт"
+    },
+    {
+      "d": "DD-00018742",
+      "u": "CN014",
+      "s": "CN014.DRS.TRA (Transmission / Трансмиссия)",
+      "p": "P4",
+      "r": "2026-12-16",
+      "x": "Ремонт КПП"
+    },
+    {
+      "d": "DD-00018749",
+      "u": "LV087",
+      "s": "LV087.DRS.TRA (Transmission / Трансмиссия)",
+      "p": "P4",
+      "r": "2026-12-16",
+      "x": "Замена сцепления. Перестановка тросов переключения передач с LV076"
     },
     {
       "d": "DD-00018681",
@@ -36357,6 +36429,14 @@
       "x": "Требуется замена сигнала( плохо слышно)"
     },
     {
+      "d": "DD-00016764",
+      "u": "CR002",
+      "s": "CR002.FEED.HOP (Hopper / Бункер)",
+      "p": "P4",
+      "r": "2026-11-12",
+      "x": "износ отбортовки бункера питателя"
+    },
+    {
       "d": "DD-00016765",
       "u": "TK110",
       "s": "TK110.DRS.FD (Final Drives / Конечные передачи)",
@@ -36395,14 +36475,6 @@
       "p": "P4",
       "r": "2026-11-12",
       "x": "Устранение утечек масла с ДВС"
-    },
-    {
-      "d": "DD-00016764",
-      "u": "CR002",
-      "s": "CR002.FEED.HOP (Hopper / Бункер)",
-      "p": "P4",
-      "r": "2026-11-12",
-      "x": "износ отбортовки бункера питателя"
     },
     {
       "d": "DD-00016772",

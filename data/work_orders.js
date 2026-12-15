@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T22:03:06+00:00",
+  "generated": "2026-12-15T22:23:07+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6939,6 +6939,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025057"
     },
     {
+      "asset": "EX004",
+      "defect": "DD-00018744",
+      "raised": "2026-12-16",
+      "system": "EX004.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "износ коронок ковша замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025101"
+    },
+    {
       "asset": "TK127",
       "defect": "DD-00018732",
       "raised": "2026-12-16",
@@ -7030,6 +7043,45 @@ window.CM_WO_DATA = {
       "wo": "WO-025095"
     },
     {
+      "asset": "SN001",
+      "defect": "DD-00018748",
+      "raised": "2026-12-16",
+      "system": "SN001.CH.SCN (Screen / Грохот)",
+      "defectType": "7.08 Screen media wear / Износ сит / панелей грохота",
+      "descr": "Износ натяжителей верхнего ряда сит",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": null
+    },
+    {
+      "asset": "SN001",
+      "defect": "DD-00018745",
+      "raised": "2026-12-16",
+      "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Абразивный износ стенок направляющего лотка левого бокового конвейера",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": null
+    },
+    {
+      "asset": "LV072",
+      "defect": "DD-00018747",
+      "raised": "2026-12-16",
+      "system": "LV072.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Автомобиль не запускается. Заморожен.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "CR003",
       "defect": "DD-00018733",
       "raised": "2026-12-16",
@@ -7108,6 +7160,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK084",
+      "defect": "DD-00018743",
+      "raised": "2026-12-16",
+      "system": "TK084.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Установка ДВС после ремонта",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "TK044",
       "defect": "DD-00018731",
       "raised": "2026-12-16",
@@ -7121,6 +7186,45 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK041",
+      "defect": "DD-00018741",
+      "raised": "2026-12-16",
+      "system": "TK041.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Замена ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "TK040",
+      "defect": "DD-00018746",
+      "raised": "2026-12-16",
+      "system": "TK040.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Демонтаж ДВС в ремонт",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "CN014",
+      "defect": "DD-00018742",
+      "raised": "2026-12-16",
+      "system": "CN014.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Ремонт КПП",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00018737",
       "raised": "2026-12-16",
@@ -7131,6 +7235,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "LV087",
+      "defect": "DD-00018749",
+      "raised": "2026-12-16",
+      "system": "LV087.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Замена сцепления. Перестановка тросов переключения передач с LV076",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
@@ -9181,7 +9298,7 @@ window.CM_WO_DATA = {
       "system": "EX025.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь РВД на распределитель",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -9584,7 +9701,7 @@ window.CM_WO_DATA = {
       "system": "EX025.HS.CV (Control Valves / Гидрораспределители)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Устранение утечек",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -31639,6 +31756,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022593"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00016764",
+      "raised": "2026-11-12",
+      "system": "CR002.FEED.HOP (Hopper / Бункер)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "износ отбортовки бункера питателя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-025100"
+    },
+    {
       "asset": "TK110",
       "defect": "DD-00016765",
       "raised": "2026-11-12",
@@ -31701,19 +31831,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00016764",
-      "raised": "2026-11-12",
-      "system": "CR002.FEED.HOP (Hopper / Бункер)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "износ отбортовки бункера питателя",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
       "wo": null
     },
     {
@@ -44757,19 +44874,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV.C006",
-      "defect": "DD-00015711",
-      "raised": "2026-10-26",
-      "system": "LIGHT VEHICLE, TOYOTA HILUX P813PK",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Вибрация ДВС",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "LV.C006",
       "defect": "DD-00015714",
       "raised": "2026-10-26",
       "system": "LIGHT VEHICLE, TOYOTA HILUX P813PK",
@@ -44803,6 +44907,19 @@ window.CM_WO_DATA = {
       "descr": "замена левого переднего рулевого наконечника",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "LV.C006",
+      "defect": "DD-00015711",
+      "raised": "2026-10-26",
+      "system": "LIGHT VEHICLE, TOYOTA HILUX P813PK",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Вибрация ДВС",
+      "status": "Registered",
+      "priority": "P2 Urgent",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
@@ -58003,19 +58120,6 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -58117,6 +58221,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -115021,7 +115138,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-12-09T00:00:00",
       "planEnd": "2026-12-09",
       "actualStart": "2026-12-09",
-      "actualStartDt": "2026-12-09T00:00:00",
+      "actualStartDt": "2026-12-09T13:00:00",
       "actualEnd": "2026-12-09"
     },
     {
@@ -191378,9 +191495,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-28",
-      "planStartDt": "2026-12-28T00:00:00",
-      "planEnd": "2026-12-28",
+      "planStart": "2026-12-27",
+      "planStartDt": "2026-12-27T00:00:00",
+      "planEnd": "2026-12-27",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -199927,9 +200044,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-26",
-      "planStartDt": "2026-12-26T00:00:00",
-      "planEnd": "2026-12-27",
+      "planStart": "2026-12-28",
+      "planStartDt": "2026-12-28T00:00:00",
+      "planEnd": "2026-12-28",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
