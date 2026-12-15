@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T01:03:12+00:00",
+  "generated": "2026-12-15T01:19:21+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -745,6 +745,26 @@
         ],
         "plan": "2026-12-15",
         "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024748",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-25",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK121": [
+      {
+        "wo": "WO-024757",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-22",
+        "priority": "P3 Planned (PM)"
       }
     ],
     "TK122": [
@@ -766,6 +786,17 @@
           "TB"
         ],
         "plan": "2026-12-28",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK123": [
+      {
+        "wo": "WO-024701",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-21",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1370,6 +1401,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024748",
+      "equip": "TK120",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024582",
       "equip": "DZ007",
       "cls": "DOZ",
@@ -1640,6 +1689,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024757",
+      "equip": "TK121",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-22",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-22",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024747",
       "equip": "DZ008",
       "cls": "DOZ",
@@ -1732,6 +1799,24 @@
     {
       "wo": "WO-023846",
       "equip": "TK119",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024701",
+      "equip": "TK123",
       "cls": "AT",
       "comp": "",
       "desc": "Magnetic Plug",
@@ -11002,6 +11087,14 @@
       "p": "P2",
       "r": "2026-12-15",
       "x": "Диагностика электросистемы ДВС (Чистка впускного коллектора)"
+    },
+    {
+      "d": "DD-00018674",
+      "u": "LV056",
+      "s": "LV056.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Замена рулевых наконекчников"
     },
     {
       "d": "DD-00018667",
@@ -30156,6 +30249,22 @@
       "x": "Долив масла в трансмиссию"
     },
     {
+      "d": "DD-00018677",
+      "u": "TK110",
+      "s": "TK110.BS (Braking System / Тормозная система)",
+      "p": "P4",
+      "r": "2026-12-15",
+      "x": "Замена тормозных колодок стояночного тормоза"
+    },
+    {
+      "d": "DD-00018676",
+      "u": "TK108",
+      "s": "TK108.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-12-15",
+      "x": "Течь средней левой бортовой передачи"
+    },
+    {
       "d": "DD-00018608",
       "u": "LD002",
       "s": "LD002.OC.SE (Seat / Сиденье)",
@@ -39844,6 +39953,14 @@
       "x": "двойная блокировка задних дверей"
     },
     {
+      "d": "DD-00015139",
+      "u": "LV120",
+      "s": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "p": "P4",
+      "r": "2026-10-19",
+      "x": "Горит check"
+    },
+    {
       "d": "DD-00015111",
       "u": "TK059",
       "s": "TK059.ELS.PH (Preheater / Предпусковой подогреватель)",
@@ -39858,14 +39975,6 @@
       "p": "P4",
       "r": "2026-10-19",
       "x": "не исправен тахометр"
-    },
-    {
-      "d": "DD-00015139",
-      "u": "LV120",
-      "s": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
-      "p": "P4",
-      "r": "2026-10-19",
-      "x": "Горит check"
     },
     {
       "d": "DD-00015166",

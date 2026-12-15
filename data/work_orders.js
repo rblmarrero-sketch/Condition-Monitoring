@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T01:03:12+00:00",
+  "generated": "2026-12-15T01:19:21+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6939,6 +6939,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024928"
     },
     {
+      "asset": "LV056",
+      "defect": "DD-00018674",
+      "raised": "2026-12-15",
+      "system": "LV056.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена рулевых наконекчников",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "DZ001",
       "defect": "DD-00018667",
       "raised": "2026-12-15",
@@ -6947,6 +6960,32 @@ window.CM_WO_DATA = {
       "descr": "Утечка РВД гидролинии отвала",
       "status": "Registered",
       "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK110",
+      "defect": "DD-00018677",
+      "raised": "2026-12-15",
+      "system": "TK110.BS (Braking System / Тормозная система)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена тормозных колодок стояночного тормоза",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK108",
+      "defect": "DD-00018676",
+      "raised": "2026-12-15",
+      "system": "TK108.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь средней левой бортовой передачи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -50788,6 +50827,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV120",
+      "defect": "DD-00015139",
+      "raised": "2026-10-19",
+      "system": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
+      "descr": "Горит check",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
       "asset": "TK059",
       "defect": "DD-00015111",
       "raised": "2026-10-19",
@@ -50807,19 +50859,6 @@ window.CM_WO_DATA = {
       "system": "PU006.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
       "defectType": "4.01 Short circuiting / Короткое замыкание",
       "descr": "не исправен тахометр",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "LV120",
-      "defect": "DD-00015139",
-      "raised": "2026-10-19",
-      "system": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
-      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
-      "descr": "Горит check",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -57171,6 +57210,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57259,19 +57311,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58003,6 +58042,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK068",
+      "defect": "DD-00010713",
+      "raised": "2026-08-12",
+      "system": "TRUCK, WATER KAMAZ UST 5453K2, TK068 WATER PUMP OldNumber (UT068)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется ремонт/замена гидронасоса",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "TR011",
       "defect": "DD-00010744",
       "raised": "2026-08-12",
@@ -58022,19 +58074,6 @@ window.CM_WO_DATA = {
       "system": "FL015.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
       "descr": "Перегрев двигателя во время работы (при нагрузке срабатывает датчик температуры / растет температура охлаждающей жидкости). Требуется диагно",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "TK068",
-      "defect": "DD-00010713",
-      "raised": "2026-08-12",
-      "system": "TRUCK, WATER KAMAZ UST 5453K2, TK068 WATER PUMP OldNumber (UT068)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется ремонт/замена гидронасоса",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -58588,8 +58627,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58601,8 +58640,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59915,11 +59954,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV001",
-      "defect": "DD-00008895",
+      "defect": "DD-00008893",
       "raised": "2026-07-14",
       "system": "LV001.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Рекомендация по заменен раздаточной коробки",
+      "descr": "Требуется замена подвесного подшипника",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -59928,11 +59967,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV001",
-      "defect": "DD-00008893",
+      "defect": "DD-00008895",
       "raised": "2026-07-14",
       "system": "LV001.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена подвесного подшипника",
+      "descr": "Рекомендация по заменен раздаточной коробки",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -183024,6 +183063,27 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "TK120",
+      "cls": "AT",
+      "woNumber": "WO-024748",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-25",
+      "planStartDt": "2026-12-25T09:00:00",
+      "planEnd": "2026-12-25",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK121",
       "cls": "AT",
       "woNumber": null,
@@ -184219,6 +184279,27 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-11",
       "actualStartDt": "2026-12-11T11:30:00",
       "actualEnd": "2026-12-11"
+    },
+    {
+      "equip": "TK121",
+      "cls": "AT",
+      "woNumber": "WO-024757",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-22",
+      "planStartDt": "2026-12-22T00:00:00",
+      "planEnd": "2026-12-22",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK122",
@@ -186637,6 +186718,27 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-10",
       "actualStartDt": "2026-12-10T09:00:00",
       "actualEnd": "2026-12-10"
+    },
+    {
+      "equip": "TK123",
+      "cls": "AT",
+      "woNumber": "WO-024701",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-21",
+      "planStartDt": "2026-12-21T09:00:00",
+      "planEnd": "2026-12-21",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK124",
