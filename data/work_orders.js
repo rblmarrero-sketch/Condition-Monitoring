@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T09:37:42+00:00",
+  "generated": "2026-12-15T10:07:29+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 575,
+  "duplicateRowsCollapsed": 576,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -1923,7 +1923,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-07",
       "detected": "2026-11-07",
-      "planStart": null,
+      "planStart": "2026-12-26",
       "closed": null,
       "asset": "TK156",
       "defect": "DD-00016478",
@@ -1935,13 +1935,13 @@ window.CM_WO_DATA = {
       "cause": "Фитинг/штуцер ослаб",
       "causeFrom": "wo",
       "descr": "Утечка рабочей жидкости в зоне штуцеров гидравлического распределителя системы охлаждения тормозов.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Zhomart",
       "byFull": "Zhomart Khasenov",
       "regBy": "Хасенов Жомарт",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-022224",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -6900,19 +6900,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024981"
     },
     {
-      "asset": "EX007",
-      "defect": "DD-00018689",
-      "raised": "2026-12-15",
-      "system": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД гидросистемы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024983"
-    },
-    {
       "asset": "TK099",
       "defect": "DD-00018690",
       "raised": "2026-12-15",
@@ -7210,6 +7197,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024997"
+    },
+    {
+      "asset": "EX007",
+      "defect": "DD-00018689",
+      "raised": "2026-12-15",
+      "system": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД гидросистемы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024983"
     },
     {
       "asset": "LV073",
@@ -195463,6 +195463,31 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-09"
     },
     {
+      "equip": "TK148",
+      "cls": "HT",
+      "woNumber": "WO-024999",
+      "maintType": "10000 Hours service Planned",
+      "hours": 10000,
+      "cmLabel": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "LUBE",
+        "MP",
+        "TB"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-21",
+      "planStartDt": "2026-12-21T00:00:00",
+      "planEnd": "2026-12-22",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK149",
       "cls": "HT",
       "woNumber": null,
@@ -197934,6 +197959,31 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-18",
       "planStartDt": "2026-12-18T00:00:00",
       "planEnd": "2026-12-18",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK156",
+      "cls": "HT",
+      "woNumber": "WO-024998",
+      "maintType": "10000 Hours service Planned",
+      "hours": 10000,
+      "cmLabel": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "LUBE",
+        "MP",
+        "TB"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-26",
+      "planStartDt": "2026-12-26T00:00:00",
+      "planEnd": "2026-12-27",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

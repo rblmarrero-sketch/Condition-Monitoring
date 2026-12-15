@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T09:37:42+00:00",
+  "generated": "2026-12-15T10:07:29+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -897,6 +897,21 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "TK148": [
+      {
+        "wo": "WO-024999",
+        "hours": 10000,
+        "types": [
+          "FC",
+          "INSP",
+          "LUBE",
+          "MP",
+          "TB"
+        ],
+        "plan": "2026-12-21",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "TK150": [
       {
         "wo": "WO-024993",
@@ -999,6 +1014,19 @@
           "MP"
         ],
         "plan": "2026-12-18",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024998",
+        "hours": 10000,
+        "types": [
+          "FC",
+          "INSP",
+          "LUBE",
+          "MP",
+          "TB"
+        ],
+        "plan": "2026-12-26",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1510,6 +1538,24 @@
       "raised": "2026-12-26",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-26",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024998",
+      "equip": "TK156",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-26",
+      "type": "10000 Hours service Planned",
+      "hours": 10000,
       "plan": "2026-12-26",
       "status": "Elimination scheduled",
       "request": "",
@@ -2140,6 +2186,24 @@
       "raised": "2026-12-21",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024999",
+      "equip": "TK148",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "10000 Hours service Planned",
+      "hours": 10000,
       "plan": "2026-12-21",
       "status": "Elimination scheduled",
       "request": "",
@@ -10015,6 +10079,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-022224",
+      "equip": "TK156",
+      "cls": "",
+      "comp": "TK156.HS.CV (Control Valves / Гидрораспределители)",
+      "desc": "Утечка рабочей жидкости в зоне штуцеров гидравлического распределителя системы охлаждения тормозов.",
+      "priority": "P4 Planned (Repair)",
+      "raised": "2026-11-07",
+      "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "hours": null,
+      "plan": "2026-12-26",
+      "status": "Elimination scheduled",
+      "request": "DD-00016478",
+      "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "cause": "Фитинг/штуцер ослаб",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-021096",
       "equip": "CD004",
       "cls": "GEN",
@@ -11391,14 +11473,6 @@
       "x": "Ремонт опоры КПП"
     },
     {
-      "d": "DD-00018689",
-      "u": "EX007",
-      "s": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-12-15",
-      "x": "Замена РВД гидросистемы"
-    },
-    {
       "d": "DD-00018690",
       "u": "TK099",
       "s": "TK099.BS (Braking System / Тормозная система)",
@@ -11573,6 +11647,14 @@
       "p": "P2",
       "r": "2026-12-15",
       "x": "газовые упор Не держат капот"
+    },
+    {
+      "d": "DD-00018689",
+      "u": "EX007",
+      "s": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Замена РВД гидросистемы"
     },
     {
       "d": "DD-00018603",
