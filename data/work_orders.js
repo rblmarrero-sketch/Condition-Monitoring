@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T11:41:57+00:00",
+  "generated": "2026-12-15T12:07:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7010,7 +7010,7 @@ window.CM_WO_DATA = {
       "system": "TK118.DRS.FUE (Fuel System / Топливная система)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Неисправность плунжера топливного насоса",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -8889,6 +8889,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00018479",
+      "raised": "2026-12-12",
+      "system": "TK033.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Дефектовка и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024684"
+    },
+    {
       "asset": "LV108",
       "defect": "DD-00018459",
       "raised": "2026-12-12",
@@ -9017,19 +9030,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-024682"
-    },
-    {
-      "asset": "TK033",
-      "defect": "DD-00018479",
-      "raised": "2026-12-12",
-      "system": "TK033.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Дефектовка и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024684"
     },
     {
       "asset": "EX025",
