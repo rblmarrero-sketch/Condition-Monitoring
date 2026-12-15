@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T17:28:30+00:00",
+  "generated": "2026-12-15T18:08:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6757,6 +6757,58 @@ window.CM_WO_DATA = {
       "wo": "WO-025067"
     },
     {
+      "asset": "LD002",
+      "defect": "DD-00018724",
+      "raised": "2026-12-16",
+      "system": "LD002.DRS.CS (Cooling System / Система охлаждения)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка ОЖ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025069"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00018723",
+      "raised": "2026-12-16",
+      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "РВД ковша утечка, изготовление и замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025068"
+    },
+    {
+      "asset": "CD003",
+      "defect": "DD-00018699",
+      "raised": "2026-12-16",
+      "system": "CD003.OC.CR (Cab ROPS / Защитный каркас ROPS)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "газовые упор Не держат капот",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024997"
+    },
+    {
+      "asset": "EX024",
+      "defect": "DD-00018725",
+      "raised": "2026-12-16",
+      "system": "EX024.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "descr": "Смазка РО",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025070"
+    },
+    {
       "asset": "TK126",
       "defect": "DD-00018708",
       "raised": "2026-12-16",
@@ -6859,32 +6911,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025065"
-    },
-    {
-      "asset": "EX008",
-      "defect": "DD-00018723",
-      "raised": "2026-12-16",
-      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
-      "descr": "РВД ковша утечка, изготовление и замена",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LD002",
-      "defect": "DD-00018724",
-      "raised": "2026-12-16",
-      "system": "LD002.DRS.CS (Cooling System / Система охлаждения)",
-      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
-      "descr": "Доливка ОЖ",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
     },
     {
       "asset": "TK115",
@@ -7483,19 +7509,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025062"
-    },
-    {
-      "asset": "CD003",
-      "defect": "DD-00018699",
-      "raised": "2026-12-15",
-      "system": "CD003.OC.CR (Cab ROPS / Защитный каркас ROPS)",
-      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
-      "descr": "газовые упор Не держат капот",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024997"
     },
     {
       "asset": "EX007",
@@ -24580,6 +24593,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023065"
     },
     {
+      "asset": "TK027",
+      "defect": "DD-00017269",
+      "raised": "2026-11-21",
+      "system": "TK027.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла из-под крышки клапанов",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024444"
+    },
+    {
       "asset": "GE020",
       "defect": "DD-00017234",
       "raised": "2026-11-21",
@@ -25098,19 +25124,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024446"
-    },
-    {
-      "asset": "TK027",
-      "defect": "DD-00017269",
-      "raised": "2026-11-21",
-      "system": "TK027.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла из-под крышки клапанов",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024444"
     },
     {
       "asset": "DR007",
