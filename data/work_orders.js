@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T09:02:48+00:00",
+  "generated": "2026-12-15T09:19:07+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 574,
+  "duplicateRowsCollapsed": 575,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -57952,19 +57952,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ008",
-      "defect": "DD-00010972",
-      "raised": "2026-08-16",
-      "system": "DZ008.CH.BL (Blade / Отвал)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Чрезмерный люфт в шарнирах соединения брус - отвал",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-017108"
-    },
-    {
-      "asset": "DZ008",
       "defect": "DD-00010974",
       "raised": "2026-08-16",
       "system": "DZ008.OC (Operator Cab / Кабина оператора)",
@@ -97159,6 +97146,29 @@ window.CM_WO_DATA = {
       "woNumber": null,
       "maintType": "1000 Hours service Planned",
       "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection / Undercarriage",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "UC"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": null,
+      "cmmsStatus": "Registered",
+      "open": true,
+      "planStart": null,
+      "planStartDt": null,
+      "planEnd": null,
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ007",
+      "cls": "DOZ",
+      "woNumber": null,
+      "maintType": "4000 Hours service Planned",
+      "hours": 4000,
       "cmLabel": "Filter Cut / General Inspection / Undercarriage",
       "cmTypes": [
         "FC",
