@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T07:13:15+00:00",
+  "generated": "2026-12-15T07:42:51+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -460,7 +460,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-21",
+        "plan": "2026-12-24",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -897,6 +897,18 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "TK150": [
+      {
+        "wo": "WO-024993",
+        "hours": 500,
+        "types": [
+          "LUBE",
+          "MP"
+        ],
+        "plan": "2026-12-27",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "TK151": [
       {
         "wo": "WO-024966",
@@ -904,7 +916,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-22",
+        "plan": "2026-12-23",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -928,7 +940,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-24",
+        "plan": "2026-12-25",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1435,6 +1447,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024993",
+      "equip": "TK150",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Lubrication / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-27",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-27",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024758",
       "equip": "DZ004",
       "cls": "DOZ",
@@ -1633,6 +1663,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024969",
+      "equip": "TK152",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024582",
       "equip": "DZ007",
       "cls": "DOZ",
@@ -1687,8 +1735,8 @@
       "completed": ""
     },
     {
-      "wo": "WO-024708",
-      "equip": "TK108",
+      "wo": "WO-021277",
+      "equip": "TK101",
       "cls": "AT",
       "comp": "",
       "desc": "Magnetic Plug",
@@ -1705,9 +1753,9 @@
       "completed": ""
     },
     {
-      "wo": "WO-024969",
-      "equip": "TK152",
-      "cls": "HT",
+      "wo": "WO-024708",
+      "equip": "TK108",
+      "cls": "AT",
       "comp": "",
       "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
@@ -1867,6 +1915,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024966",
+      "equip": "TK151",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-23",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024972",
       "equip": "TK157",
       "cls": "HT",
@@ -1975,24 +2041,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024966",
-      "equip": "TK151",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-22",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-22",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024747",
       "equip": "DZ008",
       "cls": "DOZ",
@@ -2034,24 +2082,6 @@
       "cls": "GRD",
       "comp": "",
       "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-21",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-21",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-021277",
-      "equip": "TK101",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-21",
       "type": "250 Hours service Planned",
@@ -11465,6 +11495,14 @@
       "x": "Сигнализация. Звуковой сигнал замена"
     },
     {
+      "d": "DD-00018696",
+      "u": "LV034",
+      "s": "LV034.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Диагностика ДВС"
+    },
+    {
       "d": "DD-00018668",
       "u": "SN004",
       "s": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
@@ -11543,14 +11581,6 @@
       "p": "P2",
       "r": "2026-12-14",
       "x": "Устранение утечки ДТ"
-    },
-    {
-      "d": "DD-00018635",
-      "u": "LV028",
-      "s": "LV028.OC.HE (Heating / Отопление)",
-      "p": "P2",
-      "r": "2026-12-14",
-      "x": "не работает отопитель"
     },
     {
       "d": "DD-00018634",
@@ -11679,6 +11709,14 @@
       "p": "P2",
       "r": "2026-12-14",
       "x": "Генератор отсутствует напряжение замена"
+    },
+    {
+      "d": "DD-00018635",
+      "u": "LV028",
+      "s": "LV028.OC.HE (Heating / Отопление)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "не работает отопитель"
     },
     {
       "d": "DD-00018630",
@@ -32329,14 +32367,6 @@
       "x": "Замена циклона 5.072.104"
     },
     {
-      "d": "DD-00017988",
-      "u": "TK152",
-      "s": "TK152.CH.UC (Undercarriage / Ходовая часть)",
-      "p": "P4",
-      "r": "2026-12-04",
-      "x": "Накачать стойки амортизаторы"
-    },
-    {
       "d": "DD-00017972",
       "u": "DZ020",
       "s": "DZ020.CH.BL (Blade / Отвал)",
@@ -32351,6 +32381,14 @@
       "p": "P4",
       "r": "2026-12-04",
       "x": "Замена смазочной трубки поворотаного круга"
+    },
+    {
+      "d": "DD-00017988",
+      "u": "TK152",
+      "s": "TK152.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-12-04",
+      "x": "Накачать стойки амортизаторы"
     },
     {
       "d": "DD-00017978",

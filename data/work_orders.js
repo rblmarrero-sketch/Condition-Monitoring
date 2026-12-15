@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T07:13:15+00:00",
+  "generated": "2026-12-15T07:42:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6835,19 +6835,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024976"
     },
     {
-      "asset": "TK152",
-      "defect": "DD-00018678",
-      "raised": "2026-12-15",
-      "system": "TK152.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД тормозной системы /РВД гидроаккумулятора /ЗАМЕНИТЬ",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024977"
-    },
-    {
       "asset": "TK037",
       "defect": "DD-00018686",
       "raised": "2026-12-15",
@@ -7082,6 +7069,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024942"
     },
     {
+      "asset": "TK152",
+      "defect": "DD-00018678",
+      "raised": "2026-12-15",
+      "system": "TK152.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД тормозной системы /РВД гидроаккумулятора /ЗАМЕНИТЬ",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024977"
+    },
+    {
+      "asset": "LV034",
+      "defect": "DD-00018696",
+      "raised": "2026-12-15",
+      "system": "LV034.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Диагностика ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024994"
+    },
+    {
       "asset": "SN004",
       "defect": "DD-00018668",
       "raised": "2026-12-15",
@@ -7262,19 +7275,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024915"
-    },
-    {
-      "asset": "LV028",
-      "defect": "DD-00018635",
-      "raised": "2026-12-14",
-      "system": "LV028.OC.HE (Heating / Отопление)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "не работает отопитель",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-024918"
     },
     {
       "asset": "TK135",
@@ -7483,6 +7483,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024943"
+    },
+    {
+      "asset": "LV028",
+      "defect": "DD-00018635",
+      "raised": "2026-12-14",
+      "system": "LV028.OC.HE (Heating / Отопление)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "не работает отопитель",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-024918"
     },
     {
       "asset": "EX006",
@@ -15337,19 +15350,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024070"
     },
     {
-      "asset": "TK152",
-      "defect": "DD-00017988",
-      "raised": "2026-12-04",
-      "system": "TK152.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Накачать стойки амортизаторы",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024978"
-    },
-    {
       "asset": "DZ020",
       "defect": "DD-00017972",
       "raised": "2026-12-04",
@@ -15595,6 +15595,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024288"
+    },
+    {
+      "asset": "TK152",
+      "defect": "DD-00017988",
+      "raised": "2026-12-04",
+      "system": "TK152.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Накачать стойки амортизаторы",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024978"
     },
     {
       "asset": "CN001",
@@ -162955,9 +162968,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-21",
-      "planStartDt": "2026-12-21T00:00:00",
-      "planEnd": "2026-12-21",
+      "planStart": "2026-12-24",
+      "planStartDt": "2026-12-24T00:00:00",
+      "planEnd": "2026-12-24",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -195924,6 +195937,28 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-09"
     },
     {
+      "equip": "TK150",
+      "cls": "HT",
+      "woNumber": "WO-024993",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "Lubrication / Magnetic Plug",
+      "cmTypes": [
+        "LUBE",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-27",
+      "planStartDt": "2026-12-27T00:00:00",
+      "planEnd": "2026-12-27",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK151",
       "cls": "HT",
       "woNumber": null,
@@ -196199,9 +196234,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-22",
-      "planStartDt": "2026-12-22T09:00:00",
-      "planEnd": "2026-12-22",
+      "planStart": "2026-12-23",
+      "planStartDt": "2026-12-23T09:00:00",
+      "planEnd": "2026-12-23",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -196548,9 +196583,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-24",
-      "planStartDt": "2026-12-24T09:00:00",
-      "planEnd": "2026-12-24",
+      "planStart": "2026-12-25",
+      "planStartDt": "2026-12-25T09:00:00",
+      "planEnd": "2026-12-25",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
