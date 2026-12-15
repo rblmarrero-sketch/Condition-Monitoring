@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T11:08:44+00:00",
+  "generated": "2026-12-15T11:39:34+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6848,19 +6848,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024976"
     },
     {
-      "asset": "TK037",
-      "defect": "DD-00018686",
-      "raised": "2026-12-15",
-      "system": "TK037.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена передней правой рессоры",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024979"
-    },
-    {
       "asset": "LV014",
       "defect": "DD-00018650",
       "raised": "2026-12-15",
@@ -6976,6 +6963,32 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024931"
+    },
+    {
+      "asset": "TK060",
+      "defect": "DD-00018702",
+      "raised": "2026-12-15",
+      "system": "TK060.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Дозирующий клапан заклинил",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-025041"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00018686",
+      "raised": "2026-12-15",
+      "system": "TK037.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена передней правой рессоры",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024979"
     },
     {
       "asset": "BS003",
@@ -7366,6 +7379,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024906"
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00018605",
+      "raised": "2026-12-14",
+      "system": "EX010.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Требуется замена (ремонт) фена",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025028"
     },
     {
       "asset": "TK126",
@@ -7842,19 +7868,6 @@ window.CM_WO_DATA = {
       "system": "LD002.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Мокрит РВД ГЦ ковша",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00018605",
-      "raised": "2026-12-14",
-      "system": "EX010.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Требуется замена (ремонт) фена",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
