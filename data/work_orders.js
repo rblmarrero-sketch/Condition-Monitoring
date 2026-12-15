@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T00:13:37+00:00",
+  "generated": "2026-12-15T00:29:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -13985,6 +13985,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024882"
     },
     {
+      "asset": "TK115",
+      "defect": "DD-00018102",
+      "raised": "2026-12-06",
+      "system": "TK115.OC (Operator Cab / Кабина оператора)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ подушек кабины",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024953"
+    },
+    {
       "asset": "LV133",
       "defect": "DD-00018083",
       "raised": "2026-12-06",
@@ -14069,19 +14082,6 @@ window.CM_WO_DATA = {
       "system": "TK115.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь сальника приводов первого моста",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK115",
-      "defect": "DD-00018102",
-      "raised": "2026-12-06",
-      "system": "TK115.OC (Operator Cab / Кабина оператора)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ подушек кабины",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -179345,6 +179345,27 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-14",
       "actualStartDt": "2026-12-14T00:00:00",
       "actualEnd": "2026-12-14"
+    },
+    {
+      "equip": "TK117",
+      "cls": "AT",
+      "woNumber": "WO-024714",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-23",
+      "planStartDt": "2026-12-23T18:00:00",
+      "planEnd": "2026-12-23",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK118",
