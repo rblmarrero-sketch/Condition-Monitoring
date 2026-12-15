@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T00:44:35+00:00",
+  "generated": "2026-12-15T01:03:12+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -714,6 +714,15 @@
         ],
         "plan": "2026-12-20",
         "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024702",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-31",
+        "priority": "P3 Planned (PM)"
       }
     ],
     "TK119": [
@@ -723,7 +732,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-19",
+        "plan": "2026-12-21",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -974,6 +983,24 @@
       "raised": "2026-12-31",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-31",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024702",
+      "equip": "TK118",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-31",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2026-12-31",
       "status": "Elimination scheduled",
       "request": "",
@@ -1703,6 +1730,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023846",
+      "equip": "TK119",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024537",
       "equip": "CD003",
       "cls": "GEN",
@@ -2047,24 +2092,6 @@
     {
       "wo": "WO-023851",
       "equip": "TK109",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-19",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-19",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023846",
-      "equip": "TK119",
       "cls": "AT",
       "comp": "",
       "desc": "Magnetic Plug",
@@ -30217,6 +30244,14 @@
       "x": "не работает задний правый габарит не работает передний левый габарит"
     },
     {
+      "d": "DD-00018589",
+      "u": "TK118",
+      "s": "TK118.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
+      "p": "P4",
+      "r": "2026-12-13",
+      "x": "Устарнить люфт на правом рулевом ГЦ"
+    },
+    {
       "d": "DD-00018575",
       "u": "TK122",
       "s": "TK122.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -30303,14 +30338,6 @@
       "p": "P4",
       "r": "2026-12-13",
       "x": "Прокачать гидроаккумуляторы тормозной системы (ошибка низкого давления)"
-    },
-    {
-      "d": "DD-00018589",
-      "u": "TK118",
-      "s": "TK118.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
-      "p": "P4",
-      "r": "2026-12-13",
-      "x": "Устарнить люфт на правом рулевом ГЦ"
     },
     {
       "d": "DD-00018541",
