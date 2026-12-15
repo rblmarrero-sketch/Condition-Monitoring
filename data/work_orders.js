@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T08:42:49+00:00",
+  "generated": "2026-12-15T09:02:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7199,6 +7199,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024928"
     },
     {
+      "asset": "CD003",
+      "defect": "DD-00018699",
+      "raised": "2026-12-15",
+      "system": "CD003.OC.CR (Cab ROPS / Защитный каркас ROPS)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "газовые упор Не держат капот",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024997"
+    },
+    {
       "asset": "LV073",
       "defect": "DD-00018682",
       "raised": "2026-12-15",
@@ -9524,6 +9537,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024854"
+    },
+    {
+      "asset": "CN020",
+      "defect": "DD-00018698",
+      "raised": "2026-12-12",
+      "system": "CN020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "3.04 Software failure / Ошибка программного обеспечения",
+      "descr": "ДВС диагностика (ошибка Е 14031, А 4044)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024996"
     },
     {
       "asset": "DZ019",
