@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T15:12:28+00:00",
+  "generated": "2026-12-15T15:30:25+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6796,19 +6796,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024959"
     },
     {
-      "asset": "TK091",
-      "defect": "DD-00018700",
-      "raised": "2026-12-15",
-      "system": "TK091.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Отогрев и запуск ДВС. Утечка топлива поиск утечки. АКБ замена. Диагностика стартера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025004"
-    },
-    {
       "asset": "CD008",
       "defect": "DD-00018680",
       "raised": "2026-12-15",
@@ -6963,19 +6950,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-024985"
-    },
-    {
-      "asset": "CD006",
-      "defect": "DD-00018692",
-      "raised": "2026-12-15",
-      "system": "CD006.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД гидросистемы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024986"
     },
     {
       "asset": "TK004",
@@ -7225,6 +7199,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024995"
     },
     {
+      "asset": "TK091",
+      "defect": "DD-00018700",
+      "raised": "2026-12-15",
+      "system": "TK091.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Отогрев и запуск ДВС. Утечка топлива поиск утечки. АКБ замена. Диагностика стартера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025004"
+    },
+    {
       "asset": "SN004",
       "defect": "DD-00018668",
       "raised": "2026-12-15",
@@ -7249,6 +7236,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024946"
+    },
+    {
+      "asset": "CD006",
+      "defect": "DD-00018692",
+      "raised": "2026-12-15",
+      "system": "CD006.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД гидросистемы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024986"
     },
     {
       "asset": "EX007",
@@ -9175,19 +9175,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024685"
     },
     {
-      "asset": "EX023",
-      "defect": "DD-00018483",
-      "raised": "2026-12-12",
-      "system": "EX023.DRS.FS Fuel System / Топливная система",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Потеря мощности ДВС/Плавают обороты",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024687"
-    },
-    {
       "asset": "EX002",
       "defect": "DD-00018482",
       "raised": "2026-12-12",
@@ -9290,6 +9277,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024693"
+    },
+    {
+      "asset": "EX023",
+      "defect": "DD-00018483",
+      "raised": "2026-12-12",
+      "system": "EX023.DRS.FS Fuel System / Топливная система",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности ДВС/Плавают обороты",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024687"
     },
     {
       "asset": "EX010",
