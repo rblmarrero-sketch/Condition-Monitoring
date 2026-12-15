@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T05:17:55+00:00",
+  "generated": "2026-12-15T05:47:47+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -897,6 +897,17 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "TK151": [
+      {
+        "wo": "WO-024966",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-22",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "TK152": [
       {
         "wo": "WO-023784",
@@ -909,6 +920,15 @@
           "TB"
         ],
         "plan": "2026-12-14",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024969",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-24",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -925,6 +945,15 @@
         ],
         "plan": "2026-12-17",
         "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024970",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-30",
+        "priority": "P3 Planned (PM)"
       }
     ],
     "TK154": [
@@ -935,6 +964,18 @@
           "MP"
         ],
         "plan": "2026-12-19",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024971",
+        "hours": 3000,
+        "types": [
+          "FC",
+          "INSP",
+          "LUBE",
+          "MP"
+        ],
+        "plan": "2026-12-29",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -949,6 +990,28 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "TK157": [
+      {
+        "wo": "WO-024972",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-23",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK159": [
+      {
+        "wo": "WO-024974",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-21",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "TK161": [
       {
         "wo": "WO-023785",
@@ -957,6 +1020,19 @@
           "MP"
         ],
         "plan": "2026-12-16",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-024975",
+        "hours": 10000,
+        "types": [
+          "FC",
+          "INSP",
+          "LUBE",
+          "MP",
+          "TB"
+        ],
+        "plan": "2026-12-26",
         "priority": "P3 Planned (PM)"
       }
     ]
@@ -1107,6 +1183,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024970",
+      "equip": "TK153",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-30",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-30",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024764",
       "equip": "TK112",
       "cls": "AT",
@@ -1134,6 +1228,24 @@
       "raised": "2026-12-29",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-29",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024971",
+      "equip": "TK154",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-29",
+      "type": "3000 Hours service Planned",
+      "hours": 3000,
       "plan": "2026-12-29",
       "status": "Elimination scheduled",
       "request": "",
@@ -1395,6 +1507,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024975",
+      "equip": "TK161",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-26",
+      "type": "10000 Hours service Planned",
+      "hours": 10000,
+      "plan": "2026-12-26",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024746",
       "equip": "DZ019",
       "cls": "DOZ",
@@ -1575,6 +1705,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024969",
+      "equip": "TK152",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-24",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-24",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024696",
       "equip": "DZ001",
       "cls": "DOZ",
@@ -1719,6 +1867,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024972",
+      "equip": "TK157",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-23",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024752",
       "equip": "DZ006",
       "cls": "DOZ",
@@ -1800,6 +1966,24 @@
       "raised": "2026-12-22",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-22",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024966",
+      "equip": "TK151",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-22",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2026-12-22",
       "status": "Elimination scheduled",
       "request": "",
@@ -1920,6 +2104,24 @@
       "wo": "WO-024701",
       "equip": "TK123",
       "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024974",
+      "equip": "TK159",
+      "cls": "HT",
       "comp": "",
       "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
@@ -11095,6 +11297,38 @@
       "x": "Замена РВД"
     },
     {
+      "d": "DD-00018684",
+      "u": "TK038",
+      "s": "TK038.BS (Braking System / Тормозная система)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Устранение утечки воздуха"
+    },
+    {
+      "d": "DD-00018658",
+      "u": "CR007",
+      "s": "CR007.DRS.COO (Cooling System / Система охлаждения)",
+      "p": "P1",
+      "r": "2026-12-15",
+      "x": "Отрыв лопасти вентилятора, механические повреждения лопастей вентилятора, механи"
+    },
+    {
+      "d": "DD-00018685",
+      "u": "BL006",
+      "s": "BL006.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Отогрев и запуск ДВС"
+    },
+    {
+      "d": "DD-00018686",
+      "u": "TK037",
+      "s": "TK037.CH.SU (Suspension / Подвеска)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Замена передней правой рессоры"
+    },
+    {
       "d": "DD-00018650",
       "u": "LV014",
       "s": "LV014.ELS.ALT (Alternator / Генератор)",
@@ -11157,14 +11391,6 @@
       "p": "P2",
       "r": "2026-12-15",
       "x": "Сигнализация. Звуковой сигнал замена"
-    },
-    {
-      "d": "DD-00018658",
-      "u": "CR007",
-      "s": "CR007.DRS.COO (Cooling System / Система охлаждения)",
-      "p": "P1",
-      "r": "2026-12-15",
-      "x": "Отрыв лопасти вентилятора, механические повреждения лопастей вентилятора, механи"
     },
     {
       "d": "DD-00018668",
@@ -11231,14 +11457,6 @@
       "x": "Колесо заклинивание третьей оси. Отопитель воздушный дополнительный ремонт. Отог"
     },
     {
-      "d": "DD-00018629",
-      "u": "CR002",
-      "s": "CR002.ELS.ALT (Alternator / Генератор)",
-      "p": "P2",
-      "r": "2026-12-14",
-      "x": "Замена генератора ДВС"
-    },
-    {
       "d": "DD-00018631",
       "u": "EX012",
       "s": "EX012.CH.BUC (Bucket / Ковш)",
@@ -11301,6 +11519,14 @@
       "p": "P2",
       "r": "2026-12-14",
       "x": "Потеря мощности (Ошибка датчика давления наддува)"
+    },
+    {
+      "d": "DD-00018629",
+      "u": "CR002",
+      "s": "CR002.ELS.ALT (Alternator / Генератор)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "Замена генератора ДВС"
     },
     {
       "d": "DD-00018645",
@@ -32031,6 +32257,14 @@
       "x": "Замена циклона 5.072.104"
     },
     {
+      "d": "DD-00017988",
+      "u": "TK152",
+      "s": "TK152.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-12-04",
+      "x": "Накачать стойки амортизаторы"
+    },
+    {
       "d": "DD-00017972",
       "u": "DZ020",
       "s": "DZ020.CH.BL (Blade / Отвал)",
@@ -32141,14 +32375,6 @@
       "p": "P4",
       "r": "2026-12-04",
       "x": "Требуется ошипование гусеничных лент"
-    },
-    {
-      "d": "DD-00017988",
-      "u": "TK152",
-      "s": "TK152.CH.UC (Undercarriage / Ходовая часть)",
-      "p": "P4",
-      "r": "2026-12-04",
-      "x": "Накачать стойки амортизаторы"
     },
     {
       "d": "DD-00017901",
@@ -32319,6 +32545,14 @@
       "x": "Центральный поворотный коллектор утечки (требуется мойка узла)"
     },
     {
+      "d": "EB-00000111",
+      "u": "EX003.CH",
+      "s": null,
+      "p": "P4",
+      "r": "2026-12-03",
+      "x": null
+    },
+    {
       "d": "DD-00017967",
       "u": "FL001",
       "s": "FL001.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
@@ -32333,14 +32567,6 @@
       "p": "P4",
       "r": "2026-12-03",
       "x": "Гидроцилиндр рулевой задний L утечка"
-    },
-    {
-      "d": "EB-00000111",
-      "u": "EX003.CH",
-      "s": null,
-      "p": "P4",
-      "r": "2026-12-03",
-      "x": null
     },
     {
       "d": "DD-00017914",
@@ -40127,20 +40353,20 @@
       "x": "замена сайлентблоков рычагов передней подвески"
     },
     {
-      "d": "DD-00015158",
-      "u": "EX008",
-      "s": "EX008.OC.SE (Seat / Сиденье)",
-      "p": "P4",
-      "r": "2026-10-19",
-      "x": "износ сидения оператора, люфт"
-    },
-    {
       "d": "DD-00015139",
       "u": "LV120",
       "s": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
       "p": "P4",
       "r": "2026-10-19",
       "x": "Горит check"
+    },
+    {
+      "d": "DD-00015158",
+      "u": "EX008",
+      "s": "EX008.OC.SE (Seat / Сиденье)",
+      "p": "P4",
+      "r": "2026-10-19",
+      "x": "износ сидения оператора, люфт"
     },
     {
       "d": "DD-00015161",

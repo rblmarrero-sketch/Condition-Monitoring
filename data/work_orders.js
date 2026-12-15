@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T05:17:55+00:00",
+  "generated": "2026-12-15T05:47:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6796,6 +6796,58 @@ window.CM_WO_DATA = {
       "wo": "WO-024962"
     },
     {
+      "asset": "TK038",
+      "defect": "DD-00018684",
+      "raised": "2026-12-15",
+      "system": "TK038.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки воздуха",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024967"
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00018658",
+      "raised": "2026-12-15",
+      "system": "CR007.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "6.04 Structural deformation / Деформация конструкции",
+      "descr": "Отрыв лопасти вентилятора, механические повреждения лопастей вентилятора, механическое повреждение защитного кожуха вентилятора, вмятина мет",
+      "status": "Elimination scheduled",
+      "priority": "P1 Breakdown",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024935"
+    },
+    {
+      "asset": "BL006",
+      "defect": "DD-00018685",
+      "raised": "2026-12-15",
+      "system": "BL006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Отогрев и запуск ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024976"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00018686",
+      "raised": "2026-12-15",
+      "system": "TK037.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена передней правой рессоры",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024979"
+    },
+    {
       "asset": "LV014",
       "defect": "DD-00018650",
       "raised": "2026-12-15",
@@ -6898,19 +6950,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024942"
-    },
-    {
-      "asset": "CR007",
-      "defect": "DD-00018658",
-      "raised": "2026-12-15",
-      "system": "CR007.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "6.04 Structural deformation / Деформация конструкции",
-      "descr": "Отрыв лопасти вентилятора, механические повреждения лопастей вентилятора, механическое повреждение защитного кожуха вентилятора, вмятина мет",
-      "status": "Elimination scheduled",
-      "priority": "P1 Breakdown",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-024935"
     },
     {
       "asset": "SN004",
@@ -7082,19 +7121,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024875"
     },
     {
-      "asset": "CR002",
-      "defect": "DD-00018629",
-      "raised": "2026-12-14",
-      "system": "CR002.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
-      "descr": "Замена генератора ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-024911"
-    },
-    {
       "asset": "EX012",
       "defect": "DD-00018631",
       "raised": "2026-12-14",
@@ -7197,6 +7223,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024924"
+    },
+    {
+      "asset": "CR002",
+      "defect": "DD-00018629",
+      "raised": "2026-12-14",
+      "system": "CR002.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
+      "descr": "Замена генератора ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024911"
     },
     {
       "asset": "LV042",
@@ -15181,6 +15220,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024070"
     },
     {
+      "asset": "TK152",
+      "defect": "DD-00017988",
+      "raised": "2026-12-04",
+      "system": "TK152.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Накачать стойки амортизаторы",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024978"
+    },
+    {
       "asset": "DZ020",
       "defect": "DD-00017972",
       "raised": "2026-12-04",
@@ -15616,19 +15668,6 @@ window.CM_WO_DATA = {
       "system": "DZ020.CH.TRK (Tracks / Гусеницы)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Требуется ошипование гусеничных лент",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK152",
-      "defect": "DD-00017988",
-      "raised": "2026-12-04",
-      "system": "TK152.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Накачать стойки амортизаторы",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -16390,6 +16429,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "FL001",
       "defect": "DD-00017967",
       "raised": "2026-12-03",
@@ -16413,19 +16465,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -50944,12 +50983,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX008",
-      "defect": "DD-00015158",
+      "asset": "LV120",
+      "defect": "DD-00015139",
       "raised": "2026-10-19",
-      "system": "EX008.OC.SE (Seat / Сиденье)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "износ сидения оператора, люфт",
+      "system": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
+      "descr": "Горит check",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -50957,12 +50996,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV120",
-      "defect": "DD-00015139",
+      "asset": "EX008",
+      "defect": "DD-00015158",
       "raised": "2026-10-19",
-      "system": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
-      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
-      "descr": "Горит check",
+      "system": "EX008.OC.SE (Seat / Сиденье)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "износ сидения оператора, люфт",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -196030,6 +196069,27 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-13"
     },
     {
+      "equip": "TK151",
+      "cls": "HT",
+      "woNumber": "WO-024966",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-22",
+      "planStartDt": "2026-12-22T09:00:00",
+      "planEnd": "2026-12-22",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK152",
       "cls": "HT",
       "woNumber": null,
@@ -196353,6 +196413,27 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-14",
       "planStartDt": "2026-12-14T00:00:00",
       "planEnd": "2026-12-15",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK152",
+      "cls": "HT",
+      "woNumber": "WO-024969",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-24",
+      "planStartDt": "2026-12-24T09:00:00",
+      "planEnd": "2026-12-24",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -196686,6 +196767,27 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "TK153",
+      "cls": "HT",
+      "woNumber": "WO-024970",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-30",
+      "planStartDt": "2026-12-30T00:00:00",
+      "planEnd": "2026-12-30",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK154",
       "cls": "HT",
       "woNumber": null,
@@ -197011,6 +197113,30 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-19",
       "planStartDt": "2026-12-19T00:00:00",
       "planEnd": "2026-12-19",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK154",
+      "cls": "HT",
+      "woNumber": "WO-024971",
+      "maintType": "3000 Hours service Planned",
+      "hours": 3000,
+      "cmLabel": "Filter Cut / General Inspection / Lubrication / Magnetic Plug",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "LUBE",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-29",
+      "planStartDt": "2026-12-29T00:00:00",
+      "planEnd": "2026-12-30",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -197896,6 +198022,27 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-06"
     },
     {
+      "equip": "TK157",
+      "cls": "HT",
+      "woNumber": "WO-024972",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-23",
+      "planStartDt": "2026-12-23T00:00:00",
+      "planEnd": "2026-12-23",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK158",
       "cls": "HT",
       "woNumber": null,
@@ -198490,6 +198637,27 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-10"
     },
     {
+      "equip": "TK159",
+      "cls": "HT",
+      "woNumber": "WO-024974",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-21",
+      "planStartDt": "2026-12-21T00:00:00",
+      "planEnd": "2026-12-21",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK160",
       "cls": "HT",
       "woNumber": null,
@@ -198922,6 +199090,31 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-16",
       "planStartDt": "2026-12-16T00:00:00",
       "planEnd": "2026-12-16",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK161",
+      "cls": "HT",
+      "woNumber": "WO-024975",
+      "maintType": "10000 Hours service Planned",
+      "hours": 10000,
+      "cmLabel": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "LUBE",
+        "MP",
+        "TB"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-26",
+      "planStartDt": "2026-12-26T00:00:00",
+      "planEnd": "2026-12-27",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
