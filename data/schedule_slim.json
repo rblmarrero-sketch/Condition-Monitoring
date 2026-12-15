@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T20:57:55+00:00",
+  "generated": "2026-12-15T21:17:59+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -1362,24 +1362,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024759",
-      "equip": "GR016",
-      "cls": "GRD",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-28",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-28",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024704",
       "equip": "TK109",
       "cls": "AT",
@@ -2163,6 +2145,24 @@
       "raised": "2026-12-21",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024759",
+      "equip": "GR016",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-21",
       "status": "Elimination scheduled",
       "request": "",
@@ -11584,6 +11584,14 @@
       "x": "Монтаж коронки ковша"
     },
     {
+      "d": "DD-00018737",
+      "u": "EX025",
+      "s": "EX025.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-16",
+      "x": "РВД гидромотора  замена"
+    },
+    {
       "d": "DD-00018667",
       "u": "DZ001",
       "s": "DZ001.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -11608,20 +11616,20 @@
       "x": "Замена генератора зарядки"
     },
     {
-      "d": "DD-00018683",
-      "u": "EX007",
-      "s": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-12-15",
-      "x": "Замена РВД"
-    },
-    {
       "d": "DD-00018684",
       "u": "TK038",
       "s": "TK038.BS (Braking System / Тормозная система)",
       "p": "P2",
       "r": "2026-12-15",
       "x": "Устранение утечки воздуха"
+    },
+    {
+      "d": "DD-00018683",
+      "u": "EX007",
+      "s": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Замена РВД"
     },
     {
       "d": "DD-00018685",
