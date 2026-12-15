@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T06:37:56+00:00",
+  "generated": "2026-12-15T06:58:16+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6835,6 +6835,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024976"
     },
     {
+      "asset": "TK152",
+      "defect": "DD-00018678",
+      "raised": "2026-12-15",
+      "system": "TK152.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД тормозной системы /РВД гидроаккумулятора /ЗАМЕНИТЬ",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024977"
+    },
+    {
       "asset": "TK037",
       "defect": "DD-00018686",
       "raised": "2026-12-15",
@@ -6939,6 +6952,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024985"
     },
     {
+      "asset": "CD006",
+      "defect": "DD-00018692",
+      "raised": "2026-12-15",
+      "system": "CD006.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД гидросистемы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024986"
+    },
+    {
       "asset": "TK004",
       "defect": "DD-00018656",
       "raised": "2026-12-15",
@@ -6965,6 +6991,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024931"
     },
     {
+      "asset": "BS003",
+      "defect": "DD-00018693",
+      "raised": "2026-12-15",
+      "system": "BS003.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "ошибка по ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-024988"
+    },
+    {
       "asset": "TK118",
       "defect": "DD-00018660",
       "raised": "2026-12-15",
@@ -6976,6 +7015,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024937"
+    },
+    {
+      "asset": "TK059",
+      "defect": "DD-00018694",
+      "raised": "2026-12-15",
+      "system": "TK059.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена диафрагмы КОМ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024990"
     },
     {
       "asset": "DZ008",
@@ -7002,6 +7054,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024939"
+    },
+    {
+      "asset": "TK088",
+      "defect": "DD-00018695",
+      "raised": "2026-12-15",
+      "system": "TK088.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика утечки выхлопных газов в систему охлаждения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024992"
     },
     {
       "asset": "EX006",
@@ -7121,19 +7186,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD006",
-      "defect": "DD-00018692",
-      "raised": "2026-12-15",
-      "system": "CD006.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД гидросистемы",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "TK110",
       "defect": "DD-00018677",
       "raised": "2026-12-15",
@@ -7153,19 +7205,6 @@ window.CM_WO_DATA = {
       "system": "TK108.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь средней левой бортовой передачи",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK152",
-      "defect": "DD-00018678",
-      "raised": "2026-12-15",
-      "system": "TK152.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД тормозной системы /РВД гидроаккумулятора /ЗАМЕНИТЬ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -12373,6 +12412,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024414"
     },
     {
+      "asset": "TK148",
+      "defect": "DD-00018234",
+      "raised": "2026-12-08",
+      "system": "TK148.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Отсутствует РВД смазки левого рулевого наконечника",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024987"
+    },
+    {
       "asset": "SN004",
       "defect": "DD-00018252",
       "raised": "2026-12-08",
@@ -12397,6 +12449,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024416"
+    },
+    {
+      "asset": "TK146",
+      "defect": "DD-00018221",
+      "raised": "2026-12-08",
+      "system": "TK146.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с переднего-левого суппорта",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024991"
     },
     {
       "asset": "SR001",
@@ -12994,32 +13059,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "TK148",
-      "defect": "DD-00018234",
-      "raised": "2026-12-08",
-      "system": "TK148.DRS.PG (Power Generator / Генератор)",
-      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
-      "descr": "Свист ремня генератора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "TK146",
-      "defect": "DD-00018221",
-      "raised": "2026-12-08",
-      "system": "TK146.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла с переднего-левого суппорта",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -51022,6 +51061,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV120",
+      "defect": "DD-00015139",
+      "raised": "2026-10-19",
+      "system": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
+      "descr": "Горит check",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
       "asset": "TK059",
       "defect": "DD-00015111",
       "raised": "2026-10-19",
@@ -51054,19 +51106,6 @@ window.CM_WO_DATA = {
       "system": "LV024.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "замена сайлентблоков рычагов передней подвески",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "LV120",
-      "defect": "DD-00015139",
-      "raised": "2026-10-19",
-      "system": "LV120.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
-      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
-      "descr": "Горит check",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -57405,19 +57444,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57506,6 +57532,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
