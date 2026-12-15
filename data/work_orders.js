@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T21:32:53+00:00",
+  "generated": "2026-12-15T21:47:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6835,6 +6835,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025070"
     },
     {
+      "asset": "DZ002",
+      "defect": "DD-00018738",
+      "raised": "2026-12-16",
+      "system": "DZ002.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "не работает автономный отопитель салона",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025099"
+    },
+    {
       "asset": "TK104",
       "defect": "DD-00018726",
       "raised": "2026-12-16",
@@ -7030,6 +7043,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00018740",
+      "raised": "2026-12-16",
+      "system": "CR003.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ревизия гидравлических РВД на наличие утечек/замена",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": null
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00018739",
+      "raised": "2026-12-16",
+      "system": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
+      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
+      "descr": "Замена тавотниц подшипниковых узлов ведущего барабана главного конвейера, изменить положение корпуса подшипника в горизонтальное положение т",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": null
+    },
+    {
       "asset": "CD003",
       "defect": "DD-00018729",
       "raised": "2026-12-16",
@@ -7160,19 +7199,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024967"
     },
     {
-      "asset": "EX007",
-      "defect": "DD-00018683",
-      "raised": "2026-12-15",
-      "system": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024962"
-    },
-    {
       "asset": "BL006",
       "defect": "DD-00018685",
       "raised": "2026-12-15",
@@ -7223,6 +7249,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024980"
+    },
+    {
+      "asset": "EX007",
+      "defect": "DD-00018683",
+      "raised": "2026-12-15",
+      "system": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024962"
     },
     {
       "asset": "TK032",
@@ -9487,19 +9526,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024682"
     },
     {
-      "asset": "EX025",
-      "defect": "DD-00018481",
-      "raised": "2026-12-12",
-      "system": "EX025.HS.CV (Control Valves / Гидрораспределители)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечек",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024686"
-    },
-    {
       "asset": "DZ021",
       "defect": "DD-00018480",
       "raised": "2026-12-12",
@@ -9550,6 +9576,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024681"
+    },
+    {
+      "asset": "EX025",
+      "defect": "DD-00018481",
+      "raised": "2026-12-12",
+      "system": "EX025.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечек",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024686"
     },
     {
       "asset": "TK122",
@@ -58771,19 +58810,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000078",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Sergey Gulin",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000079",
       "raised": "2026-08-13",
       "system": null,
@@ -58793,6 +58819,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000078",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Sergey Gulin",
       "wo": null
     },
     {
@@ -164726,6 +164765,27 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-12",
       "actualStartDt": "2026-12-12T09:00:00",
       "actualEnd": "2026-12-12"
+    },
+    {
+      "equip": "TK103",
+      "cls": "AT",
+      "woNumber": "WO-024728",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-22",
+      "planStartDt": "2026-12-22T00:00:00",
+      "planEnd": "2026-12-22",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK104",
