@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T03:12:51+00:00",
+  "generated": "2026-12-15T03:27:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6919,7 +6919,7 @@ window.CM_WO_DATA = {
       "system": "DZ004.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла с РВД рыхлителя",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -8005,19 +8005,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024830"
     },
     {
-      "asset": "BS013",
-      "defect": "DD-00018540",
-      "raised": "2026-12-13",
-      "system": "BS013.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
-      "descr": "Отсутсвие заряда АКБ. Генератор замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024819"
-    },
-    {
       "asset": "TK031",
       "defect": "DD-00018566",
       "raised": "2026-12-13",
@@ -8120,6 +8107,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024844"
+    },
+    {
+      "asset": "BS013",
+      "defect": "DD-00018540",
+      "raised": "2026-12-13",
+      "system": "BS013.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Отсутсвие заряда АКБ. Генератор замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024819"
     },
     {
       "asset": "DZ002",
@@ -15395,7 +15395,7 @@ window.CM_WO_DATA = {
       "system": "FL008.ELS.ALT (Alternator / Генератор)",
       "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
       "descr": "Электрооборудование. Диагностика генератора. АКБ замена. Стоп-сигнал L ремонт",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -19224,6 +19224,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK091",
+      "defect": "DD-00017637",
+      "raised": "2026-11-28",
+      "system": "TK091.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Обломаны уши крепления бампера",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "TK110",
       "defect": "DD-00017623",
       "raised": "2026-11-28",
@@ -19867,19 +19880,6 @@ window.CM_WO_DATA = {
       "system": "TK092.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Нет герметичности выхлопной системы",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "TK091",
-      "defect": "DD-00017637",
-      "raised": "2026-11-28",
-      "system": "TK091.OC (Operator Cab / Кабина оператора)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Обломаны уши крепления бампера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
