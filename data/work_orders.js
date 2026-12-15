@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T07:46:14+00:00",
+  "generated": "2026-12-15T07:58:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 572,
+  "duplicateRowsCollapsed": 573,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -7095,6 +7095,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024994"
     },
     {
+      "asset": "EX021",
+      "defect": "DD-00018697",
+      "raised": "2026-12-15",
+      "system": "EX021.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Завоздушивание топливной системы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024995"
+    },
+    {
       "asset": "SN004",
       "defect": "DD-00018668",
       "raised": "2026-12-15",
@@ -7940,19 +7953,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK118",
-      "defect": "DD-00018589",
-      "raised": "2026-12-13",
-      "system": "TK118.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Устарнить люфт на правом рулевом ГЦ",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024954"
-    },
-    {
       "asset": "TK124",
       "defect": "DD-00018584",
       "raised": "2026-12-13",
@@ -7977,6 +7977,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024955"
+    },
+    {
+      "asset": "TK118",
+      "defect": "DD-00018589",
+      "raised": "2026-12-13",
+      "system": "TK118.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Устарнить люфт на правом рулевом ГЦ",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024954"
     },
     {
       "asset": "CD006",
@@ -9721,32 +9734,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK124",
-      "defect": "DD-00018443",
-      "raised": "2026-12-11",
-      "system": "TK124.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена муфты возле бочка фильтра охлаждения тормозов",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK124",
-      "defect": "DD-00018442",
-      "raised": "2026-12-11",
-      "system": "TK124.DRS.ENG (Engine / Двигатель)",
-      "defectType": "2.13 Thermal cracking / heat damage / Термические трещины / тепловое повреждение",
-      "descr": "Требуется сварочные работы гофры выпускного коллектора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK106",
       "defect": "DD-00018411",
       "raised": "2026-12-11",
@@ -10472,6 +10459,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "TK124",
+      "defect": "DD-00018443",
+      "raised": "2026-12-11",
+      "system": "TK124.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена муфты возле бочка фильтра охлаждения тормозов",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK124",
+      "defect": "DD-00018442",
+      "raised": "2026-12-11",
+      "system": "TK124.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.13 Thermal cracking / heat damage / Термические трещины / тепловое повреждение",
+      "descr": "Требуется сварочные работы гофры выпускного коллектора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -28285,6 +28298,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK124",
+      "defect": "DD-00016931",
+      "raised": "2026-11-15",
+      "system": "TK124.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "лопнула решетка защиты вентиллятора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023712"
+    },
+    {
       "asset": "TK130",
       "defect": "DD-00016949",
       "raised": "2026-11-15",
@@ -28920,19 +28946,6 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-023704"
-    },
-    {
-      "asset": "TK124",
-      "defect": "DD-00016931",
-      "raised": "2026-11-15",
-      "system": "TK124.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "лопнула решетка защиты вентиллятора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023712"
     },
     {
       "asset": "DZ020",
@@ -55039,19 +55052,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024293"
     },
     {
-      "asset": "TK162",
-      "defect": "DD-00014083",
-      "raised": "2026-10-05",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с РК",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "LV158",
       "defect": "DD-00014121",
       "raised": "2026-10-05",
@@ -55309,6 +55309,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK162",
+      "defect": "DD-00014083",
+      "raised": "2026-10-05",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с РК",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
@@ -57444,6 +57457,19 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -57545,19 +57571,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58264,19 +58277,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -58286,6 +58286,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
