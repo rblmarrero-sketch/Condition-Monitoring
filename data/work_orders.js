@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-15T19:23:37+00:00",
+  "generated": "2026-12-15T19:38:25+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7095,19 +7095,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024967"
     },
     {
-      "asset": "CR007",
-      "defect": "DD-00018658",
-      "raised": "2026-12-15",
-      "system": "CR007.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "6.04 Structural deformation / Деформация конструкции",
-      "descr": "Отрыв лопасти вентилятора, механические повреждения лопастей вентилятора, механическое повреждение защитного кожуха вентилятора, вмятина мет",
-      "status": "Elimination scheduled",
-      "priority": "P1 Breakdown",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-024935"
-    },
-    {
       "asset": "BL006",
       "defect": "DD-00018685",
       "raised": "2026-12-15",
@@ -7444,6 +7431,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024995"
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00018658",
+      "raised": "2026-12-15",
+      "system": "CR007.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "6.04 Structural deformation / Деформация конструкции",
+      "descr": "Отрыв лопасти вентилятора, механические повреждения лопастей вентилятора, механическое повреждение защитного кожуха вентилятора, вмятина мет",
+      "status": "Elimination scheduled",
+      "priority": "P1 Breakdown",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024935"
     },
     {
       "asset": "TK091",
