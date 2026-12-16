@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T18:27:45+00:00",
+  "generated": "2026-12-16T18:42:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6900,6 +6900,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025163"
     },
     {
+      "asset": "TK030",
+      "defect": "DD-00018804",
+      "raised": "2026-12-17",
+      "system": "TK030.OC (Operator Cab / Кабина оператора)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Стеклоочиститель ремонт электрооборудования. Замена реле",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025168"
+    },
+    {
       "asset": "EX020",
       "defect": "DD-00018800",
       "raised": "2026-12-17",
@@ -6911,6 +6924,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025164"
+    },
+    {
+      "asset": "TK035",
+      "defect": "DD-00018805",
+      "raised": "2026-12-17",
+      "system": "TK035.BS (Braking System / Тормозная система)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Тормозные колодки заклинили. ДВС утечка масла",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025169"
     },
     {
       "asset": "LV158",
