@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T19:30:45+00:00",
+  "generated": "2026-12-16T19:48:06+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -1638,7 +1638,7 @@ window.CM_WO_DATA = {
       "raised": "2026-11-14",
       "detected": "2026-11-14",
       "planStart": "2026-12-14",
-      "closed": null,
+      "closed": "2026-12-14",
       "asset": "EX021",
       "defect": "DD-00016890",
       "requestNo": "DD-00016890",
@@ -1649,7 +1649,7 @@ window.CM_WO_DATA = {
       "cause": "Крепеж ослаблен",
       "causeFrom": "wo",
       "descr": "Ослабление болта крепление защиты гидромотора/",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
@@ -15207,19 +15207,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024225"
     },
     {
-      "asset": "DZ019",
-      "defect": "DD-00018120",
-      "raised": "2026-12-06",
-      "system": "DZ019.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена коронки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024232"
-    },
-    {
       "asset": "EX007",
       "defect": "DD-00018085",
       "raised": "2026-12-06",
@@ -15725,6 +15712,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024953"
+    },
+    {
+      "asset": "DZ019",
+      "defect": "DD-00018120",
+      "raised": "2026-12-06",
+      "system": "DZ019.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется замена коронки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024232"
     },
     {
       "asset": "LV133",
@@ -95489,15 +95489,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-15",
       "planStartDt": "2026-12-15T00:00:00",
       "planEnd": "2026-12-15",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-15",
+      "actualStartDt": "2026-12-15T07:00:00",
+      "actualEnd": "2026-12-15"
     },
     {
       "equip": "DZ004",
@@ -143875,15 +143875,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-12",
+      "actualStartDt": "2026-12-12T10:00:00",
+      "actualEnd": "2026-12-12"
     },
     {
       "equip": "LD007",
@@ -197288,15 +197288,15 @@ window.CM_WO_DATA = {
         "TB"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-14",
       "planStartDt": "2026-12-14T00:00:00",
       "planEnd": "2026-12-15",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-14",
+      "actualStartDt": "2026-12-14T07:00:00",
+      "actualEnd": "2026-12-15"
     },
     {
       "equip": "TK152",

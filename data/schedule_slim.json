@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:30:45+00:00",
+  "generated": "2026-12-16T19:48:06+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -929,19 +929,6 @@
       }
     ],
     "TK152": [
-      {
-        "wo": "WO-023784",
-        "hours": 10000,
-        "types": [
-          "FC",
-          "INSP",
-          "LUBE",
-          "MP",
-          "TB"
-        ],
-        "plan": "2026-12-14",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-024969",
         "hours": 250,
@@ -3260,12 +3247,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-15",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-15"
     },
     {
       "wo": "WO-023829",
@@ -3638,12 +3625,12 @@
       "type": "10000 Hours service Planned",
       "hours": 10000,
       "plan": "2026-12-14",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-15"
     },
     {
       "wo": "WO-023028",
@@ -4268,12 +4255,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-11",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-12"
     },
     {
       "wo": "WO-023135",
@@ -9614,12 +9601,12 @@
       "type": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "hours": null,
       "plan": "2026-12-14",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "DD-00016890",
       "defType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "cause": "Крепеж ослаблен",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-14"
     },
     {
       "wo": "WO-023220",
@@ -14704,14 +14691,6 @@
       "x": "Утечка масла с гидроцилиндра ковша"
     },
     {
-      "d": "DD-00018120",
-      "u": "DZ019",
-      "s": "DZ019.CH.RP (Ripper/Рыхлитель)",
-      "p": "P2",
-      "r": "2026-12-06",
-      "x": "Требуется замена коронки"
-    },
-    {
       "d": "DD-00018085",
       "u": "EX007",
       "s": "EX007.CH.CRW (Crawler Chassis / Гусеничное шасси)",
@@ -14950,6 +14929,14 @@
       "p": "P2",
       "r": "2026-12-06",
       "x": "не работает освещение подсветка приборов"
+    },
+    {
+      "d": "DD-00018120",
+      "u": "DZ019",
+      "s": "DZ019.CH.RP (Ripper/Рыхлитель)",
+      "p": "P2",
+      "r": "2026-12-06",
+      "x": "Требуется замена коронки"
     },
     {
       "d": "DD-00018023",
