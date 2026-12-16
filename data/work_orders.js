@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T22:35:39+00:00",
+  "generated": "2026-12-16T22:58:29+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7018,6 +7018,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00018811",
+      "raised": "2026-12-17",
+      "system": "EX003.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется замена хомутов крепления воздушных патрубков",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "GE109",
       "defect": "DD-00018807",
       "raised": "2026-12-17",
@@ -7315,19 +7328,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025074"
-    },
-    {
-      "asset": "PU009",
-      "defect": "DD-00018766",
-      "raised": "2026-12-16",
-      "system": "PU009.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
-      "descr": "Замена ремня генератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025129"
     },
     {
       "asset": "EX023",
@@ -7835,6 +7835,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025167"
+    },
+    {
+      "asset": "PU009",
+      "defect": "DD-00018766",
+      "raised": "2026-12-16",
+      "system": "PU009.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Замена ремня генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025129"
     },
     {
       "asset": "LV072",
@@ -11659,19 +11672,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024662"
     },
     {
-      "asset": "LD003",
-      "defect": "DD-00018451",
-      "raised": "2026-12-11",
-      "system": "LD003.OC.HE (Heating / Отопление)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Отопитель автономный отказ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
-      "wo": "WO-024658"
-    },
-    {
       "asset": "EX010",
       "defect": "DD-00018452",
       "raised": "2026-12-11",
@@ -11865,6 +11865,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025125"
+    },
+    {
+      "asset": "LD003",
+      "defect": "DD-00018451",
+      "raised": "2026-12-11",
+      "system": "LD003.OC.HE (Heating / Отопление)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отопитель автономный отказ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-024658"
     },
     {
       "asset": "TK143",
@@ -33343,19 +33356,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK015",
-      "defect": "DD-00016715",
-      "raised": "2026-11-11",
-      "system": "TK015.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Восстановление",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "GE025",
       "defect": "DD-00016694",
       "raised": "2026-11-11",
@@ -33379,6 +33379,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "TK015",
+      "defect": "DD-00016715",
+      "raised": "2026-11-11",
+      "system": "TK015.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Восстановление",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
@@ -56757,6 +56770,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ018",
+      "defect": "DD-00013454",
+      "raised": "2026-09-26",
+      "system": "DZ018.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт ШСЛ цилиндра перекоса отвала",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": null
+    },
+    {
+      "asset": "DZ018",
       "defect": "DD-00013455",
       "raised": "2026-09-26",
       "system": "DZ018.OC (Operator Cab / Кабина оператора)",
@@ -56775,19 +56801,6 @@ window.CM_WO_DATA = {
       "system": "GR013.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "descr": "Затруднен запуск ДВС, требуется замена клапана отсечки топлива",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
-      "asset": "DZ018",
-      "defect": "DD-00013454",
-      "raised": "2026-09-26",
-      "system": "DZ018.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт ШСЛ цилиндра перекоса отвала",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
