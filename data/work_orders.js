@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T05:09:59+00:00",
+  "generated": "2026-12-16T05:38:21+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7017,6 +7017,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025075"
     },
     {
+      "asset": "HX059",
+      "defect": "DD-00018760",
+      "raised": "2026-12-16",
+      "system": "HEATER, MOBILE AIR, TEPLOROD С-175/DG HX059 DRIVE SYSTEM",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "техническое обслуживание",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025123"
+    },
+    {
       "asset": "CR003",
       "defect": "DD-00018739",
       "raised": "2026-12-16",
@@ -7036,7 +7049,7 @@ window.CM_WO_DATA = {
       "system": "BS020.BS.CV (Control Valve / Управляющий клапан)",
       "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
       "descr": "не корректная работа 4-хконтурного защитного клапана",
-      "status": "Elimination scheduled",
+      "status": "In progress",
       "priority": "P2 Urgent",
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
@@ -7171,19 +7184,6 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-025115"
-    },
-    {
-      "asset": "HX059",
-      "defect": "DD-00018760",
-      "raised": "2026-12-16",
-      "system": "HEATER, MOBILE AIR, TEPLOROD С-175/DG HX059 DRIVE SYSTEM",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "техническое обслуживание",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
     },
     {
       "asset": "LV072",
@@ -8109,6 +8109,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024914"
     },
     {
+      "asset": "LV042",
+      "defect": "DD-00018645",
+      "raised": "2026-12-14",
+      "system": "LV042.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Трансмиссия. Передний привод ремонт. Замена редуктора в сборе",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024925"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00018605",
       "raised": "2026-12-14",
@@ -8146,19 +8159,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024911"
-    },
-    {
-      "asset": "LV042",
-      "defect": "DD-00018645",
-      "raised": "2026-12-14",
-      "system": "LV042.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Трансмиссия. Передний привод ремонт. Замена редуктора в сборе",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024925"
     },
     {
       "asset": "SN003",
@@ -10540,6 +10540,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DR008",
+      "defect": "DD-00018390",
+      "raised": "2026-12-11",
+      "system": "DR008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Подтеки масла с датчика в поддоне ДВС компрессора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "TK106",
       "defect": "DD-00018411",
       "raised": "2026-12-11",
@@ -11164,6 +11177,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024798"
     },
     {
+      "asset": "RB004",
+      "defect": "DD-00018762",
+      "raised": "2026-12-11",
+      "system": "RB004.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла Ремонт гидромолот RB006",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025124"
+    },
+    {
+      "asset": "DR008",
+      "defect": "DD-00018392",
+      "raised": "2026-12-11",
+      "system": "DR008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
+      "descr": "ДВС компрессора глохнет аварийно по высокой температуре компрессорного масла",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025125"
+    },
+    {
       "asset": "TK143",
       "defect": "DD-00018400",
       "raised": "2026-12-11",
@@ -11343,32 +11382,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "DR008",
-      "defect": "DD-00018390",
-      "raised": "2026-12-11",
-      "system": "DR008.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Подтеки масла с датчика в поддоне ДВС компрессора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "DR008",
-      "defect": "DD-00018392",
-      "raised": "2026-12-11",
-      "system": "DR008.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
-      "descr": "ДВС компрессора глохнет аварийно по высокой температуре компрессорного масла",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -11981,6 +11994,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024602"
+    },
+    {
+      "asset": "EX024",
+      "defect": "DD-00018357",
+      "raised": "2026-12-10",
+      "system": "EX024.DRS.CS (Cooling System / Система охлаждения)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "Требуется дигностика датчика вращения диффузора охлаждения радиатора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025126"
     },
     {
       "asset": "BSL001",
@@ -13699,19 +13725,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024367"
     },
     {
-      "asset": "EX009",
-      "defect": "DD-00018210",
-      "raised": "2026-12-08",
-      "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла в районе поворотного редуктора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024319"
-    },
-    {
       "asset": "CN002",
       "defect": "DD-00018222",
       "raised": "2026-12-08",
@@ -13788,6 +13801,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024406"
+    },
+    {
+      "asset": "EX009",
+      "defect": "DD-00018210",
+      "raised": "2026-12-08",
+      "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла в районе поворотного редуктора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024319"
     },
     {
       "asset": "CR007",
@@ -21616,6 +21642,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023627"
     },
     {
+      "asset": "DR008",
+      "defect": "DD-00017517",
+      "raised": "2026-11-26",
+      "system": "DR008.CH.MT (Mast / Мачта)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется ремонт плавающего адаптера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023623"
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00017539",
       "raised": "2026-11-26",
@@ -22381,19 +22420,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": "WO-024443"
-    },
-    {
-      "asset": "DR008",
-      "defect": "DD-00017517",
-      "raised": "2026-11-26",
-      "system": "DR008.CH.MT (Mast / Мачта)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Требуется ремонт плавающего адаптера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023623"
     },
     {
       "asset": "LV022",
@@ -57483,19 +57509,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57584,6 +57597,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
