@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T21:57:35+00:00",
+  "generated": "2026-12-16T22:17:32+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -416,6 +416,17 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "TK037": [
+      {
+        "wo": "WO-024895",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-25",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "TK038": [
       {
         "wo": "WO-024346",
@@ -438,6 +449,20 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "TK042": [
+      {
+        "wo": "WO-024344",
+        "hours": 2000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP",
+          "TB"
+        ],
+        "plan": "2026-12-21",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "TK043": [
       {
         "wo": "WO-023892",
@@ -448,6 +473,17 @@
           "MP"
         ],
         "plan": "2026-12-13",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK044": [
+      {
+        "wo": "WO-024897",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-25",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -465,6 +501,17 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "TK084": [
+      {
+        "wo": "WO-024426",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-25",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "TK086": [
       {
         "wo": "WO-024343",
@@ -473,6 +520,19 @@
           "MP"
         ],
         "plan": "2026-12-15",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK091": [
+      {
+        "wo": "WO-024896",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP"
+        ],
+        "plan": "2026-12-26",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1469,6 +1529,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-025233",
+      "equip": "GE109",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-27",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-27",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024766",
       "equip": "GR015",
       "cls": "GRD",
@@ -1579,6 +1657,24 @@
     {
       "wo": "WO-025227",
       "equip": "TK003",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-26",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-26",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024896",
+      "equip": "TK091",
       "cls": "HT",
       "comp": "",
       "desc": "Filter Cut / General Inspection / Magnetic Plug",
@@ -1730,6 +1826,60 @@
       "raised": "2026-12-25",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024895",
+      "equip": "TK037",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024897",
+      "equip": "TK044",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024426",
+      "equip": "TK084",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-25",
       "status": "Elimination scheduled",
       "request": "",
@@ -2450,6 +2600,24 @@
       "raised": "2026-12-21",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024344",
+      "equip": "TK042",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
       "plan": "2026-12-21",
       "status": "Elimination scheduled",
       "request": "",
@@ -31007,6 +31175,22 @@
       "p": "P4",
       "r": "2026-12-17",
       "x": "Радиостанция монтаж"
+    },
+    {
+      "d": "DD-00018810",
+      "u": "LV026",
+      "s": "LV026.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-12-17",
+      "x": "Замена пыльников передней подвески"
+    },
+    {
+      "d": "DD-00018809",
+      "u": "LV026",
+      "s": "LV026.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-12-17",
+      "x": "Требуется замена патрубков интеркулера"
     },
     {
       "d": "DD-00018808",
