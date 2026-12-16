@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T21:28:01+00:00",
+  "generated": "2026-12-16T21:57:35+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -150,6 +150,18 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "EX007": [
+      {
+        "wo": "WO-025221",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP"
+        ],
+        "plan": "2026-12-25",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "EX008": [
       {
         "wo": "WO-024013",
@@ -262,6 +274,17 @@
           "MP"
         ],
         "plan": "2026-11-07",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-025227",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP"
+        ],
+        "plan": "2026-12-26",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1392,6 +1415,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-025230",
+      "equip": "CD005",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-27",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-27",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024738",
       "equip": "DZ011",
       "cls": "DOZ",
@@ -1518,6 +1559,42 @@
       "completed": ""
     },
     {
+      "wo": "WO-025228",
+      "equip": "GE100",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "1000h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-26",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-26",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025227",
+      "equip": "TK003",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-26",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-26",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024755",
       "equip": "TK114",
       "cls": "AT",
@@ -1554,6 +1631,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-025222",
+      "equip": "CN008",
+      "cls": "CRN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024746",
       "equip": "DZ019",
       "cls": "DOZ",
@@ -1581,6 +1676,42 @@
       "raised": "2026-12-25",
       "type": "4000 Hours service Planned",
       "hours": 4000,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025221",
+      "equip": "EX007",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025223",
+      "equip": "GE097",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "1000h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
       "plan": "2026-12-25",
       "status": "Elimination scheduled",
       "request": "",
@@ -1698,6 +1829,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-025220",
+      "equip": "CN019",
+      "cls": "CRN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-24",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-24",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024582",
       "equip": "DZ007",
       "cls": "DOZ",
@@ -1752,6 +1901,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-025217",
+      "equip": "GE099",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-24",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-24",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-021277",
       "equip": "TK101",
       "cls": "AT",
@@ -1780,6 +1947,42 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-24",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025213",
+      "equip": "CD008",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "1000h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-23",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025212",
+      "equip": "CN018",
+      "cls": "CRN",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-23",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-23",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1851,6 +2054,24 @@
       "raised": "2026-12-23",
       "type": "4000 Hours service Planned",
       "hours": 4000,
+      "plan": "2026-12-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025210",
+      "equip": "GE111",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-23",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2026-12-23",
       "status": "Elimination scheduled",
       "request": "",
@@ -1968,6 +2189,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-025207",
+      "equip": "CD010",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "1000h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-22",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2026-12-22",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024752",
       "equip": "DZ006",
       "cls": "DOZ",
@@ -2013,6 +2252,24 @@
       "raised": "2026-12-22",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-22",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025205",
+      "equip": "GE032",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-22",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2026-12-22",
       "status": "Elimination scheduled",
       "request": "",
@@ -2068,6 +2325,42 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-22",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025203",
+      "equip": "CN012",
+      "cls": "CRN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025201",
+      "equip": "CO015",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-21",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -2133,6 +2426,24 @@
       "wo": "WO-024759",
       "equip": "GR016",
       "cls": "GRD",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025200",
+      "equip": "LS008",
+      "cls": "GEN",
       "comp": "",
       "desc": "500h service",
       "priority": "P3 Planned (PM)",
@@ -11232,6 +11543,14 @@
       "p": "P2",
       "r": "2026-12-17",
       "x": "клин энергоаккуумулятора"
+    },
+    {
+      "d": "DD-00018807",
+      "u": "GE109",
+      "s": "GE109.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-17",
+      "x": "Требуется замена крышки радиатора ОЖ"
     },
     {
       "d": "DD-00018721",
@@ -27194,20 +27513,20 @@
       "x": "Диагностика турбины"
     },
     {
-      "d": "DD-00015714",
-      "u": "LV.C006",
-      "s": "LIGHT VEHICLE, TOYOTA HILUX P813PK",
-      "p": "P2",
-      "r": "2026-10-26",
-      "x": "Пробуксовка сцепления (повышение оборотов без увеличения скорости)"
-    },
-    {
       "d": "DD-00015711",
       "u": "LV.C006",
       "s": "LIGHT VEHICLE, TOYOTA HILUX P813PK",
       "p": "P2",
       "r": "2026-10-26",
       "x": "Вибрация ДВС"
+    },
+    {
+      "d": "DD-00015714",
+      "u": "LV.C006",
+      "s": "LIGHT VEHICLE, TOYOTA HILUX P813PK",
+      "p": "P2",
+      "r": "2026-10-26",
+      "x": "Пробуксовка сцепления (повышение оборотов без увеличения скорости)"
     },
     {
       "d": "DD-00015605",
@@ -30688,6 +31007,14 @@
       "p": "P4",
       "r": "2026-12-17",
       "x": "Радиостанция монтаж"
+    },
+    {
+      "d": "DD-00018808",
+      "u": "LV026",
+      "s": "LV026.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-12-17",
+      "x": "Требуется замена ТРК, сильная утечка"
     },
     {
       "d": "DD-00018765",
