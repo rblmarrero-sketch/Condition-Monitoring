@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T14:42:46+00:00",
+  "generated": "2026-12-16T15:03:11+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7894,7 +7894,7 @@ window.CM_WO_DATA = {
       "system": "TK112.DRS.ENG (Engine / Двигатель)",
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Ошибка датчика давления наддува",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -81005,9 +81005,9 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-01",
       "planStartDt": "2026-12-01T00:00:00",
       "planEnd": "2026-12-01",
-      "actualStart": "2026-12-04",
-      "actualStartDt": "2026-12-04T14:00:00",
-      "actualEnd": "2026-12-04"
+      "actualStart": "2026-12-01",
+      "actualStartDt": "2026-12-01T00:00:00",
+      "actualEnd": "2026-12-01"
     },
     {
       "equip": "BL015",
