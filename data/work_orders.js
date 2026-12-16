@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T10:57:45+00:00",
+  "generated": "2026-12-16T11:13:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6965,6 +6965,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025056"
     },
     {
+      "asset": "EX015",
+      "defect": "DD-00018785",
+      "raised": "2026-12-16",
+      "system": "EX015.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Утеря бокореза ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025147"
+    },
+    {
       "asset": "LD017",
       "defect": "DD-00018764",
       "raised": "2026-12-16",
@@ -7560,6 +7573,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK014",
+      "defect": "DD-00018783",
+      "raised": "2026-12-16",
+      "system": "TK014.ELS (Electrical System / Электросистема)",
+      "defectType": "4.22 Wiper/washer circuit fault / Неисправность стеклоочистителя/омывателя",
+      "descr": "Вышел из строя подрулевой переключатель стеклоочистителей",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
       "wo": null
     },
     {
@@ -8876,6 +8902,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024880"
     },
     {
+      "asset": "LV055",
+      "defect": "DD-00018784",
+      "raised": "2026-12-14",
+      "system": "LV055.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Полуось задняя L вышла с посадочного места, разрушение привода",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025146"
+    },
+    {
       "asset": "CN023",
       "defect": "DD-00018625",
       "raised": "2026-12-14",
@@ -9363,7 +9402,7 @@ window.CM_WO_DATA = {
       "system": "DZ019.ELS.TC (Transmission Control / Управление трансмиссией)",
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Пропало движение /Пропало освещение",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -18379,32 +18418,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024474"
     },
     {
-      "asset": "DZ011",
-      "defect": "DD-00017874",
-      "raised": "2026-12-02",
-      "system": "DZ011.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфты в ГЦ подъема отвала/замена пальцев /втулок ГЦ",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024271"
-    },
-    {
-      "asset": "DZ011",
-      "defect": "DD-00017873",
-      "raised": "2026-12-02",
-      "system": "DZ011.CH.BL (Blade / Отвал)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Разбиты пальцы и втулки отвала/замена",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024272"
-    },
-    {
       "asset": "DZ018",
       "defect": "DD-00017866",
       "raised": "2026-12-02",
@@ -18416,6 +18429,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024276"
+    },
+    {
+      "asset": "DZ011",
+      "defect": "DD-00017874",
+      "raised": "2026-12-02",
+      "system": "DZ011.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфты в ГЦ подъема отвала/замена пальцев /втулок ГЦ",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024271"
     },
     {
       "asset": "EX022",
@@ -18455,6 +18481,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024368"
+    },
+    {
+      "asset": "DZ011",
+      "defect": "DD-00017873",
+      "raised": "2026-12-02",
+      "system": "DZ011.CH.BL (Blade / Отвал)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Разбиты пальцы и втулки отвала/замена",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024272"
     },
     {
       "asset": "GE097",
@@ -57795,6 +57834,19 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -57896,19 +57948,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
