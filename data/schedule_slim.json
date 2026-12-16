@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T06:37:59+00:00",
+  "generated": "2026-12-16T06:58:10+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -592,15 +592,6 @@
       }
     ],
     "TK110": [
-      {
-        "wo": "WO-023866",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-15",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-024734",
         "hours": 1000,
@@ -3457,24 +3448,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023866",
-      "equip": "TK110",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-15",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-15",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023861",
       "equip": "TK120",
       "cls": "AT",
@@ -3851,6 +3824,24 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-12-14"
+    },
+    {
+      "wo": "WO-023866",
+      "equip": "TK110",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-13",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-13",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-023864",
@@ -11217,6 +11208,14 @@
       "x": "Смазка РО"
     },
     {
+      "d": "DD-00018774",
+      "u": "TK038",
+      "s": "TK038.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-16",
+      "x": "Устранение утечки"
+    },
+    {
       "d": "DD-00018738",
       "u": "DZ002",
       "s": "DZ002.OC.HE (Heating / Отопление)",
@@ -11391,6 +11390,14 @@
       "p": "P2",
       "r": "2026-12-16",
       "x": "Доливка технических жидкостей"
+    },
+    {
+      "d": "DD-00018775",
+      "u": "TK047",
+      "s": "TK047.BS (Braking System / Тормозная система)",
+      "p": "P2",
+      "r": "2026-12-16",
+      "x": "Устранение утечки воздуха"
     },
     {
       "d": "DD-00018758",
