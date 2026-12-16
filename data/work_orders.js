@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T17:58:52+00:00",
+  "generated": "2026-12-16T18:12:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6926,6 +6926,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025165"
     },
     {
+      "asset": "DZ008",
+      "defect": "DD-00018802",
+      "raised": "2026-12-17",
+      "system": "DZ008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД, замена коронки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025166"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00018721",
       "raised": "2026-12-16",
@@ -7717,6 +7730,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025162"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00018803",
+      "raised": "2026-12-16",
+      "system": "TK037.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Пневмосистема утечка воздуха. Утечка топлива с дополнительного отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025167"
     },
     {
       "asset": "LV072",
