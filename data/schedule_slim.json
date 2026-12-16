@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T05:56:54+00:00",
+  "generated": "2026-12-16T06:15:22+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -562,17 +562,6 @@
     ],
     "TK108": [
       {
-        "wo": "WO-023854",
-        "hours": 2000,
-        "types": [
-          "INSP",
-          "MP",
-          "TB"
-        ],
-        "plan": "2026-12-13",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-024708",
         "hours": 250,
         "types": [
@@ -825,17 +814,6 @@
       }
     ],
     "TK124": [
-      {
-        "wo": "WO-023860",
-        "hours": 8000,
-        "types": [
-          "INSP",
-          "MP",
-          "TB"
-        ],
-        "plan": "2026-12-14",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-024699",
         "hours": 250,
@@ -3677,24 +3655,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023860",
-      "equip": "TK124",
-      "cls": "AT",
-      "comp": "",
-      "desc": "General Inspection / Magnetic Plug / Dump Body Liner",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-14",
-      "type": "8000 Hours service Planned",
-      "hours": 8000,
-      "plan": "2026-12-14",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023784",
       "equip": "TK152",
       "cls": "HT",
@@ -3885,12 +3845,12 @@
       "type": "2000 Hours service Planned",
       "hours": 2000,
       "plan": "2026-12-13",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-14"
     },
     {
       "wo": "WO-023864",
@@ -3909,6 +3869,24 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-12-13"
+    },
+    {
+      "wo": "WO-023860",
+      "equip": "TK124",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-13",
+      "type": "8000 Hours service Planned",
+      "hours": 8000,
+      "plan": "2026-12-13",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-15"
     },
     {
       "wo": "WO-024716",
@@ -6284,7 +6262,7 @@
       "defType": "",
       "cause": "",
       "pmStatus": "complete",
-      "completed": "2026-12-01"
+      "completed": "2026-12-04"
     },
     {
       "wo": "WO-023340",
@@ -11405,6 +11383,14 @@
       "p": "P2",
       "r": "2026-12-16",
       "x": "Трещина корпуса гидрораспределителя"
+    },
+    {
+      "d": "DD-00018773",
+      "u": "CD001",
+      "s": "CD001.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-16",
+      "x": "Доливка технических жидкостей"
     },
     {
       "d": "DD-00018758",
@@ -30495,6 +30481,22 @@
       "x": "Разрушение первого левого опорного катка. Требуется замена."
     },
     {
+      "d": "DD-00018771",
+      "u": "BS019",
+      "s": "BS019.DRS (Drive System / Система передачи)",
+      "p": "P4",
+      "r": "2026-12-16",
+      "x": "Требуется устранение замечаний"
+    },
+    {
+      "d": "DD-00018772",
+      "u": "BS020",
+      "s": "BS020.DRS (Drive System / Система передачи)",
+      "p": "P4",
+      "r": "2026-12-16",
+      "x": "Требуется устранение замечаний"
+    },
+    {
       "d": "DD-00018764",
       "u": "LD017",
       "s": "LD017.DRS.ENG (Engine / Двигатель)",
@@ -30549,6 +30551,14 @@
       "p": "P4",
       "r": "2026-12-16",
       "x": "Изготовление противооткатных упоров для парка техника: КАМАЗ, HM400, УРАЛ (всего"
+    },
+    {
+      "d": "DD-00018770",
+      "u": "BS018",
+      "s": "BS018.DRS (Drive System / Система передачи)",
+      "p": "P4",
+      "r": "2026-12-16",
+      "x": "Требуется устранение замечаний"
     },
     {
       "d": "DD-00018745",
