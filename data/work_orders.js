@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T02:07:38+00:00",
+  "generated": "2026-12-16T02:23:03+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7004,6 +7004,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025113"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00018750",
+      "raised": "2026-12-16",
+      "system": "CR002.CRS.DRV (Crusher Drive / Привод дробилки)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Дефектовка привода эксцентрика подвижного конуса",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025115"
+    },
+    {
       "asset": "CR003",
       "defect": "DD-00018740",
       "raised": "2026-12-16",
@@ -7144,19 +7157,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00018750",
-      "raised": "2026-12-16",
-      "system": "CR002.CRS.DRV (Crusher Drive / Привод дробилки)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Дефектовка привода эксцентрика подвижного конуса",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
       "wo": null
     },
     {
@@ -7353,19 +7353,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024961"
-    },
-    {
-      "asset": "TK038",
-      "defect": "DD-00018684",
-      "raised": "2026-12-15",
-      "system": "TK038.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки воздуха",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024967"
     },
     {
       "asset": "BS016",
@@ -7587,6 +7574,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025051"
+    },
+    {
+      "asset": "TK038",
+      "defect": "DD-00018684",
+      "raised": "2026-12-15",
+      "system": "TK038.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки воздуха",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024967"
     },
     {
       "asset": "EX006",
@@ -8161,6 +8161,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024936"
     },
     {
+      "asset": "LV030",
+      "defect": "DD-00018666",
+      "raised": "2026-12-14",
+      "system": "LV030.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Генератор отсутствует напряжение замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024943"
+    },
+    {
       "asset": "EX020",
       "defect": "DD-00018663",
       "raised": "2026-12-14",
@@ -8185,19 +8198,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024941"
-    },
-    {
-      "asset": "LV030",
-      "defect": "DD-00018666",
-      "raised": "2026-12-14",
-      "system": "LV030.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
-      "descr": "Генератор отсутствует напряжение замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024943"
     },
     {
       "asset": "LV028",
@@ -8718,6 +8718,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024932"
+    },
+    {
+      "asset": "CD003",
+      "defect": "DD-00018596",
+      "raised": "2026-12-13",
+      "system": "CD003.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "ДВС потеря мощности. Отопитель основной отказ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024871"
     },
     {
       "asset": "TK159",
@@ -9316,19 +9329,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024859"
-    },
-    {
-      "asset": "CD003",
-      "defect": "DD-00018596",
-      "raised": "2026-12-13",
-      "system": "CD003.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "ДВС потеря мощности. Отопитель основной отказ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024871"
     },
     {
       "asset": "CN019",
@@ -144548,7 +144548,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-07-03T00:00:00",
       "planEnd": "2026-07-03",
       "actualStart": "2026-07-03",
-      "actualStartDt": "2026-07-03T12:00:00",
+      "actualStartDt": "2026-07-03T00:00:00",
       "actualEnd": "2026-07-03"
     },
     {
