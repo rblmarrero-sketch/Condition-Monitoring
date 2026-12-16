@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T04:37:55+00:00",
+  "generated": "2026-12-16T04:52:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7017,19 +7017,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025075"
     },
     {
-      "asset": "CR002",
-      "defect": "DD-00018750",
-      "raised": "2026-12-16",
-      "system": "CR002.CRS.DRV (Crusher Drive / Привод дробилки)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Дефектовка привода эксцентрика подвижного конуса",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025115"
-    },
-    {
       "asset": "CR003",
       "defect": "DD-00018739",
       "raised": "2026-12-16",
@@ -7171,6 +7158,32 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-025118"
+    },
+    {
+      "asset": "CR002",
+      "defect": "DD-00018750",
+      "raised": "2026-12-16",
+      "system": "CR002.CRS.DRV (Crusher Drive / Привод дробилки)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Дефектовка привода эксцентрика подвижного конуса",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025115"
+    },
+    {
+      "asset": "HX059",
+      "defect": "DD-00018760",
+      "raised": "2026-12-16",
+      "system": "HEATER, MOBILE AIR, TEPLOROD С-175/DG HX059 DRIVE SYSTEM",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "техническое обслуживание",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": null
     },
     {
       "asset": "LV072",
@@ -8057,26 +8070,13 @@ window.CM_WO_DATA = {
       "wo": "WO-024913"
     },
     {
-      "asset": "TK135",
-      "defect": "DD-00018634",
-      "raised": "2026-12-14",
-      "system": "TK135.ELS (Electrical System / Электросистема)",
-      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
-      "descr": "Замена АКБ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024916"
-    },
-    {
       "asset": "TK130",
       "defect": "DD-00018636",
       "raised": "2026-12-14",
       "system": "EMERGENCY EQUIPMENT, FIRE-TRUCK IVECO CURSOR, TK130 ENGINE OldNumber (ET003)",
       "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
       "descr": "Доливка масла ДВС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -8356,6 +8356,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024899"
     },
     {
+      "asset": "TK135",
+      "defect": "DD-00018634",
+      "raised": "2026-12-14",
+      "system": "TK135.ELS (Electrical System / Электросистема)",
+      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
+      "descr": "Замена АКБ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024916"
+    },
+    {
       "asset": "CD010",
       "defect": "DD-00018613",
       "raised": "2026-12-14",
@@ -8375,7 +8388,7 @@ window.CM_WO_DATA = {
       "system": "TK030.DRS.FUE (Fuel System / Топливная система)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка топлива с трубки под кабиной. Отогрев машины для эвакуации на РММ для ТОиР",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -11079,7 +11092,7 @@ window.CM_WO_DATA = {
       "system": "TK031.DRS.CLU (Clutch / Сцепление)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Cцепление отсутствует (жесткая педаль)",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -11131,7 +11144,7 @@ window.CM_WO_DATA = {
       "system": "TK092.CH.BY (Dump Body / Самосвальный кузов)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Подъём кузова неисправен. Распределитель утечка",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -21590,6 +21603,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DR008",
+      "defect": "DD-00017519",
+      "raised": "2026-11-26",
+      "system": "DR008.OC.GL (Glass / Стекла)",
+      "defectType": "4.22 Wiper/washer circuit fault / Неисправность стеклоочистителя/омывателя",
+      "descr": "Сломан стекоочиститель лобового стекла",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023627"
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00017539",
       "raised": "2026-11-26",
@@ -22240,19 +22266,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023316"
     },
     {
-      "asset": "DR008",
-      "defect": "DD-00017519",
-      "raised": "2026-11-26",
-      "system": "DR008.OC.GL (Glass / Стекла)",
-      "defectType": "4.22 Wiper/washer circuit fault / Неисправность стеклоочистителя/омывателя",
-      "descr": "Сломан стекоочиститель лобового стекла",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023627"
-    },
-    {
       "asset": "GR004",
       "defect": "DD-00017561",
       "raised": "2026-11-26",
@@ -22345,19 +22358,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DR008",
-      "defect": "DD-00017517",
-      "raised": "2026-11-26",
-      "system": "DR008.CH.MT (Mast / Мачта)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Требуется ремонт плавающего адаптера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023623"
-    },
-    {
-      "asset": "DR008",
       "defect": "DD-00017520",
       "raised": "2026-11-26",
       "system": "DR008.OC.HE (Heating / Отопление)",
@@ -22381,6 +22381,19 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": "WO-024443"
+    },
+    {
+      "asset": "DR008",
+      "defect": "DD-00017517",
+      "raised": "2026-11-26",
+      "system": "DR008.CH.MT (Mast / Мачта)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется ремонт плавающего адаптера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023623"
     },
     {
       "asset": "LV022",
@@ -57470,6 +57483,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57558,19 +57584,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58264,19 +58277,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -58286,6 +58286,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
