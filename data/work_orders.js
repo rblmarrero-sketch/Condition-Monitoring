@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T11:27:47+00:00",
+  "generated": "2026-12-16T11:42:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6971,7 +6971,7 @@ window.CM_WO_DATA = {
       "system": "EX015.CH.BUC (Bucket / Ковш)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "Утеря бокореза ковша",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -7472,6 +7472,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025145"
     },
     {
+      "asset": "TK014",
+      "defect": "DD-00018783",
+      "raised": "2026-12-16",
+      "system": "TK014.ELS (Electrical System / Электросистема)",
+      "defectType": "4.22 Wiper/washer circuit fault / Неисправность стеклоочистителя/омывателя",
+      "descr": "Вышел из строя подрулевой переключатель стеклоочистителей",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-025148"
+    },
+    {
       "asset": "LV072",
       "defect": "DD-00018747",
       "raised": "2026-12-16",
@@ -7573,19 +7586,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "TK014",
-      "defect": "DD-00018783",
-      "raised": "2026-12-16",
-      "system": "TK014.ELS (Electrical System / Электросистема)",
-      "defectType": "4.22 Wiper/washer circuit fault / Неисправность стеклоочистителя/омывателя",
-      "descr": "Вышел из строя подрулевой переключатель стеклоочистителей",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
       "wo": null
     },
     {
@@ -24203,19 +24203,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024290"
     },
     {
-      "asset": "EX015",
-      "defect": "DD-00017373",
-      "raised": "2026-11-24",
-      "system": "EX015.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется футеровка ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024429"
-    },
-    {
       "asset": "GR003",
       "defect": "DD-00017380",
       "raised": "2026-11-24",
@@ -24266,6 +24253,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023165"
+    },
+    {
+      "asset": "EX015",
+      "defect": "DD-00017373",
+      "raised": "2026-11-24",
+      "system": "EX015.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется футеровка ковша",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024429"
     },
     {
       "asset": "GE106",
