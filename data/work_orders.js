@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T03:33:08+00:00",
+  "generated": "2026-12-16T03:48:03+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6859,6 +6859,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025099"
+    },
+    {
+      "asset": "TK112",
+      "defect": "DD-00018755",
+      "raised": "2026-12-16",
+      "system": "TK112.OC (Operator Cab / Кабина оператора)",
+      "defectType": "6.04 Structural deformation / Деформация конструкции",
+      "descr": "НС/деформировалась лестница",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025119"
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00018756",
+      "raised": "2026-12-16",
+      "system": "EX010.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронок ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025120"
     },
     {
       "asset": "TK027",
@@ -37638,7 +37664,7 @@ window.CM_WO_DATA = {
       "system": "CR002.HS.MP (Hydraulic Pumps / Гидронасосы)",
       "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
       "descr": "не коректная работа главного насоса",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
@@ -81355,7 +81381,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-12-07T00:00:00",
       "planEnd": "2026-12-07",
       "actualStart": "2026-12-07",
-      "actualStartDt": "2026-12-07T07:00:00",
+      "actualStartDt": "2026-12-07T00:00:00",
       "actualEnd": "2026-12-07"
     },
     {
