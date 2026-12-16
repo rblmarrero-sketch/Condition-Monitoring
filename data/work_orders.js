@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T02:37:46+00:00",
+  "generated": "2026-12-16T02:57:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -1794,7 +1794,7 @@ window.CM_WO_DATA = {
       "raised": "2026-11-10",
       "detected": "2026-11-10",
       "planStart": "2026-12-15",
-      "closed": null,
+      "closed": "2026-12-15",
       "asset": "EX012",
       "defect": "DD-00016647",
       "requestNo": "DD-00016647",
@@ -1805,7 +1805,7 @@ window.CM_WO_DATA = {
       "cause": "Отсутствует крепеж",
       "causeFrom": "wo",
       "descr": "Неправильный монтаж креплении огнетушителя, отсутствует огнетушитель.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
@@ -7030,6 +7030,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025114"
     },
     {
+      "asset": "SN001",
+      "defect": "DD-00018745",
+      "raised": "2026-12-16",
+      "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Абразивный износ стенок направляющего лотка левого бокового конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025116"
+    },
+    {
       "asset": "BS020",
       "defect": "DD-00018713",
       "raised": "2026-12-16",
@@ -7041,6 +7054,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-025060"
+    },
+    {
+      "asset": "H06",
+      "defect": "DD-00018754",
+      "raised": "2026-12-16",
+      "system": "WORKSHOP EOC, HANGAR #6",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Изготовление противооткатных упоров для парка техника: КАМАЗ, HM400, УРАЛ (всего 20 пар)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-025117"
     },
     {
       "asset": "LD006",
@@ -7114,24 +7140,11 @@ window.CM_WO_DATA = {
       "system": "SN001.CH.SCN (Screen / Грохот)",
       "defectType": "7.08 Screen media wear / Износ сит / панелей грохота",
       "descr": "Износ натяжителей верхнего ряда сит",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": null
-    },
-    {
-      "asset": "SN001",
-      "defect": "DD-00018745",
-      "raised": "2026-12-16",
-      "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "Абразивный износ стенок направляющего лотка левого бокового конвейера",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": null
+      "wo": "WO-025118"
     },
     {
       "asset": "LV072",
@@ -56261,19 +56274,6 @@ window.CM_WO_DATA = {
       "wo": "WO-017923"
     },
     {
-      "asset": "TK152",
-      "defect": "DD-00013243",
-      "raised": "2026-09-24",
-      "system": "TK152.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка ОЖ с теплообменника ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-017839"
-    },
-    {
       "asset": "EX004",
       "defect": "DD-00013287",
       "raised": "2026-09-24",
@@ -81355,7 +81355,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-12-07T00:00:00",
       "planEnd": "2026-12-07",
       "actualStart": "2026-12-07",
-      "actualStartDt": "2026-12-07T00:00:00",
+      "actualStartDt": "2026-12-07T07:00:00",
       "actualEnd": "2026-12-07"
     },
     {
