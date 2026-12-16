@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T16:27:40+00:00",
+  "generated": "2026-12-16T16:42:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6796,17 +6796,69 @@ window.CM_WO_DATA = {
       "wo": "WO-025152"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00018790",
+      "raised": "2026-12-17",
+      "system": "EX010.DRS.PD (Pump Drive / Привод насоса)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Слив масла с РПН",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025154"
+    },
+    {
+      "asset": "DZ004",
+      "defect": "DD-00018791",
+      "raised": "2026-12-17",
+      "system": "DZ004.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечек, доливка гидравлики",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025155"
+    },
+    {
+      "asset": "TK169",
+      "defect": "DD-00018792",
+      "raised": "2026-12-17",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK169 BRAKE PACKS",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "клин энергоаккуумулятора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025156"
+    },
+    {
+      "asset": "LD004",
+      "defect": "DD-00018793",
+      "raised": "2026-12-17",
+      "system": "LD004.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена 2 фар",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025157"
+    },
+    {
       "asset": "LV051",
       "defect": "DD-00018789",
       "raised": "2026-12-17",
       "system": "LV051.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "отопитель дует холодным воздухом",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
-      "wo": null
+      "wo": "WO-025153"
     },
     {
       "asset": "EX025",
@@ -6952,19 +7004,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025070"
     },
     {
-      "asset": "EX004",
-      "defect": "DD-00018744",
-      "raised": "2026-12-16",
-      "system": "EX004.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "износ коронок ковша замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-025101"
-    },
-    {
       "asset": "TK038",
       "defect": "DD-00018774",
       "raised": "2026-12-16",
@@ -6976,19 +7015,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025139"
-    },
-    {
-      "asset": "DZ002",
-      "defect": "DD-00018738",
-      "raised": "2026-12-16",
-      "system": "DZ002.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "не работает автономный отопитель салона",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025099"
     },
     {
       "asset": "TK112",
@@ -7561,6 +7587,32 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025055"
+    },
+    {
+      "asset": "EX004",
+      "defect": "DD-00018744",
+      "raised": "2026-12-16",
+      "system": "EX004.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "износ коронок ковша замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025101"
+    },
+    {
+      "asset": "DZ002",
+      "defect": "DD-00018738",
+      "raised": "2026-12-16",
+      "system": "DZ002.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "не работает автономный отопитель салона",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025099"
     },
     {
       "asset": "LV072",
@@ -11866,19 +11918,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024609"
     },
     {
-      "asset": "EX021",
-      "defect": "DD-00018364",
-      "raised": "2026-12-10",
-      "system": "EX021.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Ремонт ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024591"
-    },
-    {
       "asset": "CN014",
       "defect": "DD-00018366",
       "raised": "2026-12-10",
@@ -12397,6 +12436,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025126"
+    },
+    {
+      "asset": "EX021",
+      "defect": "DD-00018364",
+      "raised": "2026-12-10",
+      "system": "EX021.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ремонт ковша",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024591"
     },
     {
       "asset": "BSL001",
@@ -57886,19 +57938,6 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -58000,6 +58039,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -200991,9 +201043,9 @@ window.CM_WO_DATA = {
       "planStart": "2026-09-17",
       "planStartDt": "2026-09-17T00:00:00",
       "planEnd": "2026-09-17",
-      "actualStart": "2026-09-17",
-      "actualStartDt": "2026-09-17T00:00:00",
-      "actualEnd": "2026-09-17"
+      "actualStart": "2026-09-15",
+      "actualStartDt": "2026-09-15T19:00:00",
+      "actualEnd": "2026-09-16"
     },
     {
       "equip": "TK167",
@@ -202018,8 +202070,8 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-09-21T00:00:00",
       "planEnd": "2026-09-21",
       "actualStart": "2026-09-21",
-      "actualStartDt": "2026-09-21T00:00:00",
-      "actualEnd": "2026-09-21"
+      "actualStartDt": "2026-09-21T23:00:00",
+      "actualEnd": "2026-09-22"
     },
     {
       "equip": "WE011",
