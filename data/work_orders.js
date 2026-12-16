@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T00:07:44+00:00",
+  "generated": "2026-12-16T00:22:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -8089,7 +8089,7 @@ window.CM_WO_DATA = {
       "system": "BS005.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Устранение утечки ДТ",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -8668,6 +8668,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024954"
     },
     {
+      "asset": "TK031",
+      "defect": "DD-00018566",
+      "raised": "2026-12-13",
+      "system": "TK031.SS.SG (Steering Gearbox / Рулевой механизм)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена рулевого механизма",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024842"
+    },
+    {
       "asset": "CD006",
       "defect": "DD-00018655",
       "raised": "2026-12-13",
@@ -8913,19 +8926,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024830"
-    },
-    {
-      "asset": "TK031",
-      "defect": "DD-00018566",
-      "raised": "2026-12-13",
-      "system": "TK031.SS.SG (Steering Gearbox / Рулевой механизм)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена рулевого механизма",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024842"
     },
     {
       "asset": "EX020",
