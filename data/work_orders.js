@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T04:03:40+00:00",
+  "generated": "2026-12-16T04:19:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7212,6 +7212,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK117",
+      "defect": "DD-00018758",
+      "raised": "2026-12-16",
+      "system": "TK117.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Ремонт топливной системы",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK115",
       "defect": "DD-00018718",
       "raised": "2026-12-16",
@@ -7300,6 +7313,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "FL003",
+      "defect": "DD-00018759",
+      "raised": "2026-12-16",
+      "system": "FL003.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с бортовых",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "DZ018",
+      "defect": "DD-00018757",
+      "raised": "2026-12-16",
+      "system": "DZ018.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "выдавило кольцо на гидробаке",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7472,19 +7511,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024981"
     },
     {
-      "asset": "LV090",
-      "defect": "DD-00018691",
-      "raised": "2026-12-15",
-      "system": "LV090.ELS (Electrical System / Электросистема)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "не работает поворот",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-024985"
-    },
-    {
       "asset": "TK004",
       "defect": "DD-00018656",
       "raised": "2026-12-15",
@@ -7511,6 +7537,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024931"
     },
     {
+      "asset": "LV090",
+      "defect": "DD-00018691",
+      "raised": "2026-12-15",
+      "system": "LV090.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "не работает поворот",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-024985"
+    },
+    {
+      "asset": "BS003",
+      "defect": "DD-00018693",
+      "raised": "2026-12-15",
+      "system": "BS003.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "ошибка по ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-024988"
+    },
+    {
       "asset": "TK037",
       "defect": "DD-00018686",
       "raised": "2026-12-15",
@@ -7535,19 +7587,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024983"
-    },
-    {
-      "asset": "BS003",
-      "defect": "DD-00018693",
-      "raised": "2026-12-15",
-      "system": "BS003.ELS (Electrical System / Электросистема)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "ошибка по ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-024988"
     },
     {
       "asset": "TK118",
@@ -8102,7 +8141,7 @@ window.CM_WO_DATA = {
       "system": "CR002.ELS.ALT (Alternator / Генератор)",
       "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
       "descr": "Замена генератора ДВС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
