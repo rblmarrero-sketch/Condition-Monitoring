@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T16:12:46+00:00",
+  "generated": "2026-12-16T16:27:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6796,6 +6796,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025152"
     },
     {
+      "asset": "LV051",
+      "defect": "DD-00018789",
+      "raised": "2026-12-17",
+      "system": "LV051.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "отопитель дует холодным воздухом",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": null
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00018721",
       "raised": "2026-12-16",
@@ -7160,6 +7173,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025112"
     },
     {
+      "asset": "TK117",
+      "defect": "DD-00018758",
+      "raised": "2026-12-16",
+      "system": "TK117.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Ремонт топливной системы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025122"
+    },
+    {
       "asset": "TK127",
       "defect": "DD-00018732",
       "raised": "2026-12-16",
@@ -7465,7 +7491,7 @@ window.CM_WO_DATA = {
       "system": "DZ016.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь РВД ГЦ перекоса отвала",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -7517,7 +7543,7 @@ window.CM_WO_DATA = {
       "system": "TK014.ELS (Electrical System / Электросистема)",
       "defectType": "4.22 Wiper/washer circuit fault / Неисправность стеклоочистителя/омывателя",
       "descr": "Вышел из строя подрулевой переключатель стеклоочистителей",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
@@ -7573,19 +7599,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "TK117",
-      "defect": "DD-00018758",
-      "raised": "2026-12-16",
-      "system": "TK117.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Ремонт топливной системы",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -59290,8 +59303,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59303,8 +59316,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -202005,8 +202018,8 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-09-21T00:00:00",
       "planEnd": "2026-09-21",
       "actualStart": "2026-09-21",
-      "actualStartDt": "2026-09-21T23:00:00",
-      "actualEnd": "2026-09-22"
+      "actualStartDt": "2026-09-21T00:00:00",
+      "actualEnd": "2026-09-21"
     },
     {
       "equip": "WE011",
