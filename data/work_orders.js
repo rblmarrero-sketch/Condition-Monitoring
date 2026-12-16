@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T13:57:42+00:00",
+  "generated": "2026-12-16T14:12:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6887,19 +6887,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025068"
     },
     {
-      "asset": "EX004",
-      "defect": "DD-00018744",
-      "raised": "2026-12-16",
-      "system": "EX004.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "износ коронок ковша замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-025101"
-    },
-    {
       "asset": "CD003",
       "defect": "DD-00018699",
       "raised": "2026-12-16",
@@ -6924,6 +6911,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025070"
+    },
+    {
+      "asset": "EX004",
+      "defect": "DD-00018744",
+      "raised": "2026-12-16",
+      "system": "EX004.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "износ коронок ковша замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025101"
     },
     {
       "asset": "TK038",
