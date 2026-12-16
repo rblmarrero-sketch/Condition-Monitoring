@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T21:07:52+00:00",
+  "generated": "2026-12-16T21:28:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6823,19 +6823,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025155"
     },
     {
-      "asset": "TK169",
-      "defect": "DD-00018792",
-      "raised": "2026-12-17",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK169 BRAKE PACKS",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "клин энергоаккуумулятора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025156"
-    },
-    {
       "asset": "LD004",
       "defect": "DD-00018793",
       "raised": "2026-12-17",
@@ -6977,6 +6964,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025177"
+    },
+    {
+      "asset": "TK169",
+      "defect": "DD-00018792",
+      "raised": "2026-12-17",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK169 BRAKE PACKS",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "клин энергоаккуумулятора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025156"
     },
     {
       "asset": "EX025",
