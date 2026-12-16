@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T01:32:51+00:00",
+  "generated": "2026-12-16T01:52:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7498,6 +7498,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024979"
     },
     {
+      "asset": "EX007",
+      "defect": "DD-00018689",
+      "raised": "2026-12-15",
+      "system": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД гидросистемы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024983"
+    },
+    {
       "asset": "BS003",
       "defect": "DD-00018693",
       "raised": "2026-12-15",
@@ -7860,19 +7873,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025062"
-    },
-    {
-      "asset": "EX007",
-      "defect": "DD-00018689",
-      "raised": "2026-12-15",
-      "system": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД гидросистемы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024983"
     },
     {
       "asset": "TK099",
@@ -144548,7 +144548,7 @@ window.CM_WO_DATA = {
       "planStartDt": "2026-07-03T00:00:00",
       "planEnd": "2026-07-03",
       "actualStart": "2026-07-03",
-      "actualStartDt": "2026-07-03T00:00:00",
+      "actualStartDt": "2026-07-03T12:00:00",
       "actualEnd": "2026-07-03"
     },
     {
