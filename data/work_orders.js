@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-16T03:13:01+00:00",
+  "generated": "2026-12-16T03:33:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6913,19 +6913,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025073"
     },
     {
-      "asset": "CR003",
-      "defect": "DD-00018733",
-      "raised": "2026-12-16",
-      "system": "CR003.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Нарушение герметичности гидроцилиндра аутригера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025112"
-    },
-    {
       "asset": "TK126",
       "defect": "DD-00018708",
       "raised": "2026-12-16",
@@ -6978,6 +6965,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025101"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00018733",
+      "raised": "2026-12-16",
+      "system": "CR003.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Нарушение герметичности гидроцилиндра аутригера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025112"
+    },
+    {
       "asset": "TK127",
       "defect": "DD-00018732",
       "raised": "2026-12-16",
@@ -6989,19 +6989,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025075"
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00018739",
-      "raised": "2026-12-16",
-      "system": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
-      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
-      "descr": "Замена тавотниц подшипниковых узлов ведущего барабана главного конвейера, изменить положение корпуса подшипника в горизонтальное положение т",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025113"
     },
     {
       "asset": "CR002",
@@ -7018,29 +7005,16 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR003",
-      "defect": "DD-00018740",
+      "defect": "DD-00018739",
       "raised": "2026-12-16",
-      "system": "CR003.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Ревизия гидравлических РВД на наличие утечек/замена",
+      "system": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
+      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
+      "descr": "Замена тавотниц подшипниковых узлов ведущего барабана главного конвейера, изменить положение корпуса подшипника в горизонтальное положение т",
       "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025114"
-    },
-    {
-      "asset": "SN001",
-      "defect": "DD-00018745",
-      "raised": "2026-12-16",
-      "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "Абразивный износ стенок направляющего лотка левого бокового конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025116"
+      "wo": "WO-025113"
     },
     {
       "asset": "BS020",
@@ -7054,6 +7028,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-025060"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00018740",
+      "raised": "2026-12-16",
+      "system": "CR003.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ревизия гидравлических РВД на наличие утечек/замена",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025114"
     },
     {
       "asset": "H06",
@@ -7132,6 +7119,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025095"
+    },
+    {
+      "asset": "SN001",
+      "defect": "DD-00018745",
+      "raised": "2026-12-16",
+      "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Абразивный износ стенок направляющего лотка левого бокового конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025116"
     },
     {
       "asset": "SN001",
@@ -17197,19 +17197,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX003",
-      "defect": "DD-00017960",
-      "raised": "2026-12-03",
-      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "РВД по стреле запотевание",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003",
       "defect": "DD-00017959",
       "raised": "2026-12-03",
       "system": "EX003.HS.CV (Control Valves / Гидрораспределители)",
@@ -17261,6 +17248,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00017960",
+      "raised": "2026-12-03",
+      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД по стреле запотевание",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00017966",
       "raised": "2026-12-03",
@@ -17300,6 +17300,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "FL001",
       "defect": "DD-00017967",
       "raised": "2026-12-03",
@@ -17323,19 +17336,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -17389,6 +17389,32 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": null
+    },
+    {
+      "asset": "CR008",
+      "defect": "DD-00017863",
+      "raised": "2026-12-02",
+      "system": "CR008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Демонтаж двигателя для дефектовки",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-023872"
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00017864",
+      "raised": "2026-12-02",
+      "system": "CR007.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Демонтаж двигателя для дефектовки",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-023873"
     },
     {
       "asset": "LV067",
@@ -17649,32 +17675,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-023779"
-    },
-    {
-      "asset": "CR007",
-      "defect": "DD-00017864",
-      "raised": "2026-12-02",
-      "system": "CR007.DRS.ENG (Engine / Двигатель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Демонтаж двигателя для дефектовки",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-023873"
-    },
-    {
-      "asset": "CR008",
-      "defect": "DD-00017863",
-      "raised": "2026-12-02",
-      "system": "CR008.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Демонтаж двигателя для дефектовки",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-023872"
     },
     {
       "asset": "CN015",
@@ -28338,11 +28338,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00017041",
+      "defect": "DD-00017039",
       "raised": "2026-11-17",
-      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
+      "system": "EX009.HS.CV (Control Valves / Гидрораспределители)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка по гидроцелиндру подъема стрелы",
+      "descr": "Устранение утечки гидро распредилителя",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
@@ -28351,11 +28351,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00017039",
+      "defect": "DD-00017041",
       "raised": "2026-11-17",
-      "system": "EX009.HS.CV (Control Valves / Гидрораспределители)",
+      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки гидро распредилителя",
+      "descr": "Утечка по гидроцелиндру подъема стрелы",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
@@ -57405,19 +57405,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57506,6 +57493,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58809,8 +58809,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -58822,8 +58822,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
