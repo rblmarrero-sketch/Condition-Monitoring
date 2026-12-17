@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T09:27:54+00:00",
+  "generated": "2026-12-17T09:47:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6803,7 +6803,7 @@ window.CM_WO_DATA = {
       "system": "DZ004.CH.RP (Ripper/Рыхлитель)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Заменить коронку",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -7089,7 +7089,7 @@ window.CM_WO_DATA = {
       "system": "TK117.OC.HE (Heating / Отопление)",
       "defectType": "4.02 Open circuit / Разрыв цепи",
       "descr": "не работает отопитель",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
