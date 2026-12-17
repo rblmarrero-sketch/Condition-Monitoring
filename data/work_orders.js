@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T11:33:02+00:00",
+  "generated": "2026-12-17T11:52:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6605,7 +6605,7 @@ window.CM_WO_DATA = {
       "raised": "2026-08-06",
       "detected": "2026-08-06",
       "planStart": "2026-11-09",
-      "closed": "2026-11-12",
+      "closed": "2026-11-10",
       "asset": "DZ002",
       "defect": "DD-00010352",
       "requestNo": "DD-00010352",
@@ -7245,7 +7245,7 @@ window.CM_WO_DATA = {
       "system": "TK107.ELS.ALT (Alternator / Генератор)",
       "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "descr": "Заклинивание генератора",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -7289,6 +7289,32 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025327"
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00018846",
+      "raised": "2026-12-17",
+      "system": "EX019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Долив гидравлики",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025329"
+    },
+    {
+      "asset": "TK108",
+      "defect": "DD-00018847",
+      "raised": "2026-12-17",
+      "system": "TK108.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Грузовая платформа (кузов) трещина сварочные работы места отвода газов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025330"
     },
     {
       "asset": "LV060",
@@ -7392,6 +7418,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00018845",
+      "raised": "2026-12-17",
+      "system": "EX019.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска,полная блокировка",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
       "wo": null
     },
     {
