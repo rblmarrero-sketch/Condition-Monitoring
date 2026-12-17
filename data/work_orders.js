@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T01:37:53+00:00",
+  "generated": "2026-12-17T01:52:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7070,6 +7070,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "GR016",
+      "defect": "DD-00018816",
+      "raised": "2026-12-17",
+      "system": "GR016.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь передней левой бортовой передачи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00018815",
       "raised": "2026-12-17",
@@ -7120,19 +7133,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025111"
-    },
-    {
-      "asset": "DZ006",
-      "defect": "DD-00018735",
-      "raised": "2026-12-16",
-      "system": "DZ006.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка РВД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025096"
     },
     {
       "asset": "BS019",
@@ -7889,6 +7889,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025167"
     },
     {
+      "asset": "EX025",
+      "defect": "DD-00018737",
+      "raised": "2026-12-16",
+      "system": "EX025.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД гидромотора  замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025098"
+    },
+    {
+      "asset": "DZ006",
+      "defect": "DD-00018735",
+      "raised": "2026-12-16",
+      "system": "DZ006.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025096"
+    },
+    {
       "asset": "PU009",
       "defect": "DD-00018766",
       "raised": "2026-12-16",
@@ -8081,19 +8107,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "EX025",
-      "defect": "DD-00018737",
-      "raised": "2026-12-16",
-      "system": "EX025.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "РВД гидромотора  замена",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
