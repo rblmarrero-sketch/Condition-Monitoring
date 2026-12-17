@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T23:03:16+00:00",
+  "generated": "2026-12-17T23:23:33+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6940,6 +6940,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025355"
     },
     {
+      "asset": "GR008",
+      "defect": "DD-00018880",
+      "raised": "2026-12-18",
+      "system": "GR008.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Потеря мощности ДВС /Диагностика топливной системы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025357"
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00018853",
       "raised": "2026-12-18",
@@ -7284,7 +7297,7 @@ window.CM_WO_DATA = {
       "system": "CN015.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
       "descr": "обрыв ременного привода",
-      "status": "Elimination scheduled",
+      "status": "In progress",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -7616,19 +7629,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025328"
     },
     {
-      "asset": "TK003",
-      "defect": "DD-00018860",
-      "raised": "2026-12-17",
-      "system": "TK003.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Пневмосистема. Утечка воздуха с пневмокамеры тормозной",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025341"
-    },
-    {
       "asset": "TK027",
       "defect": "DD-00018861",
       "raised": "2026-12-17",
@@ -7653,6 +7653,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025344"
+    },
+    {
+      "asset": "TK003",
+      "defect": "DD-00018860",
+      "raised": "2026-12-17",
+      "system": "TK003.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Пневмосистема. Утечка воздуха с пневмокамеры тормозной",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025341"
     },
     {
       "asset": "LV026",
@@ -84884,15 +84897,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-13",
+      "actualStartDt": "2026-12-13T14:00:00",
+      "actualEnd": "2026-12-13"
     },
     {
       "equip": "CD010",
@@ -107840,15 +107853,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-13",
       "planStartDt": "2026-12-13T00:00:00",
       "planEnd": "2026-12-13",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-13",
+      "actualStartDt": "2026-12-13T07:00:00",
+      "actualEnd": "2026-12-13"
     },
     {
       "equip": "EX006",
@@ -202369,15 +202382,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-11",
+      "actualStartDt": "2026-12-11T19:00:00",
+      "actualEnd": "2026-12-12"
     },
     {
       "equip": "TK168",

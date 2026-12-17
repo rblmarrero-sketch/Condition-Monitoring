@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T23:03:16+00:00",
+  "generated": "2026-12-17T23:23:33+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -4071,12 +4071,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-13",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-024002",
@@ -4539,12 +4539,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-11",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-023985",
@@ -4755,12 +4755,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-11",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-12"
     },
     {
       "wo": "WO-022829",
@@ -11503,6 +11503,14 @@
       "x": "Ремонт автономного отопителя"
     },
     {
+      "d": "DD-00018880",
+      "u": "GR008",
+      "s": "GR008.DRS.FUE (Fuel System / Топливная система)",
+      "p": "P2",
+      "r": "2026-12-18",
+      "x": "Потеря мощности ДВС /Диагностика топливной системы"
+    },
+    {
       "d": "DD-00018830",
       "u": "TK088",
       "s": "TK088.DRS.ENG (Engine / Двигатель)",
@@ -11831,14 +11839,6 @@
       "x": "Нет запуска,полная блокировка"
     },
     {
-      "d": "DD-00018860",
-      "u": "TK003",
-      "s": "TK003.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "p": "P2",
-      "r": "2026-12-17",
-      "x": "Пневмосистема. Утечка воздуха с пневмокамеры тормозной"
-    },
-    {
       "d": "DD-00018861",
       "u": "TK027",
       "s": "TK027.DRS.TRA (Transmission / Трансмиссия)",
@@ -11853,6 +11853,14 @@
       "p": "P2",
       "r": "2026-12-17",
       "x": "Стояночный тормоз неисправен, утечка воздуха (низкая температура)"
+    },
+    {
+      "d": "DD-00018860",
+      "u": "TK003",
+      "s": "TK003.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "p": "P2",
+      "r": "2026-12-17",
+      "x": "Пневмосистема. Утечка воздуха с пневмокамеры тормозной"
     },
     {
       "d": "DD-00018818",
