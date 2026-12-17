@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T03:38:58+00:00",
+  "generated": "2026-12-17T03:53:15+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7044,6 +7044,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025261"
     },
     {
+      "asset": "LV017",
+      "defect": "DD-00018827",
+      "raised": "2026-12-17",
+      "system": "LV017.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "нет запуска ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-025273"
+    },
+    {
       "asset": "LV060",
       "defect": "DD-00018824",
       "raised": "2026-12-17",
@@ -8539,19 +8552,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024967"
     },
     {
-      "asset": "EX006",
-      "defect": "DD-00018665",
-      "raised": "2026-12-15",
-      "system": "EX006.ELS.AS (Alarm System / Система сигнализации)",
-      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
-      "descr": "Сигнализация. Звуковой сигнал замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024942"
-    },
-    {
       "asset": "EX019",
       "defect": "DD-00018705",
       "raised": "2026-12-15",
@@ -8654,19 +8654,6 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-024935"
-    },
-    {
-      "asset": "TK091",
-      "defect": "DD-00018700",
-      "raised": "2026-12-15",
-      "system": "TK091.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Отогрев и запуск ДВС. Утечка топлива поиск утечки. АКБ замена. Диагностика стартера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025004"
     },
     {
       "asset": "TK088",
@@ -8849,6 +8836,32 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024979"
+    },
+    {
+      "asset": "EX006",
+      "defect": "DD-00018665",
+      "raised": "2026-12-15",
+      "system": "EX006.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Сигнализация. Звуковой сигнал замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024942"
+    },
+    {
+      "asset": "TK091",
+      "defect": "DD-00018700",
+      "raised": "2026-12-15",
+      "system": "TK091.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Отогрев и запуск ДВС. Утечка топлива поиск утечки. АКБ замена. Диагностика стартера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025004"
     },
     {
       "asset": "LV073",
@@ -26518,6 +26531,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025254"
     },
     {
+      "asset": "LV053",
+      "defect": "DD-00017274",
+      "raised": "2026-11-21",
+      "system": "LV053.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется диагностика и ремонт подвески (стук)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025271"
+    },
+    {
       "asset": "LV124",
       "defect": "DD-00017246",
       "raised": "2026-11-21",
@@ -26563,19 +26589,6 @@ window.CM_WO_DATA = {
       "system": "TRUCK, WATER URAL 4672M1-20, TK098 HOSES AND PIPING OldNumber (UT098)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка воздуха из системы (район задних мостов)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "LV053",
-      "defect": "DD-00017274",
-      "raised": "2026-11-21",
-      "system": "LV053.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется диагностика и ремонт подвески (стук)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -33499,6 +33512,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023639"
     },
     {
+      "asset": "TK061",
+      "defect": "DD-00016683",
+      "raised": "2026-11-11",
+      "system": "TK061.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "устранение утечки воздуха",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025272"
+    },
+    {
       "asset": "TK097",
       "defect": "DD-00016704",
       "raised": "2026-11-11",
@@ -33583,19 +33609,6 @@ window.CM_WO_DATA = {
       "system": "GENERATOR, CATERPILLAR C18, GE025 ENGINE OldNumber (GN025)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "определение места утечки масла с ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK061",
-      "defect": "DD-00016683",
-      "raised": "2026-11-11",
-      "system": "TK061.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "устранение утечки воздуха",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -39155,19 +39168,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK061",
-      "defect": "DD-00016226",
-      "raised": "2026-11-03",
-      "system": "TK061.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Не работает межосевая блокировка",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-021702"
-    },
-    {
-      "asset": "TK061",
       "defect": "DD-00016229",
       "raised": "2026-11-03",
       "system": "TK061.OC.CO (Console / Консоль)",
@@ -39347,6 +39347,19 @@ window.CM_WO_DATA = {
       "by": "Roman Besedovskiy",
       "regBy": "Беседовский Роман Иванович",
       "wo": "WO-021701"
+    },
+    {
+      "asset": "TK061",
+      "defect": "DD-00016226",
+      "raised": "2026-11-03",
+      "system": "TK061.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Не работает межосевая блокировка",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-021702"
     },
     {
       "asset": "TK145",
@@ -94264,9 +94277,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-23",
-      "planStartDt": "2026-12-23T00:00:00",
-      "planEnd": "2026-12-23",
+      "planStart": "2026-12-18",
+      "planStartDt": "2026-12-18T00:00:00",
+      "planEnd": "2026-12-18",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
