@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T14:27:47+00:00",
+  "generated": "2026-12-17T14:42:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6797,6 +6797,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025335"
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00018855",
+      "raised": "2026-12-18",
+      "system": "DZ019.ELS.TC (Transmission Control / Управление трансмиссией)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка рукоятки джойстика управления трансмиссией",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025336"
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00018856",
+      "raised": "2026-12-18",
+      "system": "EX019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД гидроцилиндра ковша порыв (низкие температуры)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025337"
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00018853",
       "raised": "2026-12-18",
@@ -7395,6 +7421,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025328"
     },
     {
+      "asset": "EX020",
+      "defect": "DD-00018850",
+      "raised": "2026-12-17",
+      "system": "EX020.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска, блокировка.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-025334"
+    },
+    {
       "asset": "PU009",
       "defect": "DD-00018852",
       "raised": "2026-12-17",
@@ -7509,19 +7548,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "EX020",
-      "defect": "DD-00018850",
-      "raised": "2026-12-17",
-      "system": "EX020.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Нет запуска, блокировка.",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
       "wo": null
     },
     {
