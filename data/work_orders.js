@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T10:03:09+00:00",
+  "generated": "2026-12-17T10:23:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6816,7 +6816,7 @@ window.CM_WO_DATA = {
       "system": "TK111.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
       "descr": "Продуло прокладку турбина-коллектор",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -6829,7 +6829,7 @@ window.CM_WO_DATA = {
       "system": "LD007.OC.HE (Heating / Отопление)",
       "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
       "descr": "Требуется замена автономного отопителя",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -54806,6 +54806,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BS006",
+      "defect": "DD-00014559",
+      "raised": "2026-10-11",
+      "system": "BS006.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт в шлицевой части карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": "WO-024471"
+    },
+    {
       "asset": "DZ017",
       "defect": "DD-00014590",
       "raised": "2026-10-11",
@@ -54830,19 +54843,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-019947"
-    },
-    {
-      "asset": "BS006",
-      "defect": "DD-00014559",
-      "raised": "2026-10-11",
-      "system": "BS006.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт в шлицевой части карданного вала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": "WO-024471"
     },
     {
       "asset": "LV032",
