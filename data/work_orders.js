@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T22:49:50+00:00",
+  "generated": "2026-12-17T23:03:16+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7655,6 +7655,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025344"
     },
     {
+      "asset": "LV026",
+      "defect": "DD-00018808",
+      "raised": "2026-12-17",
+      "system": "LV026.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена ТРК, сильная утечка",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025356"
+    },
+    {
       "asset": "PU009",
       "defect": "DD-00018852",
       "raised": "2026-12-17",
@@ -7739,19 +7752,6 @@ window.CM_WO_DATA = {
       "system": "LV026.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Требуется замена патрубков интеркулера",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "LV026",
-      "defect": "DD-00018808",
-      "raised": "2026-12-17",
-      "system": "LV026.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется замена ТРК, сильная утечка",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
