@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T03:08:09+00:00",
+  "generated": "2026-12-17T03:23:36+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -8084,6 +8084,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025255"
     },
     {
+      "asset": "LV055",
+      "defect": "DD-00018752",
+      "raised": "2026-12-16",
+      "system": "LV055.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Излом полуоси.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025268"
+    },
+    {
       "asset": "LV072",
       "defect": "DD-00018747",
       "raised": "2026-12-16",
@@ -8094,19 +8107,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "LV055",
-      "defect": "DD-00018752",
-      "raised": "2026-12-16",
-      "system": "LV055.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Излом полуоси.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -8446,19 +8446,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-024988"
-    },
-    {
-      "asset": "TK037",
-      "defect": "DD-00018686",
-      "raised": "2026-12-15",
-      "system": "TK037.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена передней правой рессоры",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024979"
     },
     {
       "asset": "EX007",
@@ -8849,6 +8836,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024984"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00018686",
+      "raised": "2026-12-15",
+      "system": "TK037.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена передней правой рессоры",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024979"
     },
     {
       "asset": "LV073",
@@ -19719,6 +19719,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024467"
     },
     {
+      "asset": "LV036",
+      "defect": "DD-00017822",
+      "raised": "2026-12-01",
+      "system": "LV036.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025269"
+    },
+    {
       "asset": "LV129",
       "defect": "DD-00017808",
       "raised": "2026-12-01",
@@ -19742,19 +19755,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV036",
-      "defect": "DD-00017822",
-      "raised": "2026-12-01",
-      "system": "LV036.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Потеря мощности ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -23906,6 +23906,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK019",
+      "defect": "DD-00017471",
+      "raised": "2026-11-25",
+      "system": "TK019.SS.SG (Steering Gearbox / Рулевой механизм)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка по штуцеру на ГУРе",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025265"
+    },
+    {
+      "asset": "TK019",
       "defect": "DD-00017466",
       "raised": "2026-11-25",
       "system": "TK019.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
@@ -23916,6 +23929,58 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025260"
+    },
+    {
+      "asset": "TK019",
+      "defect": "DD-00017467",
+      "raised": "2026-11-25",
+      "system": "TK019.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Посторонние стуки спереди при движении по неровностям",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025262"
+    },
+    {
+      "asset": "TK019",
+      "defect": "DD-00017468",
+      "raised": "2026-11-25",
+      "system": "TK019.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка по заднему редуктора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025263"
+    },
+    {
+      "asset": "TK019",
+      "defect": "DD-00017470",
+      "raised": "2026-11-25",
+      "system": "TK019.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт фланца раздатки к среднему мосту",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025264"
+    },
+    {
+      "asset": "TK019",
+      "defect": "DD-00017472",
+      "raised": "2026-11-25",
+      "system": "TK019.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Неисправность освещения поворотников и повторителей, заднего хода, ходовые огни справа не горят",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025266"
     },
     {
       "asset": "LV067",
@@ -24016,71 +24081,6 @@ window.CM_WO_DATA = {
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Необходима замена сиденья оператора",
       "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK019",
-      "defect": "DD-00017471",
-      "raised": "2026-11-25",
-      "system": "TK019.SS.SG (Steering Gearbox / Рулевой механизм)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка по штуцеру на ГУРе",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK019",
-      "defect": "DD-00017472",
-      "raised": "2026-11-25",
-      "system": "TK019.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Неисправность освещения поворотников и повторителей, заднего хода, ходовые огни справа не горят",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK019",
-      "defect": "DD-00017470",
-      "raised": "2026-11-25",
-      "system": "TK019.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт фланца раздатки к среднему мосту",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK019",
-      "defect": "DD-00017468",
-      "raised": "2026-11-25",
-      "system": "TK019.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка по заднему редуктора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK019",
-      "defect": "DD-00017467",
-      "raised": "2026-11-25",
-      "system": "TK019.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Посторонние стуки спереди при движении по неровностям",
-      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -31341,25 +31341,25 @@ window.CM_WO_DATA = {
       "wo": "WO-024451"
     },
     {
-      "asset": "GE100",
-      "defect": "DD-00016870",
-      "raised": "2026-11-14",
-      "system": "GE100.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Каплевидное запотевание заднего и переднего коренного сальника",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "LV055",
       "defect": "DD-00016863",
       "raised": "2026-11-14",
       "system": "LV055.ELS.WH (Wiring Harness / Жгут проводов)",
       "defectType": "4.02 Open circuit / Разрыв цепи",
       "descr": "Диагностика электрооборудования¶Ошибки датчик АБС и антизаноса (неисправен). Нужна замена левого заднего датчика АБС. При включении отопител",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025267"
+    },
+    {
+      "asset": "GE100",
+      "defect": "DD-00016870",
+      "raised": "2026-11-14",
+      "system": "GE100.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Каплевидное запотевание заднего и переднего коренного сальника",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -55352,6 +55352,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024293"
     },
     {
+      "asset": "LV028",
+      "defect": "DD-00014112",
+      "raised": "2026-10-05",
+      "system": "LV028.BS (Braking System / Тормозная система)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется замена передних тормозных колодок",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025270"
+    },
+    {
       "asset": "LV158",
       "defect": "DD-00014121",
       "raised": "2026-10-05",
@@ -55488,19 +55501,6 @@ window.CM_WO_DATA = {
       "system": "LV028.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Требуется замена втулок стабилизатора, замена правой стойки стабилизатора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "LV028",
-      "defect": "DD-00014112",
-      "raised": "2026-10-05",
-      "system": "LV028.BS (Braking System / Тормозная система)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена передних тормозных колодок",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
