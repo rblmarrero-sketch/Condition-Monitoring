@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T02:38:15+00:00",
+  "generated": "2026-12-17T02:52:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -449,8 +449,8 @@ window.CM_WO_DATA = {
     "planStart": 0
   },
   "cmCauseFrom": {
-    "wo": 154,
-    "wr": 88,
+    "wo": 155,
+    "wr": 87,
     "cert": 0,
     "none": 0
   },
@@ -3485,7 +3485,7 @@ window.CM_WO_DATA = {
       "raised": "2026-10-13",
       "detected": "2026-10-13",
       "planStart": "2026-12-16",
-      "closed": null,
+      "closed": "2026-12-16",
       "asset": "DZ012",
       "defect": "DD-00014678",
       "requestNo": "DD-00014678",
@@ -3496,7 +3496,7 @@ window.CM_WO_DATA = {
       "cause": "Отсутствует крепеж",
       "causeFrom": "wo",
       "descr": "Отсутвие крепежного болта опорного катка.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Zhomart",
       "byFull": "Zhomart Khasenov",
       "regBy": "Хасенов Жомарт",
@@ -6370,7 +6370,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-08-24",
       "detected": "2026-08-24",
-      "planStart": null,
+      "planStart": "2026-12-21",
       "closed": null,
       "asset": "EX004",
       "defect": "DD-00011481",
@@ -6380,15 +6380,15 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "defectType": "2.01 Wear / Износ",
       "cause": "Абразивный износ",
-      "causeFrom": "wr",
+      "causeFrom": "wo",
       "descr": "износ поддерживающих катков",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Zhomart",
       "byFull": "Zhomart Khasenov",
       "regBy": "Хасенов Жомарт",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-025245",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -7031,6 +7031,58 @@ window.CM_WO_DATA = {
       "wo": "WO-025242"
     },
     {
+      "asset": "TK117",
+      "defect": "DD-00018826",
+      "raised": "2026-12-17",
+      "system": "TK117.OC.HE (Heating / Отопление)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "не работает отопитель",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-025261"
+    },
+    {
+      "asset": "LV060",
+      "defect": "DD-00018824",
+      "raised": "2026-12-17",
+      "system": "LV060.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена сальника фланца редуктора переднего моста",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV060",
+      "defect": "DD-00018823",
+      "raised": "2026-12-17",
+      "system": "LV060.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Регулировка фланца переднего моста",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV060",
+      "defect": "DD-00018825",
+      "raised": "2026-12-17",
+      "system": "LV060.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена правой шаровой опоры",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "LV026",
       "defect": "DD-00018810",
       "raised": "2026-12-17",
@@ -7093,6 +7145,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "CN020",
+      "defect": "DD-00018822",
+      "raised": "2026-12-17",
+      "system": "CN020.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки воздуха, замена осушителя",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
@@ -8006,6 +8071,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025129"
     },
     {
+      "asset": "TK041",
+      "defect": "DD-00018741",
+      "raised": "2026-12-16",
+      "system": "TK041.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Замена ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025255"
+    },
+    {
       "asset": "LV072",
       "defect": "DD-00018747",
       "raised": "2026-12-16",
@@ -8120,19 +8198,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "TK041",
-      "defect": "DD-00018741",
-      "raised": "2026-12-16",
-      "system": "TK041.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Замена ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
@@ -8740,7 +8805,7 @@ window.CM_WO_DATA = {
       "system": "GR012.CH.BL (Blade / Отвал)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Замена ножей отвала",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -9397,6 +9462,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025146"
     },
     {
+      "asset": "CN014",
+      "defect": "DD-00018615",
+      "raised": "2026-12-14",
+      "system": "CN014.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Посторонний шум в КПП",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025256"
+    },
+    {
       "asset": "CN023",
       "defect": "DD-00018625",
       "raised": "2026-12-14",
@@ -9511,19 +9589,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
-      "wo": null
-    },
-    {
-      "asset": "CN014",
-      "defect": "DD-00018615",
-      "raised": "2026-12-14",
-      "system": "CN014.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Посторонний шум в КПП",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -10333,6 +10398,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024870"
     },
     {
+      "asset": "CD010",
+      "defect": "DD-00018602",
+      "raised": "2026-12-13",
+      "system": "CD010.CH.STR (Superstructure / Надстройка)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Очиститель (скребок) необходим ремонт или замена обоих скребков",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025258"
+    },
+    {
       "asset": "LV034",
       "defect": "DD-00018648",
       "raised": "2026-12-13",
@@ -10447,19 +10525,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "CD010",
-      "defect": "DD-00018602",
-      "raised": "2026-12-13",
-      "system": "CD010.CH.STR (Superstructure / Надстройка)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Очиститель (скребок) необходим ремонт или замена обоих скребков",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -23802,19 +23867,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX021",
-      "defect": "DD-00017455",
-      "raised": "2026-11-25",
-      "system": "EX021.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт натяжного ролика",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023266"
-    },
-    {
-      "asset": "EX021",
       "defect": "DD-00017456",
       "raised": "2026-11-25",
       "system": "EX021.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -23825,6 +23877,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023267"
+    },
+    {
+      "asset": "EX021",
+      "defect": "DD-00017455",
+      "raised": "2026-11-25",
+      "system": "EX021.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт натяжного ролика",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023266"
     },
     {
       "asset": "TK004",
@@ -23838,6 +23903,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024466"
+    },
+    {
+      "asset": "TK019",
+      "defect": "DD-00017466",
+      "raised": "2026-11-25",
+      "system": "TK019.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Погнута поперечная рулевая тяга в общий план",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025260"
     },
     {
       "asset": "LV067",
@@ -23958,19 +24036,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK019",
-      "defect": "DD-00017466",
-      "raised": "2026-11-25",
-      "system": "TK019.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Погнута поперечная рулевая тяга в общий план",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK019",
       "defect": "DD-00017472",
       "raised": "2026-11-25",
       "system": "TK019.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
@@ -24015,7 +24080,7 @@ window.CM_WO_DATA = {
       "system": "TK019.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Посторонние стуки спереди при движении по неровностям",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -25764,6 +25829,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023068"
     },
     {
+      "asset": "TK040",
+      "defect": "DD-00017315",
+      "raised": "2026-11-22",
+      "system": "TK040.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Неисправность ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Kiselev",
+      "regBy": "Киселев Алексей Александрович",
+      "wo": "WO-025257"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00017303",
       "raised": "2026-11-22",
@@ -25781,19 +25859,6 @@ window.CM_WO_DATA = {
       "defect": "DD-00017316",
       "raised": "2026-11-22",
       "system": "TK041.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Неисправность ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Kiselev",
-      "regBy": "Киселев Алексей Александрович",
-      "wo": null
-    },
-    {
-      "asset": "TK040",
-      "defect": "DD-00017315",
-      "raised": "2026-11-22",
-      "system": "TK040.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "descr": "Неисправность ДВС",
       "status": "Registered",
@@ -26440,6 +26505,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023622"
     },
     {
+      "asset": "LV017",
+      "defect": "DD-00017272",
+      "raised": "2026-11-21",
+      "system": "LV017.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
+      "descr": "Проверка АКБ, низкое давление масла",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025254"
+    },
+    {
       "asset": "LV124",
       "defect": "DD-00017246",
       "raised": "2026-11-21",
@@ -26537,19 +26615,6 @@ window.CM_WO_DATA = {
       "system": "LV027.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
       "descr": "ДВС не держит температуру, замена термостата",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "LV017",
-      "defect": "DD-00017272",
-      "raised": "2026-11-21",
-      "system": "LV017.ELS.WH (Wiring Harness / Жгут проводов)",
-      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
-      "descr": "Проверка АКБ, низкое давление масла",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -38582,6 +38647,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024441"
     },
     {
+      "asset": "CD010",
+      "defect": "DD-00016295",
+      "raised": "2026-11-04",
+      "system": "CD010.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "утепление моторного отсека (Радиатора и капота),",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025259"
+    },
+    {
       "asset": "WE004",
       "defect": "DD-00016297",
       "raised": "2026-11-04",
@@ -38627,19 +38705,6 @@ window.CM_WO_DATA = {
       "system": "BS017.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
       "descr": "Грязное топливо правый бак. ¶Слив топлива, промывка бака и заборника, монтаж и сборка.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "CD010",
-      "defect": "DD-00016295",
-      "raised": "2026-11-04",
-      "system": "CD010.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "утепление моторного отсека (Радиатора и капота),",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -44146,6 +44211,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023223"
     },
     {
+      "asset": "EX004",
+      "defect": "DD-00015817",
+      "raised": "2026-10-28",
+      "system": "EX004.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "монтаж уплотнительных шайб пальца стрела-рукоять",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025248"
+    },
+    {
+      "asset": "EX004",
+      "defect": "DD-00015818",
+      "raised": "2026-10-28",
+      "system": "EX004.CH.BOO (Boom / Стрела)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "монтаж уплотнительных шайб пальцев рама – гидроцилиндры.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025249"
+    },
+    {
       "asset": "DZ021",
       "defect": "DD-00015821",
       "raised": "2026-10-28",
@@ -44165,32 +44256,6 @@ window.CM_WO_DATA = {
       "system": "EX005.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "замена правых опорных катков №3 и №7.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "EX004",
-      "defect": "DD-00015817",
-      "raised": "2026-10-28",
-      "system": "EX004.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "монтаж уплотнительных шайб пальца стрела-рукоять",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "EX004",
-      "defect": "DD-00015818",
-      "raised": "2026-10-28",
-      "system": "EX004.CH.BOO (Boom / Стрела)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "монтаж уплотнительных шайб пальцев рама – гидроцилиндры.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -45771,6 +45836,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024797"
     },
     {
+      "asset": "TK068",
+      "defect": "DD-00015726",
+      "raised": "2026-10-26",
+      "system": "TRUCK, WATER KAMAZ UST 5453K2, TK068 ENGINE OldNumber (UT068)",
+      "defectType": "1.15 Abnormal smoke / abnormal exhaust / Дымность / ненормальный выхлоп",
+      "descr": "замена ГБЦ 4-го цилиндра (давит масло в выхлопной коллектор)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025250"
+    },
+    {
       "asset": "DR011",
       "defect": "DD-00015722",
       "raised": "2026-10-26",
@@ -45781,19 +45859,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Vladimir Melnikov",
       "regBy": "Мельников Владимир Викторович",
-      "wo": null
-    },
-    {
-      "asset": "TK068",
-      "defect": "DD-00015726",
-      "raised": "2026-10-26",
-      "system": "TRUCK, WATER KAMAZ UST 5453K2, TK068 ENGINE OldNumber (UT068)",
-      "defectType": "1.15 Abnormal smoke / abnormal exhaust / Дымность / ненормальный выхлоп",
-      "descr": "замена ГБЦ 4-го цилиндра (давит масло в выхлопной коллектор)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
       "wo": null
     },
     {
@@ -48780,11 +48845,11 @@ window.CM_WO_DATA = {
       "system": "EX004.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "замена сапуна ДВС",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
+      "wo": "WO-025247"
     },
     {
       "asset": "EX004",
@@ -53948,6 +54013,19 @@ window.CM_WO_DATA = {
       "wo": "WO-020006"
     },
     {
+      "asset": "EX004",
+      "defect": "DD-00014873",
+      "raised": "2026-10-16",
+      "system": "EX004.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "каплевидная утечка с блока клапанов",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025246"
+    },
+    {
       "asset": "DZ021",
       "defect": "DD-00014886",
       "raised": "2026-10-16",
@@ -53967,19 +54045,6 @@ window.CM_WO_DATA = {
       "system": "LS039.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "замена топливных шлангов на подачу",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "EX004",
-      "defect": "DD-00014873",
-      "raised": "2026-10-16",
-      "system": "EX004.HS.CV (Control Valves / Гидрораспределители)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "каплевидная утечка с блока клапанов",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -54300,16 +54365,29 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV050",
+      "defect": "DD-00014699",
+      "raised": "2026-10-14",
+      "system": "LV050.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Зазор в шаровых пальцах.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025251"
+    },
+    {
+      "asset": "LV050",
       "defect": "DD-00014700",
       "raised": "2026-10-14",
       "system": "LV050.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Зазор в шарнирах рулевого управления.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
+      "wo": "WO-025252"
     },
     {
       "asset": "LV050",
@@ -54318,24 +54396,11 @@ window.CM_WO_DATA = {
       "system": "LV050.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка топлива",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV050",
-      "defect": "DD-00014699",
-      "raised": "2026-10-14",
-      "system": "LV050.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Зазор в шаровых пальцах.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
+      "wo": "WO-025253"
     },
     {
       "asset": "EX006",
@@ -55287,19 +55352,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024293"
     },
     {
-      "asset": "TK162",
-      "defect": "DD-00014083",
-      "raised": "2026-10-05",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с РК",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "LV158",
       "defect": "DD-00014121",
       "raised": "2026-10-05",
@@ -55544,6 +55596,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK162",
+      "defect": "DD-00014083",
+      "raised": "2026-10-05",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK162 TRANSMISSION OldNumber (UT162)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с РК",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
@@ -57159,19 +57224,6 @@ window.CM_WO_DATA = {
       "wo": "WO-016431"
     },
     {
-      "asset": "DZ012",
-      "defect": "DD-00012127",
-      "raised": "2026-09-05",
-      "system": "DZ012.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Утечка масла с клапанных крышек ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023651"
-    },
-    {
       "asset": "TK172",
       "defect": "DD-00012135",
       "raised": "2026-09-05",
@@ -57679,6 +57731,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "BS005",
       "defect": "DD-00011312",
       "raised": "2026-08-21",
@@ -57767,19 +57832,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58275,19 +58327,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": "WO-023645"
-    },
-    {
-      "asset": "DZ012",
-      "defect": "DD-00010840",
-      "raised": "2026-08-14",
-      "system": "DZ012.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Чрезмерный люфт в шарнирном соединении тяги влючения реверса",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-023652"
     },
     {
       "asset": "TK096",
@@ -59083,8 +59122,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59096,8 +59135,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
