@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T06:33:16+00:00",
+  "generated": "2026-12-17T06:49:16+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -444,13 +444,13 @@ window.CM_WO_DATA = {
     "regBy": "Contact person initiator WR"
   },
   "cmDateFrom": {
-    "raised": 242,
+    "raised": 243,
     "detected": 0,
     "planStart": 0
   },
   "cmCauseFrom": {
     "wo": 156,
-    "wr": 86,
+    "wr": 87,
     "cert": 0,
     "none": 0
   },
@@ -463,6 +463,32 @@ window.CM_WO_DATA = {
     "Bekzhan"
   ],
   "cmWorkOrders": [
+    {
+      "date": "2026-12-17",
+      "dateFrom": "raised",
+      "raised": "2026-12-17",
+      "detected": "2026-12-17",
+      "planStart": null,
+      "closed": null,
+      "asset": "TK118",
+      "defect": "DD-00018836",
+      "requestNo": "DD-00018836",
+      "eqType": "TRUCK, ARTICULATED",
+      "system": "TK118.DRS.FD (Final Drives / Конечные передачи)",
+      "priority": "P4 Planned (Repair)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "cause": "Поврежден прокладки",
+      "causeFrom": "wr",
+      "descr": "Течь масла соединительной муфты под двигателем правой стороны",
+      "status": "Registered",
+      "by": "Slam",
+      "byFull": "Slam Taganov",
+      "regBy": "Таганов Слам Джумамуратович",
+      "raisedBy": "ГДК Баимская",
+      "woNumber": null,
+      "maintType": null,
+      "planned": false
+    },
     {
       "date": "2026-12-16",
       "dateFrom": "raised",
@@ -7174,6 +7200,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025319"
     },
     {
+      "asset": "GE109",
+      "defect": "DD-00018837",
+      "raised": "2026-12-17",
+      "system": "GE109.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика топливной системы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025320"
+    },
+    {
       "asset": "LV060",
       "defect": "DD-00018824",
       "raised": "2026-12-17",
@@ -10521,7 +10560,7 @@ window.CM_WO_DATA = {
       "system": "CD006.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
       "descr": "ДВС не набирает рабочую температуру. Диагностика, термостат замена. РВД на гидромотор вибровальца порыв. Доливка ДВС, гидравлики",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -112358,8 +112397,8 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-12-16",
       "planStartDt": "2026-12-16T00:00:00",
