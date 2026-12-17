@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T21:43:16+00:00",
+  "generated": "2026-12-17T21:58:09+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -4413,12 +4413,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-12",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-12"
     },
     {
       "wo": "WO-023888",
@@ -4647,11 +4647,11 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-11",
-      "status": "Elimination scheduled",
+      "status": "In progress",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
+      "pmStatus": "inprogress",
       "completed": ""
     },
     {
@@ -5079,12 +5079,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-09",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-09"
     },
     {
       "wo": "WO-023795",
@@ -31007,6 +31007,14 @@
       "x": "Замена заднего сальника коленвала ходового ДВС"
     },
     {
+      "d": "DD-00018875",
+      "u": "GR005",
+      "s": "GR005.DRS.FD (Final Drives / Конечные передачи)",
+      "p": "P4",
+      "r": "2026-12-18",
+      "x": "Требуется замена редуктора 222-18-02000 ETR WR2027"
+    },
+    {
       "d": "DD-00018866",
       "u": "TK115",
       "s": "TK115.DRS.AXL (Axles / Мосты)",
@@ -33599,14 +33607,6 @@
       "x": "Неисправность поворотников."
     },
     {
-      "d": "DD-00017877",
-      "u": "GR005",
-      "s": "GR005.DRS.FD (Final Drives / Конечные передачи)",
-      "p": "P4",
-      "r": "2026-12-02",
-      "x": "Ремонт тандема (замена чулка)"
-    },
-    {
       "d": "DD-00017883",
       "u": "TK153",
       "s": "TK153.CH.SU (Suspension / Подвеска)",
@@ -33677,6 +33677,14 @@
       "p": "P4",
       "r": "2026-12-02",
       "x": "Передний правый привод посторонний шум. Утечка сальника с правого привода"
+    },
+    {
+      "d": "DD-00017877",
+      "u": "GR005",
+      "s": "GR005.DRS.FD (Final Drives / Конечные передачи)",
+      "p": "P4",
+      "r": "2026-12-02",
+      "x": "Ремонт тандема (замена чулка)"
     },
     {
       "d": "DD-00017856",

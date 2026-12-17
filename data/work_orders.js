@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T21:43:16+00:00",
+  "generated": "2026-12-17T21:58:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6898,6 +6898,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "GR005",
+      "defect": "DD-00018875",
+      "raised": "2026-12-18",
+      "system": "GR005.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Требуется замена редуктора 222-18-02000 ETR WR2027",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
       "wo": null
     },
     {
@@ -19355,19 +19368,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023878"
     },
     {
-      "asset": "GR005",
-      "defect": "DD-00017877",
-      "raised": "2026-12-02",
-      "system": "GR005.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт тандема (замена чулка)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023889"
-    },
-    {
       "asset": "TK036",
       "defect": "DD-00017871",
       "raised": "2026-12-02",
@@ -19717,6 +19717,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025303"
+    },
+    {
+      "asset": "GR005",
+      "defect": "DD-00017877",
+      "raised": "2026-12-02",
+      "system": "GR005.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт тандема (замена чулка)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023889"
     },
     {
       "asset": "GE097",
@@ -132345,15 +132358,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-09",
       "planStartDt": "2026-12-09T00:00:00",
       "planEnd": "2026-12-09",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-09",
+      "actualStartDt": "2026-12-09T19:00:00",
+      "actualEnd": "2026-12-09"
     },
     {
       "equip": "GE111",
@@ -132706,15 +132719,15 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "PCNF",
+      "cmmsStatus": "In progress",
+      "open": false,
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-11",
+      "actualStartDt": "2026-12-11T19:00:00",
+      "actualEnd": "2026-12-12"
     },
     {
       "equip": "GE111",
@@ -148041,15 +148054,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-12",
       "planStartDt": "2026-12-12T00:00:00",
       "planEnd": "2026-12-12",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-12",
+      "actualStartDt": "2026-12-12T13:00:00",
+      "actualEnd": "2026-12-12"
     },
     {
       "equip": "LS021",
