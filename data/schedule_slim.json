@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T05:47:26+00:00",
+  "generated": "2026-12-17T06:13:59+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -70,19 +70,6 @@
           "UC"
         ],
         "plan": "2026-12-30",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "DZ011": [
-      {
-        "wo": "WO-023829",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP",
-          "UC"
-        ],
-        "plan": "2026-12-15",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -624,16 +611,6 @@
     ],
     "TK107": [
       {
-        "wo": "WO-023856",
-        "hours": 1000,
-        "types": [
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-16",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-024705",
         "hours": 250,
         "types": [
@@ -687,15 +664,6 @@
       }
     ],
     "TK111": [
-      {
-        "wo": "WO-023849",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-17",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-024723",
         "hours": 1000,
@@ -1107,15 +1075,6 @@
       }
     ],
     "TK161": [
-      {
-        "wo": "WO-023785",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-16",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-024975",
         "hours": 10000,
@@ -2987,24 +2946,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023797",
-      "equip": "GR009",
-      "cls": "GRD",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-19",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-19",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023792",
       "equip": "LD001",
       "cls": "LDR",
@@ -3311,24 +3252,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-022127",
-      "equip": "GR008",
-      "cls": "GRD",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-17",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-17",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024531",
       "equip": "LS041",
       "cls": "GEN",
@@ -3393,12 +3316,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-17",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-17"
     },
     {
       "wo": "WO-023858",
@@ -3527,24 +3450,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023809",
-      "equip": "EX011",
-      "cls": "EXC",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-16",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-16",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024530",
       "equip": "GE020",
       "cls": "GEN",
@@ -3581,6 +3486,42 @@
       "completed": ""
     },
     {
+      "wo": "WO-022127",
+      "equip": "GR008",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-16",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-16",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-17"
+    },
+    {
+      "wo": "WO-023797",
+      "equip": "GR009",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-16",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-16",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-17"
+    },
+    {
       "wo": "WO-023831",
       "equip": "LD006",
       "cls": "LDR",
@@ -3591,12 +3532,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-16",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-16"
     },
     {
       "wo": "WO-024523",
@@ -3645,12 +3586,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-16",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-16"
     },
     {
       "wo": "WO-023843",
@@ -3681,12 +3622,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-16",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-16"
     },
     {
       "wo": "WO-024504",
@@ -3753,12 +3694,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-15",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-15"
     },
     {
       "wo": "WO-024526",
@@ -11699,14 +11640,6 @@
       "x": "Замена РВД"
     },
     {
-      "d": "DD-00018751",
-      "u": "TK060",
-      "s": "TK060.BS.RCH (Brake Chambers / Тормозные камеры)",
-      "p": "P2",
-      "r": "2026-12-16",
-      "x": "Замена энергоаккумулятора"
-    },
-    {
       "d": "DD-00018779",
       "u": "LD007",
       "s": "LD007.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -11971,14 +11904,6 @@
       "x": "не работает автономный отопитель салона"
     },
     {
-      "d": "DD-00018734",
-      "u": "EX003",
-      "s": "EX003.CH.BUC (Bucket / Ковш)",
-      "p": "P2",
-      "r": "2026-12-16",
-      "x": "Монтаж коронки ковша"
-    },
-    {
       "d": "DD-00018796",
       "u": "EX003",
       "s": "EX003.CH.BUC (Bucket / Ковш)",
@@ -12057,6 +11982,22 @@
       "p": "P2",
       "r": "2026-12-16",
       "x": "Утечка топлива из под фильтра"
+    },
+    {
+      "d": "DD-00018751",
+      "u": "TK060",
+      "s": "TK060.BS.RCH (Brake Chambers / Тормозные камеры)",
+      "p": "P2",
+      "r": "2026-12-16",
+      "x": "Замена энергоаккумулятора"
+    },
+    {
+      "d": "DD-00018734",
+      "u": "EX003",
+      "s": "EX003.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-16",
+      "x": "Монтаж коронки ковша"
     },
     {
       "d": "DD-00018757",
@@ -12283,20 +12224,20 @@
       "x": "Плохой контакт в цепи запуска главного конвейера"
     },
     {
-      "d": "DD-00018692",
-      "u": "CD006",
-      "s": "CD006.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-12-15",
-      "x": "Замена РВД гидросистемы"
-    },
-    {
       "d": "DD-00018669",
       "u": "EX019",
       "s": "EX019.CH.BUC (Bucket / Ковш)",
       "p": "P2",
       "r": "2026-12-15",
       "x": "Ремонт ковша с заменой изношеных элементов"
+    },
+    {
+      "d": "DD-00018692",
+      "u": "CD006",
+      "s": "CD006.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-15",
+      "x": "Замена РВД гидросистемы"
     },
     {
       "d": "DD-00018670",
@@ -12433,14 +12374,6 @@
       "p": "P2",
       "r": "2026-12-14",
       "x": "Замена энергоаккумулятора заднего моста"
-    },
-    {
-      "d": "DD-00018632",
-      "u": "BS014",
-      "s": "BS014.CH.STR (Superstructure / Надстройка)",
-      "p": "P2",
-      "r": "2026-12-14",
-      "x": "замена ремней безопасности замена в кунге"
     },
     {
       "d": "DD-00018645",
@@ -12739,6 +12672,14 @@
       "x": "Полуось задняя L вышла с посадочного места, разрушение привода"
     },
     {
+      "d": "DD-00018632",
+      "u": "BS014",
+      "s": "BS014.CH.STR (Superstructure / Надстройка)",
+      "p": "P2",
+      "r": "2026-12-14",
+      "x": "замена ремней безопасности замена в кунге"
+    },
+    {
       "d": "DD-00018625",
       "u": "CN023",
       "s": "CN023.ELS.WH (Wiring Harness / Жгут проводов)",
@@ -12769,14 +12710,6 @@
       "p": "P2",
       "r": "2026-12-13",
       "x": "Замена рулевого механизма"
-    },
-    {
-      "d": "DD-00018655",
-      "u": "CD006",
-      "s": "CD006.DRS.ENG (Engine / Двигатель)",
-      "p": "P2",
-      "r": "2026-12-13",
-      "x": "ДВС не набирает рабочую температуру. Диагностика, термостат замена. РВД на гидро"
     },
     {
       "d": "DD-00018596",
@@ -13187,6 +13120,14 @@
       "x": "Отопитель основной отказ"
     },
     {
+      "d": "DD-00018655",
+      "u": "CD006",
+      "s": "CD006.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-13",
+      "x": "ДВС не набирает рабочую температуру. Диагностика, термостат замена. РВД на гидро"
+    },
+    {
       "d": "DD-00018551",
       "u": "LD003",
       "s": "LD003.DRS.TRA (Transmission / Трансмиссия)",
@@ -13539,20 +13480,20 @@
       "x": "РВД рукояти утечка, изготовление замена"
     },
     {
-      "d": "DD-00018506",
-      "u": "SN001",
-      "s": "SN001.CONV.BEL (Conveyor Belt / Конвейерная лента)",
-      "p": "P2",
-      "r": "2026-12-12",
-      "x": "порыв ленты питателя"
-    },
-    {
       "d": "DD-00018698",
       "u": "CN020",
       "s": "CN020.DRS.ENG (Engine / Двигатель)",
       "p": "P2",
       "r": "2026-12-12",
       "x": "ДВС диагностика (ошибка Е 14031, А 4044)"
+    },
+    {
+      "d": "DD-00018506",
+      "u": "SN001",
+      "s": "SN001.CONV.BEL (Conveyor Belt / Конвейерная лента)",
+      "p": "P2",
+      "r": "2026-12-12",
+      "x": "порыв ленты питателя"
     },
     {
       "d": "DD-00018478",
@@ -30883,6 +30824,14 @@
       "x": "Устранение утечки воздуха, замена осушителя"
     },
     {
+      "d": "DD-00018834",
+      "u": "EX001",
+      "s": "EX001.CH.BUC (Bucket / Ковш)",
+      "p": "P4",
+      "r": "2026-12-17",
+      "x": "Требуется ремонт с заменой изношенных элементов"
+    },
+    {
       "d": "DD-00018824",
       "u": "LV060",
       "s": "LV060.DRS.AXL (Axles / Мосты)",
@@ -30905,6 +30854,14 @@
       "p": "P4",
       "r": "2026-12-17",
       "x": "Замена правой шаровой опоры"
+    },
+    {
+      "d": "DD-00018835",
+      "u": "LV052",
+      "s": "LV052.DRS.TRA (Transmission / Трансмиссия)",
+      "p": "P4",
+      "r": "2026-12-17",
+      "x": "Неисправно сцепление."
     },
     {
       "d": "DD-00018810",
@@ -30937,14 +30894,6 @@
       "p": "P4",
       "r": "2026-12-17",
       "x": "Требуется замена хомутов крепления воздушных патрубков"
-    },
-    {
-      "d": "DD-00018834",
-      "u": "EX001",
-      "s": "EX001.CH.BUC (Bucket / Ковш)",
-      "p": "P4",
-      "r": "2026-12-17",
-      "x": "Требуется ремонт с заменой изношенных элементов"
     },
     {
       "d": "DD-00018812",
