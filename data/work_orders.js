@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T15:32:54+00:00",
+  "generated": "2026-12-17T16:27:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6823,6 +6823,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025337"
     },
     {
+      "asset": "DZ012",
+      "defect": "DD-00018858",
+      "raised": "2026-12-18",
+      "system": "DZ012.CH.BL (Blade / Отвал)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Защита перекоса отвала сварочные работы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025339"
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00018853",
       "raised": "2026-12-18",
@@ -7445,6 +7458,32 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-025334"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00018859",
+      "raised": "2026-12-17",
+      "system": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД гидроцилиндра ковша порыв (низкие температуры)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025340"
+    },
+    {
+      "asset": "TK003",
+      "defect": "DD-00018860",
+      "raised": "2026-12-17",
+      "system": "TK003.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Пневмосистема. Утечка воздуха с пневмокамеры тормозной",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025341"
     },
     {
       "asset": "PU009",
