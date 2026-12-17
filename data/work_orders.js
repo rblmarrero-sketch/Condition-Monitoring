@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T04:58:34+00:00",
+  "generated": "2026-12-17T05:14:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6758,6 +6758,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "TK088",
+      "defect": "DD-00018830",
+      "raised": "2026-12-17",
+      "system": "TK088.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Диагностика ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025279"
+    },
+    {
       "asset": "DZ004",
       "defect": "DD-00018787",
       "raised": "2026-12-17",
@@ -7055,19 +7068,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-025261"
-    },
-    {
-      "asset": "TK088",
-      "defect": "DD-00018830",
-      "raised": "2026-12-17",
-      "system": "TK088.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Диагностика ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025279"
     },
     {
       "asset": "TK061",
@@ -7947,7 +7947,7 @@ window.CM_WO_DATA = {
       "system": "TK047.BS (Braking System / Тормозная система)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Устранение утечки воздуха",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -12985,6 +12985,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024591"
     },
     {
+      "asset": "EX020",
+      "defect": "DD-00018547",
+      "raised": "2026-12-10",
+      "system": "EX020.DRS.CS (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Радиатор охлаждения ДВС утечка с нижней ванны",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025304"
+    },
+    {
       "asset": "BSL001",
       "defect": "DD-00018335",
       "raised": "2026-12-10",
@@ -13099,19 +13112,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "EX020",
-      "defect": "DD-00018547",
-      "raised": "2026-12-10",
-      "system": "EX020.DRS.CS (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Радиатор охлаждения ДВС утечка с нижней ванны",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -16105,6 +16105,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024232"
     },
     {
+      "asset": "BS009",
+      "defect": "DD-00018128",
+      "raised": "2026-12-06",
+      "system": "BS009.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь антифриза.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025309"
+    },
+    {
       "asset": "LV133",
       "defect": "DD-00018083",
       "raised": "2026-12-06",
@@ -16141,19 +16154,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "BS009",
-      "defect": "DD-00018128",
-      "raised": "2026-12-06",
-      "system": "BS009.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь антифриза.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -24906,6 +24906,58 @@ window.CM_WO_DATA = {
       "wo": "WO-024429"
     },
     {
+      "asset": "BS009",
+      "defect": "DD-00017411",
+      "raised": "2026-11-24",
+      "system": "BS009.OC.HE (Heating / Отопление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Промывка (замена) радиатора отопителя (дует холодным)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025305"
+    },
+    {
+      "asset": "BS009",
+      "defect": "DD-00017413",
+      "raised": "2026-11-24",
+      "system": "BS009.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена шланга на расширительный бачок (трещины)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025306"
+    },
+    {
+      "asset": "BS009",
+      "defect": "DD-00017415",
+      "raised": "2026-11-24",
+      "system": "BS009.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка с помпы ОЖ",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025307"
+    },
+    {
+      "asset": "BS009",
+      "defect": "DD-00017416",
+      "raised": "2026-11-24",
+      "system": "BS009.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Диагностика рулевых тяг",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025308"
+    },
+    {
       "asset": "GE106",
       "defect": "DD-00017427",
       "raised": "2026-11-24",
@@ -24955,58 +25007,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "BS009",
-      "defect": "DD-00017416",
-      "raised": "2026-11-24",
-      "system": "BS009.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Диагностика рулевых тяг",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "BS009",
-      "defect": "DD-00017411",
-      "raised": "2026-11-24",
-      "system": "BS009.OC.HE (Heating / Отопление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Промывка (замена) радиатора отопителя (дует холодным)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "BS009",
-      "defect": "DD-00017413",
-      "raised": "2026-11-24",
-      "system": "BS009.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена шланга на расширительный бачок (трещины)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "BS009",
-      "defect": "DD-00017415",
-      "raised": "2026-11-24",
-      "system": "BS009.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка с помпы ОЖ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
       "wo": null
     },
     {
@@ -28000,6 +28000,45 @@ window.CM_WO_DATA = {
       "wo": "WO-023201"
     },
     {
+      "asset": "TK075",
+      "defect": "DD-00017154",
+      "raised": "2026-11-19",
+      "system": "TK075.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "LINCOLN происходит выдавливание смазки (слева в районе кабины)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025311"
+    },
+    {
+      "asset": "TK075",
+      "defect": "DD-00017156",
+      "raised": "2026-11-19",
+      "system": "TK075.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Воздуховод на ТКР-подсос воздуха",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025312"
+    },
+    {
+      "asset": "TK075",
+      "defect": "DD-00017157",
+      "raised": "2026-11-19",
+      "system": "TK075.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Хождение мостов по диагонали друг относительно друга",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025313"
+    },
+    {
       "asset": "TK096",
       "defect": "DD-00017153",
       "raised": "2026-11-19",
@@ -28049,45 +28088,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
-      "wo": null
-    },
-    {
-      "asset": "TK075",
-      "defect": "DD-00017156",
-      "raised": "2026-11-19",
-      "system": "TK075.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Воздуховод на ТКР-подсос воздуха",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK075",
-      "defect": "DD-00017157",
-      "raised": "2026-11-19",
-      "system": "TK075.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Хождение мостов по диагонали друг относительно друга",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK075",
-      "defect": "DD-00017154",
-      "raised": "2026-11-19",
-      "system": "TK075.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "LINCOLN происходит выдавливание смазки (слева в районе кабины)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
       "wo": null
     },
     {
@@ -55456,6 +55456,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025270"
     },
     {
+      "asset": "TK075",
+      "defect": "DD-00014082",
+      "raised": "2026-10-05",
+      "system": "TK075.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Запотевание крышки клапанов ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025310"
+    },
+    {
       "asset": "LV158",
       "defect": "DD-00014121",
       "raised": "2026-10-05",
@@ -55735,19 +55748,6 @@ window.CM_WO_DATA = {
       "system": "BS007.DRS.AXL (Axles / Мосты)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Запотевание сальника хвостовика заднего моста",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "TK075",
-      "defect": "DD-00014082",
-      "raised": "2026-10-05",
-      "system": "TK075.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Запотевание крышки клапанов ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
