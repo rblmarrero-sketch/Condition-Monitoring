@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T13:02:52+00:00",
+  "generated": "2026-12-17T13:17:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7044,19 +7044,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025244"
     },
     {
-      "asset": "CN015",
-      "defect": "DD-00018813",
-      "raised": "2026-12-17",
-      "system": "CN015.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
-      "descr": "обрыв ременного привода",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-025239"
-    },
-    {
       "asset": "TK088",
       "defect": "DD-00018817",
       "raised": "2026-12-17",
@@ -7081,6 +7068,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Andrey Taran",
       "wo": "WO-025242"
+    },
+    {
+      "asset": "CN015",
+      "defect": "DD-00018813",
+      "raised": "2026-12-17",
+      "system": "CN015.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "обрыв ременного привода",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025239"
     },
     {
       "asset": "TK117",
