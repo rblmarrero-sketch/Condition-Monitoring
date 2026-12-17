@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T05:29:42+00:00",
+  "generated": "2026-12-17T05:44:10+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7252,6 +7252,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX001",
+      "defect": "DD-00018834",
+      "raised": "2026-12-17",
+      "system": "EX001.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Требуется ремонт с заменой изношенных элементов",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "TK032",
       "defect": "DD-00018812",
       "raised": "2026-12-17",
@@ -7421,32 +7434,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025069"
     },
     {
-      "asset": "TK091",
-      "defect": "DD-00018736",
-      "raised": "2026-12-16",
-      "system": "TK091.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка топлива из под фильтра",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025097"
-    },
-    {
-      "asset": "EX008",
-      "defect": "DD-00018723",
-      "raised": "2026-12-16",
-      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
-      "descr": "РВД ковша утечка, изготовление и замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025068"
-    },
-    {
       "asset": "CD003",
       "defect": "DD-00018699",
       "raised": "2026-12-16",
@@ -7471,19 +7458,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025070"
-    },
-    {
-      "asset": "TK038",
-      "defect": "DD-00018774",
-      "raised": "2026-12-16",
-      "system": "TK038.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
-      "descr": "Устранение утечки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025139"
     },
     {
       "asset": "TK112",
@@ -8155,7 +8129,7 @@ window.CM_WO_DATA = {
       "system": "PU009.ELS.ALT (Alternator / Генератор)",
       "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
       "descr": "Замена ремня генератора",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -8227,17 +8201,56 @@ window.CM_WO_DATA = {
       "wo": "WO-025294"
     },
     {
+      "asset": "TK038",
+      "defect": "DD-00018774",
+      "raised": "2026-12-16",
+      "system": "TK038.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Устранение утечки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025139"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00018723",
+      "raised": "2026-12-16",
+      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "РВД ковша утечка, изготовление и замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025068"
+    },
+    {
       "asset": "LV072",
       "defect": "DD-00018747",
       "raised": "2026-12-16",
       "system": "LV072.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
       "descr": "Автомобиль не запускается. Заморожен.",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
-      "wo": null
+      "wo": "WO-025318"
+    },
+    {
+      "asset": "TK091",
+      "defect": "DD-00018736",
+      "raised": "2026-12-16",
+      "system": "TK091.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива из под фильтра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025097"
     },
     {
       "asset": "CD003",
@@ -8459,19 +8472,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024929"
-    },
-    {
-      "asset": "EX007",
-      "defect": "DD-00018683",
-      "raised": "2026-12-15",
-      "system": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024962"
     },
     {
       "asset": "TK032",
@@ -8940,6 +8940,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025004"
+    },
+    {
+      "asset": "EX007",
+      "defect": "DD-00018683",
+      "raised": "2026-12-15",
+      "system": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024962"
     },
     {
       "asset": "LV073",
@@ -24074,6 +24087,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025266"
     },
     {
+      "asset": "LV062",
+      "defect": "DD-00017474",
+      "raised": "2026-11-25",
+      "system": "LV062.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Установка светодиодной балки",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025317"
+    },
+    {
       "asset": "LV067",
       "defect": "DD-00017462",
       "raised": "2026-11-25",
@@ -24106,19 +24132,6 @@ window.CM_WO_DATA = {
       "system": "LV067.DRS.AXL (Axles / Мосты)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Сорвана резьба на шпильке левого колеса (замена)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "LV062",
-      "defect": "DD-00017474",
-      "raised": "2026-11-25",
-      "system": "LV062.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Установка светодиодной балки",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -55469,6 +55482,45 @@ window.CM_WO_DATA = {
       "wo": "WO-025310"
     },
     {
+      "asset": "LV013",
+      "defect": "DD-00014116",
+      "raised": "2026-10-05",
+      "system": "LV013.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется замена правой рулевой тяги",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025314"
+    },
+    {
+      "asset": "LV013",
+      "defect": "DD-00014117",
+      "raised": "2026-10-05",
+      "system": "LV013.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Требуется замена ремня привода генератора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025315"
+    },
+    {
+      "asset": "LV062",
+      "defect": "DD-00014104",
+      "raised": "2026-10-05",
+      "system": "LV062.BS (Braking System / Тормозная система)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025316"
+    },
+    {
       "asset": "LV158",
       "defect": "DD-00014121",
       "raised": "2026-10-05",
@@ -55573,19 +55625,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV062",
-      "defect": "DD-00014104",
-      "raised": "2026-10-05",
-      "system": "LV062.BS (Braking System / Тормозная система)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "LV038",
       "defect": "DD-00014105",
       "raised": "2026-10-05",
@@ -55631,32 +55670,6 @@ window.CM_WO_DATA = {
       "system": "LV014.OC (Operator Cab / Кабина оператора)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Сломан передний бампер, сломана решетка радиатора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "LV013",
-      "defect": "DD-00014116",
-      "raised": "2026-10-05",
-      "system": "LV013.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется замена правой рулевой тяги",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "LV013",
-      "defect": "DD-00014117",
-      "raised": "2026-10-05",
-      "system": "LV013.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
-      "descr": "Требуется замена ремня привода генератора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -102244,7 +102257,7 @@ window.CM_WO_DATA = {
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-15",
-      "planStartDt": "2026-12-15T00:00:00",
+      "planStartDt": "2026-12-15T07:00:00",
       "planEnd": "2026-12-15",
       "actualStart": null,
       "actualStartDt": null,
@@ -104139,15 +104152,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-15",
-      "planStartDt": "2026-12-15T09:00:00",
-      "planEnd": "2026-12-15",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-11",
+      "planStartDt": "2026-12-11T09:00:00",
+      "planEnd": "2026-12-11",
+      "actualStart": "2026-12-11",
+      "actualStartDt": "2026-12-11T01:00:00",
+      "actualEnd": "2026-12-11"
     },
     {
       "equip": "DZ022",
