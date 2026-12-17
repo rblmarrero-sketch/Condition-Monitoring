@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T17:17:46+00:00",
+  "generated": "2026-12-17T17:32:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6829,7 +6829,7 @@ window.CM_WO_DATA = {
       "system": "DZ012.CH.BL (Blade / Отвал)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Защита перекоса отвала сварочные работы",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -6847,6 +6847,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025343"
+    },
+    {
+      "asset": "DZ007",
+      "defect": "DD-00018864",
+      "raised": "2026-12-18",
+      "system": "DZ007.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Залом болта опорного катка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025345"
     },
     {
       "asset": "DR009",
@@ -7434,19 +7447,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025333"
     },
     {
-      "asset": "EX019",
-      "defect": "DD-00018845",
-      "raised": "2026-12-17",
-      "system": "EX019.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Нет запуска,полная блокировка",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
-      "wo": "WO-025328"
-    },
-    {
       "asset": "EX006",
       "defect": "DD-00018857",
       "raised": "2026-12-17",
@@ -7486,6 +7486,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025340"
     },
     {
+      "asset": "EX019",
+      "defect": "DD-00018845",
+      "raised": "2026-12-17",
+      "system": "EX019.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска,полная блокировка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-025328"
+    },
+    {
       "asset": "TK003",
       "defect": "DD-00018860",
       "raised": "2026-12-17",
@@ -7510,6 +7523,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025342"
+    },
+    {
+      "asset": "TK034",
+      "defect": "DD-00018863",
+      "raised": "2026-12-17",
+      "system": "TK034.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Стояночный тормоз неисправен, утечка воздуха (низкая температура)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025344"
     },
     {
       "asset": "PU009",
@@ -7850,6 +7876,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025056"
     },
     {
+      "asset": "DZ018",
+      "defect": "DD-00018757",
+      "raised": "2026-12-16",
+      "system": "DZ018.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025121"
+    },
+    {
       "asset": "EX015",
       "defect": "DD-00018785",
       "raised": "2026-12-16",
@@ -7999,7 +8038,7 @@ window.CM_WO_DATA = {
       "system": "Injectors / Форсунки",
       "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
       "descr": "Замена форсунки 6го цилиндра",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -8731,19 +8770,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ018",
-      "defect": "DD-00018757",
-      "raised": "2026-12-16",
-      "system": "DZ018.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "выдавило кольцо на гидробаке",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
