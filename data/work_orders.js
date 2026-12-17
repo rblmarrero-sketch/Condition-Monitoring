@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T07:38:38+00:00",
+  "generated": "2026-12-17T07:57:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -10359,19 +10359,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024860"
     },
     {
-      "asset": "CR006",
-      "defect": "DD-00018587",
-      "raised": "2026-12-13",
-      "system": "CR006.HS.MP (Hydraulic Pumps / Гидронасосы)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Отсутствие давления гидравлической в гидравлической системе, посторонний звук в корпусе гидронасоса",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-024863"
-    },
-    {
       "asset": "BS009",
       "defect": "DD-00018579",
       "raised": "2026-12-13",
@@ -10565,6 +10552,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024932"
+    },
+    {
+      "asset": "CR006",
+      "defect": "DD-00018587",
+      "raised": "2026-12-13",
+      "system": "CR006.HS.MP (Hydraulic Pumps / Гидронасосы)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Отсутствие давления гидравлической в гидравлической системе, посторонний звук в корпусе гидронасоса",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024863"
     },
     {
       "asset": "LV034",
