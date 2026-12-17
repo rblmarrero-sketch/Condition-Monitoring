@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T08:58:03+00:00",
+  "generated": "2026-12-17T09:12:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7226,6 +7226,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025321"
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00018840",
+      "raised": "2026-12-17",
+      "system": "CR004.CONV (Conveyors / Конвейеры)",
+      "defectType": "8.01 Conveyor belt cut / tear / Порез / разрыв конвейерной ленты",
+      "descr": "Предельный износ ленты питающего конвейера, продольный разрез",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025322"
+    },
+    {
+      "asset": "TK107",
+      "defect": "DD-00018839",
+      "raised": "2026-12-17",
+      "system": "TK107.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Заклинивание генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025323"
+    },
+    {
       "asset": "LV060",
       "defect": "DD-00018824",
       "raised": "2026-12-17",
@@ -13649,19 +13675,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR004",
-      "defect": "DD-00018289",
-      "raised": "2026-12-09",
-      "system": "CR004.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Подтеки 2-x гидроцилиндров разгрузки чаши камеры дробления",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-024417"
-    },
-    {
-      "asset": "CR004",
       "defect": "DD-00018292",
       "raised": "2026-12-09",
       "system": "CR004.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
@@ -13672,19 +13685,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-024420"
-    },
-    {
-      "asset": "CR004",
-      "defect": "DD-00018293",
-      "raised": "2026-12-09",
-      "system": "CR004.FEED.FDR (Feeder / Питатель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ корпуса приемного бункера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-024421"
     },
     {
       "asset": "GR016",
@@ -13984,6 +13984,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024438"
+    },
+    {
+      "asset": "CR004",
+      "defect": "DD-00018289",
+      "raised": "2026-12-09",
+      "system": "CR004.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Подтеки 2-x гидроцилиндров разгрузки чаши камеры дробления",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024417"
+    },
+    {
+      "asset": "CR004",
+      "defect": "DD-00018293",
+      "raised": "2026-12-09",
+      "system": "CR004.FEED.FDR (Feeder / Питатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ корпуса приемного бункера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-024421"
     },
     {
       "asset": "LV024",
@@ -57887,6 +57913,19 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -57988,19 +58027,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58681,19 +58707,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -58703,6 +58716,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
