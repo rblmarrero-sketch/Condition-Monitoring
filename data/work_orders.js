@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T13:37:49+00:00",
+  "generated": "2026-12-17T13:52:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6784,6 +6784,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "DR009",
+      "defect": "DD-00018853",
+      "raised": "2026-12-18",
+      "system": "DR009.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена заднего сальника коленвала ходового ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "TK088",
       "defect": "DD-00018830",
       "raised": "2026-12-17",
@@ -7356,6 +7369,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025333"
     },
     {
+      "asset": "EX019",
+      "defect": "DD-00018845",
+      "raised": "2026-12-17",
+      "system": "EX019.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска,полная блокировка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-025328"
+    },
+    {
       "asset": "PU009",
       "defect": "DD-00018852",
       "raised": "2026-12-17",
@@ -7479,19 +7505,6 @@ window.CM_WO_DATA = {
       "system": "EX020.ELS.PH (Preheater / Предпусковой подогреватель)",
       "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
       "descr": "Нет запуска, блокировка.",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
-      "wo": null
-    },
-    {
-      "asset": "EX019",
-      "defect": "DD-00018845",
-      "raised": "2026-12-17",
-      "system": "EX019.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Нет запуска,полная блокировка",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Vladimir Krulikovskiy",
@@ -59473,8 +59486,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59486,8 +59499,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
