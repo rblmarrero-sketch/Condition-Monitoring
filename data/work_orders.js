@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-17T16:47:48+00:00",
+  "generated": "2026-12-17T17:02:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6836,6 +6836,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025339"
     },
     {
+      "asset": "TK113",
+      "defect": "DD-00018862",
+      "raised": "2026-12-18",
+      "system": "TK113.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД тормозной системы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025343"
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00018853",
       "raised": "2026-12-18",
@@ -7484,6 +7497,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025341"
+    },
+    {
+      "asset": "TK027",
+      "defect": "DD-00018861",
+      "raised": "2026-12-17",
+      "system": "TK027.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "КПП отсутствует включение скоростей (низкая температура)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025342"
     },
     {
       "asset": "PU009",
