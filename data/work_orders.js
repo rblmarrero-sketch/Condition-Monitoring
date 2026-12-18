@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T20:18:00+00:00",
+  "generated": "2026-12-18T20:33:03+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6914,6 +6914,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025400"
     },
     {
+      "asset": "TK038",
+      "defect": "DD-00018939",
+      "raised": "2026-12-19",
+      "system": "TK038.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена крестовин карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025401"
+    },
+    {
       "asset": "DR010",
       "defect": "DD-00018937",
       "raised": "2026-12-19",
@@ -6946,6 +6959,19 @@ window.CM_WO_DATA = {
       "system": "DZ005.CH.BL (Blade / Отвал)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Требуется полная футеровка отвала",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX022",
+      "defect": "DD-00018940",
+      "raised": "2026-12-19",
+      "system": "EX022.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка лубриканта с линии смазки (ковш)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -105365,15 +105391,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-16",
       "planStartDt": "2026-12-16T07:00:00",
       "planEnd": "2026-12-16",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-16",
+      "actualStartDt": "2026-12-16T07:00:00",
+      "actualEnd": "2026-12-17"
     },
     {
       "equip": "EX002",
@@ -122187,15 +122213,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-16",
       "planStartDt": "2026-12-16T07:00:00",
       "planEnd": "2026-12-16",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-17",
+      "actualStartDt": "2026-12-17T01:00:00",
+      "actualEnd": "2026-12-17"
     },
     {
       "equip": "GE020",
@@ -132219,15 +132245,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-15",
       "planStartDt": "2026-12-15T07:00:00",
       "planEnd": "2026-12-15",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-16",
+      "actualStartDt": "2026-12-16T04:00:00",
+      "actualEnd": "2026-12-16"
     },
     {
       "equip": "GE109",

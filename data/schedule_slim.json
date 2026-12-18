@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T20:18:00+00:00",
+  "generated": "2026-12-18T20:33:03+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -109,18 +109,6 @@
           "UC"
         ],
         "plan": "2026-12-25",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "EX001": [
-      {
-        "wo": "WO-024522",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-12-16",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -3470,12 +3458,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-16",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-17"
     },
     {
       "wo": "WO-023809",
@@ -3506,12 +3494,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-16",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-17"
     },
     {
       "wo": "WO-023178",
@@ -3812,12 +3800,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-15",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-16"
     },
     {
       "wo": "WO-023793",
@@ -11398,6 +11386,14 @@
       "p": "P2",
       "r": "2026-12-19",
       "x": "Требуется замена РВД ковшевого ГЦ"
+    },
+    {
+      "d": "DD-00018939",
+      "u": "TK038",
+      "s": "TK038.DRS.TRA (Transmission / Трансмиссия)",
+      "p": "P2",
+      "r": "2026-12-19",
+      "x": "Замена крестовин карданного вала"
     },
     {
       "d": "DD-00018937",
@@ -30934,6 +30930,14 @@
       "p": "P4",
       "r": "2026-12-19",
       "x": "Требуется полная футеровка отвала"
+    },
+    {
+      "d": "DD-00018940",
+      "u": "EX022",
+      "s": "EX022.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "p": "P4",
+      "r": "2026-12-19",
+      "x": "Утечка лубриканта с линии смазки (ковш)"
     },
     {
       "d": "DD-00018929",
