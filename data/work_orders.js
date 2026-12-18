@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T13:22:49+00:00",
+  "generated": "2026-12-18T13:52:34+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -8896,7 +8896,7 @@ window.CM_WO_DATA = {
       "system": "LV151.ELS.RPS (Radio Power System / Система питания радиосвязи)",
       "defectType": "4.03 No power/voltage / Нет напряжения в сети",
       "descr": "Радиостанция монтаж",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -86573,9 +86573,9 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": "2026-12-13",
-      "actualStartDt": "2026-12-13T07:00:00",
-      "actualEnd": "2026-12-14"
+      "actualStart": "2026-12-11",
+      "actualStartDt": "2026-12-11T00:00:00",
+      "actualEnd": "2026-12-11"
     },
     {
       "equip": "CN015",
