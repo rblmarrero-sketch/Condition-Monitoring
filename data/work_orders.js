@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T04:39:43+00:00",
+  "generated": "2026-12-18T05:02:25+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7005,6 +7005,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025355"
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00018888",
+      "raised": "2026-12-18",
+      "system": "CR004.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт главного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025364"
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00018890",
+      "raised": "2026-12-18",
+      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь стрелового РВД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025365"
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00018853",
       "raised": "2026-12-18",
@@ -7044,32 +7070,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CR004",
-      "defect": "DD-00018888",
-      "raised": "2026-12-18",
-      "system": "CR004.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт главного конвейера",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
-      "asset": "EX011",
-      "defect": "DD-00018890",
-      "raised": "2026-12-18",
-      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь стрелового РВД",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK115",
       "defect": "DD-00018866",
       "raised": "2026-12-18",
@@ -7093,6 +7093,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK106",
+      "defect": "DD-00018891",
+      "raised": "2026-12-18",
+      "system": "TK106.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "2.15 Brittle fracture / embrittlement / Хрупкое разрушение / охрупчивание",
+      "descr": "Разрушение левого переднего карданного привода",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7232,7 +7245,7 @@ window.CM_WO_DATA = {
       "system": "BS015.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "отказ сцепления. разрушение диска.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
@@ -7486,19 +7499,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025293"
     },
     {
-      "asset": "CN020",
-      "defect": "DD-00018822",
-      "raised": "2026-12-17",
-      "system": "CN020.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки воздуха, замена осушителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025284"
-    },
-    {
       "asset": "LD001",
       "defect": "DD-00018831",
       "raised": "2026-12-17",
@@ -7510,6 +7510,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025285"
+    },
+    {
+      "asset": "CN020",
+      "defect": "DD-00018822",
+      "raised": "2026-12-17",
+      "system": "CN020.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки воздуха, замена осушителя",
+      "status": "In progress",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025284"
     },
     {
       "asset": "EX006",
@@ -7629,19 +7642,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025326"
     },
     {
-      "asset": "TK037",
-      "defect": "DD-00018844",
-      "raised": "2026-12-17",
-      "system": "TK037.OC (Operator Cab / Кабина оператора)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Пневмосистема. Утечка воздуха с подушки кабины",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025327"
-    },
-    {
       "asset": "EX019",
       "defect": "DD-00018846",
       "raised": "2026-12-17",
@@ -7705,6 +7705,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025333"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00018844",
+      "raised": "2026-12-17",
+      "system": "TK037.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Пневмосистема. Утечка воздуха с подушки кабины",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025327"
     },
     {
       "asset": "EX006",
@@ -9156,7 +9169,7 @@ window.CM_WO_DATA = {
       "system": "TK032.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Ремонт опоры КПП",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -83176,15 +83189,15 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-13",
+      "actualStartDt": "2026-12-13T19:00:00",
+      "actualEnd": "2026-12-14"
     },
     {
       "equip": "CD008",
