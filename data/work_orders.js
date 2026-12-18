@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T12:47:44+00:00",
+  "generated": "2026-12-18T13:07:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7200,19 +7200,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025380"
     },
     {
-      "asset": "CD008",
-      "defect": "DD-00018908",
-      "raised": "2026-12-18",
-      "system": "CD008.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Поиск и диагностика утечек РВД (низкая температура)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025379"
-    },
-    {
       "asset": "TK117",
       "defect": "DD-00018910",
       "raised": "2026-12-18",
@@ -7289,6 +7276,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025386"
+    },
+    {
+      "asset": "CD008",
+      "defect": "DD-00018908",
+      "raised": "2026-12-18",
+      "system": "CD008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Поиск и диагностика утечек РВД (низкая температура)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025379"
     },
     {
       "asset": "DR009",
