@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T01:42:58+00:00",
+  "generated": "2026-12-18T02:02:46+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -146,18 +146,6 @@
           "INSP"
         ],
         "plan": "2026-12-25",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "EX008": [
-      {
-        "wo": "WO-024013",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-12-12",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -436,19 +424,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "TK043": [
-      {
-        "wo": "WO-023892",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-13",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "TK044": [
       {
         "wo": "WO-024897",
@@ -457,20 +432,6 @@
           "MP"
         ],
         "plan": "2026-12-25",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK047": [
-      {
-        "wo": "WO-023890",
-        "hours": 2000,
-        "types": [
-          "FC",
-          "INSP",
-          "MP",
-          "TB"
-        ],
-        "plan": "2026-12-13",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -4165,30 +4126,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-13",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023890",
-      "equip": "TK047",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection / Magnetic Plug / Dump Body Liner",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-13",
-      "type": "2000 Hours service Planned",
-      "hours": 2000,
-      "plan": "2026-12-13",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-023854",
@@ -4345,12 +4288,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-12",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-023987",
@@ -4489,12 +4432,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-12",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-14"
     },
     {
       "wo": "WO-023997",
@@ -11341,6 +11284,14 @@
       "p": "P2",
       "r": "2026-12-18",
       "x": "Потеря мощности ДВС /Диагностика топливной системы"
+    },
+    {
+      "d": "DD-00018882",
+      "u": "TK085",
+      "s": "TK085.DRS.CLU (Clutch / Сцепление)",
+      "p": "P2",
+      "r": "2026-12-18",
+      "x": "Отказ сцепления замена главного цилиндра"
     },
     {
       "d": "DD-00018830",
