@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T14:42:57+00:00",
+  "generated": "2026-12-18T14:57:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6784,6 +6784,32 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "DZ008",
+      "defect": "DD-00018918",
+      "raised": "2026-12-19",
+      "system": "DZ008.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена маячка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025388"
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00018919",
+      "raised": "2026-12-19",
+      "system": "EX010.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Смазка РО, доливка гидравлики",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00018917",
       "raised": "2026-12-19",
@@ -12492,19 +12518,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV071",
-      "defect": "DD-00018518",
-      "raised": "2026-12-12",
-      "system": "LV071.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Ремонт ходовой (Шаровая опора нижняя R люфт, Амортизатор задний R износ)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV071",
       "defect": "DD-00018549",
       "raised": "2026-12-12",
       "system": "LV071.DRS.ENG (Engine / Двигатель)",
@@ -12514,6 +12527,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV071",
+      "defect": "DD-00018518",
+      "raised": "2026-12-12",
+      "system": "LV071.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт ходовой (Шаровая опора нижняя R люфт, Амортизатор задний R износ)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -19395,6 +19421,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX003",
+      "defect": "DD-00017960",
+      "raised": "2026-12-03",
+      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД по стреле запотевание",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX003",
       "defect": "DD-00017959",
       "raised": "2026-12-03",
       "system": "EX003.HS.CV (Control Valves / Гидрораспределители)",
@@ -19452,19 +19491,6 @@ window.CM_WO_DATA = {
       "system": "EX001.HS.CYL (Cylinders / Гидроцилиндры)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Гидроцилиндр ковша утечка",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00017960",
-      "raised": "2026-12-03",
-      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "РВД по стреле запотевание",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -86586,9 +86612,9 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": "2026-12-11",
-      "actualStartDt": "2026-12-11T00:00:00",
-      "actualEnd": "2026-12-11"
+      "actualStart": "2026-12-13",
+      "actualStartDt": "2026-12-13T07:00:00",
+      "actualEnd": "2026-12-14"
     },
     {
       "equip": "CN015",
