@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T06:10:07+00:00",
+  "generated": "2026-12-18T06:23:43+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -280,19 +280,6 @@
     "TK005": [
       {
         "wo": "WO-024507",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-14",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK027": [
-      {
-        "wo": "WO-024350",
         "hours": 1000,
         "types": [
           "FC",
@@ -3880,12 +3867,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-14",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-15"
     },
     {
       "wo": "WO-023824",
@@ -3952,12 +3939,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-14",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-14"
     },
     {
       "wo": "WO-023784",
@@ -11306,6 +11293,14 @@
       "p": "P2",
       "r": "2026-12-18",
       "x": "Ремонт автономного отопителя"
+    },
+    {
+      "d": "DD-00018899",
+      "u": "EX006",
+      "s": "EX006.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-18",
+      "x": "Монтаж стопора пальца ковшевого цилиндра"
     },
     {
       "d": "DD-00018888",

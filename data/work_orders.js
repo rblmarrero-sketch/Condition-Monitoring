@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T06:10:07+00:00",
+  "generated": "2026-12-18T06:23:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7005,6 +7005,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025355"
     },
     {
+      "asset": "EX006",
+      "defect": "DD-00018899",
+      "raised": "2026-12-18",
+      "system": "EX006.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Монтаж стопора пальца ковшевого цилиндра",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025370"
+    },
+    {
       "asset": "CR004",
       "defect": "DD-00018888",
       "raised": "2026-12-18",
@@ -7050,7 +7063,7 @@ window.CM_WO_DATA = {
       "system": "DZ016.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
       "descr": "Течь РВД перекоса отвала",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -15110,7 +15123,7 @@ window.CM_WO_DATA = {
       "system": "SN004.FEED.CHU (Feed Chute / Питающий лоток)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Ремонт приемного лотка",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
@@ -15136,7 +15149,7 @@ window.CM_WO_DATA = {
       "system": "SN004.FEED.CHU (Feed Chute / Питающий лоток)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Ремонт разгрузочных лотков",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
@@ -15591,7 +15604,7 @@ window.CM_WO_DATA = {
       "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Износ распорной плиты",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
@@ -15643,7 +15656,7 @@ window.CM_WO_DATA = {
       "system": "CR006.FEED.FUN (Feeder Funnel / Воронка питателя)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Ремонт бункера питателя",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
@@ -59278,8 +59291,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59291,8 +59304,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -131262,15 +131275,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-14",
       "planStartDt": "2026-12-14T07:00:00",
       "planEnd": "2026-12-14",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-15",
+      "actualStartDt": "2026-12-15T01:00:00",
+      "actualEnd": "2026-12-15"
     },
     {
       "equip": "GE109",
@@ -154609,15 +154622,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-14",
       "planStartDt": "2026-12-14T07:00:00",
       "planEnd": "2026-12-14",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-14",
+      "actualStartDt": "2026-12-14T07:00:00",
+      "actualEnd": "2026-12-14"
     },
     {
       "equip": "TK029",
