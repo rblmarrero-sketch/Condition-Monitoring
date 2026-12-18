@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T08:08:16+00:00",
+  "generated": "2026-12-18T08:23:11+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7070,6 +7070,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025370"
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00018900",
+      "raised": "2026-12-18",
+      "system": "GR004.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена ножей",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025371"
+    },
+    {
       "asset": "TK143",
       "defect": "DD-00018896",
       "raised": "2026-12-18",
@@ -8305,19 +8318,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025128"
     },
     {
-      "asset": "BS016",
-      "defect": "DD-00018769",
-      "raised": "2026-12-16",
-      "system": "BS016.DRS (Drive System / Система передачи)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется устранение замечаний",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025134"
-    },
-    {
       "asset": "TK104",
       "defect": "DD-00018726",
       "raised": "2026-12-16",
@@ -9083,6 +9083,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025347"
+    },
+    {
+      "asset": "BS016",
+      "defect": "DD-00018769",
+      "raised": "2026-12-16",
+      "system": "BS016.DRS (Drive System / Система передачи)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется устранение замечаний",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025134"
     },
     {
       "asset": "CD003",
@@ -60618,11 +60631,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV001",
-      "defect": "DD-00008893",
+      "defect": "DD-00008895",
       "raised": "2026-07-14",
       "system": "LV001.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена подвесного подшипника",
+      "descr": "Рекомендация по заменен раздаточной коробки",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -60631,11 +60644,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV001",
-      "defect": "DD-00008895",
+      "defect": "DD-00008893",
       "raised": "2026-07-14",
       "system": "LV001.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Рекомендация по заменен раздаточной коробки",
+      "descr": "Требуется замена подвесного подшипника",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
