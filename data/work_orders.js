@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T22:13:30+00:00",
+  "generated": "2026-12-18T22:28:29+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6914,19 +6914,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025400"
     },
     {
-      "asset": "TK038",
-      "defect": "DD-00018939",
-      "raised": "2026-12-19",
-      "system": "TK038.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена крестовин карданного вала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025401"
-    },
-    {
       "asset": "EX024",
       "defect": "DD-00018944",
       "raised": "2026-12-19",
@@ -6979,6 +6966,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025406"
     },
     {
+      "asset": "TK038",
+      "defect": "DD-00018939",
+      "raised": "2026-12-19",
+      "system": "TK038.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена крестовин карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025401"
+    },
+    {
+      "asset": "EX001",
+      "defect": "DD-00018948",
+      "raised": "2026-12-19",
+      "system": "EX001.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена коронки ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025407"
+    },
+    {
       "asset": "DR010",
       "defect": "DD-00018937",
       "raised": "2026-12-19",
@@ -7011,6 +7024,19 @@ window.CM_WO_DATA = {
       "system": "DZ005.CH.BL (Blade / Отвал)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Требуется полная футеровка отвала",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DZ003",
+      "defect": "DD-00018947",
+      "raised": "2026-12-19",
+      "system": "DZ003.OC.HE (Heating / Отопление)",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "descr": "Продуть радиатор печи",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
