@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T21:22:55+00:00",
+  "generated": "2026-12-18T21:38:25+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6927,6 +6927,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025401"
     },
     {
+      "asset": "TK127",
+      "defect": "DD-00018943",
+      "raised": "2026-12-19",
+      "system": "TK127.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "При осмотре системы охлаждения выявлена разгерметизация радиатора ДВС. Наблюдается активная утечка антифриза",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025403"
+    },
+    {
       "asset": "DR010",
       "defect": "DD-00018937",
       "raised": "2026-12-19",
@@ -7070,19 +7083,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX006",
-      "defect": "DD-00018899",
-      "raised": "2026-12-18",
-      "system": "EX006.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Монтаж стопора пальца ковшевого цилиндра",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025370"
-    },
-    {
       "asset": "DZ006",
       "defect": "DD-00018854",
       "raised": "2026-12-18",
@@ -7135,6 +7135,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025339"
     },
     {
+      "asset": "EX019",
+      "defect": "DD-00018867",
+      "raised": "2026-12-18",
+      "system": "EX019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "РВД гидроцилиндра ковша порыв (низкие температуры)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025348"
+    },
+    {
       "asset": "TK113",
       "defect": "DD-00018862",
       "raised": "2026-12-18",
@@ -7172,19 +7185,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025350"
-    },
-    {
-      "asset": "EX019",
-      "defect": "DD-00018867",
-      "raised": "2026-12-18",
-      "system": "EX019.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "РВД гидроцилиндра ковша порыв (низкие температуры)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025348"
     },
     {
       "asset": "TK165",
@@ -7226,19 +7226,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025353"
     },
     {
-      "asset": "CD007",
-      "defect": "DD-00018878",
-      "raised": "2026-12-18",
-      "system": "CD007.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД гидросистемы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025354"
-    },
-    {
       "asset": "HX048",
       "defect": "DD-00018886",
       "raised": "2026-12-18",
@@ -7271,11 +7258,24 @@ window.CM_WO_DATA = {
       "system": "BS001.OC.HE (Heating / Отопление)",
       "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
       "descr": "Ремонт автономного отопителя",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025355"
+    },
+    {
+      "asset": "CD007",
+      "defect": "DD-00018878",
+      "raised": "2026-12-18",
+      "system": "CD007.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД гидросистемы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025354"
     },
     {
       "asset": "GR014",
@@ -7434,19 +7434,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025376"
     },
     {
-      "asset": "DZ010",
-      "defect": "DD-00018907",
-      "raised": "2026-12-18",
-      "system": "DZ010.DRS.COO.RAD (Radiator / Радиатор)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Кронштейн радиатора сварочные работы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025378"
-    },
-    {
       "asset": "TK007",
       "defect": "DD-00018906",
       "raised": "2026-12-18",
@@ -7484,6 +7471,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025380"
+    },
+    {
+      "asset": "DZ010",
+      "defect": "DD-00018907",
+      "raised": "2026-12-18",
+      "system": "DZ010.DRS.COO.RAD (Radiator / Радиатор)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Кронштейн радиатора сварочные работы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025378"
     },
     {
       "asset": "TK117",
@@ -7601,6 +7601,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025387"
+    },
+    {
+      "asset": "EX006",
+      "defect": "DD-00018899",
+      "raised": "2026-12-18",
+      "system": "EX006.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Монтаж стопора пальца ковшевого цилиндра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025370"
     },
     {
       "asset": "LV113",
@@ -8188,19 +8201,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025288"
     },
     {
-      "asset": "LV017",
-      "defect": "DD-00018827",
-      "raised": "2026-12-17",
-      "system": "LV017.ELS.STM (Starter Motor / Стартер)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "нет запуска ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-025273"
-    },
-    {
       "asset": "EX001",
       "defect": "DD-00018834",
       "raised": "2026-12-17",
@@ -8212,6 +8212,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025319"
+    },
+    {
+      "asset": "LV017",
+      "defect": "DD-00018827",
+      "raised": "2026-12-17",
+      "system": "LV017.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "нет запуска ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-025273"
     },
     {
       "asset": "EX001",
@@ -19720,6 +19733,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX003",
+      "defect": "DD-00017960",
+      "raised": "2026-12-03",
+      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД по стреле запотевание",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX003",
       "defect": "DD-00017959",
       "raised": "2026-12-03",
       "system": "EX003.HS.CV (Control Valves / Гидрораспределители)",
@@ -19742,19 +19768,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Кудрявцев Александр Рафаилович",
-      "wo": null
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00017960",
-      "raised": "2026-12-03",
-      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "РВД по стреле запотевание",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -34363,7 +34376,7 @@ window.CM_WO_DATA = {
       "system": "BS006.CH.STR (Superstructure / Надстройка)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Монтажные работы: фены в кунге-переоборудовать забор воздуха из салона (при заборе с улицы, выхлопные газы попадают в салон, т.к. заборник р",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
@@ -58446,6 +58459,19 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -58547,19 +58573,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -59240,19 +59253,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -59262,6 +59262,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -83491,15 +83504,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-15",
       "planStartDt": "2026-12-15T07:00:00",
       "planEnd": "2026-12-15",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-15",
+      "actualStartDt": "2026-12-15T07:00:00",
+      "actualEnd": "2026-12-15"
     },
     {
       "equip": "CD007",
