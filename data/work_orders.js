@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T07:37:51+00:00",
+  "generated": "2026-12-18T07:52:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -15162,7 +15162,7 @@ window.CM_WO_DATA = {
       "system": "SN004.ELS.BAT (Batteries / Аккумуляторные батареи)",
       "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
       "descr": "замена АКБ",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
@@ -25757,7 +25757,7 @@ window.CM_WO_DATA = {
       "system": "SN004.CONV (Conveyors / Конвейеры)",
       "defectType": "6.05 Loose/missing structural fasteners / Ослабленные/отсутствующие крепежи конструкции",
       "descr": "Износ пальцев крепления отсевного конвейера к раме грохота",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
@@ -33785,19 +33785,6 @@ window.CM_WO_DATA = {
       "wo": "WO-022593"
     },
     {
-      "asset": "CR002",
-      "defect": "DD-00016764",
-      "raised": "2026-11-12",
-      "system": "CR002.FEED.HOP (Hopper / Бункер)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "износ отбортовки бункера питателя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-025100"
-    },
-    {
       "asset": "TK110",
       "defect": "DD-00016765",
       "raised": "2026-11-12",
@@ -33822,6 +33809,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024469"
+    },
+    {
+      "asset": "CR002",
+      "defect": "DD-00016764",
+      "raised": "2026-11-12",
+      "system": "CR002.FEED.HOP (Hopper / Бункер)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "износ отбортовки бункера питателя",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-025100"
     },
     {
       "asset": "LV066",
