@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T09:12:44+00:00",
+  "generated": "2026-12-18T09:27:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7094,6 +7094,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025372"
+    },
+    {
+      "asset": "EX015",
+      "defect": "DD-00018902",
+      "raised": "2026-12-18",
+      "system": "EX015.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Замена опорного катка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025373"
     },
     {
       "asset": "TK143",
@@ -60644,11 +60657,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV001",
-      "defect": "DD-00008893",
+      "defect": "DD-00008895",
       "raised": "2026-07-14",
       "system": "LV001.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена подвесного подшипника",
+      "descr": "Рекомендация по заменен раздаточной коробки",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -60657,11 +60670,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV001",
-      "defect": "DD-00008895",
+      "defect": "DD-00008893",
       "raised": "2026-07-14",
       "system": "LV001.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Рекомендация по заменен раздаточной коробки",
+      "descr": "Требуется замена подвесного подшипника",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
