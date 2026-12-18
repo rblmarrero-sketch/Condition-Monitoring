@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T23:03:15+00:00",
+  "generated": "2026-12-18T23:23:05+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6966,6 +6966,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025408"
     },
     {
+      "asset": "TK121",
+      "defect": "DD-00018951",
+      "raised": "2026-12-19",
+      "system": "TK121.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Низкое давление в тормозной",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025410"
+    },
+    {
       "asset": "LD007",
       "defect": "DD-00018946",
       "raised": "2026-12-19",
@@ -7018,6 +7031,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025405"
     },
     {
+      "asset": "LV055",
+      "defect": "DD-00018953",
+      "raised": "2026-12-19",
+      "system": "LV055.BS (Braking System / Тормозная система)",
+      "defectType": "5.06 Water ingress / Попадание воды",
+      "descr": "Замена тормозной жидкости",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025411"
+    },
+    {
       "asset": "DR010",
       "defect": "DD-00018937",
       "raised": "2026-12-19",
@@ -7028,6 +7054,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK096",
+      "defect": "DD-00018954",
+      "raised": "2026-12-19",
+      "system": "TK096.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не запускается ДВС",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
       "wo": null
     },
     {
@@ -7063,6 +7102,32 @@ window.CM_WO_DATA = {
       "system": "DZ003.OC.HE (Heating / Отопление)",
       "defectType": "5.07 Dust ingress / Попадание пыли",
       "descr": "Продуть радиатор печи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DZ001",
+      "defect": "DD-00018952",
+      "raised": "2026-12-19",
+      "system": "DZ001.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Высокий износ фтулок балансирной балки",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DZ001",
+      "defect": "DD-00018955",
+      "raised": "2026-12-19",
+      "system": "DZ001.CH.BL (Blade/Отвал)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется капитальный ремонт отвала с восстановлением геометрии шарнирных соединений",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -8136,19 +8201,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025177"
     },
     {
-      "asset": "TK127",
-      "defect": "DD-00018814",
-      "raised": "2026-12-17",
-      "system": "TK127.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена топливных форсунок",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025240"
-    },
-    {
       "asset": "DZ019",
       "defect": "DD-00018820",
       "raised": "2026-12-17",
@@ -8173,6 +8225,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025241"
+    },
+    {
+      "asset": "TK127",
+      "defect": "DD-00018814",
+      "raised": "2026-12-17",
+      "system": "TK127.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена топливных форсунок",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025240"
     },
     {
       "asset": "CN002",
@@ -10950,7 +11015,7 @@ window.CM_WO_DATA = {
       "system": "TK165.CH.TK (Tank / бак)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Неисправность топливного пистолета маленького ,замена",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -11002,7 +11067,7 @@ window.CM_WO_DATA = {
       "system": "TK134.CH.TK (Tank / бак)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка топливных пистолетов",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -11522,7 +11587,7 @@ window.CM_WO_DATA = {
       "system": "TRUCK, WATER URAL 4672M1-20, TK169 PNEUMATIC",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "утечка воздуха замена четырехконтурного клапана",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -11548,7 +11613,7 @@ window.CM_WO_DATA = {
       "system": "TK166.CH.TK (Tank / бак)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Поломка счетчика учета топлива замена",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -12050,6 +12115,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV034",
+      "defect": "DD-00018648",
+      "raised": "2026-12-13",
+      "system": "LV034.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Патрубок интеркулера трещины",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV034",
       "defect": "DD-00018647",
       "raised": "2026-12-13",
       "system": "LV034.CH.SU (Suspension / Подвеска)",
@@ -12068,19 +12146,6 @@ window.CM_WO_DATA = {
       "system": "LV034.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Стойки стабилизатора (линки) износ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV034",
-      "defect": "DD-00018648",
-      "raised": "2026-12-13",
-      "system": "LV034.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Патрубок интеркулера трещины",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -19660,7 +19725,7 @@ window.CM_WO_DATA = {
       "system": "HX002.AU.CS (Control System / Система управления)",
       "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
       "descr": "отказ тепловых реле",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -58550,19 +58615,6 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -58573,6 +58625,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -127169,15 +127234,15 @@ window.CM_WO_DATA = {
       "cmLabel": "2000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-17",
       "planStartDt": "2026-12-17T07:00:00",
       "planEnd": "2026-12-17",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-18",
+      "actualStartDt": "2026-12-18T01:00:00",
+      "actualEnd": "2026-12-18"
     },
     {
       "equip": "GE059",
@@ -202281,15 +202346,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-17",
       "planStartDt": "2026-12-17T07:00:00",
       "planEnd": "2026-12-17",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-18",
+      "actualStartDt": "2026-12-18T01:00:00",
+      "actualEnd": "2026-12-18"
     },
     {
       "equip": "TK167",
