@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T22:48:05+00:00",
+  "generated": "2026-12-18T23:03:15+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6784,6 +6784,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "EX011",
+      "defect": "DD-00018936",
+      "raised": "2026-12-19",
+      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена РВД ковшевого ГЦ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025400"
+    },
+    {
       "asset": "TK119",
       "defect": "DD-00018920",
       "raised": "2026-12-19",
@@ -6901,17 +6914,17 @@ window.CM_WO_DATA = {
       "wo": "WO-025399"
     },
     {
-      "asset": "EX011",
-      "defect": "DD-00018936",
+      "asset": "EX003",
+      "defect": "DD-00018950",
       "raised": "2026-12-19",
-      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
+      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется замена РВД ковшевого ГЦ",
+      "descr": "Повреждение РВД замена РВД",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025400"
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025409"
     },
     {
       "asset": "EX024",
@@ -6940,17 +6953,17 @@ window.CM_WO_DATA = {
       "wo": "WO-025403"
     },
     {
-      "asset": "LD001",
-      "defect": "DD-00018945",
+      "asset": "EX016",
+      "defect": "DD-00018949",
       "raised": "2026-12-19",
-      "system": "LD001.WE.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Развернуть ножи отвала",
+      "system": "EX016.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ремонт звукового сигнала",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025405"
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025408"
     },
     {
       "asset": "LD007",
@@ -6990,6 +7003,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025407"
+    },
+    {
+      "asset": "LD001",
+      "defect": "DD-00018945",
+      "raised": "2026-12-19",
+      "system": "LD001.WE.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Развернуть ножи отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025405"
     },
     {
       "asset": "DR010",
@@ -12024,19 +12050,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV034",
-      "defect": "DD-00018648",
-      "raised": "2026-12-13",
-      "system": "LV034.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Патрубок интеркулера трещины",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV034",
       "defect": "DD-00018647",
       "raised": "2026-12-13",
       "system": "LV034.CH.SU (Suspension / Подвеска)",
@@ -12055,6 +12068,19 @@ window.CM_WO_DATA = {
       "system": "LV034.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Стойки стабилизатора (линки) износ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV034",
+      "defect": "DD-00018648",
+      "raised": "2026-12-13",
+      "system": "LV034.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Патрубок интеркулера трещины",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
