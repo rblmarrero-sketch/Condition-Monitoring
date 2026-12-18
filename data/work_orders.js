@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T02:37:55+00:00",
+  "generated": "2026-12-18T02:53:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6940,17 +6940,17 @@ window.CM_WO_DATA = {
       "wo": "WO-025354"
     },
     {
-      "asset": "BS001",
-      "defect": "DD-00018879",
+      "asset": "HX048",
+      "defect": "DD-00018886",
       "raised": "2026-12-18",
-      "system": "BS001.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Ремонт автономного отопителя",
+      "system": "HX048.DRS (Drive System / Система передачи)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Дефектовка Теплородов на \"Поле чудес\"",
       "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025355"
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025362"
     },
     {
       "asset": "GR008",
@@ -6990,6 +6990,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025360"
+    },
+    {
+      "asset": "BS001",
+      "defect": "DD-00018879",
+      "raised": "2026-12-18",
+      "system": "BS001.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт автономного отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025355"
     },
     {
       "asset": "DR009",
@@ -7752,11 +7765,11 @@ window.CM_WO_DATA = {
       "system": "PU009.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Радиатор охлаждения ДВС утечка (необходим подбор радиатора и замена)",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
+      "wo": "WO-025361"
     },
     {
       "asset": "LV060",
