@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T05:49:34+00:00",
+  "generated": "2026-12-18T06:10:07+00:00",
   "byUnit": {
     "CN005": [
       {
@@ -194,18 +194,6 @@
           "INSP"
         ],
         "plan": "2026-12-07",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "GR014": [
-      {
-        "wo": "WO-023793",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-12-15",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -3730,12 +3718,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-15",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-16"
     },
     {
       "wo": "WO-024349",
@@ -4036,12 +4024,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-13",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-14"
     },
     {
       "wo": "WO-023979",
@@ -4054,12 +4042,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-13",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-023814",
@@ -4342,12 +4330,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-12",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-024006",
@@ -4576,12 +4564,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-11",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-13"
     },
     {
       "wo": "WO-023972",
@@ -11334,6 +11322,30 @@
       "p": "P2",
       "r": "2026-12-18",
       "x": "Течь стрелового РВД"
+    },
+    {
+      "d": "DD-00018897",
+      "u": "TK107",
+      "s": "TK107.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-18",
+      "x": "Долив масла в ДВС"
+    },
+    {
+      "d": "DD-00018898",
+      "u": "DZ016",
+      "s": "DZ016.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-18",
+      "x": "Течь РВД перекоса отвала"
+    },
+    {
+      "d": "DD-00018896",
+      "u": "TK143",
+      "s": "TK143.OC (Operator Cab / Кабина оператора)",
+      "p": "P2",
+      "r": "2026-12-18",
+      "x": "Утечка выхопных ггазов в кабину оператора"
     },
     {
       "d": "DD-00018887",
@@ -30566,6 +30578,14 @@
       "p": "P4",
       "r": "2026-12-18",
       "x": "Утечка масла."
+    },
+    {
+      "d": "DD-00018895",
+      "u": "LD014",
+      "s": "LD014.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "p": "P4",
+      "r": "2026-12-18",
+      "x": "Не работает подогрев"
     },
     {
       "d": "DD-00018885",

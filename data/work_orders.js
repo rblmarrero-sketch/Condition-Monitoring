@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T05:49:34+00:00",
+  "generated": "2026-12-18T06:10:07+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7031,6 +7031,45 @@ window.CM_WO_DATA = {
       "wo": "WO-025365"
     },
     {
+      "asset": "TK107",
+      "defect": "DD-00018897",
+      "raised": "2026-12-18",
+      "system": "TK107.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Долив масла в ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025368"
+    },
+    {
+      "asset": "DZ016",
+      "defect": "DD-00018898",
+      "raised": "2026-12-18",
+      "system": "DZ016.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Течь РВД перекоса отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025369"
+    },
+    {
+      "asset": "TK143",
+      "defect": "DD-00018896",
+      "raised": "2026-12-18",
+      "system": "TK143.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.16 Burning smell / thermal odor / Запах гари / запах перегрева",
+      "descr": "Утечка выхопных ггазов в кабину оператора",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00018853",
       "raised": "2026-12-18",
@@ -7141,6 +7180,19 @@ window.CM_WO_DATA = {
       "system": "LD014.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LD014",
+      "defect": "DD-00018895",
+      "raised": "2026-12-18",
+      "system": "LD014.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Не работает подогрев",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -14993,7 +15045,7 @@ window.CM_WO_DATA = {
       "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
       "defectType": "2.01 Wear / Износ",
       "descr": "износ неподвижной плиты",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
@@ -15552,7 +15604,7 @@ window.CM_WO_DATA = {
       "system": "CR006.CH.CRS (Crusher Unit / Дробильный узел)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Износ боковых броней камеры дробления",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
@@ -59226,8 +59278,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59239,8 +59291,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -119753,15 +119805,15 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-13",
+      "actualStartDt": "2026-12-13T01:00:00",
+      "actualEnd": "2026-12-13"
     },
     {
       "equip": "FL009",
@@ -125852,15 +125904,15 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-12",
       "planStartDt": "2026-12-12T00:00:00",
       "planEnd": "2026-12-12",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-12",
+      "actualStartDt": "2026-12-12T19:00:00",
+      "actualEnd": "2026-12-13"
     },
     {
       "equip": "GE055",
@@ -128531,15 +128583,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-13",
       "planStartDt": "2026-12-13T00:00:00",
       "planEnd": "2026-12-13",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-13",
+      "actualStartDt": "2026-12-13T23:00:00",
+      "actualEnd": "2026-12-14"
     },
     {
       "equip": "GE069",
@@ -130564,15 +130616,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-13",
       "planStartDt": "2026-12-13T00:00:00",
       "planEnd": "2026-12-13",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-13",
+      "actualStartDt": "2026-12-13T19:00:00",
+      "actualEnd": "2026-12-13"
     },
     {
       "equip": "GE100",
@@ -137383,14 +137435,14 @@ window.CM_WO_DATA = {
       ],
       "priority": "P3 Planned (PM)",
       "woStatus": "CNF",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-15",
       "planStartDt": "2026-12-15T00:00:00",
       "planEnd": "2026-12-15",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-15",
+      "actualStartDt": "2026-12-15T22:15:00",
+      "actualEnd": "2026-12-16"
     },
     {
       "equip": "GR014",
