@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T10:32:50+00:00",
+  "generated": "2026-12-18T11:07:30+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7187,6 +7187,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025367"
     },
     {
+      "asset": "EX020",
+      "defect": "DD-00018909",
+      "raised": "2026-12-18",
+      "system": "EX020.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Главный насос утечка. Отогрев замороженного экскаватора. Запуск. Диагностика утечки. РВД изготовление и замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025380"
+    },
+    {
+      "asset": "CD008",
+      "defect": "DD-00018908",
+      "raised": "2026-12-18",
+      "system": "CD008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Поиск и диагностика утечек РВД (низкая температура)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025379"
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00018853",
       "raised": "2026-12-18",
@@ -7941,19 +7967,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025338"
     },
     {
-      "asset": "EX020",
-      "defect": "DD-00018850",
-      "raised": "2026-12-17",
-      "system": "EX020.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Нет запуска, блокировка.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
-      "wo": "WO-025334"
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00018859",
       "raised": "2026-12-17",
@@ -7965,6 +7978,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025340"
+    },
+    {
+      "asset": "EX020",
+      "defect": "DD-00018850",
+      "raised": "2026-12-17",
+      "system": "EX020.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска, блокировка.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-025334"
     },
     {
       "asset": "EX019",
@@ -19368,6 +19394,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "FL001",
       "defect": "DD-00017967",
       "raised": "2026-12-03",
@@ -19430,19 +19469,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
