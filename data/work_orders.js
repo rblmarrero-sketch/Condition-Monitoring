@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-18T21:38:25+00:00",
+  "generated": "2026-12-18T21:53:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6927,6 +6927,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025401"
     },
     {
+      "asset": "EX024",
+      "defect": "DD-00018944",
+      "raised": "2026-12-19",
+      "system": "EX024.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Списанеие материалов по WO-022212 / EX024 / GDHM-014382 / 3201002298 - 10 шт.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-025404"
+    },
+    {
       "asset": "TK127",
       "defect": "DD-00018943",
       "raised": "2026-12-19",
@@ -6938,6 +6951,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025403"
+    },
+    {
+      "asset": "LD001",
+      "defect": "DD-00018945",
+      "raised": "2026-12-19",
+      "system": "LD001.WE.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Развернуть ножи отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025405"
+    },
+    {
+      "asset": "LD007",
+      "defect": "DD-00018946",
+      "raised": "2026-12-19",
+      "system": "LD007.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка РВД пилотного контура",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025406"
     },
     {
       "asset": "DR010",
@@ -7479,7 +7518,7 @@ window.CM_WO_DATA = {
       "system": "DZ010.DRS.COO.RAD (Radiator / Радиатор)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Кронштейн радиатора сварочные работы",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
