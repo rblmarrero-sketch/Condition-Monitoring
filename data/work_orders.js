@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-19T10:07:41+00:00",
+  "generated": "2026-12-19T10:22:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -14883,19 +14883,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024793"
     },
     {
-      "asset": "EX011",
-      "defect": "DD-00018377",
-      "raised": "2026-12-10",
-      "system": "EX011.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла из под заливной горловины ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024794"
-    },
-    {
       "asset": "TK006",
       "defect": "DD-00018352",
       "raised": "2026-12-10",
@@ -14959,6 +14946,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025304"
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00018377",
+      "raised": "2026-12-10",
+      "system": "EX011.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла из под заливной горловины ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024794"
     },
     {
       "asset": "BSL001",
