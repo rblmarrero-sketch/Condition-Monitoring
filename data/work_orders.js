@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-19T02:18:28+00:00",
+  "generated": "2026-12-19T02:38:14+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7161,6 +7161,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025420"
     },
     {
+      "asset": "TK125",
+      "defect": "DD-00018970",
+      "raised": "2026-12-19",
+      "system": "TK125.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Обнаружена течь масла по блоку ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025422"
+    },
+    {
+      "asset": "LD005",
+      "defect": "DD-00018969",
+      "raised": "2026-12-19",
+      "system": "LD005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Разгерметизация РВД рабочего оборудования",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025421"
+    },
+    {
       "asset": "DR010",
       "defect": "DD-00018937",
       "raised": "2026-12-19",
@@ -10411,19 +10437,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024995"
     },
     {
-      "asset": "CR007",
-      "defect": "DD-00018658",
-      "raised": "2026-12-15",
-      "system": "CR007.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "6.04 Structural deformation / Деформация конструкции",
-      "descr": "Отрыв лопасти вентилятора, механические повреждения лопастей вентилятора, механическое повреждение защитного кожуха вентилятора, вмятина мет",
-      "status": "Elimination scheduled",
-      "priority": "P1 Breakdown",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-024935"
-    },
-    {
       "asset": "TK088",
       "defect": "DD-00018695",
       "raised": "2026-12-15",
@@ -10435,6 +10448,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024992"
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00018658",
+      "raised": "2026-12-15",
+      "system": "CR007.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "6.04 Structural deformation / Деформация конструкции",
+      "descr": "Отрыв лопасти вентилятора, механические повреждения лопастей вентилятора, механическое повреждение защитного кожуха вентилятора, вмятина мет",
+      "status": "Completed",
+      "priority": "P1 Breakdown",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024935"
     },
     {
       "asset": "SN004",
@@ -12276,7 +12302,7 @@ window.CM_WO_DATA = {
       "system": "CR006.HS.MP (Hydraulic Pumps / Гидронасосы)",
       "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
       "descr": "Отсутствие давления гидравлической в гидравлической системе, посторонний звук в корпусе гидронасоса",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
@@ -118764,15 +118790,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-03",
       "planStartDt": "2026-12-03T00:00:00",
       "planEnd": "2026-12-03",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-03",
+      "actualStartDt": "2026-12-03T13:00:00",
+      "actualEnd": "2026-12-03"
     },
     {
       "equip": "FL001",
@@ -130601,15 +130627,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-03",
       "planStartDt": "2026-12-03T00:00:00",
       "planEnd": "2026-12-03",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-03",
+      "actualStartDt": "2026-12-03T19:00:00",
+      "actualEnd": "2026-12-04"
     },
     {
       "equip": "GE100",
@@ -145413,6 +145439,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-13",
       "actualStartDt": "2026-12-13T03:00:00",
       "actualEnd": "2026-12-13"
+    },
+    {
+      "equip": "LD008",
+      "cls": "LDR",
+      "woNumber": "WO-024709",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-24",
+      "planStartDt": "2026-12-24T00:00:00",
+      "planEnd": "2026-12-24",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "LD009",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T02:18:28+00:00",
+  "generated": "2026-12-19T02:38:14+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -2015,6 +2015,24 @@
       "raised": "2026-12-24",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-24",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024709",
+      "equip": "LD008",
+      "cls": "LDR",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-24",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-24",
       "status": "Elimination scheduled",
       "request": "",
@@ -6264,12 +6282,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-03",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-03"
     },
     {
       "wo": "WO-023337",
@@ -6282,12 +6300,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-03",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-04"
     },
     {
       "wo": "WO-023183",
@@ -11224,6 +11242,22 @@
       "x": "Доливка масла"
     },
     {
+      "d": "DD-00018970",
+      "u": "TK125",
+      "s": "TK125.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-19",
+      "x": "Обнаружена течь масла по блоку ДВС"
+    },
+    {
+      "d": "DD-00018969",
+      "u": "LD005",
+      "s": "LD005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-19",
+      "x": "Разгерметизация РВД рабочего оборудования"
+    },
+    {
       "d": "DD-00018937",
       "u": "DR010",
       "s": "DR010.PS.CO (Air Compressor / Воздушный компрессор)",
@@ -12552,20 +12586,20 @@
       "x": "Завоздушивание топливной системы"
     },
     {
-      "d": "DD-00018658",
-      "u": "CR007",
-      "s": "CR007.DRS.COO (Cooling System / Система охлаждения)",
-      "p": "P1",
-      "r": "2026-12-15",
-      "x": "Отрыв лопасти вентилятора, механические повреждения лопастей вентилятора, механи"
-    },
-    {
       "d": "DD-00018695",
       "u": "TK088",
       "s": "TK088.DRS.ENG (Engine / Двигатель)",
       "p": "P2",
       "r": "2026-12-15",
       "x": "Диагностика утечки выхлопных газов в систему охлаждения"
+    },
+    {
+      "d": "DD-00018658",
+      "u": "CR007",
+      "s": "CR007.DRS.COO (Cooling System / Система охлаждения)",
+      "p": "P1",
+      "r": "2026-12-15",
+      "x": "Отрыв лопасти вентилятора, механические повреждения лопастей вентилятора, механи"
     },
     {
       "d": "DD-00018668",
