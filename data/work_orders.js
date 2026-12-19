@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-19T01:08:03+00:00",
+  "generated": "2026-12-19T01:23:07+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7122,6 +7122,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025400"
     },
     {
+      "asset": "TK147",
+      "defect": "DD-00018964",
+      "raised": "2026-12-19",
+      "system": "TK147.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "При работе ДВС зафиксирован срыв (выдавливание) маслозаливной крышки с заливной горловины. Причина — повышение давления в картере из-за нару",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025418"
+    },
+    {
+      "asset": "TK109",
+      "defect": "DD-00018965",
+      "raised": "2026-12-19",
+      "system": "TK109.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Отопитель салона работает не в полную мощность",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025419"
+    },
+    {
       "asset": "DR010",
       "defect": "DD-00018937",
       "raised": "2026-12-19",
@@ -7288,19 +7314,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "TK147",
-      "defect": "DD-00018964",
-      "raised": "2026-12-19",
-      "system": "TK147.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "При работе ДВС зафиксирован срыв (выдавливание) маслозаливной крышки с заливной горловины. Причина — повышение давления в картере из-за нару",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -121106,15 +121119,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-06",
       "planStartDt": "2026-12-06T00:00:00",
       "planEnd": "2026-12-06",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-05",
+      "actualStartDt": "2026-12-05T19:00:00",
+      "actualEnd": "2026-12-06"
     },
     {
       "equip": "GE012",
@@ -127870,15 +127883,15 @@ window.CM_WO_DATA = {
       "cmLabel": "2000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-06",
       "planStartDt": "2026-12-06T00:00:00",
       "planEnd": "2026-12-06",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-06",
+      "actualStartDt": "2026-12-06T01:00:00",
+      "actualEnd": "2026-12-06"
     },
     {
       "equip": "GE066",
