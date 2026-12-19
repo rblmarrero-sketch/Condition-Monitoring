@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T21:12:51+00:00",
+  "generated": "2026-12-19T21:30:01+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -495,15 +495,6 @@
     ],
     "TK109": [
       {
-        "wo": "WO-023851",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-19",
-        "priority": "P3 Planned (PM)"
-      },
-      {
         "wo": "WO-024704",
         "hours": 500,
         "types": [
@@ -642,17 +633,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "TK119": [
-      {
-        "wo": "WO-023846",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-21",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "TK120": [
       {
         "wo": "WO-024748",
@@ -676,15 +656,6 @@
       }
     ],
     "TK122": [
-      {
-        "wo": "WO-023843",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-16",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-024712",
         "hours": 8000,
@@ -2609,24 +2580,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023846",
-      "equip": "TK119",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-21",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-21",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024701",
       "equip": "TK123",
       "cls": "AT",
@@ -2997,12 +2950,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-19",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-19"
     },
     {
       "wo": "WO-023783",
@@ -3033,30 +2986,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-18",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-023826",
-      "equip": "DZ009",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-18",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-18",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-18"
     },
     {
       "wo": "WO-023807",
@@ -3167,6 +3102,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-023846",
+      "equip": "TK119",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-18",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-18",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-18"
+    },
+    {
       "wo": "WO-023808",
       "equip": "TK156",
       "cls": "HT",
@@ -3183,6 +3136,24 @@
       "cause": "",
       "pmStatus": "open",
       "completed": ""
+    },
+    {
+      "wo": "WO-023826",
+      "equip": "DZ009",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-17",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-17",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-17"
     },
     {
       "wo": "WO-023804",
@@ -3609,12 +3580,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-16",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-18"
     },
     {
       "wo": "WO-023785",
@@ -11097,6 +11068,22 @@
       "x": "Доливка тех жидкостей"
     },
     {
+      "d": "DD-00019006",
+      "u": "GR008",
+      "s": "GR008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-20",
+      "x": "Разгерметизация рукава высокого давления (РВД) на гидроцилиндре поворота отвала."
+    },
+    {
+      "d": "DD-00019007",
+      "u": "TK135",
+      "s": "TK135.ELS.STM (Starter Motor / Стартер)",
+      "p": "P2",
+      "r": "2026-12-20",
+      "x": "не запускается ДВС"
+    },
+    {
       "d": "DD-00019004",
       "u": "SN002",
       "s": "SN002.CONV.PUL (Pulleys / Барабаны)",
@@ -11185,14 +11172,6 @@
       "x": "Разгерметизация контура охлаждения предпускового жидкостного подогревателя (ПЖД)"
     },
     {
-      "d": "DD-00018950",
-      "u": "EX003",
-      "s": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-12-19",
-      "x": "Повреждение РВД замена РВД"
-    },
-    {
       "d": "DD-00018943",
       "u": "TK127",
       "s": "TK127.DRS.COO.RAD Radiator / Радиатор",
@@ -11223,6 +11202,14 @@
       "p": "P2",
       "r": "2026-12-19",
       "x": "Замена крестовин карданного вала"
+    },
+    {
+      "d": "DD-00018950",
+      "u": "EX003",
+      "s": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-19",
+      "x": "Повреждение РВД замена РВД"
     },
     {
       "d": "DD-00018948",
@@ -11361,6 +11348,14 @@
       "x": "Замена термостата системы охлаждения"
     },
     {
+      "d": "DD-00018978",
+      "u": "BS010",
+      "s": "BS010.OC.HE (Heating / Отопление)",
+      "p": "P2",
+      "r": "2026-12-19",
+      "x": "Промывка радиатора отопителя"
+    },
+    {
       "d": "DD-00018975",
       "u": "TK099",
       "s": "TRUCK, WATER URAL 4672M1-20, TK099 ALARM SYSTEM OldNumber (UT099)",
@@ -11391,14 +11386,6 @@
       "p": "P2",
       "r": "2026-12-19",
       "x": "Замена масла гидросистемы"
-    },
-    {
-      "d": "DD-00018978",
-      "u": "BS010",
-      "s": "BS010.OC.HE (Heating / Отопление)",
-      "p": "P2",
-      "r": "2026-12-19",
-      "x": "Промывка радиатора отопителя"
     },
     {
       "d": "DD-00018973",
@@ -12177,20 +12164,20 @@
       "x": "Стопор ковшевого пальца срез"
     },
     {
-      "d": "DD-00018859",
-      "u": "EX005",
-      "s": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-12-17",
-      "x": "РВД гидроцилиндра ковша порыв (низкие температуры)"
-    },
-    {
       "d": "DD-00018850",
       "u": "EX020",
       "s": "EX020.ELS.PH (Preheater / Предпусковой подогреватель)",
       "p": "P2",
       "r": "2026-12-17",
       "x": "Нет запуска, блокировка."
+    },
+    {
+      "d": "DD-00018859",
+      "u": "EX005",
+      "s": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-17",
+      "x": "РВД гидроцилиндра ковша порыв (низкие температуры)"
     },
     {
       "d": "DD-00018861",
