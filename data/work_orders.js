@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-19T12:12:49+00:00",
+  "generated": "2026-12-19T12:27:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -56146,6 +56146,32 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK126",
+      "defect": "DD-00013942",
+      "raised": "2026-10-03",
+      "system": "TK126.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла через уплотнения передних редукторов (L и R) конечных передач",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-020878"
+    },
+    {
+      "asset": "TK126",
+      "defect": "DD-00013940",
+      "raised": "2026-10-03",
+      "system": "TK126.DRS (Drive System / Система передачи)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт карданного вала промежуточного соединения (шлицы и крестовина)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-020879"
+    },
+    {
+      "asset": "TK126",
       "defect": "DD-00013945",
       "raised": "2026-10-03",
       "system": "TK126.DRS.TRA (Transmission / Трансмиссия)",
@@ -56159,37 +56185,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK126",
-      "defect": "DD-00013942",
-      "raised": "2026-10-03",
-      "system": "TK126.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла через уплотнения передних редукторов (L и R) конечных передач",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK126",
       "defect": "DD-00013936",
       "raised": "2026-10-03",
       "system": "TK126.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь масла из под ГБЦ 1-го цилиндра ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK126",
-      "defect": "DD-00013940",
-      "raised": "2026-10-03",
-      "system": "TK126.DRS (Drive System / Система передачи)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт карданного вала промежуточного соединения (шлицы и крестовина)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
