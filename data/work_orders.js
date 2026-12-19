@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-19T20:39:06+00:00",
+  "generated": "2026-12-19T21:07:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6810,6 +6810,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025442"
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00019005",
+      "raised": "2026-12-20",
+      "system": "DZ019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с РВД подъема рыхлителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025458"
+    },
+    {
       "asset": "TK084",
       "defect": "DD-00018990",
       "raised": "2026-12-20",
@@ -6912,6 +6925,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025453"
+    },
+    {
+      "asset": "SN002",
+      "defect": "DD-00019004",
+      "raised": "2026-12-20",
+      "system": "SN002.CONV.PUL (Pulleys / Барабаны)",
+      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
+      "descr": "Замена подшипников приводного барабана главного конвейера",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": null
     },
     {
       "asset": "GR003",
@@ -8344,19 +8370,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025395"
     },
     {
-      "asset": "LV066",
-      "defect": "DD-00018916",
-      "raised": "2026-12-18",
-      "system": "LV066.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Карданный вал разрушение крестовины. Подвесной подшипник разрушение",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025387"
-    },
-    {
       "asset": "CD008",
       "defect": "DD-00018908",
       "raised": "2026-12-18",
@@ -8368,6 +8381,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025379"
+    },
+    {
+      "asset": "LV066",
+      "defect": "DD-00018916",
+      "raised": "2026-12-18",
+      "system": "LV066.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Карданный вал разрушение крестовины. Подвесной подшипник разрушение",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025387"
     },
     {
       "asset": "EX006",
@@ -8883,7 +8909,7 @@ window.CM_WO_DATA = {
       "system": "CN015.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
       "descr": "обрыв ременного привода",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
@@ -9202,19 +9228,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025334"
     },
     {
-      "asset": "EX019",
-      "defect": "DD-00018845",
-      "raised": "2026-12-17",
-      "system": "EX019.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Нет запуска,полная блокировка",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Vladimir Krulikovskiy",
-      "regBy": "Круликовский Владимир Иванович",
-      "wo": "WO-025328"
-    },
-    {
       "asset": "TK027",
       "defect": "DD-00018861",
       "raised": "2026-12-17",
@@ -9291,6 +9304,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025394"
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00018845",
+      "raised": "2026-12-17",
+      "system": "EX019.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска,полная блокировка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-025328"
     },
     {
       "asset": "LV060",
@@ -11769,7 +11795,7 @@ window.CM_WO_DATA = {
       "system": "LV055.DRS.AXL (Axles / Мосты)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Полуось задняя L вышла с посадочного места, разрушение привода",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -60253,6 +60279,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00009814",
+      "raised": "2026-07-29",
+      "system": "EX003.OC.GL (Glass / Стекла)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещина стекла",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "EX020",
       "defect": "DD-00009827",
       "raised": "2026-07-29",
@@ -60285,19 +60324,6 @@ window.CM_WO_DATA = {
       "system": "TK030.SS (Swing System / Механизм поворота)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь рулевого цилиндра второй оси",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00009814",
-      "raised": "2026-07-29",
-      "system": "EX003.OC.GL (Glass / Стекла)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещина стекла",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
