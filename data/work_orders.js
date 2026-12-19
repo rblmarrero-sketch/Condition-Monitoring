@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-19T00:08:17+00:00",
+  "generated": "2026-12-19T00:22:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7081,6 +7081,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025415"
+    },
+    {
+      "asset": "DZ001",
+      "defect": "DD-00018962",
+      "raised": "2026-12-19",
+      "system": "DZ001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД гидроцилиндра подъема отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025416"
+    },
+    {
+      "asset": "DZ018",
+      "defect": "DD-00018963",
+      "raised": "2026-12-19",
+      "system": "DZ018.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "обмерзание (перемерзание) сапуна (вентиляции картера) ДВС. Вследствие повышения давления в картере произошел выброс моторного масла в выпуск",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025417"
     },
     {
       "asset": "DR010",
@@ -57692,19 +57718,6 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
-      "asset": "DZ022",
-      "defect": "DD-00011314",
-      "raised": "2026-08-21",
-      "system": "DZ022.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Повреждение (трещина) трубки подачи гидравлического масла (# 1186 – 73 – 04000 ).",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Andrey Shipelov",
-      "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
       "asset": "H04",
       "defect": "EB-00000082",
       "raised": "2026-08-21",
@@ -57715,6 +57728,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "DZ022",
+      "defect": "DD-00011314",
+      "raised": "2026-08-21",
+      "system": "DZ022.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Повреждение (трещина) трубки подачи гидравлического масла (# 1186 – 73 – 04000 ).",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Andrey Shipelov",
+      "regBy": "Шипелов Андрей Анатольевич",
       "wo": null
     },
     {
@@ -60423,11 +60449,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV001",
-      "defect": "DD-00008895",
+      "defect": "DD-00008893",
       "raised": "2026-07-14",
       "system": "LV001.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Рекомендация по заменен раздаточной коробки",
+      "descr": "Требуется замена подвесного подшипника",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -60436,11 +60462,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV001",
-      "defect": "DD-00008893",
+      "defect": "DD-00008895",
       "raised": "2026-07-14",
       "system": "LV001.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена подвесного подшипника",
+      "descr": "Рекомендация по заменен раздаточной коробки",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
