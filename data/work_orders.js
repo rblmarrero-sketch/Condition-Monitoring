@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-19T00:38:01+00:00",
+  "generated": "2026-12-19T00:54:31+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -358,7 +358,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 579,
+  "duplicateRowsCollapsed": 580,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6784,19 +6784,6 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
-      "asset": "EX011",
-      "defect": "DD-00018936",
-      "raised": "2026-12-19",
-      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется замена РВД ковшевого ГЦ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025400"
-    },
-    {
       "asset": "TK012",
       "defect": "DD-00018956",
       "raised": "2026-12-19",
@@ -7031,6 +7018,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025407"
     },
     {
+      "asset": "TK125",
+      "defect": "DD-00018941",
+      "raised": "2026-12-19",
+      "system": "TK125.OC.GL (Glass / Стекла)",
+      "defectType": "Mechanical wear of the hydraulic hose/Механический износ РВД",
+      "descr": "Ремонт стеклоподъемника",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025402"
+    },
+    {
       "asset": "LD001",
       "defect": "DD-00018945",
       "raised": "2026-12-19",
@@ -7102,11 +7102,24 @@ window.CM_WO_DATA = {
       "system": "DZ018.DRS.ENG (Engine / Двигатель)",
       "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
       "descr": "обмерзание (перемерзание) сапуна (вентиляции картера) ДВС. Вследствие повышения давления в картере произошел выброс моторного масла в выпуск",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025417"
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00018936",
+      "raised": "2026-12-19",
+      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена РВД ковшевого ГЦ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025400"
     },
     {
       "asset": "DR010",
@@ -7239,19 +7252,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK125",
-      "defect": "DD-00018941",
-      "raised": "2026-12-19",
-      "system": "TK125.OC.GL (Glass / Стекла)",
-      "defectType": "Mechanical wear of the hydraulic hose/Механический износ РВД",
-      "descr": "Ремонт стеклоподъемника",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK112",
       "defect": "DD-00018942",
       "raised": "2026-12-19",
@@ -7288,6 +7288,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK147",
+      "defect": "DD-00018964",
+      "raised": "2026-12-19",
+      "system": "TK147.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "При работе ДВС зафиксирован срыв (выдавливание) маслозаливной крышки с заливной горловины. Причина — повышение давления в картере из-за нару",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -82744,8 +82757,8 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "PCNF",
-      "cmmsStatus": "In progress",
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-12-05",
       "planStartDt": "2026-12-05T00:00:00",
@@ -131106,15 +131119,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-04",
       "planStartDt": "2026-12-04T00:00:00",
       "planEnd": "2026-12-04",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-05",
+      "actualStartDt": "2026-12-05T01:00:00",
+      "actualEnd": "2026-12-05"
     },
     {
       "equip": "GE105",
@@ -131524,15 +131537,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-05",
       "planStartDt": "2026-12-05T00:00:00",
       "planEnd": "2026-12-05",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-04",
+      "actualStartDt": "2026-12-04T19:00:00",
+      "actualEnd": "2026-12-05"
     },
     {
       "equip": "GE109",
@@ -163157,15 +163170,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-02",
       "planStartDt": "2026-12-02T00:00:00",
       "planEnd": "2026-12-02",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-01",
+      "actualStartDt": "2026-12-01T11:00:00",
+      "actualEnd": "2026-12-01"
     },
     {
       "equip": "TK101",

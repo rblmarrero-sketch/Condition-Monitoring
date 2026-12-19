@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T00:38:01+00:00",
+  "generated": "2026-12-19T00:54:31+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -393,19 +393,6 @@
           "MP"
         ],
         "plan": "2026-12-26",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK092": [
-      {
-        "wo": "WO-023327",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-02",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -5881,12 +5868,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-05",
-      "status": "In progress",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "inprogress",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-05"
     },
     {
       "wo": "WO-023218",
@@ -5953,12 +5940,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-05",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-05"
     },
     {
       "wo": "WO-022255",
@@ -6151,12 +6138,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-04",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-05"
     },
     {
       "wo": "WO-023195",
@@ -6565,12 +6552,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-02",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-01"
     },
     {
       "wo": "WO-024713",
@@ -11021,14 +11008,6 @@
   ],
   "firDefects": [
     {
-      "d": "DD-00018936",
-      "u": "EX011",
-      "s": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-12-19",
-      "x": "Требуется замена РВД ковшевого ГЦ"
-    },
-    {
       "d": "DD-00018956",
       "u": "TK012",
       "s": "TK012.DRS.ENG (Engine / Двигатель)",
@@ -11157,6 +11136,14 @@
       "x": "Замена коронки ковша"
     },
     {
+      "d": "DD-00018941",
+      "u": "TK125",
+      "s": "TK125.OC.GL (Glass / Стекла)",
+      "p": "P2",
+      "r": "2026-12-19",
+      "x": "Ремонт стеклоподъемника"
+    },
+    {
       "d": "DD-00018945",
       "u": "LD001",
       "s": "LD001.WE.BUC (Bucket / Ковш)",
@@ -11205,6 +11192,14 @@
       "x": "обмерзание (перемерзание) сапуна (вентиляции картера) ДВС. Вследствие повышения "
     },
     {
+      "d": "DD-00018936",
+      "u": "EX011",
+      "s": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-19",
+      "x": "Требуется замена РВД ковшевого ГЦ"
+    },
+    {
       "d": "DD-00018937",
       "u": "DR010",
       "s": "DR010.PS.CO (Air Compressor / Воздушный компрессор)",
@@ -11229,20 +11224,20 @@
       "x": "НС/ Механическое разрушение (разбито) фронтального стекла кабины"
     },
     {
-      "d": "DD-00018941",
-      "u": "TK125",
-      "s": "TK125.OC.GL (Glass / Стекла)",
-      "p": "P2",
-      "r": "2026-12-19",
-      "x": "Ремонт стеклоподъемника"
-    },
-    {
       "d": "DD-00018917",
       "u": "TK152",
       "s": "TK152.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
       "p": "P2",
       "r": "2026-12-19",
       "x": "Течь по штоку рулевого ГЦ"
+    },
+    {
+      "d": "DD-00018964",
+      "u": "TK147",
+      "s": "TK147.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-19",
+      "x": "При работе ДВС зафиксирован срыв (выдавливание) маслозаливной крышки с заливной "
     },
     {
       "d": "DD-00018883",
