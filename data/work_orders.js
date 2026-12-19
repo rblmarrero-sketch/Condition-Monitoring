@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-19T02:38:14+00:00",
+  "generated": "2026-12-19T03:07:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -27395,7 +27395,7 @@ window.CM_WO_DATA = {
       "system": "TK124.DRS.FD (Final Drives / Конечные передачи)",
       "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
       "descr": "Ремонт бортового редуктора",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
@@ -41214,7 +41214,7 @@ window.CM_WO_DATA = {
       "system": "EX012.CH.BUC (Bucket / Ковш)",
       "defectType": "6.03 Structural crack / Трещина конструкции",
       "descr": "Замена футировки.Замена угловой защиты ковша",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Roman Besedovskiy",
       "regBy": "Беседовский Роман Иванович",
@@ -149990,15 +149990,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-16",
       "planStartDt": "2026-12-16T07:00:00",
       "planEnd": "2026-12-16",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-16",
+      "actualStartDt": "2026-12-16T19:00:00",
+      "actualEnd": "2026-12-16"
     },
     {
       "equip": "LS058",
@@ -168996,15 +168996,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-10",
       "planStartDt": "2026-12-10T00:00:00",
       "planEnd": "2026-12-10",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-10",
+      "actualStartDt": "2026-12-10T00:00:00",
+      "actualEnd": "2026-12-10"
     },
     {
       "equip": "TK106",

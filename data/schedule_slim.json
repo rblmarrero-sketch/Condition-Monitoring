@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T02:38:14+00:00",
+  "generated": "2026-12-19T03:07:43+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -459,15 +459,6 @@
           "MP"
         ],
         "plan": "2026-12-03",
-        "priority": "P3 Planned (PM)"
-      },
-      {
-        "wo": "WO-023857",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-10",
         "priority": "P3 Planned (PM)"
       },
       {
@@ -3564,12 +3555,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-16",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-16"
     },
     {
       "wo": "WO-024508",
@@ -4932,12 +4923,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-10",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-10"
     },
     {
       "wo": "WO-023845",
