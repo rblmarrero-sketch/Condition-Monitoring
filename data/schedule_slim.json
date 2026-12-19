@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T22:47:49+00:00",
+  "generated": "2026-12-19T23:02:59+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -59,19 +59,6 @@
           "UC"
         ],
         "plan": "2026-12-30",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "DZ012": [
-      {
-        "wo": "WO-023819",
-        "hours": 2000,
-        "types": [
-          "FC",
-          "INSP",
-          "UC"
-        ],
-        "plan": "2026-12-16",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -302,17 +289,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "TK038": [
-      {
-        "wo": "WO-024346",
-        "hours": 500,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-17",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "TK039": [
       {
         "wo": "WO-016283",
@@ -517,15 +493,6 @@
       }
     ],
     "TK112": [
-      {
-        "wo": "WO-023855",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-18",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-024764",
         "hours": 500,
@@ -2843,12 +2810,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-19",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-19"
     },
     {
       "wo": "WO-024515",
@@ -3005,12 +2972,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-18",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-18"
     },
     {
       "wo": "WO-023846",
@@ -3185,12 +3152,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-17",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-19"
     },
     {
       "wo": "WO-023849",
@@ -3329,12 +3296,12 @@
       "type": "2000 Hours service Planned",
       "hours": 2000,
       "plan": "2026-12-16",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-17"
     },
     {
       "wo": "WO-024522",
@@ -3671,12 +3638,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-15",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-15"
     },
     {
       "wo": "WO-024541",
@@ -3833,12 +3800,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-14",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-15"
     },
     {
       "wo": "WO-023800",
@@ -11063,6 +11030,14 @@
       "x": "¶Разгерметизация РВД /Требуется демонтаж броней для устранение течи"
     },
     {
+      "d": "DD-00019014",
+      "u": "EX010",
+      "s": "EX010.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-20",
+      "x": "Потеря пальца коронки"
+    },
+    {
       "d": "DD-00019013",
       "u": "TK114",
       "s": "TK114.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -11167,20 +11142,12 @@
       "x": "При осмотре системы охлаждения выявлена разгерметизация радиатора ДВС. Наблюдает"
     },
     {
-      "d": "DD-00018949",
-      "u": "EX016",
-      "s": "EX016.ELS.AS (Alarm System / Система сигнализации)",
+      "d": "DD-00018953",
+      "u": "LV055",
+      "s": "LV055.BS (Braking System / Тормозная система)",
       "p": "P2",
       "r": "2026-12-19",
-      "x": "Ремонт звукового сигнала"
-    },
-    {
-      "d": "DD-00018951",
-      "u": "TK121",
-      "s": "TK121.BS (Braking System / Тормозная система)",
-      "p": "P2",
-      "r": "2026-12-19",
-      "x": "Низкое давление в тормозной"
+      "x": "Замена тормозной жидкости"
     },
     {
       "d": "DD-00018939",
@@ -11199,6 +11166,14 @@
       "x": "Повреждение РВД замена РВД"
     },
     {
+      "d": "DD-00018949",
+      "u": "EX016",
+      "s": "EX016.ELS.AS (Alarm System / Система сигнализации)",
+      "p": "P2",
+      "r": "2026-12-19",
+      "x": "Ремонт звукового сигнала"
+    },
+    {
       "d": "DD-00018941",
       "u": "TK125",
       "s": "TK125.OC.GL (Glass / Стекла)",
@@ -11215,20 +11190,20 @@
       "x": "Утечка РВД пилотного контура"
     },
     {
-      "d": "DD-00018953",
-      "u": "LV055",
-      "s": "LV055.BS (Braking System / Тормозная система)",
-      "p": "P2",
-      "r": "2026-12-19",
-      "x": "Замена тормозной жидкости"
-    },
-    {
       "d": "DD-00018945",
       "u": "LD001",
       "s": "LD001.WE.BUC (Bucket / Ковш)",
       "p": "P2",
       "r": "2026-12-19",
       "x": "Развернуть ножи отвала"
+    },
+    {
+      "d": "DD-00018951",
+      "u": "TK121",
+      "s": "TK121.BS (Braking System / Тормозная система)",
+      "p": "P2",
+      "r": "2026-12-19",
+      "x": "Низкое давление в тормозной"
     },
     {
       "d": "DD-00018967",
@@ -11351,20 +11326,20 @@
       "x": "утечка гидравлической жидкости с рвд"
     },
     {
-      "d": "DD-00018976",
-      "u": "TK075",
-      "s": "TK075.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "p": "P2",
-      "r": "2026-12-19",
-      "x": "Ремонт предпускового подогревателя"
-    },
-    {
       "d": "DD-00018974",
       "u": "TK170",
       "s": "TRUCK, WATER URAL 4672M1-20, TK170 TANK",
       "p": "P2",
       "r": "2026-12-19",
       "x": "Замена масла гидросистемы"
+    },
+    {
+      "d": "DD-00018976",
+      "u": "TK075",
+      "s": "TK075.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "p": "P2",
+      "r": "2026-12-19",
+      "x": "Ремонт предпускового подогревателя"
     },
     {
       "d": "DD-00018980",
@@ -33639,20 +33614,20 @@
       "x": "Усталостные трещины на ковше (не критические)"
     },
     {
-      "d": "DD-00017831",
-      "u": "EX005",
-      "s": "EX005.CH.BOO (Boom / Стрела)",
-      "p": "P4",
-      "r": "2026-12-01",
-      "x": "Рабочее оборудование (стрела) люфты. Необходима проверка на допуск люфтов РО, пр"
-    },
-    {
       "d": "DD-00017832",
       "u": "EX005",
       "s": "EX005.CH.BUC (Bucket / Ковш)",
       "p": "P4",
       "r": "2026-12-01",
       "x": "Коронки ковша износ"
+    },
+    {
+      "d": "DD-00017831",
+      "u": "EX005",
+      "s": "EX005.CH.BOO (Boom / Стрела)",
+      "p": "P4",
+      "r": "2026-12-01",
+      "x": "Рабочее оборудование (стрела) люфты. Необходима проверка на допуск люфтов РО, пр"
     },
     {
       "d": "DD-00017800",
