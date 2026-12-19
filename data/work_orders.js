@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-19T08:07:42+00:00",
+  "generated": "2026-12-19T08:22:38+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7302,6 +7302,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025432"
+    },
+    {
+      "asset": "SN001",
+      "defect": "DD-00018979",
+      "raised": "2026-12-19",
+      "system": "SN001.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "Неисправен датчик уровня гидравлики",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025433"
     },
     {
       "asset": "DR010",
