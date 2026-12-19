@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-19T04:12:47+00:00",
+  "generated": "2026-12-19T04:58:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7083,17 +7083,17 @@ window.CM_WO_DATA = {
       "wo": "WO-025415"
     },
     {
-      "asset": "DZ001",
-      "defect": "DD-00018962",
+      "asset": "TK125",
+      "defect": "DD-00018970",
       "raised": "2026-12-19",
-      "system": "DZ001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "system": "TK125.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД гидроцилиндра подъема отвала",
+      "descr": "Обнаружена течь масла по блоку ДВС",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025416"
+      "wo": "WO-025422"
     },
     {
       "asset": "DZ018",
@@ -7161,19 +7161,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025420"
     },
     {
-      "asset": "TK125",
-      "defect": "DD-00018970",
-      "raised": "2026-12-19",
-      "system": "TK125.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Обнаружена течь масла по блоку ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025422"
-    },
-    {
       "asset": "LD005",
       "defect": "DD-00018969",
       "raised": "2026-12-19",
@@ -7187,6 +7174,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025421"
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00018962",
+      "raised": "2026-12-19",
+      "system": "DZ001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД гидроцилиндра подъема отвала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025416"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00018971",
       "raised": "2026-12-19",
@@ -7198,6 +7198,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025423"
+    },
+    {
+      "asset": "BS020",
+      "defect": "DD-00018972",
+      "raised": "2026-12-19",
+      "system": "BS020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Замена термостата системы охлаждения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025425"
     },
     {
       "asset": "DR010",
@@ -9098,19 +9111,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025136"
     },
     {
-      "asset": "BS020",
-      "defect": "DD-00018772",
-      "raised": "2026-12-16",
-      "system": "BS020.DRS (Drive System / Система передачи)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется устранение замечаний",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025137"
-    },
-    {
       "asset": "LD007",
       "defect": "DD-00018779",
       "raised": "2026-12-16",
@@ -10019,6 +10019,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025134"
+    },
+    {
+      "asset": "BS020",
+      "defect": "DD-00018772",
+      "raised": "2026-12-16",
+      "system": "BS020.DRS (Drive System / Система передачи)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется устранение замечаний",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025137"
     },
     {
       "asset": "CD003",
@@ -57211,6 +57224,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022644"
     },
     {
+      "asset": "DZ005",
+      "defect": "DD-00012466",
+      "raised": "2026-09-11",
+      "system": "DZ005.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика/ремонт системы кодиционирования",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-025424"
+    },
+    {
       "asset": "DZ015_10112024",
       "defect": "DD-00012401",
       "raised": "2026-09-11",
@@ -57230,19 +57256,6 @@ window.CM_WO_DATA = {
       "system": "DZ012.DRS.COO.RAD (Radiator / Радиатор)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла с клапанных крышек ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
-      "asset": "DZ005",
-      "defect": "DD-00012466",
-      "raised": "2026-09-11",
-      "system": "DZ005.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Диагностика/ремонт системы кодиционирования",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
@@ -83653,7 +83666,7 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-23",
@@ -84318,7 +84331,7 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-22",
@@ -85160,7 +85173,7 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-25",
@@ -85764,7 +85777,7 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-21",
@@ -86606,7 +86619,7 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-23",
@@ -86846,7 +86859,7 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-24",
@@ -159396,7 +159409,7 @@ window.CM_WO_DATA = {
         "TB"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-21",
