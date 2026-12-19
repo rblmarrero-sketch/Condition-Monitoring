@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-19T06:09:46+00:00",
+  "generated": "2026-12-19T06:23:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7239,6 +7239,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025426"
     },
     {
+      "asset": "TK075",
+      "defect": "DD-00018976",
+      "raised": "2026-12-19",
+      "system": "TK075.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ремонт предпускового подогревателя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025429"
+    },
+    {
+      "asset": "DZ005",
+      "defect": "DD-00018938",
+      "raised": "2026-12-19",
+      "system": "DZ005.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется полная футеровка отвала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025430"
+    },
+    {
       "asset": "TK170",
       "defect": "DD-00018974",
       "raised": "2026-12-19",
@@ -7291,16 +7317,16 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ005",
-      "defect": "DD-00018938",
+      "asset": "EX001",
+      "defect": "DD-00018977",
       "raised": "2026-12-19",
-      "system": "DZ005.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется полная футеровка отвала",
+      "system": "EX001.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "утечка гидравлической жидкости с рвд",
       "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
       "wo": null
     },
     {
@@ -7405,19 +7431,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK075",
-      "defect": "DD-00018976",
-      "raised": "2026-12-19",
-      "system": "TK075.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Ремонт предпускового подогревателя",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -130769,7 +130782,7 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-26",
@@ -131757,7 +131770,7 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-27",
