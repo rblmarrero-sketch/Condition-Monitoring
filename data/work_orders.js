@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-19T15:37:43+00:00",
+  "generated": "2026-12-19T15:52:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6605,7 +6605,7 @@ window.CM_WO_DATA = {
       "raised": "2026-08-06",
       "detected": "2026-08-06",
       "planStart": "2026-11-09",
-      "closed": "2026-11-12",
+      "closed": "2026-11-10",
       "asset": "DZ002",
       "defect": "DD-00010352",
       "requestNo": "DD-00010352",
@@ -6842,11 +6842,11 @@ window.CM_WO_DATA = {
       "system": "TK103.DRS.COO (Cooling System / Система охлаждения)",
       "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
       "descr": "Доливка ОЖ",
-      "status": "Registered",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
+      "wo": "WO-025447"
     },
     {
       "asset": "TK012",
@@ -7291,19 +7291,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025428"
     },
     {
-      "asset": "CD006",
-      "defect": "DD-00018973",
-      "raised": "2026-12-19",
-      "system": "CD006.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
-      "descr": "Доливка технических жидкостей",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025426"
-    },
-    {
       "asset": "EX001",
       "defect": "DD-00018977",
       "raised": "2026-12-19",
@@ -7367,6 +7354,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025432"
+    },
+    {
+      "asset": "CD006",
+      "defect": "DD-00018973",
+      "raised": "2026-12-19",
+      "system": "CD006.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка технических жидкостей",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025426"
     },
     {
       "asset": "TK125",
