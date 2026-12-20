@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-20T13:37:48+00:00",
+  "generated": "2026-12-20T13:57:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7057,6 +7057,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025495"
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00019002",
+      "raised": "2026-12-20",
+      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла в районе поворотного коллектора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025455"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019035",
       "raised": "2026-12-20",
@@ -7278,19 +7291,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK092",
-      "defect": "DD-00019050",
-      "raised": "2026-12-20",
-      "system": "TK092.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Пневмосистема. Утечка воздуха",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025493"
-    },
-    {
       "asset": "EX004",
       "defect": "DD-00019049",
       "raised": "2026-12-20",
@@ -7302,6 +7302,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-025494"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00019050",
+      "raised": "2026-12-20",
+      "system": "TK092.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Пневмосистема. Утечка воздуха",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025493"
     },
     {
       "asset": "BS001",
@@ -7549,19 +7562,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025459"
-    },
-    {
-      "asset": "EX011",
-      "defect": "DD-00019002",
-      "raised": "2026-12-20",
-      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла в районе поворотного коллектора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025455"
     },
     {
       "asset": "TK084",
@@ -8071,6 +8071,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025397"
     },
     {
+      "asset": "TK152",
+      "defect": "DD-00018917",
+      "raised": "2026-12-19",
+      "system": "TK152.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь по штоку рулевого ГЦ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025483"
+    },
+    {
       "asset": "TK168",
       "defect": "DD-00018929",
       "raised": "2026-12-19",
@@ -8251,19 +8264,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
-    },
-    {
-      "asset": "TK152",
-      "defect": "DD-00018917",
-      "raised": "2026-12-19",
-      "system": "TK152.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь по штоку рулевого ГЦ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025483"
     },
     {
       "asset": "CD007",
