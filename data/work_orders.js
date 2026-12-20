@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-20T19:23:08+00:00",
+  "generated": "2026-12-20T19:38:24+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6924,6 +6924,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK104",
+      "defect": "DD-00019082",
+      "raised": "2026-12-21",
+      "system": "TK104.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена шкива генератора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -14389,19 +14402,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV071",
-      "defect": "DD-00018549",
-      "raised": "2026-12-12",
-      "system": "LV071.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "ГРМ шум цепи",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
       "asset": "LV002",
       "defect": "DD-00018465",
       "raised": "2026-12-12",
@@ -14451,6 +14451,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV071",
+      "defect": "DD-00018549",
+      "raised": "2026-12-12",
+      "system": "LV071.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "ГРМ шум цепи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -58967,19 +58980,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000078",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Sergey Gulin",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000079",
       "raised": "2026-08-13",
       "system": null,
@@ -58989,6 +58989,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000078",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Sergey Gulin",
       "wo": null
     },
     {
