@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-20T04:15:52+00:00",
+  "generated": "2026-12-20T04:28:22+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6816,7 +6816,7 @@ window.CM_WO_DATA = {
       "system": "DZ019.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла с РВД подъема рыхлителя",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -7187,6 +7187,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025482"
     },
     {
+      "asset": "GR014",
+      "defect": "DD-00019030",
+      "raised": "2026-12-20",
+      "system": "GR014.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Требуется доливка гидравлической жидкости",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025479"
+    },
+    {
       "asset": "LV161",
       "defect": "DD-00019009",
       "raised": "2026-12-20",
@@ -7323,19 +7336,6 @@ window.CM_WO_DATA = {
       "system": "GR015.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
       "descr": "Нестабильная работа ДВС/Плавают обороты/Потеря мощности",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "GR014",
-      "defect": "DD-00019030",
-      "raised": "2026-12-20",
-      "system": "GR014.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
-      "descr": "Требуется доливка гидравлической жидкости",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
@@ -7798,19 +7798,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025423"
     },
     {
-      "asset": "BS020",
-      "defect": "DD-00018972",
-      "raised": "2026-12-19",
-      "system": "BS020.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Замена термостата системы охлаждения",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025425"
-    },
-    {
       "asset": "BS010",
       "defect": "DD-00018978",
       "raised": "2026-12-19",
@@ -7835,6 +7822,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025431"
+    },
+    {
+      "asset": "BS020",
+      "defect": "DD-00018972",
+      "raised": "2026-12-19",
+      "system": "BS020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Замена термостата системы охлаждения",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025425"
     },
     {
       "asset": "DZ005",
@@ -8792,7 +8792,7 @@ window.CM_WO_DATA = {
       "system": "CD008.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
       "descr": "Поиск и диагностика утечек РВД (низкая температура)",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -86391,9 +86391,9 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-11",
       "planStartDt": "2026-12-11T00:00:00",
       "planEnd": "2026-12-11",
-      "actualStart": "2026-12-13",
-      "actualStartDt": "2026-12-13T07:00:00",
-      "actualEnd": "2026-12-14"
+      "actualStart": "2026-12-11",
+      "actualStartDt": "2026-12-11T00:00:00",
+      "actualEnd": "2026-12-11"
     },
     {
       "equip": "CN015",
