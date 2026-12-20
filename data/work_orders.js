@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-20T02:10:42+00:00",
+  "generated": "2026-12-20T02:22:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -1535,7 +1535,7 @@ window.CM_WO_DATA = {
       "raised": "2026-11-17",
       "detected": "2026-11-17",
       "planStart": "2026-12-15",
-      "closed": null,
+      "closed": "2026-12-15",
       "asset": "TK120",
       "defect": "DD-00017017",
       "requestNo": "DD-00017017",
@@ -1546,7 +1546,7 @@ window.CM_WO_DATA = {
       "cause": "Износ уплотнения",
       "causeFrom": "wo",
       "descr": "Течь масла с соединительной муфты под двигателем с правой стороны.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
@@ -7005,6 +7005,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025468"
     },
     {
+      "asset": "TK114",
+      "defect": "DD-00019013",
+      "raised": "2026-12-20",
+      "system": "TK114.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с РВД гидромотора КПП",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025465"
+    },
+    {
       "asset": "EX020",
       "defect": "DD-00019018",
       "raised": "2026-12-20",
@@ -7096,6 +7109,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025475"
     },
     {
+      "asset": "TK117",
+      "defect": "DD-00019025",
+      "raised": "2026-12-20",
+      "system": "TK117.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "Отказ датчика надува воздуха",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025476"
+    },
+    {
+      "asset": "DZ005",
+      "defect": "DD-00019027",
+      "raised": "2026-12-20",
+      "system": "DZ005.DRS.AIR (Air Intake System / Система впуска воздуха)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Очистка воздушных фильтров от пыли",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025477"
+    },
+    {
       "asset": "LV161",
       "defect": "DD-00019009",
       "raised": "2026-12-20",
@@ -7136,6 +7175,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX019",
+      "defect": "DD-00019026",
+      "raised": "2026-12-20",
+      "system": "EX019.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "Требуется замена датчика температуры ОЖ на ПЖД",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "EX019",
       "defect": "DD-00019001",
       "raised": "2026-12-20",
       "system": "EX019.HS (Hydraulic System / Гидравлическая система)",
@@ -7154,19 +7206,6 @@ window.CM_WO_DATA = {
       "system": "EX010.CH.BUC (Bucket / Ковш)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "Потеря пальца коронки",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK114",
-      "defect": "DD-00019013",
-      "raised": "2026-12-20",
-      "system": "TK114.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с РВД гидромотора КПП",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
@@ -7193,6 +7232,19 @@ window.CM_WO_DATA = {
       "system": "GR015.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
       "descr": "Нестабильная работа ДВС/Плавают обороты/Потеря мощности",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX025",
+      "defect": "DD-00019028",
+      "raised": "2026-12-20",
+      "system": "EX025.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена опорного катка",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
@@ -46856,7 +46908,7 @@ window.CM_WO_DATA = {
       "system": "LD003.BS (Braking System / Тормозная система)",
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Требуется регулировка стояночного тормоза",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
@@ -57796,6 +57848,19 @@ window.CM_WO_DATA = {
       "wo": "WO-018103"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "DZ022",
       "defect": "DD-00011314",
       "raised": "2026-08-21",
@@ -57897,19 +57962,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -58252,19 +58304,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ008",
-      "defect": "DD-00010973",
-      "raised": "2026-08-16",
-      "system": "DZ008.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Предельный износ отбойников кареток опорных роликов",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-017110"
-    },
-    {
-      "asset": "DZ008",
       "defect": "DD-00010974",
       "raised": "2026-08-16",
       "system": "DZ008.OC (Operator Cab / Кабина оператора)",
@@ -58590,19 +58629,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -58612,6 +58638,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -59200,8 +59239,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59213,8 +59252,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
