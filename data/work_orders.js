@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-20T13:14:22+00:00",
+  "generated": "2026-12-20T13:22:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7278,19 +7278,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX004",
-      "defect": "DD-00019049",
-      "raised": "2026-12-20",
-      "system": "EX004.OC.GL (Glass / Стекла)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Щётка стеклоочистителя не чистит стекло",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025494"
-    },
-    {
       "asset": "TK092",
       "defect": "DD-00019050",
       "raised": "2026-12-20",
@@ -7302,6 +7289,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025493"
+    },
+    {
+      "asset": "EX004",
+      "defect": "DD-00019049",
+      "raised": "2026-12-20",
+      "system": "EX004.OC.GL (Glass / Стекла)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Щётка стеклоочистителя не чистит стекло",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025494"
     },
     {
       "asset": "BS001",
