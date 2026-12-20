@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-20T20:42:47+00:00",
+  "generated": "2026-12-20T21:02:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7003,6 +7003,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "GR008",
+      "defect": "DD-00019087",
+      "raised": "2026-12-21",
+      "system": "GR008.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "бледенение (замерзание) топливных фильтров. Нарушена проходимость топливного контура, снижена подача топлива.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025520"
     },
     {
       "asset": "TK111",
@@ -17769,6 +17782,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024416"
     },
     {
+      "asset": "CR006",
+      "defect": "DD-00018237",
+      "raised": "2026-12-08",
+      "system": "CR006.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "трещина на лапе крепления корпуса камеры дробления",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-024405"
+    },
+    {
       "asset": "TK148",
       "defect": "DD-00018234",
       "raised": "2026-12-08",
@@ -18014,19 +18040,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024411"
-    },
-    {
-      "asset": "CR006",
-      "defect": "DD-00018237",
-      "raised": "2026-12-08",
-      "system": "CR006.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "трещина на лапе крепления корпуса камеры дробления",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-024405"
     },
     {
       "asset": "TK125",
@@ -19251,6 +19264,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00018118",
+      "raised": "2026-12-06",
+      "system": "GR004.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь со масла ступицы(задняя правая)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024326"
+    },
+    {
       "asset": "BS009",
       "defect": "DD-00018128",
       "raised": "2026-12-06",
@@ -19327,19 +19353,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024331"
-    },
-    {
-      "asset": "GR004",
-      "defect": "DD-00018118",
-      "raised": "2026-12-06",
-      "system": "GR004.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь со масла ступицы(задняя правая)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024326"
     },
     {
       "asset": "TK043",
@@ -27285,6 +27298,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024909"
     },
     {
+      "asset": "GR003",
+      "defect": "DD-00017382",
+      "raised": "2026-11-24",
+      "system": "GR003.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь переднего сальника коленчатого вала",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "CR008",
       "defect": "DD-00017364",
       "raised": "2026-11-24",
@@ -27941,19 +27967,6 @@ window.CM_WO_DATA = {
       "system": "EX015.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "8.06 Roller / idler failure / Отказ ролика / роликоопоры",
       "descr": "Течь опорного катка (передний-левый)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "GR003",
-      "defect": "DD-00017382",
-      "raised": "2026-11-24",
-      "system": "GR003.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь переднего сальника коленчатого вала",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
