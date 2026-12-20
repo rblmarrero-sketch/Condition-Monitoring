@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-20T17:42:31+00:00",
+  "generated": "2026-12-20T17:57:39+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6836,6 +6836,58 @@ window.CM_WO_DATA = {
       "wo": "WO-025506"
     },
     {
+      "asset": "EX006",
+      "defect": "DD-00019076",
+      "raised": "2026-12-21",
+      "system": "EX006.CH.BOO (Boom / Стрела)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Стопор пальца сочленения рукоять-стрела излом сварочные работы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025507"
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00019078",
+      "raised": "2026-12-21",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Коронка утеря. Межзубьевая защита утеря",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025508"
+    },
+    {
+      "asset": "EX006",
+      "defect": "DD-00019079",
+      "raised": "2026-12-21",
+      "system": "EX006.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Поворотный редуктор доливка масла. Осмотр сочленения стрела-рукоять. Необходимы сварочные работы стопора пальца",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025509"
+    },
+    {
+      "asset": "TK153",
+      "defect": "DD-00019080",
+      "raised": "2026-12-21",
+      "system": "TK153.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Грузовая платформа (кузов), выхлопная система сварочные работы",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019058",
       "raised": "2026-12-21",
@@ -6961,6 +7013,19 @@ window.CM_WO_DATA = {
       "descr": "Замена термостатов ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "DR010",
+      "defect": "DD-00019077",
+      "raised": "2026-12-21",
+      "system": "DR010.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка масла в ДВС и лубрикатор",
+      "status": "Registered",
+      "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
@@ -14415,6 +14480,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV071",
+      "defect": "DD-00018549",
+      "raised": "2026-12-12",
+      "system": "LV071.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "ГРМ шум цепи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
       "asset": "LV002",
       "defect": "DD-00018465",
       "raised": "2026-12-12",
@@ -14477,19 +14555,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV071",
-      "defect": "DD-00018549",
-      "raised": "2026-12-12",
-      "system": "LV071.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "ГРМ шум цепи",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -59201,19 +59266,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -59223,6 +59275,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
