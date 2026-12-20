@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-20T01:17:44+00:00",
+  "generated": "2026-12-20T01:33:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7050,11 +7050,24 @@ window.CM_WO_DATA = {
       "system": "TK123.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
       "descr": "Долив маслп в ДВС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025473"
+    },
+    {
+      "asset": "DZ006",
+      "defect": "DD-00019008",
+      "raised": "2026-12-20",
+      "system": "DZ006.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "¶Разгерметизация РВД /Требуется демонтаж броней для устранение течи",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025462"
     },
     {
       "asset": "LV161",
@@ -7076,19 +7089,6 @@ window.CM_WO_DATA = {
       "system": "GR003.HS.CYL (Cylinders / Гидроцилиндры)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "амопроизвольное откручивание (ослабление крепления) бугеля гидроцилиндра подъёма отвала.",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "DZ006",
-      "defect": "DD-00019008",
-      "raised": "2026-12-20",
-      "system": "DZ006.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "¶Разгерметизация РВД /Требуется демонтаж броней для устранение течи",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
