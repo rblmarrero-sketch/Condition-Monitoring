@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-20T08:47:48+00:00",
+  "generated": "2026-12-20T09:07:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7226,6 +7226,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX004",
+      "defect": "DD-00019049",
+      "raised": "2026-12-20",
+      "system": "EX004.OC.GL (Glass / Стекла)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Щётка стеклоочистителя не чистит стекло",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025494"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00019050",
+      "raised": "2026-12-20",
+      "system": "TK092.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Пневмосистема. Утечка воздуха",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025493"
+    },
+    {
       "asset": "BS001",
       "defect": "DD-00019047",
       "raised": "2026-12-20",
@@ -7421,19 +7447,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025470"
     },
     {
-      "asset": "TK167",
-      "defect": "DD-00019015",
-      "raised": "2026-12-20",
-      "system": "TK167.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки ОЖ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025468"
-    },
-    {
       "asset": "LV108",
       "defect": "DD-00018988",
       "raised": "2026-12-20",
@@ -7445,6 +7458,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-025442"
+    },
+    {
+      "asset": "TK167",
+      "defect": "DD-00019015",
+      "raised": "2026-12-20",
+      "system": "TK167.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки ОЖ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025468"
     },
     {
       "asset": "SN002",
