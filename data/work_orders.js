@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-20T21:38:16+00:00",
+  "generated": "2026-12-20T21:52:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7057,12 +7057,77 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV009",
-      "defect": "DD-00019093",
+      "asset": "LV023",
+      "defect": "DD-00019099",
       "raised": "2026-12-21",
-      "system": "LV009.CH.UC (Undercarriage / Ходовая часть)",
+      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена подвесного подшипника карданной передачи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV023",
+      "defect": "DD-00019097",
+      "raised": "2026-12-21",
+      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена левой рулевой тяги",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV023",
+      "defect": "DD-00019095",
+      "raised": "2026-12-21",
+      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена левой верхней шаровой опоры",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV023",
+      "defect": "DD-00019098",
+      "raised": "2026-12-21",
+      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена / ремонт рулевого карданного вала",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV023",
+      "defect": "DD-00019096",
+      "raised": "2026-12-21",
+      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Замена правой нижней шаровой опоры",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV023",
+      "defect": "DD-00019100",
+      "raised": "2026-12-21",
+      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена рессорных втулок",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -7076,6 +7141,19 @@ window.CM_WO_DATA = {
       "system": "LV009.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Замена / ремонт защиты ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV009",
+      "defect": "DD-00019093",
+      "raised": "2026-12-21",
+      "system": "LV009.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена правой нижней шаровой опоры",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -14598,19 +14676,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV071",
-      "defect": "DD-00018518",
-      "raised": "2026-12-12",
-      "system": "LV071.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Ремонт ходовой (Шаровая опора нижняя R люфт, Амортизатор задний R износ)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV071",
       "defect": "DD-00018549",
       "raised": "2026-12-12",
       "system": "LV071.DRS.ENG (Engine / Двигатель)",
@@ -14620,6 +14685,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV071",
+      "defect": "DD-00018518",
+      "raised": "2026-12-12",
+      "system": "LV071.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт ходовой (Шаровая опора нижняя R люфт, Амортизатор задний R износ)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -54105,19 +54183,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK003",
-      "defect": "DD-00015312",
-      "raised": "2026-10-21",
-      "system": "TK003.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "замена крышки фильтра картерных газов",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025297"
-    },
-    {
-      "asset": "TK003",
       "defect": "DD-00015314",
       "raised": "2026-10-21",
       "system": "TK003.DRS.TRA (Transmission / Трансмиссия)",
@@ -54128,6 +54193,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025298"
+    },
+    {
+      "asset": "TK003",
+      "defect": "DD-00015312",
+      "raised": "2026-10-21",
+      "system": "TK003.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "замена крышки фильтра картерных газов",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025297"
     },
     {
       "asset": "EX007",
@@ -58329,6 +58407,19 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -58417,19 +58508,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -59720,8 +59798,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59733,8 +59811,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
