@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-20T10:42:46+00:00",
+  "generated": "2026-12-20T10:57:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7733,6 +7733,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025404"
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00018983",
+      "raised": "2026-12-19",
+      "system": "EX011.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронок",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025437"
+    },
+    {
       "asset": "LD001",
       "defect": "DD-00018945",
       "raised": "2026-12-19",
@@ -8303,19 +8316,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025438"
-    },
-    {
-      "asset": "EX011",
-      "defect": "DD-00018983",
-      "raised": "2026-12-19",
-      "system": "EX011.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена коронок",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025437"
     },
     {
       "asset": "DZ005",
@@ -8916,6 +8916,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025387"
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00018900",
+      "raised": "2026-12-18",
+      "system": "GR004.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена ножей",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025371"
+    },
+    {
       "asset": "CD008",
       "defect": "DD-00018908",
       "raised": "2026-12-18",
@@ -8927,6 +8940,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025379"
+    },
+    {
+      "asset": "DZ006",
+      "defect": "DD-00018854",
+      "raised": "2026-12-18",
+      "system": "DZ006.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ направляющих",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025335"
     },
     {
       "asset": "LD014",
@@ -9176,19 +9202,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025372"
     },
     {
-      "asset": "GR004",
-      "defect": "DD-00018900",
-      "raised": "2026-12-18",
-      "system": "GR004.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена ножей",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025371"
-    },
-    {
       "asset": "CR004",
       "defect": "DD-00018888",
       "raised": "2026-12-18",
@@ -9226,19 +9239,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025350"
-    },
-    {
-      "asset": "DZ006",
-      "defect": "DD-00018854",
-      "raised": "2026-12-18",
-      "system": "DZ006.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ направляющих",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025335"
     },
     {
       "asset": "TK088",
