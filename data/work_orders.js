@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-20T04:43:14+00:00",
+  "generated": "2026-12-20T04:58:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6914,19 +6914,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025452"
     },
     {
-      "asset": "LD007",
-      "defect": "DD-00018999",
-      "raised": "2026-12-20",
-      "system": "LD007.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Требуется замена автономного отопителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025453"
-    },
-    {
       "asset": "GR008",
       "defect": "DD-00019006",
       "raised": "2026-12-20",
@@ -7148,6 +7135,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025472"
     },
     {
+      "asset": "SN003",
+      "defect": "DD-00019038",
+      "raised": "2026-12-20",
+      "system": "SN003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Требуется добавление/замена обогревателей в электрический шкаф",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025484"
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00019032",
       "raised": "2026-12-20",
@@ -7198,6 +7198,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025479"
+    },
+    {
+      "asset": "LD007",
+      "defect": "DD-00018999",
+      "raised": "2026-12-20",
+      "system": "LD007.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Требуется замена автономного отопителя",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025453"
     },
     {
       "asset": "LV161",
@@ -59330,8 +59343,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59343,8 +59356,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
