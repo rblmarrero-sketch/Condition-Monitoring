@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T16:02:46+00:00",
+  "generated": "2026-12-21T16:22:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6732,6 +6732,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "EX019",
+      "defect": "DD-00019191",
+      "raised": "2026-12-22",
+      "system": "EX019.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Рабочее оборудование (смена ковша на подвеску по заявке технологии)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025616"
+    },
+    {
       "asset": "EX008",
       "defect": "DD-00019188",
       "raised": "2026-12-22",
@@ -6745,6 +6758,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025613"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00019193",
+      "raised": "2026-12-22",
+      "system": "EX010.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Адаптер ковша сварочные работы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025618"
+    },
+    {
       "asset": "BS007",
       "defect": "DD-00019190",
       "raised": "2026-12-22",
@@ -6756,6 +6782,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025615"
+    },
+    {
+      "asset": "TK104",
+      "defect": "DD-00019192",
+      "raised": "2026-12-22",
+      "system": "TK104.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка по муфте томозного бачка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025617"
     },
     {
       "asset": "GR001",
@@ -6795,19 +6834,6 @@ window.CM_WO_DATA = {
       "by": "Vladimir Krulikovskiy",
       "regBy": "Круликовский Владимир Иванович",
       "wo": "WO-025599"
-    },
-    {
-      "asset": "TK047",
-      "defect": "DD-00019186",
-      "raised": "2026-12-21",
-      "system": "TK047.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Отогрев. Запуск. Кузов отсутствие подъема",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025611"
     },
     {
       "asset": "TK143",
@@ -7120,6 +7146,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025610"
+    },
+    {
+      "asset": "TK047",
+      "defect": "DD-00019186",
+      "raised": "2026-12-21",
+      "system": "TK047.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Отогрев. Запуск. Кузов отсутствие подъема. Отопитель штатный замена электродвигателя. Освещение замена лампы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025611"
     },
     {
       "asset": "EX016",
@@ -11490,19 +11529,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CN013",
-      "defect": "EB-00000114",
-      "raised": "2026-12-17",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Andrey Taran",
-      "wo": null
-    },
-    {
       "asset": "TK032",
       "defect": "DD-00018812",
       "raised": "2026-12-17",
@@ -11513,6 +11539,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "CN013",
+      "defect": "EB-00000114",
+      "raised": "2026-12-17",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Andrey Taran",
       "wo": null
     },
     {
@@ -58797,6 +58836,19 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -58885,19 +58937,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
