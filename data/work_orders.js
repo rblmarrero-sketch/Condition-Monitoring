@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T07:12:59+00:00",
+  "generated": "2026-12-21T07:27:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -9735,19 +9735,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025423"
     },
     {
-      "asset": "TK109",
-      "defect": "DD-00018965",
-      "raised": "2026-12-19",
-      "system": "TK109.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Отопитель салона работает не в полную мощность",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025419"
-    },
-    {
       "asset": "EX016",
       "defect": "DD-00018949",
       "raised": "2026-12-19",
@@ -9837,6 +9824,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025412"
+    },
+    {
+      "asset": "TK109",
+      "defect": "DD-00018965",
+      "raised": "2026-12-19",
+      "system": "TK109.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Отопитель салона работает не в полную мощность",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025419"
     },
     {
       "asset": "DZ019",
