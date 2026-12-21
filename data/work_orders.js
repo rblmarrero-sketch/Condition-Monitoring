@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T19:47:50+00:00",
+  "generated": "2026-12-21T20:08:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7239,6 +7239,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025621"
     },
     {
+      "asset": "GR008",
+      "defect": "DD-00019087",
+      "raised": "2026-12-21",
+      "system": "GR008.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "бледенение (замерзание) топливных фильтров. Нарушена проходимость топливного контура, снижена подача топлива.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025520"
+    },
+    {
       "asset": "SR002",
       "defect": "DD-00019168",
       "raised": "2026-12-21",
@@ -8279,17 +8292,17 @@ window.CM_WO_DATA = {
       "wo": "WO-025570"
     },
     {
-      "asset": "GR008",
-      "defect": "DD-00019087",
+      "asset": "DZ005",
+      "defect": "DD-00019172",
       "raised": "2026-12-21",
-      "system": "GR008.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "бледенение (замерзание) топливных фильтров. Нарушена проходимость топливного контура, снижена подача топлива.",
+      "system": "DZ005.CH.BL (Blade / Отвал)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена отвала (новый)",
       "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025520"
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-025595"
     },
     {
       "asset": "TK117",
@@ -8342,19 +8355,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025596"
-    },
-    {
-      "asset": "DZ005",
-      "defect": "DD-00019172",
-      "raised": "2026-12-21",
-      "system": "DZ005.CH.BL (Blade / Отвал)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена отвала (новый)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-025595"
     },
     {
       "asset": "TK119",
