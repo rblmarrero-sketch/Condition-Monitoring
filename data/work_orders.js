@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T22:52:46+00:00",
+  "generated": "2026-12-21T23:08:06+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6927,6 +6927,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LD008",
+      "defect": "DD-00019231",
+      "raised": "2026-12-22",
+      "system": "LD008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД КПП на сочленении",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "DZ007",
       "defect": "DD-00019227",
       "raised": "2026-12-22",
@@ -7666,6 +7679,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025520"
+    },
+    {
+      "asset": "CD006",
+      "defect": "DD-00019068",
+      "raised": "2026-12-21",
+      "system": "CD006.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД замена (низкие температуры)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025500"
     },
     {
       "asset": "SR002",
@@ -8524,19 +8550,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025519"
-    },
-    {
-      "asset": "CD006",
-      "defect": "DD-00019068",
-      "raised": "2026-12-21",
-      "system": "CD006.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "РВД замена (низкие температуры)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025500"
     },
     {
       "asset": "TK107",
@@ -9514,6 +9527,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025480"
     },
     {
+      "asset": "SN003",
+      "defect": "DD-00019038",
+      "raised": "2026-12-20",
+      "system": "SN003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Требуется добавление/замена обогревателей в электрический шкаф",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025484"
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00019043",
+      "raised": "2026-12-20",
+      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Требуется добавление/замена обогревателей в электрический шкаф",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025489"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019035",
       "raised": "2026-12-20",
@@ -9683,19 +9722,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025511"
     },
     {
-      "asset": "CR005",
-      "defect": "DD-00019043",
-      "raised": "2026-12-20",
-      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Требуется добавление/замена обогревателей в электрический шкаф",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-025489"
-    },
-    {
       "asset": "HX002",
       "defect": "DD-00019042",
       "raised": "2026-12-20",
@@ -9707,19 +9733,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025487"
-    },
-    {
-      "asset": "SN003",
-      "defect": "DD-00019038",
-      "raised": "2026-12-20",
-      "system": "SN003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Требуется добавление/замена обогревателей в электрический шкаф",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-025484"
     },
     {
       "asset": "DZ006",
@@ -10359,6 +10372,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025401"
     },
     {
+      "asset": "CD007",
+      "defect": "DD-00018993",
+      "raised": "2026-12-19",
+      "system": "CD007.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "РВД диагностика утечки. Изготовление и замена РВД (низкие температуры)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025446"
+    },
+    {
       "asset": "TK012",
       "defect": "DD-00018956",
       "raised": "2026-12-19",
@@ -10526,19 +10552,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
-    },
-    {
-      "asset": "CD007",
-      "defect": "DD-00018993",
-      "raised": "2026-12-19",
-      "system": "CD007.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
-      "descr": "РВД диагностика утечки. Изготовление и замена РВД (низкие температуры)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025446"
     },
     {
       "asset": "BS015",
@@ -11152,6 +11165,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025505"
     },
     {
+      "asset": "CN009",
+      "defect": "DD-00018982",
+      "raised": "2026-12-18",
+      "system": "CN009.ELS (Electrical System / Электросистема)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Кольцевой токосъемник ремонт (Электрооборудование. При повороте платформы пропадает питание крановой установки, замыкание цепи). Отопитель в",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025436"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00018884",
       "raised": "2026-12-18",
@@ -11345,19 +11371,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": null
-    },
-    {
-      "asset": "CN009",
-      "defect": "DD-00018982",
-      "raised": "2026-12-18",
-      "system": "CN009.ELS (Electrical System / Электросистема)",
-      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
-      "descr": "Кольцевой токосъемник ремонт (Электрооборудование. При повороте платформы пропадает питание крановой установки, замыкание цепи). Отопитель в",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025436"
     },
     {
       "asset": "EX020",
