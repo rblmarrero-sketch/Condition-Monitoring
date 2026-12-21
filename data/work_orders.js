@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T14:37:52+00:00",
+  "generated": "2026-12-21T14:52:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -8162,19 +8162,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025606"
     },
     {
-      "asset": "TK042",
-      "defect": "DD-00019187",
-      "raised": "2026-12-21",
-      "system": "TK042.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
-      "descr": "Отогрев. Запуск. Кузов отсутствие подъема (низкие температуры)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025612"
-    },
-    {
       "asset": "TK047",
       "defect": "DD-00019186",
       "raised": "2026-12-21",
@@ -8186,6 +8173,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025611"
+    },
+    {
+      "asset": "TK042",
+      "defect": "DD-00019187",
+      "raised": "2026-12-21",
+      "system": "TK042.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Отогрев. Запуск. Кузов отсутствие подъема (низкие температуры)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025612"
     },
     {
       "asset": "TK006",
