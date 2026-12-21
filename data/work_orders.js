@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T21:42:45+00:00",
+  "generated": "2026-12-21T22:03:06+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6836,16 +6836,16 @@ window.CM_WO_DATA = {
       "wo": "WO-025637"
     },
     {
-      "asset": "TK161",
-      "defect": "DD-00019223",
+      "asset": "CN009",
+      "defect": "DD-00019224",
       "raised": "2026-12-22",
-      "system": "TK161.HS.DL (Hydraulic Lines / Гидролинии)",
+      "system": "CN009.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
+      "descr": "течь гидравлической жидкости с рвд задней левой опоры в шахте аутригера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
       "wo": null
     },
     {
@@ -6888,6 +6888,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LD002",
+      "defect": "DD-00019226",
+      "raised": "2026-12-22",
+      "system": "Undercarriage / Ходовая часть",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Нарушение герметичности бортовых передач/ Зафиксирована активная утечка трансмиссионного масла.",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK143",
       "defect": "DD-00019198",
       "raised": "2026-12-22",
@@ -6899,6 +6912,32 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "TK105",
+      "defect": "DD-00019225",
+      "raised": "2026-12-22",
+      "system": "TK105.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД подъема кузова",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025649"
+    },
+    {
+      "asset": "TK161",
+      "defect": "DD-00019223",
+      "raised": "2026-12-22",
+      "system": "TK161.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025648"
     },
     {
       "asset": "LV051",
@@ -9345,6 +9384,58 @@ window.CM_WO_DATA = {
       "wo": "WO-025485"
     },
     {
+      "asset": "TK092",
+      "defect": "DD-00019050",
+      "raised": "2026-12-20",
+      "system": "TK092.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Пневмосистема. Утечка воздуха",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025493"
+    },
+    {
+      "asset": "TK088",
+      "defect": "DD-00019045",
+      "raised": "2026-12-20",
+      "system": "TK088.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "утечка антифриза",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025490"
+    },
+    {
+      "asset": "EX007",
+      "defect": "DD-00019041",
+      "raised": "2026-12-20",
+      "system": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД г/ц рукояти",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025486"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00019036",
+      "raised": "2026-12-20",
+      "system": "EX008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности замена топливных фильтров",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025482"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019035",
       "raised": "2026-12-20",
@@ -9514,32 +9605,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025511"
     },
     {
-      "asset": "TK092",
-      "defect": "DD-00019050",
-      "raised": "2026-12-20",
-      "system": "TK092.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Пневмосистема. Утечка воздуха",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025493"
-    },
-    {
-      "asset": "TK088",
-      "defect": "DD-00019045",
-      "raised": "2026-12-20",
-      "system": "TK088.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "утечка антифриза",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-025490"
-    },
-    {
       "asset": "CR005",
       "defect": "DD-00019043",
       "raised": "2026-12-20",
@@ -9553,19 +9618,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025489"
     },
     {
-      "asset": "EX007",
-      "defect": "DD-00019041",
-      "raised": "2026-12-20",
-      "system": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД г/ц рукояти",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025486"
-    },
-    {
       "asset": "HX002",
       "defect": "DD-00019042",
       "raised": "2026-12-20",
@@ -9577,19 +9629,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025487"
-    },
-    {
-      "asset": "EX008",
-      "defect": "DD-00019036",
-      "raised": "2026-12-20",
-      "system": "EX008.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Потеря мощности замена топливных фильтров",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-025482"
     },
     {
       "asset": "EX003",
