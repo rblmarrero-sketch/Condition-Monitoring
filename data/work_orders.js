@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T15:12:55+00:00",
+  "generated": "2026-12-21T15:32:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6732,6 +6732,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "EX008",
+      "defect": "DD-00019188",
+      "raised": "2026-12-22",
+      "system": "EX008.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива с фильтра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025613"
+    },
+    {
       "asset": "GR001",
       "defect": "DD-00019083",
       "raised": "2026-12-21",
@@ -7081,6 +7094,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025610"
+    },
+    {
+      "asset": "EX016",
+      "defect": "DD-00019189",
+      "raised": "2026-12-21",
+      "system": "EX016.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Защита крепежные работы (ослабло крепление)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025614"
     },
     {
       "asset": "SR002",
@@ -7500,11 +7526,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV009",
-      "defect": "DD-00019093",
+      "defect": "DD-00019094",
       "raised": "2026-12-21",
       "system": "LV009.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена правой нижней шаровой опоры",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена / ремонт защиты ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -7513,11 +7539,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV009",
-      "defect": "DD-00019094",
+      "defect": "DD-00019093",
       "raised": "2026-12-21",
       "system": "LV009.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена / ремонт защиты ДВС",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена правой нижней шаровой опоры",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -10086,19 +10112,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025412"
     },
     {
-      "asset": "DZ003",
-      "defect": "DD-00018947",
-      "raised": "2026-12-19",
-      "system": "DZ003.OC.HE (Heating / Отопление)",
-      "defectType": "5.07 Dust ingress / Попадание пыли",
-      "descr": "Продуть радиатор печи",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025594"
-    },
-    {
       "asset": "TK109",
       "defect": "DD-00018965",
       "raised": "2026-12-19",
@@ -10110,6 +10123,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025419"
+    },
+    {
+      "asset": "DZ003",
+      "defect": "DD-00018947",
+      "raised": "2026-12-19",
+      "system": "DZ003.OC.HE (Heating / Отопление)",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "descr": "Продуть радиатор печи",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025594"
     },
     {
       "asset": "DZ019",
@@ -24231,11 +24257,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX005",
-      "defect": "DD-00017831",
+      "defect": "DD-00017832",
       "raised": "2026-12-01",
-      "system": "EX005.CH.BOO (Boom / Стрела)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Рабочее оборудование (стрела) люфты. Необходима проверка на допуск люфтов РО, при превышении замена втулок, восстановление отверстий сочлене",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Коронки ковша износ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -24244,11 +24270,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX005",
-      "defect": "DD-00017832",
+      "defect": "DD-00017831",
       "raised": "2026-12-01",
-      "system": "EX005.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Коронки ковша износ",
+      "system": "EX005.CH.BOO (Boom / Стрела)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Рабочее оборудование (стрела) люфты. Необходима проверка на допуск люфтов РО, при превышении замена втулок, восстановление отверстий сочлене",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -59552,19 +59578,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000078",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Sergey Gulin",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000079",
       "raised": "2026-08-13",
       "system": null,
@@ -59574,6 +59587,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000078",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Sergey Gulin",
       "wo": null
     },
     {
@@ -60149,8 +60175,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -60162,8 +60188,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
