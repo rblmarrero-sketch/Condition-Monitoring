@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T08:12:42+00:00",
+  "generated": "2026-12-21T08:32:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6953,6 +6953,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025554"
     },
     {
+      "asset": "SR002",
+      "defect": "DD-00019168",
+      "raised": "2026-12-21",
+      "system": "SR002.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "не работает рабочее оборудование.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019058",
       "raised": "2026-12-21",
@@ -7041,6 +7054,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK165",
+      "defect": "DD-00019170",
+      "raised": "2026-12-21",
+      "system": "TK165.DRS.PD (Pump Drive / Привод насоса)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с гидромотора.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -7353,6 +7379,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "TK133",
+      "defect": "DD-00019169",
+      "raised": "2026-12-21",
+      "system": "TK133.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Амортизаторы кабины.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -9631,6 +9670,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "SN001",
+      "defect": "DD-00018979",
+      "raised": "2026-12-19",
+      "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
+      "defectType": "Mechanical wear of the hydraulic hose/Механический износ РВД",
+      "descr": "Замена РВД бокового конвейера",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": null
+    },
+    {
       "asset": "TK096",
       "defect": "DD-00018954",
       "raised": "2026-12-19",
@@ -9668,19 +9720,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025446"
-    },
-    {
-      "asset": "SN001",
-      "defect": "DD-00018979",
-      "raised": "2026-12-19",
-      "system": "SN001.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
-      "defectType": "3.06 Sensor failure / Отказ датчика",
-      "descr": "Неисправен датчик уровня гидравлики",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025433"
     },
     {
       "asset": "BS015",
@@ -15754,6 +15793,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024680"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00018452",
+      "raised": "2026-12-11",
+      "system": "EX010.DRS.CS (Cooling System / Система охлаждения)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется замена расширительных бачков",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024659"
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00018412",
       "raised": "2026-12-11",
@@ -16545,19 +16597,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-024798"
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00018452",
-      "raised": "2026-12-11",
-      "system": "EX010.DRS.CS (Cooling System / Система охлаждения)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Требуется замена расширительных бачков",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024659"
     },
     {
       "asset": "EX022",
@@ -23971,11 +24010,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX005",
-      "defect": "DD-00017831",
+      "defect": "DD-00017832",
       "raised": "2026-12-01",
-      "system": "EX005.CH.BOO (Boom / Стрела)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Рабочее оборудование (стрела) люфты. Необходима проверка на допуск люфтов РО, при превышении замена втулок, восстановление отверстий сочлене",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Коронки ковша износ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -23984,11 +24023,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX005",
-      "defect": "DD-00017832",
+      "defect": "DD-00017831",
       "raised": "2026-12-01",
-      "system": "EX005.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Коронки ковша износ",
+      "system": "EX005.CH.BOO (Boom / Стрела)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Рабочее оборудование (стрела) люфты. Необходима проверка на допуск люфтов РО, при превышении замена втулок, восстановление отверстий сочлене",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -58498,6 +58537,19 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -58599,19 +58651,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -59292,19 +59331,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000078",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Sergey Gulin",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000079",
       "raised": "2026-08-13",
       "system": null,
@@ -59314,6 +59340,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000078",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Sergey Gulin",
       "wo": null
     },
     {
