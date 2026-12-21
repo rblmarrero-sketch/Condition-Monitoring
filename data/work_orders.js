@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T17:07:43+00:00",
+  "generated": "2026-12-21T17:22:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6797,6 +6797,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025615"
     },
     {
+      "asset": "DZ009",
+      "defect": "DD-00019195",
+      "raised": "2026-12-22",
+      "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025620"
+    },
+    {
+      "asset": "DZ020",
+      "defect": "DD-00019197",
+      "raised": "2026-12-22",
+      "system": "DZ020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Загорелась лампа низкого давления масла. Осмотр. Все норм.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025622"
+    },
+    {
       "asset": "TK104",
       "defect": "DD-00019192",
       "raised": "2026-12-22",
@@ -7185,6 +7211,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025614"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00019196",
+      "raised": "2026-12-21",
+      "system": "TK092.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Отогрев. Запуск. Пневмосистема утечка воздуха",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025621"
     },
     {
       "asset": "SR002",
@@ -24257,11 +24296,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK061",
-      "defect": "DD-00017815",
+      "defect": "DD-00017814",
       "raised": "2026-12-01",
-      "system": "TK061.ELS.DSC (Powertrain Control System / Система управления силовой передачей)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Не включаются блокировки",
+      "system": "TK061.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -24270,11 +24309,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK061",
-      "defect": "DD-00017814",
+      "defect": "DD-00017815",
       "raised": "2026-12-01",
-      "system": "TK061.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка воздуха.",
+      "system": "TK061.ELS.DSC (Powertrain Control System / Система управления силовой передачей)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Не включаются блокировки",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
