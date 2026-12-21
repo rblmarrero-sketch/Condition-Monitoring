@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T22:03:06+00:00",
+  "generated": "2026-12-21T22:22:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6836,6 +6836,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025637"
     },
     {
+      "asset": "DR007",
+      "defect": "DD-00019229",
+      "raised": "2026-12-22",
+      "system": "DR007.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с гидрораспределителя /Долив масла в лубрикант",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DR008",
+      "defect": "DD-00019230",
+      "raised": "2026-12-22",
+      "system": "DR008.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Плановая замена вентилятора и радиатора компрессора (5000 m/h)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": null
+    },
+    {
       "asset": "CN009",
       "defect": "DD-00019224",
       "raised": "2026-12-22",
@@ -6894,6 +6920,19 @@ window.CM_WO_DATA = {
       "system": "Undercarriage / Ходовая часть",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Нарушение герметичности бортовых передач/ Зафиксирована активная утечка трансмиссионного масла.",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DZ007",
+      "defect": "DD-00019227",
+      "raised": "2026-12-22",
+      "system": "DZ007.OC.FS (Fire Suppression / Система пожаротушения)",
+      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
+      "descr": "Ремонт зуммера СПТ",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
@@ -7211,6 +7250,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025617"
+    },
+    {
+      "asset": "TK068",
+      "defect": "DD-00019228",
+      "raised": "2026-12-22",
+      "system": "TRUCK, WATER KAMAZ UST 5453K2, TK068 AXLES OldNumber (UT068)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла бортовой редуктор замена сальника",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025652"
     },
     {
       "asset": "GR001",
@@ -9436,6 +9488,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025482"
     },
     {
+      "asset": "EX020",
+      "defect": "DD-00019018",
+      "raised": "2026-12-20",
+      "system": "EX020.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД ковшевого гидроцилиндра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025470"
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00019032",
+      "raised": "2026-12-20",
+      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД гидролинии ковшевого цилиндра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025480"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019035",
       "raised": "2026-12-20",
@@ -9631,19 +9709,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025487"
     },
     {
-      "asset": "EX003",
-      "defect": "DD-00019032",
-      "raised": "2026-12-20",
-      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД гидролинии ковшевого цилиндра",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025480"
-    },
-    {
       "asset": "SN003",
       "defect": "DD-00019038",
       "raised": "2026-12-20",
@@ -9668,19 +9733,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025462"
-    },
-    {
-      "asset": "EX020",
-      "defect": "DD-00019018",
-      "raised": "2026-12-20",
-      "system": "EX020.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД ковшевого гидроцилиндра",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025470"
     },
     {
       "asset": "LV108",
@@ -10307,6 +10359,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025401"
     },
     {
+      "asset": "TK012",
+      "defect": "DD-00018956",
+      "raised": "2026-12-19",
+      "system": "TK012.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Отогрев и запуск ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025412"
+    },
+    {
       "asset": "TK168",
       "defect": "DD-00018929",
       "raised": "2026-12-19",
@@ -10591,19 +10656,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025392"
-    },
-    {
-      "asset": "TK012",
-      "defect": "DD-00018956",
-      "raised": "2026-12-19",
-      "system": "TK012.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Отогрев и запуск ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025412"
     },
     {
       "asset": "DZ003",
@@ -20226,6 +20278,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024339"
     },
     {
+      "asset": "TK089",
+      "defect": "DD-00018187",
+      "raised": "2026-12-07",
+      "system": "TK089.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "излом фланца карданного вала между ведущими осями",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024297"
+    },
+    {
       "asset": "LV079",
       "defect": "DD-00018153",
       "raised": "2026-12-07",
@@ -20250,19 +20315,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
-    },
-    {
-      "asset": "TK089",
-      "defect": "DD-00018187",
-      "raised": "2026-12-07",
-      "system": "TK089.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "излом фланца карданного вала между ведущими осями",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024297"
     },
     {
       "asset": "TK088",
@@ -60656,8 +60708,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -60669,8 +60721,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
