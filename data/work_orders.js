@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T11:18:07+00:00",
+  "generated": "2026-12-21T11:52:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6992,6 +6992,45 @@ window.CM_WO_DATA = {
       "wo": "WO-025602"
     },
     {
+      "asset": "TK113",
+      "defect": "DD-00019178",
+      "raised": "2026-12-21",
+      "system": "TK113.BS (Braking System / Тормозная система)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка масла в тормозную систему",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025603"
+    },
+    {
+      "asset": "DZ004",
+      "defect": "DD-00019179",
+      "raised": "2026-12-21",
+      "system": "DZ004.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025604"
+    },
+    {
+      "asset": "DZ019",
+      "defect": "DD-00019167",
+      "raised": "2026-12-21",
+      "system": "DZ019.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка защиты рыхлителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025592"
+    },
+    {
       "asset": "SR002",
       "defect": "DD-00019168",
       "raised": "2026-12-21",
@@ -8069,19 +8108,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025595"
-    },
-    {
-      "asset": "DZ019",
-      "defect": "DD-00019167",
-      "raised": "2026-12-21",
-      "system": "DZ019.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Поломка защиты рыхлителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025592"
     },
     {
       "asset": "TK119",
@@ -50308,19 +50334,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK068",
-      "defect": "DD-00015726",
-      "raised": "2026-10-26",
-      "system": "TRUCK, WATER KAMAZ UST 5453K2, TK068 ENGINE OldNumber (UT068)",
-      "defectType": "1.15 Abnormal smoke / abnormal exhaust / Дымность / ненормальный выхлоп",
-      "descr": "замена ГБЦ 4-го цилиндра (давит масло в выхлопной коллектор)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025250"
-    },
-    {
       "asset": "EX011",
       "defect": "DD-00015677",
       "raised": "2026-10-26",
@@ -50332,6 +50345,19 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-024797"
+    },
+    {
+      "asset": "TK068",
+      "defect": "DD-00015726",
+      "raised": "2026-10-26",
+      "system": "TRUCK, WATER KAMAZ UST 5453K2, TK068 ENGINE OldNumber (UT068)",
+      "defectType": "1.15 Abnormal smoke / abnormal exhaust / Дымность / ненормальный выхлоп",
+      "descr": "замена ГБЦ 4-го цилиндра (давит масло в выхлопной коллектор)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025250"
     },
     {
       "asset": "SN002",
