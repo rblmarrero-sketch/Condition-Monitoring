@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T07:42:58+00:00",
+  "generated": "2026-12-21T07:58:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7954,6 +7954,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025570"
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00019167",
+      "raised": "2026-12-21",
+      "system": "DZ019.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка защиты рыхлителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025592"
+    },
+    {
       "asset": "TK119",
       "defect": "DD-00019165",
       "raised": "2026-12-21",
@@ -8539,6 +8552,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025468"
     },
     {
+      "asset": "SN002",
+      "defect": "DD-00019004",
+      "raised": "2026-12-20",
+      "system": "SN002.CONV.PUL (Pulleys / Барабаны)",
+      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
+      "descr": "Замена подшипников приводного барабана главного конвейера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025461"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019035",
       "raised": "2026-12-20",
@@ -8927,19 +8953,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-025442"
-    },
-    {
-      "asset": "SN002",
-      "defect": "DD-00019004",
-      "raised": "2026-12-20",
-      "system": "SN002.CONV.PUL (Pulleys / Барабаны)",
-      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
-      "descr": "Замена подшипников приводного барабана главного конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-025461"
     },
     {
       "asset": "TK084",
