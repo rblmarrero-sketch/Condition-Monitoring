@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T01:32:55+00:00",
+  "generated": "2026-12-21T02:02:37+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6849,6 +6849,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025510"
     },
     {
+      "asset": "TK114",
+      "defect": "DD-00019109",
+      "raised": "2026-12-21",
+      "system": "TK114.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Долив масла в ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025527"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019058",
       "raised": "2026-12-21",
@@ -7328,6 +7341,32 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025500"
+    },
+    {
+      "asset": "GR012",
+      "defect": "DD-00019051",
+      "raised": "2026-12-20",
+      "system": "GR012.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Правая задняя бортовая - утечка",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "GR012",
+      "defect": "DD-00019022",
+      "raised": "2026-12-20",
+      "system": "GR012.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
+      "defectType": "6.04 Structural deformation / Деформация конструкции",
+      "descr": "Деформация рулевой тяги",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
     },
     {
       "asset": "TK108",
@@ -7886,32 +7925,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "GR012",
-      "defect": "DD-00019051",
-      "raised": "2026-12-20",
-      "system": "GR012.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Правая задняя бортовая - утечка",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "GR012",
-      "defect": "DD-00019022",
-      "raised": "2026-12-20",
-      "system": "GR012.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
-      "defectType": "6.04 Structural deformation / Деформация конструкции",
-      "descr": "Деформация рулевой тяги",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
