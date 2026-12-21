@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T20:52:47+00:00",
+  "generated": "2026-12-21T21:27:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6823,6 +6823,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025622"
     },
     {
+      "asset": "SN003",
+      "defect": "DD-00019212",
+      "raised": "2026-12-22",
+      "system": "SN003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.17 Phase loss / imbalance / Потеря фазы / дисбаланс фаз",
+      "descr": "Повреждение питающего кабеля вибромотора Грохота",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025637"
+    },
+    {
+      "asset": "TK161",
+      "defect": "DD-00019223",
+      "raised": "2026-12-22",
+      "system": "TK161.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": null
+    },
+    {
       "asset": "EX012",
       "defect": "DD-00019202",
       "raised": "2026-12-22",
@@ -6849,6 +6875,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00019217",
+      "raised": "2026-12-22",
+      "system": "EX011.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "низкий уровень тех. жидкостей ДВС/Гидравлики",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK143",
       "defect": "DD-00019198",
       "raised": "2026-12-22",
@@ -6860,6 +6899,188 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "LV051",
+      "defect": "DD-00019220",
+      "raised": "2026-12-22",
+      "system": "LV051.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт передней стойки амортизатора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025647"
+    },
+    {
+      "asset": "TK160",
+      "defect": "DD-00019222",
+      "raised": "2026-12-22",
+      "system": "TK160.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025646"
+    },
+    {
+      "asset": "TK159",
+      "defect": "DD-00019221",
+      "raised": "2026-12-22",
+      "system": "TK159.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025645"
+    },
+    {
+      "asset": "TK158",
+      "defect": "DD-00019219",
+      "raised": "2026-12-22",
+      "system": "TK158.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025644"
+    },
+    {
+      "asset": "TK156",
+      "defect": "DD-00019218",
+      "raised": "2026-12-22",
+      "system": "TK156.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025643"
+    },
+    {
+      "asset": "TK155",
+      "defect": "DD-00019216",
+      "raised": "2026-12-22",
+      "system": "TK155.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025641"
+    },
+    {
+      "asset": "TK152",
+      "defect": "DD-00019215",
+      "raised": "2026-12-22",
+      "system": "TK152.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025640"
+    },
+    {
+      "asset": "TK151",
+      "defect": "DD-00019214",
+      "raised": "2026-12-22",
+      "system": "TK151.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025639"
+    },
+    {
+      "asset": "TK150",
+      "defect": "DD-00019213",
+      "raised": "2026-12-22",
+      "system": "TK150.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025638"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00019210",
+      "raised": "2026-12-22",
+      "system": "TK092.OC.HE (Heating / Отопление)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не работает мотор отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-025635"
+    },
+    {
+      "asset": "TK149",
+      "defect": "DD-00019211",
+      "raised": "2026-12-22",
+      "system": "TK149.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025636"
+    },
+    {
+      "asset": "TK148",
+      "defect": "DD-00019209",
+      "raised": "2026-12-22",
+      "system": "TK148.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025634"
+    },
+    {
+      "asset": "TK147",
+      "defect": "DD-00019208",
+      "raised": "2026-12-22",
+      "system": "TK147.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025633"
+    },
+    {
+      "asset": "TK146",
+      "defect": "DD-00019207",
+      "raised": "2026-12-22",
+      "system": "TK146.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025632"
     },
     {
       "asset": "TK143",
@@ -8383,6 +8604,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025570"
     },
     {
+      "asset": "TK117",
+      "defect": "DD-00019183",
+      "raised": "2026-12-21",
+      "system": "TK117.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "ДВС потеря мощности. Низкое давление ТНВД. Плунжерная пара замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025608"
+    },
+    {
       "asset": "TK120",
       "defect": "DD-00019166",
       "raised": "2026-12-21",
@@ -8407,19 +8641,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025595"
-    },
-    {
-      "asset": "TK117",
-      "defect": "DD-00019183",
-      "raised": "2026-12-21",
-      "system": "TK117.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "ДВС потеря мощности. Низкое давление ТНВД. Плунжерная пара замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025608"
     },
     {
       "asset": "EX025",
@@ -9039,7 +9260,7 @@ window.CM_WO_DATA = {
       "system": "TK167.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Устранение утечки ОЖ",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -9057,6 +9278,71 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025461"
+    },
+    {
+      "asset": "TK135",
+      "defect": "DD-00019007",
+      "raised": "2026-12-20",
+      "system": "TK135.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не запускается ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-025460"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00019019",
+      "raised": "2026-12-20",
+      "system": "EX005.ELS.MW (Machine Wiring / Электропроводка машины)",
+      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
+      "descr": "Ремонт электропроводки ЦСС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025471"
+    },
+    {
+      "asset": "TK134",
+      "defect": "DD-00019033",
+      "raised": "2026-12-20",
+      "system": "TK134.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена мембраны КОМ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025481"
+    },
+    {
+      "asset": "BS001",
+      "defect": "DD-00019047",
+      "raised": "2026-12-20",
+      "system": "BS001.OC.HE (Heating / Отопление)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "замена фена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-025491"
+    },
+    {
+      "asset": "LV014",
+      "defect": "DD-00019039",
+      "raised": "2026-12-20",
+      "system": "LV014.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Диагностика и ремонт ходовой части",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025485"
     },
     {
       "asset": "TK153",
@@ -9241,19 +9527,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025493"
     },
     {
-      "asset": "BS001",
-      "defect": "DD-00019047",
-      "raised": "2026-12-20",
-      "system": "BS001.OC.HE (Heating / Отопление)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "замена фена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-025491"
-    },
-    {
       "asset": "TK088",
       "defect": "DD-00019045",
       "raised": "2026-12-20",
@@ -9306,19 +9579,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025487"
     },
     {
-      "asset": "LV014",
-      "defect": "DD-00019039",
-      "raised": "2026-12-20",
-      "system": "LV014.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Диагностика и ремонт ходовой части",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025485"
-    },
-    {
       "asset": "EX008",
       "defect": "DD-00019036",
       "raised": "2026-12-20",
@@ -9330,19 +9590,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025482"
-    },
-    {
-      "asset": "TK134",
-      "defect": "DD-00019033",
-      "raised": "2026-12-20",
-      "system": "TK134.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена мембраны КОМ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025481"
     },
     {
       "asset": "EX003",
@@ -9369,32 +9616,6 @@ window.CM_WO_DATA = {
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
       "wo": "WO-025484"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00019019",
-      "raised": "2026-12-20",
-      "system": "EX005.ELS.MW (Machine Wiring / Электропроводка машины)",
-      "defectType": "4.12 Cable / harness damage / Повреждение кабеля / жгута",
-      "descr": "Ремонт электропроводки ЦСС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025471"
-    },
-    {
-      "asset": "TK135",
-      "defect": "DD-00019007",
-      "raised": "2026-12-20",
-      "system": "TK135.ELS.STM (Starter Motor / Стартер)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "не запускается ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-025460"
     },
     {
       "asset": "DZ006",
@@ -10034,6 +10255,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025438"
     },
     {
+      "asset": "TK038",
+      "defect": "DD-00018939",
+      "raised": "2026-12-19",
+      "system": "TK038.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена крестовин карданного вала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025401"
+    },
+    {
       "asset": "TK168",
       "defect": "DD-00018929",
       "raised": "2026-12-19",
@@ -10266,19 +10500,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025408"
-    },
-    {
-      "asset": "TK038",
-      "defect": "DD-00018939",
-      "raised": "2026-12-19",
-      "system": "TK038.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена крестовин карданного вала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025401"
     },
     {
       "asset": "TK127",
@@ -11113,6 +11334,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025364"
     },
     {
+      "asset": "DZ007",
+      "defect": "DD-00013458",
+      "raised": "2026-12-17",
+      "system": "DZ007.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Требуется установка кронштейнов для огнетушителя",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": null
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00018790",
       "raised": "2026-12-17",
@@ -11721,19 +11955,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "DZ007",
-      "defect": "DD-00013458",
-      "raised": "2026-12-17",
-      "system": "DZ007.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Требуется установка кронштейнов для огнетушителя",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
       "wo": null
     },
     {
@@ -12595,6 +12816,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025324"
     },
     {
+      "asset": "TK084",
+      "defect": "DD-00018743",
+      "raised": "2026-12-16",
+      "system": "TK084.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Установка ДВС после ремонта",
+      "status": "In progress",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025456"
+    },
+    {
       "asset": "FL003",
       "defect": "DD-00018759",
       "raised": "2026-12-16",
@@ -12658,19 +12892,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
-    },
-    {
-      "asset": "TK084",
-      "defect": "DD-00018743",
-      "raised": "2026-12-16",
-      "system": "TK084.DRS.ENG (Engine / Двигатель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Установка ДВС после ремонта",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025456"
     },
     {
       "asset": "BS020",
@@ -16054,19 +16275,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV071",
-      "defect": "DD-00018549",
-      "raised": "2026-12-12",
-      "system": "LV071.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "ГРМ шум цепи",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV071",
       "defect": "DD-00018518",
       "raised": "2026-12-12",
       "system": "LV071.CH.UC (Undercarriage / Ходовая часть)",
@@ -16076,6 +16284,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV071",
+      "defect": "DD-00018549",
+      "raised": "2026-12-12",
+      "system": "LV071.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "ГРМ шум цепи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -60396,8 +60617,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -60409,8 +60630,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
