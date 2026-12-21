@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T04:38:00+00:00",
+  "generated": "2026-12-21T04:58:10+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6901,6 +6901,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025524"
     },
     {
+      "asset": "TK117",
+      "defect": "DD-00019114",
+      "raised": "2026-12-21",
+      "system": "TK117.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Низкое давление энергоаккумуляторов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025535"
+    },
+    {
+      "asset": "EX022",
+      "defect": "DD-00019122",
+      "raised": "2026-12-21",
+      "system": "EX022.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД пилотной линии",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025546"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019058",
       "raised": "2026-12-21",
@@ -7000,19 +7026,6 @@ window.CM_WO_DATA = {
       "descr": "Замена шкива генератора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK117",
-      "defect": "DD-00019114",
-      "raised": "2026-12-21",
-      "system": "TK117.BS (Braking System / Тормозная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Низкое давление энергоаккумуляторов",
-      "status": "Registered",
-      "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -7291,6 +7304,97 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX025",
+      "defect": "DD-00019125",
+      "raised": "2026-12-21",
+      "system": "EX025.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025550"
+    },
+    {
+      "asset": "EX024",
+      "defect": "DD-00019124",
+      "raised": "2026-12-21",
+      "system": "EX024.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025548"
+    },
+    {
+      "asset": "EX022",
+      "defect": "DD-00019123",
+      "raised": "2026-12-21",
+      "system": "EX022.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025547"
+    },
+    {
+      "asset": "EX020",
+      "defect": "DD-00019120",
+      "raised": "2026-12-21",
+      "system": "EX020.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025543"
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00019119",
+      "raised": "2026-12-21",
+      "system": "EX019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025541"
+    },
+    {
+      "asset": "EX016",
+      "defect": "DD-00019117",
+      "raised": "2026-12-21",
+      "system": "EX016.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025539"
+    },
+    {
+      "asset": "EX018",
+      "defect": "DD-00019118",
+      "raised": "2026-12-21",
+      "system": "EX018.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025540"
+    },
+    {
       "asset": "EX015",
       "defect": "DD-00019116",
       "raised": "2026-12-21",
@@ -7432,6 +7536,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025500"
+    },
+    {
+      "asset": "EX021",
+      "defect": "DD-00019121",
+      "raised": "2026-12-21",
+      "system": "EX021.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025545"
     },
     {
       "asset": "GR012",
@@ -19576,19 +19693,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX010",
-      "defect": "DD-00018104",
-      "raised": "2026-12-06",
-      "system": "EX010.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Неисправность смазчика",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "EX020",
       "defect": "DD-00018129",
       "raised": "2026-12-06",
@@ -19639,6 +19743,19 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00018104",
+      "raised": "2026-12-06",
+      "system": "EX010.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Неисправность смазчика",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025542"
     },
     {
       "asset": "GR004",
@@ -23243,11 +23360,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK061",
-      "defect": "DD-00017815",
+      "defect": "DD-00017814",
       "raised": "2026-12-01",
-      "system": "TK061.ELS.DSC (Powertrain Control System / Система управления силовой передачей)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Не включаются блокировки",
+      "system": "TK061.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -23256,11 +23373,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK061",
-      "defect": "DD-00017814",
+      "defect": "DD-00017815",
       "raised": "2026-12-01",
-      "system": "TK061.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка воздуха.",
+      "system": "TK061.ELS.DSC (Powertrain Control System / Система управления силовой передачей)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Не включаются блокировки",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -29118,6 +29235,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023113"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00017303",
+      "raised": "2026-11-22",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла гидравлическогос распределительного коллектора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": null
+    },
+    {
       "asset": "LV056",
       "defect": "DD-00017293",
       "raised": "2026-11-22",
@@ -29414,19 +29544,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Kiselev",
       "regBy": "Киселев Алексей Александрович",
-      "wo": null
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00017303",
-      "raised": "2026-11-22",
-      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла гидравлическогос распределительного коллектора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
       "wo": null
     },
     {
@@ -60072,11 +60189,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009554",
+      "defect": "DD-00009555",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": null,
+      "defectType": "1.10 Rupture / Burst / Разрыв",
+      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -60085,11 +60202,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009555",
+      "defect": "DD-00009554",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "1.10 Rupture / Burst / Разрыв",
-      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": null,
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
