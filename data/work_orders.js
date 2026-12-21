@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T13:42:44+00:00",
+  "generated": "2026-12-21T14:03:02+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -9150,19 +9150,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025460"
     },
     {
-      "asset": "TK106",
-      "defect": "DD-00019024",
-      "raised": "2026-12-20",
-      "system": "TK106.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Замена моторчика отопителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025475"
-    },
-    {
       "asset": "DZ006",
       "defect": "DD-00019008",
       "raised": "2026-12-20",
@@ -9226,6 +9213,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025469"
+    },
+    {
+      "asset": "TK106",
+      "defect": "DD-00019024",
+      "raised": "2026-12-20",
+      "system": "TK106.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена моторчика отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025475"
     },
     {
       "asset": "FL008",
