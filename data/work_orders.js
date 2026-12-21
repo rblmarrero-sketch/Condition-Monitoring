@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T18:47:45+00:00",
+  "generated": "2026-12-21T18:54:02+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -8084,19 +8084,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025523"
     },
     {
-      "asset": "GR008",
-      "defect": "DD-00019087",
-      "raised": "2026-12-21",
-      "system": "GR008.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "бледенение (замерзание) топливных фильтров. Нарушена проходимость топливного контура, снижена подача топлива.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025520"
-    },
-    {
       "asset": "TK111",
       "defect": "DD-00019085",
       "raised": "2026-12-21",
@@ -8290,6 +8277,19 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025570"
+    },
+    {
+      "asset": "GR008",
+      "defect": "DD-00019087",
+      "raised": "2026-12-21",
+      "system": "GR008.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "бледенение (замерзание) топливных фильтров. Нарушена проходимость топливного контура, снижена подача топлива.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025520"
     },
     {
       "asset": "TK117",
