@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T10:12:41+00:00",
+  "generated": "2026-12-21T10:27:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7135,6 +7135,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00019175",
+      "raised": "2026-12-21",
+      "system": "DZ001.CH.BL (Blade/Отвал)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Установка нового отвала",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": null
+    },
+    {
       "asset": "DZ012",
       "defect": "DD-00019070",
       "raised": "2026-12-21",
@@ -8006,6 +8019,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025570"
     },
     {
+      "asset": "TK097",
+      "defect": "DD-00019174",
+      "raised": "2026-12-21",
+      "system": "TK097.ELS (Electrical System / Электросистема)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отказ пульта управления, отказ водяной помпы.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Vladimir Krulikovskiy",
+      "regBy": "Круликовский Владимир Иванович",
+      "wo": "WO-025599"
+    },
+    {
       "asset": "TK006",
       "defect": "DD-00019173",
       "raised": "2026-12-21",
@@ -8682,6 +8708,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "FL008",
+      "defect": "DD-00019176",
+      "raised": "2026-12-20",
+      "system": "FL008.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "defectType": "3.07 Actuator / control valve fault / Отказ исполнительного механизма / регулирующего клапана",
+      "descr": "Диагностика ДВС (чек блок управления гидравликой). Стоп сигналы неисправны. РВД с гидравлического радиатора утечка, изготовление и замена",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
       "asset": "FL002",
       "defect": "DD-00019011",
       "raised": "2026-12-20",
@@ -8696,11 +8735,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "GE038",
-      "defect": "DD-00019031",
+      "defect": "DD-00019029",
       "raised": "2026-12-20",
       "system": "GE038.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется замена крышки заливной горловины масла ДВС",
+      "descr": "Требуется замена крышки клапанов",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -8709,11 +8748,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "GE038",
-      "defect": "DD-00019029",
+      "defect": "DD-00019031",
       "raised": "2026-12-20",
       "system": "GE038.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется замена крышки клапанов",
+      "descr": "Требуется замена крышки заливной горловины масла ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -9065,6 +9104,19 @@ window.CM_WO_DATA = {
       "system": "DZ001.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Высокий износ фтулок балансирной балки",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DZ001",
+      "defect": "DD-00018955",
+      "raised": "2026-12-19",
+      "system": "DZ001.CH.BL (Blade/Отвал)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется капитальный ремонт отвала с восстановлением геометрии шарнирных соединений",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -9641,19 +9693,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "DZ001",
-      "defect": "DD-00018955",
-      "raised": "2026-12-19",
-      "system": "DZ001.CH.BL (Blade/Отвал)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется капитальный ремонт отвала с восстановлением геометрии шарнирных соединений",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -23984,11 +24023,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK061",
-      "defect": "DD-00017815",
+      "defect": "DD-00017814",
       "raised": "2026-12-01",
-      "system": "TK061.ELS.DSC (Powertrain Control System / Система управления силовой передачей)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Не включаются блокировки",
+      "system": "TK061.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -23997,11 +24036,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK061",
-      "defect": "DD-00017814",
+      "defect": "DD-00017815",
       "raised": "2026-12-01",
-      "system": "TK061.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка воздуха.",
+      "system": "TK061.ELS.DSC (Powertrain Control System / Система управления силовой передачей)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Не включаются блокировки",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
