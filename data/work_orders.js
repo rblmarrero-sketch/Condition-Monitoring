@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T02:17:48+00:00",
+  "generated": "2026-12-21T02:37:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6855,11 +6855,37 @@ window.CM_WO_DATA = {
       "system": "TK114.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
       "descr": "Долив масла в ДВС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025527"
+    },
+    {
+      "asset": "EX023",
+      "defect": "DD-00019110",
+      "raised": "2026-12-21",
+      "system": "EX023.DRS.FS Fuel System / Топливная система",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Отсутсвовал запуск ДВС/ Нарушение топливоподачи вследствие низких температур",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025531"
+    },
+    {
+      "asset": "EX015",
+      "defect": "DD-00019088",
+      "raised": "2026-12-21",
+      "system": "EX015.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "SV272 / SV559 -низкое давление в топливной рампе",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025521"
     },
     {
       "asset": "TK157",
@@ -6961,19 +6987,6 @@ window.CM_WO_DATA = {
       "descr": "Замена шкива генератора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00019088",
-      "raised": "2026-12-21",
-      "system": "EX015.DRS.FS (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "SV272 / SV559 -низкое давление в топливной рампе",
-      "status": "Registered",
-      "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -7366,6 +7379,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "GR012",
+      "defect": "DD-00019052",
+      "raised": "2026-12-20",
+      "system": "GR012.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Правая средняя бортовая - утечка",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "GR012",
+      "defect": "DD-00019053",
+      "raised": "2026-12-20",
+      "system": "GR012.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Левая средняя бортовая - утечка",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -7899,32 +7938,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "GR012",
-      "defect": "DD-00019052",
-      "raised": "2026-12-20",
-      "system": "GR012.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Правая средняя бортовая - утечка",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "GR012",
-      "defect": "DD-00019053",
-      "raised": "2026-12-20",
-      "system": "GR012.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Левая средняя бортовая - утечка",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -13206,6 +13219,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025028"
     },
     {
+      "asset": "GR012",
+      "defect": "DD-00018576",
+      "raised": "2026-12-13",
+      "system": "GR012.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется замена ножей отвала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024902"
+    },
+    {
       "asset": "DZ004",
       "defect": "DD-00018535",
       "raised": "2026-12-13",
@@ -14023,19 +14049,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025258"
-    },
-    {
-      "asset": "GR012",
-      "defect": "DD-00018576",
-      "raised": "2026-12-13",
-      "system": "GR012.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена ножей отвала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024902"
     },
     {
       "asset": "LD007",
@@ -20304,6 +20317,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024325"
     },
     {
+      "asset": "GR012",
+      "defect": "DD-00017978",
+      "raised": "2026-12-04",
+      "system": "GR012.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "течь масла с редуктора привода поворота",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024903"
+    },
+    {
       "asset": "LV086",
       "defect": "DD-00018004",
       "raised": "2026-12-04",
@@ -20952,19 +20978,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": null
-    },
-    {
-      "asset": "GR012",
-      "defect": "DD-00017978",
-      "raised": "2026-12-04",
-      "system": "GR012.DRS.SW (Swing Drive / Привод поворота)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "течь масла с редуктора привода поворота",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024903"
     },
     {
       "asset": "EX003",
