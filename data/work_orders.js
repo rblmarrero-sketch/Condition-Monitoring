@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-21T09:42:45+00:00",
+  "generated": "2026-12-21T09:57:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -8006,6 +8006,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025570"
     },
     {
+      "asset": "TK006",
+      "defect": "DD-00019173",
+      "raised": "2026-12-21",
+      "system": "TK006.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Отопитель воздушный Вебасто, ошибки, диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025596"
+    },
+    {
       "asset": "DZ005",
       "defect": "DD-00019172",
       "raised": "2026-12-21",
@@ -9046,6 +9059,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025469"
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00018952",
+      "raised": "2026-12-19",
+      "system": "DZ001.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Высокий износ фтулок балансирной балки",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00018918",
       "raised": "2026-12-19",
@@ -9637,19 +9663,6 @@ window.CM_WO_DATA = {
       "system": "DZ001.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "2.15 Brittle fracture / embrittlement / Хрупкое разрушение / охрупчивание",
       "descr": "Требуется диагностика/ремонт/замена бортовых передач",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "DZ001",
-      "defect": "DD-00018952",
-      "raised": "2026-12-19",
-      "system": "DZ001.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Высокий износ фтулок балансирной балки",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
@@ -10619,19 +10632,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025380"
     },
     {
-      "asset": "TK007",
-      "defect": "DD-00018906",
-      "raised": "2026-12-18",
-      "system": "TK007.BS.RCH (Brake Chambers / Тормозные камеры)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Клинит энергоаккумулятор",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025377"
-    },
-    {
       "asset": "HX048",
       "defect": "DD-00018886",
       "raised": "2026-12-18",
@@ -10656,6 +10656,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025350"
+    },
+    {
+      "asset": "TK007",
+      "defect": "DD-00018906",
+      "raised": "2026-12-18",
+      "system": "TK007.BS.RCH (Brake Chambers / Тормозные камеры)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Клинит энергоаккумулятор",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025377"
     },
     {
       "asset": "CR004",
