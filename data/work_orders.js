@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T01:21:40+00:00",
+  "generated": "2026-12-22T01:27:59+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -28494,6 +28494,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023445"
     },
     {
+      "asset": "LV062",
+      "defect": "DD-00017474",
+      "raised": "2026-11-25",
+      "system": "LV062.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Установка светодиодной балки",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025317"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00017438",
       "raised": "2026-11-25",
@@ -29103,19 +29116,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "LV062",
-      "defect": "DD-00017474",
-      "raised": "2026-11-25",
-      "system": "LV062.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Установка светодиодной балки",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025317"
     },
     {
       "asset": "TK019",
@@ -32407,6 +32407,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023008"
     },
     {
+      "asset": "TK075",
+      "defect": "DD-00017157",
+      "raised": "2026-11-19",
+      "system": "TK075.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Хождение мостов по диагонали друг относительно друга",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025313"
+    },
+    {
       "asset": "CN001",
       "defect": "DD-00017132",
       "raised": "2026-11-19",
@@ -33159,19 +33172,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "TK075",
-      "defect": "DD-00017157",
-      "raised": "2026-11-19",
-      "system": "TK075.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Хождение мостов по диагонали друг относительно друга",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025313"
     },
     {
       "asset": "TK075",
@@ -54195,6 +54195,19 @@ window.CM_WO_DATA = {
       "wo": "WO-020550"
     },
     {
+      "asset": "TK003",
+      "defect": "DD-00015314",
+      "raised": "2026-10-21",
+      "system": "TK003.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "замена сальника вала КПП переключения передач",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025298"
+    },
+    {
       "asset": "TK148",
       "defect": "DD-00015309",
       "raised": "2026-10-21",
@@ -54271,19 +54284,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "TK003",
-      "defect": "DD-00015314",
-      "raised": "2026-10-21",
-      "system": "TK003.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена сальника вала КПП переключения передач",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025298"
     },
     {
       "asset": "TK003",
@@ -126410,7 +126410,7 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-22",
