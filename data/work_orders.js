@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T09:47:39+00:00",
+  "generated": "2026-12-22T10:02:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6992,19 +6992,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CR004",
-      "defect": "DD-00019254",
-      "raised": "2026-12-22",
-      "system": "CR004.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
-      "descr": "Неисправен циркуляционный насос охлаждеющей жидкости",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": null
-    },
-    {
       "asset": "DZ005",
       "defect": "DD-00015026",
       "raised": "2026-12-22",
@@ -7067,6 +7054,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV014",
+      "defect": "DD-00019255",
+      "raised": "2026-12-22",
+      "system": "LV014.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка привода переднего справа",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
       "wo": null
     },
     {
@@ -7198,6 +7198,19 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025643"
+    },
+    {
+      "asset": "CR004",
+      "defect": "DD-00019254",
+      "raised": "2026-12-22",
+      "system": "CR004.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
+      "descr": "Неисправен циркуляционный насос охлаждеющей жидкости",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025685"
     },
     {
       "asset": "TK155",
@@ -18510,6 +18523,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK127",
+      "defect": "DD-00018279",
+      "raised": "2026-12-09",
+      "system": "TK127.OC.SE (Seat / Сиденье)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Ремонт сиденья",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024648"
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00018319",
       "raised": "2026-12-09",
@@ -19249,19 +19275,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024385"
-    },
-    {
-      "asset": "TK127",
-      "defect": "DD-00018279",
-      "raised": "2026-12-09",
-      "system": "TK127.OC.SE (Seat / Сиденье)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Ремонт сиденья",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024648"
     },
     {
       "asset": "EX010",
@@ -56327,19 +56340,6 @@ window.CM_WO_DATA = {
       "wo": "WO-019045"
     },
     {
-      "asset": "TK143",
-      "defect": "DD-00014158",
-      "raised": "2026-10-06",
-      "system": "TK143.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена сальников передних бортовых передач",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024353"
-    },
-    {
       "asset": "TK016",
       "defect": "DD-00014169",
       "raised": "2026-10-06",
@@ -56416,6 +56416,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023202"
+    },
+    {
+      "asset": "TK143",
+      "defect": "DD-00014158",
+      "raised": "2026-10-06",
+      "system": "TK143.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена сальников передних бортовых передач",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024353"
     },
     {
       "asset": "GE064",
@@ -58732,6 +58745,19 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -58833,19 +58859,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -195805,6 +195818,27 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-21",
       "planStartDt": "2026-12-21T21:00:00",
       "planEnd": "2026-12-22",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK143",
+      "cls": "AT",
+      "woNumber": "WO-025000",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-31",
+      "planStartDt": "2026-12-31T00:00:00",
+      "planEnd": "2026-12-31",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
