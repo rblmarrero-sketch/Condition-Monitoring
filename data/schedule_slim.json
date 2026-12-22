@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T02:42:55+00:00",
+  "generated": "2026-12-22T03:02:43+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -565,7 +565,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-22",
+        "plan": "2026-12-21",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -623,7 +623,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-22",
+        "plan": "2026-12-21",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -2263,42 +2263,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024757",
-      "equip": "TK121",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-22",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-22",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-024697",
-      "equip": "TK143",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-22",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-22",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-025203",
       "equip": "CN012",
       "cls": "CRN",
@@ -2461,6 +2425,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024757",
+      "equip": "TK121",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024701",
       "equip": "TK123",
       "cls": "AT",
@@ -2470,6 +2452,24 @@
       "raised": "2026-12-21",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024697",
+      "equip": "TK143",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-21",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2026-12-21",
       "status": "Elimination scheduled",
       "request": "",
@@ -10559,6 +10559,14 @@
       "x": "Утечка по муфте томозного бачка"
     },
     {
+      "d": "DD-00019239",
+      "u": "EX002",
+      "s": "EX002.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-22",
+      "x": "Сварочные работы ковша"
+    },
+    {
       "d": "DD-00019236",
       "u": "CD007",
       "s": "CD007.DRS.ENG (Engine / Двигатель)",
@@ -10837,6 +10845,14 @@
       "p": "P2",
       "r": "2026-12-21",
       "x": "ДВС потеря мощности. Низкое давление ТНВД. Плунжерная пара замена"
+    },
+    {
+      "d": "DD-00019238",
+      "u": "HX031",
+      "s": "HX031.AU.CS (Control System / Система управления)",
+      "p": "P2",
+      "r": "2026-12-21",
+      "x": "Неисправный термостат в цепи запуска горелки"
     },
     {
       "d": "DD-00019077",
@@ -11319,6 +11335,14 @@
       "x": "Требуется добавление/замена обогревателей в электрический шкаф"
     },
     {
+      "d": "DD-00019081",
+      "u": "CD004",
+      "s": "CD004.CH.STR (Superstructure / Надстройка)",
+      "p": "P2",
+      "r": "2026-12-20",
+      "x": "Вибровалец сварочные работы с левой стороны"
+    },
+    {
       "d": "DD-00019012",
       "u": "EX024",
       "s": "EX024.HS.PD (Hydraulic Motors / Гидромоторы)",
@@ -11341,14 +11365,6 @@
       "p": "P2",
       "r": "2026-12-20",
       "x": "Требуется замена датчика температуры ОЖ на ПЖД"
-    },
-    {
-      "d": "DD-00019081",
-      "u": "CD004",
-      "s": "CD004.CH.STR (Superstructure / Надстройка)",
-      "p": "P2",
-      "r": "2026-12-20",
-      "x": "Вибровалец сварочные работы с левой стороны"
     },
     {
       "d": "DD-00019042",
