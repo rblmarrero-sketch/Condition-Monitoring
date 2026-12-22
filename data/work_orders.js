@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T14:02:52+00:00",
+  "generated": "2026-12-22T14:22:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6731,6 +6731,19 @@ window.CM_WO_DATA = {
     }
   ],
   "otherDefects": [
+    {
+      "asset": "GR016",
+      "defect": "DD-00019262",
+      "raised": "2026-12-23",
+      "system": "GR016.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД, ремонт трещины на стекле",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
     {
       "asset": "DR008",
       "defect": "DD-00019230",
@@ -18497,6 +18510,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025126"
     },
     {
+      "asset": "TK016",
+      "defect": "DD-00018329",
+      "raised": "2026-12-10",
+      "system": "TK016.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "не достаточно освещения по периферии ПРМ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-024559"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00018339",
       "raised": "2026-12-10",
@@ -18534,19 +18560,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024605"
-    },
-    {
-      "asset": "TK016",
-      "defect": "DD-00018329",
-      "raised": "2026-12-10",
-      "system": "TK016.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "не достаточно освещения по периферии ПРМ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-024559"
     },
     {
       "asset": "CN014",
