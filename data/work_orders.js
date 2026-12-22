@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T18:12:45+00:00",
+  "generated": "2026-12-22T18:27:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7161,6 +7161,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025676"
     },
     {
+      "asset": "TK134",
+      "defect": "DD-00019234",
+      "raised": "2026-12-22",
+      "system": "TK134.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ремонт патрубка интеокулера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025658"
+    },
+    {
       "asset": "LD008",
       "defect": "DD-00019231",
       "raised": "2026-12-22",
@@ -7172,6 +7185,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025655"
+    },
+    {
+      "asset": "CD007",
+      "defect": "DD-00019236",
+      "raised": "2026-12-22",
+      "system": "CD007.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Ремонт топливной системы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025660"
     },
     {
       "asset": "EX023",
@@ -7315,6 +7341,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025649"
+    },
+    {
+      "asset": "EX002",
+      "defect": "DD-00019239",
+      "raised": "2026-12-22",
+      "system": "EX002.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025665"
     },
     {
       "asset": "TK161",
@@ -7759,32 +7798,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025666"
     },
     {
-      "asset": "EX002",
-      "defect": "DD-00019239",
-      "raised": "2026-12-22",
-      "system": "EX002.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025665"
-    },
-    {
-      "asset": "CD007",
-      "defect": "DD-00019236",
-      "raised": "2026-12-22",
-      "system": "CD007.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Ремонт топливной системы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025660"
-    },
-    {
       "asset": "EX008",
       "defect": "DD-00019235",
       "raised": "2026-12-22",
@@ -7796,19 +7809,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025659"
-    },
-    {
-      "asset": "TK134",
-      "defect": "DD-00019234",
-      "raised": "2026-12-22",
-      "system": "TK134.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Ремонт патрубка интеокулера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025658"
     },
     {
       "asset": "TK068",
