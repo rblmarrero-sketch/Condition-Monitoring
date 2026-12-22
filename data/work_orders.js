@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T22:58:06+00:00",
+  "generated": "2026-12-22T23:29:21+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6901,6 +6901,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK107",
+      "defect": "DD-00019288",
+      "raised": "2026-12-23",
+      "system": "TK107.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка РВД зарядного клапана (тормозной системы)",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "SN003",
+      "defect": "DD-00019287",
+      "raised": "2026-12-23",
+      "system": "SN003.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Смещение и износ ленты отсевного конвейера",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": null
+    },
+    {
       "asset": "LV001",
       "defect": "DD-00019276",
       "raised": "2026-12-23",
@@ -8383,6 +8409,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025534"
     },
     {
+      "asset": "EX001",
+      "defect": "DD-00019111",
+      "raised": "2026-12-21",
+      "system": "EX001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД гидросистемы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025532"
+    },
+    {
       "asset": "SR002",
       "defect": "DD-00019168",
       "raised": "2026-12-21",
@@ -9083,19 +9122,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025539"
-    },
-    {
-      "asset": "EX001",
-      "defect": "DD-00019111",
-      "raised": "2026-12-21",
-      "system": "EX001.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД гидросистемы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025532"
     },
     {
       "asset": "TK108",
@@ -23151,6 +23177,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ014",
+      "defect": "DD-00017993",
+      "raised": "2026-12-04",
+      "system": "DZ014.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка антифриза по блоку ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024782"
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00017984",
       "raised": "2026-12-04",
@@ -30405,19 +30444,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ020",
-      "defect": "DD-00017396",
-      "raised": "2026-11-24",
-      "system": "DZ020.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется замена линии турбокомпрессора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "FL013",
       "defect": "DD-00017421",
       "raised": "2026-11-24",
@@ -30650,6 +30676,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024031"
+    },
+    {
+      "asset": "DZ020",
+      "defect": "DD-00017396",
+      "raised": "2026-11-24",
+      "system": "DZ020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена линии турбокомпрессора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-023229"
     },
     {
       "asset": "TK044",
@@ -60448,8 +60487,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -60461,8 +60500,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -61826,12 +61865,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE100",
-      "defect": "DD-00008841",
+      "asset": "GE101",
+      "defect": "DD-00008847",
       "raised": "2026-07-14",
-      "system": "GE100.DRS.ENG (Engine / Двигатель)",
+      "system": "GE101.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена уплотнений лобовины ДВС",
+      "descr": "Запотевание лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -61839,12 +61878,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE101",
-      "defect": "DD-00008847",
+      "asset": "GE100",
+      "defect": "DD-00008841",
       "raised": "2026-07-14",
-      "system": "GE101.DRS.ENG (Engine / Двигатель)",
+      "system": "GE100.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Запотевание лобовины ДВС",
+      "descr": "замена уплотнений лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -101876,7 +101915,7 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "MACH",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-29",
@@ -103904,6 +103943,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-13"
     },
     {
+      "equip": "DZ014",
+      "cls": "DOZ",
+      "woNumber": "WO-024739",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-31",
+      "planStartDt": "2026-12-31T00:00:00",
+      "planEnd": "2026-12-31",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ016",
       "cls": "DOZ",
       "woNumber": "GD-007921",
@@ -104986,9 +105044,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-30",
-      "planStartDt": "2026-12-30T00:00:00",
-      "planEnd": "2026-12-30",
+      "planStart": "2026-12-29",
+      "planStartDt": "2026-12-29T00:00:00",
+      "planEnd": "2026-12-29",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
