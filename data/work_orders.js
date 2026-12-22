@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T20:52:56+00:00",
+  "generated": "2026-12-22T20:56:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -183724,6 +183724,29 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-18",
       "actualStartDt": "2026-12-18T20:20:00",
       "actualEnd": "2026-12-18"
+    },
+    {
+      "equip": "TK119",
+      "cls": "AT",
+      "woNumber": "WO-024719",
+      "maintType": "2000 Hours service Planned",
+      "hours": 2000,
+      "cmLabel": "General Inspection / Magnetic Plug / Dump Body Liner",
+      "cmTypes": [
+        "INSP",
+        "MP",
+        "TB"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-30",
+      "planStartDt": "2026-12-30T00:00:00",
+      "planEnd": "2026-12-30",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK120",
