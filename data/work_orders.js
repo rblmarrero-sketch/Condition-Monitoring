@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T03:17:48+00:00",
+  "generated": "2026-12-22T03:32:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -1170,7 +1170,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-26",
       "detected": "2026-11-26",
-      "planStart": "2026-12-22",
+      "planStart": "2026-12-21",
       "closed": null,
       "asset": "DZ006",
       "defect": "DD-00017521",
@@ -6881,11 +6881,11 @@ window.CM_WO_DATA = {
       "system": "DR007.HS.CV (Control Valves / Гидрораспределители)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла с гидрораспределителя /Долив масла в лубрикант",
-      "status": "Registered",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
+      "wo": "WO-025653"
     },
     {
       "asset": "DZ019",
@@ -6894,11 +6894,11 @@ window.CM_WO_DATA = {
       "system": "DZ019.CH.RP (Ripper/Рыхлитель)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "обломило палец на коронке рыхлителя",
-      "status": "Registered",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
+      "wo": "WO-025661"
     },
     {
       "asset": "CN009",
@@ -6911,6 +6911,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00019240",
+      "raised": "2026-12-22",
+      "system": "TK092.SS.SG (Steering Gearbox / Рулевой механизм)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена сальника рулевого механизма",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -21877,6 +21890,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024111"
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00018032",
+      "raised": "2026-12-05",
+      "system": "GR004.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь сальника поворотного редуктора",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024325"
+    },
+    {
       "asset": "LV079",
       "defect": "DD-00018151",
       "raised": "2026-12-05",
@@ -21966,19 +21992,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": "WO-025300"
-    },
-    {
-      "asset": "GR004",
-      "defect": "DD-00018032",
-      "raised": "2026-12-05",
-      "system": "GR004.DRS.SW (Swing Drive / Привод поворота)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь сальника поворотного редуктора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024325"
     },
     {
       "asset": "GR012",
@@ -26895,6 +26908,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023557"
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00017646",
+      "raised": "2026-11-28",
+      "system": "GR004.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена гидроцилиндра выдвижения отвала",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024324"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017633",
       "raised": "2026-11-28",
@@ -26971,19 +26997,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-024439"
-    },
-    {
-      "asset": "GR004",
-      "defect": "DD-00017646",
-      "raised": "2026-11-28",
-      "system": "GR004.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется замена гидроцилиндра выдвижения отвала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024324"
     },
     {
       "asset": "LV032",
@@ -100236,7 +100249,7 @@ window.CM_WO_DATA = {
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-21",
-      "planStartDt": "2026-12-21T00:00:00",
+      "planStartDt": "2026-12-21T10:20:00",
       "planEnd": "2026-12-21",
       "actualStart": null,
       "actualStartDt": null,
