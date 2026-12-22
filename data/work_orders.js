@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T10:22:46+00:00",
+  "generated": "2026-12-22T11:23:19+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6927,6 +6927,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025661"
     },
     {
+      "asset": "DZ005",
+      "defect": "DD-00019252",
+      "raised": "2026-12-22",
+      "system": "DZ005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД ГЦ перекоса",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025682"
+    },
+    {
       "asset": "EX023",
       "defect": "DD-00019243",
       "raised": "2026-12-22",
@@ -6979,16 +6992,16 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LD008",
-      "defect": "DD-00019231",
+      "asset": "EX016",
+      "defect": "DD-00019259",
       "raised": "2026-12-22",
-      "system": "LD008.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД КПП на сочленении",
+      "system": "EX016.CH.BOO (Boom / Стрела)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Клин пальцев",
       "status": "Registered",
       "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
       "wo": null
     },
     {
@@ -7054,19 +7067,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV014",
-      "defect": "DD-00019255",
-      "raised": "2026-12-22",
-      "system": "LV014.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Поломка привода переднего справа",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
       "wo": null
     },
     {
@@ -7250,19 +7250,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025683"
-    },
-    {
-      "asset": "DZ005",
-      "defect": "DD-00019252",
-      "raised": "2026-12-22",
-      "system": "DZ005.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД ГЦ перекоса",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025682"
     },
     {
       "asset": "TK151",
@@ -7486,6 +7473,58 @@ window.CM_WO_DATA = {
       "wo": "WO-025673"
     },
     {
+      "asset": "LV015",
+      "defect": "DD-00019257",
+      "raised": "2026-12-22",
+      "system": "LV015.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Отказ генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025694"
+    },
+    {
+      "asset": "TK165",
+      "defect": "DD-00019258",
+      "raised": "2026-12-22",
+      "system": "TK165.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Освещение АЦ ремонт, электропроводка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025695"
+    },
+    {
+      "asset": "LV049",
+      "defect": "DD-00019256",
+      "raised": "2026-12-22",
+      "system": "LV049.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Освещение ремонт, замена лампочек",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025693"
+    },
+    {
+      "asset": "LV014",
+      "defect": "DD-00019255",
+      "raised": "2026-12-22",
+      "system": "LV014.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка привода переднего справа",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025692"
+    },
+    {
       "asset": "TR015",
       "defect": "DD-00019241",
       "raised": "2026-12-22",
@@ -7549,6 +7588,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025658"
+    },
+    {
+      "asset": "LD008",
+      "defect": "DD-00019231",
+      "raised": "2026-12-22",
+      "system": "LD008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД КПП на сочленении",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025655"
     },
     {
       "asset": "TK068",
@@ -9319,19 +9371,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025450"
     },
     {
-      "asset": "TK119",
-      "defect": "DD-00018989",
-      "raised": "2026-12-20",
-      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Неисправность топливной системы",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025443"
-    },
-    {
       "asset": "TK154",
       "defect": "DD-00019000",
       "raised": "2026-12-20",
@@ -9863,6 +9902,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025511"
+    },
+    {
+      "asset": "TK119",
+      "defect": "DD-00018989",
+      "raised": "2026-12-20",
+      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Неисправность топливной системы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025443"
     },
     {
       "asset": "TK153",
@@ -13661,6 +13713,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK152",
+      "defect": "DD-00018679",
+      "raised": "2026-12-15",
+      "system": "TK152.DRS.TRA Transmission / Трансмиссия",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь сальника КПП",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK111",
       "defect": "DD-00018652",
       "raised": "2026-12-15",
@@ -14205,19 +14270,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024946"
-    },
-    {
-      "asset": "TK152",
-      "defect": "DD-00018679",
-      "raised": "2026-12-15",
-      "system": "TK152.DRS.TRA Transmission / Трансмиссия",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь сальника КПП",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
     },
     {
       "asset": "TK108",
@@ -19394,6 +19446,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024333"
     },
     {
+      "asset": "TK146",
+      "defect": "DD-00018221",
+      "raised": "2026-12-08",
+      "system": "TK146.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с переднего-левого суппорта",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024991"
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00018218",
       "raised": "2026-12-08",
@@ -20185,19 +20250,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024322"
-    },
-    {
-      "asset": "TK146",
-      "defect": "DD-00018221",
-      "raised": "2026-12-08",
-      "system": "TK146.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла с переднего-левого суппорта",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024991"
     },
     {
       "asset": "SN004",
@@ -51179,6 +51231,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023408"
     },
     {
+      "asset": "TK068",
+      "defect": "DD-00015726",
+      "raised": "2026-10-26",
+      "system": "TRUCK, WATER KAMAZ UST 5453K2, TK068 ENGINE OldNumber (UT068)",
+      "defectType": "1.15 Abnormal smoke / abnormal exhaust / Дымность / ненормальный выхлоп",
+      "descr": "замена ГБЦ 4-го цилиндра (давит масло в выхлопной коллектор)",
+      "status": "In progress",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025250"
+    },
+    {
       "asset": "LV078",
       "defect": "DD-00015728",
       "raised": "2026-10-26",
@@ -51320,19 +51385,6 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-024797"
-    },
-    {
-      "asset": "TK068",
-      "defect": "DD-00015726",
-      "raised": "2026-10-26",
-      "system": "TRUCK, WATER KAMAZ UST 5453K2, TK068 ENGINE OldNumber (UT068)",
-      "defectType": "1.15 Abnormal smoke / abnormal exhaust / Дымность / ненормальный выхлоп",
-      "descr": "замена ГБЦ 4-го цилиндра (давит масло в выхлопной коллектор)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025250"
     },
     {
       "asset": "SN002",
@@ -55651,6 +55703,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK150",
+      "defect": "DD-00014660",
+      "raised": "2026-10-13",
+      "system": "TK150.SS.HOS (Hoses and Piping / Шланги и трубопроводы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла из РВД ГЦ подъёма кузова",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-019697"
+    },
+    {
       "asset": "DZ017",
       "defect": "DD-00014654",
       "raised": "2026-10-13",
@@ -55675,19 +55740,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": null
-    },
-    {
-      "asset": "TK150",
-      "defect": "DD-00014660",
-      "raised": "2026-10-13",
-      "system": "TK150.SS.HOS (Hoses and Piping / Шланги и трубопроводы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла из РВД ГЦ подъёма кузова",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-019697"
     },
     {
       "asset": "TK164",
