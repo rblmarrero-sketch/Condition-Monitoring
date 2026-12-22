@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T07:18:07+00:00",
+  "generated": "2026-12-22T07:54:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -2808,7 +2808,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-20",
       "detected": "2026-10-20",
-      "planStart": "2026-12-29",
+      "planStart": "2026-12-28",
       "closed": null,
       "asset": "TK112",
       "defect": "DD-00015238",
@@ -7954,6 +7954,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025668"
     },
     {
+      "asset": "EX025",
+      "defect": "DD-00019181",
+      "raised": "2026-12-21",
+      "system": "EX025.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена опорного катка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025606"
+    },
+    {
       "asset": "SR002",
       "defect": "DD-00019168",
       "raised": "2026-12-21",
@@ -8981,19 +8994,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025595"
     },
     {
-      "asset": "EX025",
-      "defect": "DD-00019181",
-      "raised": "2026-12-21",
-      "system": "EX025.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена опорного катка",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025606"
-    },
-    {
       "asset": "TK042",
       "defect": "DD-00019187",
       "raised": "2026-12-21",
@@ -9891,19 +9891,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK115",
-      "defect": "DD-00019034",
-      "raised": "2026-12-20",
-      "system": "TK115.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь ОЖ с нижнего патрубка радиатора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "EX019",
       "defect": "DD-00019001",
       "raised": "2026-12-20",
@@ -10032,6 +10019,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025469"
+    },
+    {
+      "asset": "TK115",
+      "defect": "DD-00019034",
+      "raised": "2026-12-20",
+      "system": "TK115.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь ОЖ с нижнего патрубка радиатора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025680"
     },
     {
       "asset": "TK106",
@@ -10710,19 +10710,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK112",
-      "defect": "DD-00018942",
-      "raised": "2026-12-19",
-      "system": "TK112.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "5.07 Dust ingress / Попадание пыли",
-      "descr": "Продуть радиатор печи",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "EX010",
       "defect": "DD-00018960",
       "raised": "2026-12-19",
@@ -10916,6 +10903,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025392"
+    },
+    {
+      "asset": "TK112",
+      "defect": "DD-00018942",
+      "raised": "2026-12-19",
+      "system": "TK112.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "descr": "Продуть радиатор печи",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025679"
     },
     {
       "asset": "DZ003",
@@ -30808,6 +30808,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK112",
+      "defect": "DD-00017339",
+      "raised": "2026-11-23",
+      "system": "TK112.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Люфт заднего хвостовика среднего моста",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023131"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00017354",
       "raised": "2026-11-23",
@@ -30832,19 +30845,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-023114"
-    },
-    {
-      "asset": "TK112",
-      "defect": "DD-00017339",
-      "raised": "2026-11-23",
-      "system": "TK112.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Люфт заднего хвостовика среднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023131"
     },
     {
       "asset": "LD002",
@@ -175381,9 +175381,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-29",
-      "planStartDt": "2026-12-29T18:00:00",
-      "planEnd": "2026-12-29",
+      "planStart": "2026-12-28",
+      "planStartDt": "2026-12-28T18:00:00",
+      "planEnd": "2026-12-28",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -179018,9 +179018,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-31",
-      "planStartDt": "2026-12-31T00:00:00",
-      "planEnd": "2026-12-31",
+      "planStart": "2026-12-29",
+      "planStartDt": "2026-12-29T00:00:00",
+      "planEnd": "2026-12-29",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
