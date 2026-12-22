@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T20:18:25+00:00",
+  "generated": "2026-12-22T20:52:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6912,6 +6912,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025712"
+    },
+    {
+      "asset": "TK101",
+      "defect": "DD-00019277",
+      "raised": "2026-12-23",
+      "system": "TK101.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена масла 50 м/ч после замены ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-025716"
     },
     {
       "asset": "DR008",
@@ -172946,9 +172959,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-28",
-      "planStartDt": "2026-12-28T18:00:00",
-      "planEnd": "2026-12-28",
+      "planStart": "2026-12-29",
+      "planStartDt": "2026-12-29T18:00:00",
+      "planEnd": "2026-12-29",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

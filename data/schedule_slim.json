@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T20:18:25+00:00",
+  "generated": "2026-12-22T20:52:56+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -442,7 +442,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-28",
+        "plan": "2026-12-29",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1066,6 +1066,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024704",
+      "equip": "TK109",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-29",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-29",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024703",
       "equip": "TK115",
       "cls": "AT",
@@ -1161,24 +1179,6 @@
       "cls": "GRD",
       "comp": "",
       "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-28",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-28",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-024704",
-      "equip": "TK109",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
       "raised": "2026-12-28",
       "type": "500 Hours service Planned",
@@ -29968,6 +29968,14 @@
       "p": "P2",
       "r": "2026-10-23",
       "x": "Трещины ковша вдоль проушин крепления рукояти"
+    },
+    {
+      "d": "DD-00019277",
+      "u": "TK101",
+      "s": "TK101.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-12-23",
+      "x": "Замена масла 50 м/ч после замены ДВС"
     },
     {
       "d": "DD-00019230",
