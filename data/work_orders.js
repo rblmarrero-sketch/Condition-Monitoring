@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T02:03:12+00:00",
+  "generated": "2026-12-22T02:22:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6849,6 +6849,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025637"
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00019217",
+      "raised": "2026-12-22",
+      "system": "EX011.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "низкий уровень тех. жидкостей ДВС/Гидравлики",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025642"
+    },
+    {
+      "asset": "EX015",
+      "defect": "DD-00019199",
+      "raised": "2026-12-22",
+      "system": "EX015.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь ковшевого РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025623"
+    },
+    {
       "asset": "DR007",
       "defect": "DD-00019229",
       "raised": "2026-12-22",
@@ -6894,32 +6920,6 @@ window.CM_WO_DATA = {
       "system": "EX012.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Увеличивается уровень масла в ДВС",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00019199",
-      "raised": "2026-12-22",
-      "system": "EX015.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь ковшевого РВД",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX011",
-      "defect": "DD-00019217",
-      "raised": "2026-12-22",
-      "system": "EX011.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
-      "descr": "низкий уровень тех. жидкостей ДВС/Гидравлики",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
@@ -22579,19 +22579,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DR009",
-      "defect": "DD-00017995",
-      "raised": "2026-12-04",
-      "system": "DR009.PS.CO (Air Compressor / Воздушный компрессор)",
-      "defectType": "3.06 Sensor failure / Отказ датчика",
-      "descr": "Неверные показатели температуры компрессорного масла",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "BS015",
       "defect": "DD-00018154",
       "raised": "2026-12-04",
@@ -22668,6 +22655,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024081"
+    },
+    {
+      "asset": "DR009",
+      "defect": "DD-00017995",
+      "raised": "2026-12-04",
+      "system": "DR009.PS.CO (Air Compressor / Воздушный компрессор)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "Неверные показатели температуры компрессорного масла",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025664"
     },
     {
       "asset": "LD008",
@@ -48085,6 +48085,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024440"
     },
     {
+      "asset": "DR011",
+      "defect": "DD-00015883",
+      "raised": "2026-10-29",
+      "system": "DR011.PS.AL (Air Lines / Воздухопроводы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Протерся шламовый рукав",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": null
+    },
+    {
       "asset": "EX021",
       "defect": "DD-00015850",
       "raised": "2026-10-29",
@@ -48810,19 +48823,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
-      "wo": null
-    },
-    {
-      "asset": "DR011",
-      "defect": "DD-00015883",
-      "raised": "2026-10-29",
-      "system": "DR011.PS.AL (Air Lines / Воздухопроводы)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Протерся шламовый рукав",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
       "wo": null
     },
     {
