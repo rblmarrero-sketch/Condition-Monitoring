@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T21:43:01+00:00",
+  "generated": "2026-12-22T21:55:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6901,6 +6901,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CR005",
+      "defect": "DD-00019281",
+      "raised": "2026-12-23",
+      "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Изноас распорнйо плиты",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": null
+    },
+    {
       "asset": "LV001",
       "defect": "DD-00019276",
       "raised": "2026-12-23",
@@ -8292,6 +8305,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025606"
     },
     {
+      "asset": "EX007",
+      "defect": "DD-00019147",
+      "raised": "2026-12-21",
+      "system": "EX007.ELS (Electrical System / Электросистема)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Ремонт головного освещения",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025575"
+    },
+    {
+      "asset": "TK006",
+      "defect": "DD-00019173",
+      "raised": "2026-12-21",
+      "system": "TK006.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Отопитель воздушный Вебасто, ошибки, диагностика и ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025596"
+    },
+    {
       "asset": "SR002",
       "defect": "DD-00019168",
       "raised": "2026-12-21",
@@ -9150,19 +9189,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025578"
     },
     {
-      "asset": "EX007",
-      "defect": "DD-00019147",
-      "raised": "2026-12-21",
-      "system": "EX007.ELS (Electrical System / Электросистема)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Ремонт головного освещения",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025575"
-    },
-    {
       "asset": "TK106",
       "defect": "DD-00019151",
       "raised": "2026-12-21",
@@ -9343,19 +9369,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025612"
-    },
-    {
-      "asset": "TK006",
-      "defect": "DD-00019173",
-      "raised": "2026-12-21",
-      "system": "TK006.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Отопитель воздушный Вебасто, ошибки, диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025596"
     },
     {
       "asset": "TK119",
@@ -10177,6 +10190,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025464"
     },
     {
+      "asset": "TK059",
+      "defect": "DD-00019017",
+      "raised": "2026-12-20",
+      "system": "TK059.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "замена энергоакумуляторов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025469"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019035",
       "raised": "2026-12-20",
@@ -10357,19 +10383,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025444"
-    },
-    {
-      "asset": "TK059",
-      "defect": "DD-00019017",
-      "raised": "2026-12-20",
-      "system": "TK059.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена энергоакумуляторов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-025469"
     },
     {
       "asset": "TK115",
@@ -25388,11 +25401,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX005",
-      "defect": "DD-00017832",
+      "defect": "DD-00017831",
       "raised": "2026-12-01",
-      "system": "EX005.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Коронки ковша износ",
+      "system": "EX005.CH.BOO (Boom / Стрела)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Рабочее оборудование (стрела) люфты. Необходима проверка на допуск люфтов РО, при превышении замена втулок, восстановление отверстий сочлене",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -25401,11 +25414,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX005",
-      "defect": "DD-00017831",
+      "defect": "DD-00017832",
       "raised": "2026-12-01",
-      "system": "EX005.CH.BOO (Boom / Стрела)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Рабочее оборудование (стрела) люфты. Необходима проверка на допуск люфтов РО, при превышении замена втулок, восстановление отверстий сочлене",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Коронки ковша износ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -60422,8 +60435,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -60435,8 +60448,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
