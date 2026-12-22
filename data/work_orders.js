@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T23:49:43+00:00",
+  "generated": "2026-12-22T23:57:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -358,7 +358,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 564,
+  "duplicateRowsCollapsed": 565,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6901,29 +6901,16 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK107",
-      "defect": "DD-00019288",
+      "asset": "LV026",
+      "defect": "DD-00019289",
       "raised": "2026-12-23",
-      "system": "TK107.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка РВД зарядного клапана (тормозной системы)",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "SN003",
-      "defect": "DD-00019287",
-      "raised": "2026-12-23",
-      "system": "SN003.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Смещение и износ ленты отсевного конвейера",
+      "system": "LV026.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Неисправность ДВС.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -6951,6 +6938,45 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025716"
+    },
+    {
+      "asset": "LV029",
+      "defect": "DD-00019290",
+      "raised": "2026-12-23",
+      "system": "LV029.OC.GL (Glass / Стекла)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Износ разрушение дворников",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025728"
+    },
+    {
+      "asset": "TK107",
+      "defect": "DD-00019288",
+      "raised": "2026-12-23",
+      "system": "TK107.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка РВД зарядного клапана (тормозной системы)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025727"
+    },
+    {
+      "asset": "SN003",
+      "defect": "DD-00019287",
+      "raised": "2026-12-23",
+      "system": "SN003.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Смещение и износ ленты отсевного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025726"
     },
     {
       "asset": "GR008",
@@ -7356,6 +7382,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025647"
     },
     {
+      "asset": "LD002",
+      "defect": "DD-00019226",
+      "raised": "2026-12-22",
+      "system": "Undercarriage / Ходовая часть",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Нарушение герметичности бортовых передач/ Зафиксирована активная утечка трансмиссионного масла.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025650"
+    },
+    {
       "asset": "CN009",
       "defect": "DD-00019224",
       "raised": "2026-12-22",
@@ -7757,19 +7796,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025624"
-    },
-    {
-      "asset": "LD002",
-      "defect": "DD-00019226",
-      "raised": "2026-12-22",
-      "system": "Undercarriage / Ходовая часть",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Нарушение герметичности бортовых передач/ Зафиксирована активная утечка трансмиссионного масла.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025650"
     },
     {
       "asset": "TK104",
@@ -44380,19 +44406,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025259"
     },
     {
-      "asset": "TK005",
-      "defect": "DD-00016272",
-      "raised": "2026-11-04",
-      "system": "TK005.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Подклинивает заднее колесо",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024441"
-    },
-    {
       "asset": "TK114",
       "defect": "DD-00016291",
       "raised": "2026-11-04",
@@ -44404,6 +44417,19 @@ window.CM_WO_DATA = {
       "by": "Roman Besedovskiy",
       "regBy": "Беседовский Роман Иванович",
       "wo": "WO-024579"
+    },
+    {
+      "asset": "TK005",
+      "defect": "DD-00016272",
+      "raised": "2026-11-04",
+      "system": "TK005.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Подклинивает заднее колесо",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024441"
     },
     {
       "asset": "LV012",
