@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T08:47:55+00:00",
+  "generated": "2026-12-22T08:57:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7213,6 +7213,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025640"
     },
     {
+      "asset": "DZ005",
+      "defect": "DD-00019252",
+      "raised": "2026-12-22",
+      "system": "DZ005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД ГЦ перекоса",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025682"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00019214",
       "raised": "2026-12-22",
@@ -7224,6 +7237,19 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025639"
+    },
+    {
+      "asset": "LV077",
+      "defect": "DD-00019244",
+      "raised": "2026-12-22",
+      "system": "LV077.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена шаровых опор",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025670"
     },
     {
       "asset": "TK150",
@@ -7419,19 +7445,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025673"
-    },
-    {
-      "asset": "LV077",
-      "defect": "DD-00019244",
-      "raised": "2026-12-22",
-      "system": "LV077.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена шаровых опор",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025670"
     },
     {
       "asset": "TR015",
