@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T22:42:50+00:00",
+  "generated": "2026-12-22T22:58:06+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -32,7 +32,7 @@
           "INSP",
           "UC"
         ],
-        "plan": "2026-12-29",
+        "plan": "2026-12-30",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -845,6 +845,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024585",
+      "equip": "EX009",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-31",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-31",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-016283",
       "equip": "TK039",
       "cls": "HT",
@@ -891,6 +909,24 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-31",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024771",
+      "equip": "DZ002",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-30",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
+      "plan": "2026-12-30",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1007,45 +1043,9 @@
       "completed": ""
     },
     {
-      "wo": "WO-024771",
-      "equip": "DZ002",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection / Undercarriage",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-29",
-      "type": "2000 Hours service Planned",
-      "hours": 2000,
-      "plan": "2026-12-29",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024763",
       "equip": "DZ009",
       "cls": "DOZ",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-29",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-29",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-024585",
-      "equip": "EX009",
-      "cls": "EXC",
       "comp": "",
       "desc": "500h service",
       "priority": "P3 Planned (PM)",
@@ -10545,20 +10545,20 @@
       "x": "Порыв приводных ремней"
     },
     {
-      "d": "DD-00019283",
-      "u": "GR008",
-      "s": "GR008.DRS.FUE (Fuel System / Топливная система)",
-      "p": "P2",
-      "r": "2026-12-23",
-      "x": "обледенение топливных магистралей. Нарушена проходимость топливного контура, сни"
-    },
-    {
       "d": "DD-00019276",
       "u": "LV001",
       "s": "LV001.DRS.ENG (Engine / Двигатель)",
       "p": "P2",
       "r": "2026-12-23",
       "x": "Сажевый фильтр (катализатор) удаление. Прошивка ЭБУ"
+    },
+    {
+      "d": "DD-00019283",
+      "u": "GR008",
+      "s": "GR008.DRS.FUE (Fuel System / Топливная система)",
+      "p": "P2",
+      "r": "2026-12-23",
+      "x": "обледенение топливных магистралей. Нарушена проходимость топливного контура, сни"
     },
     {
       "d": "DD-00019247",
@@ -11209,6 +11209,14 @@
       "x": "Замена коронки ковша"
     },
     {
+      "d": "DD-00019113",
+      "u": "CD001",
+      "s": "CD001.CH.FR (Frame / Рама)",
+      "p": "P2",
+      "r": "2026-12-21",
+      "x": "Протяжка болтовых соединений сочленения полурам"
+    },
+    {
       "d": "DD-00019077",
       "u": "DR010",
       "s": "DR010.DRS.ENG (Engine / Двигатель)",
@@ -11239,14 +11247,6 @@
       "p": "P2",
       "r": "2026-12-21",
       "x": "Требуется диагностика катка (возможно не крутятся задние колеса )"
-    },
-    {
-      "d": "DD-00019113",
-      "u": "CD001",
-      "s": "CD001.CH.FR (Frame / Рама)",
-      "p": "P2",
-      "r": "2026-12-21",
-      "x": "Протяжка болтовых соединений сочленения полурам"
     },
     {
       "d": "DD-00019111",
