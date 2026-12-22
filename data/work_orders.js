@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T19:08:46+00:00",
+  "generated": "2026-12-22T19:28:33+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -10151,6 +10151,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025475"
     },
     {
+      "asset": "EX024",
+      "defect": "DD-00019012",
+      "raised": "2026-12-20",
+      "system": "EX024.HS.PD (Hydraulic Motors / Гидромоторы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Механическое разрушение вентилятора охлаждения ДВС с последующим повреждением (пробитием) радиатора системы охлаждения. Зафиксирована разгер",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025464"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019035",
       "raised": "2026-12-20",
@@ -10159,19 +10172,6 @@ window.CM_WO_DATA = {
       "descr": "Течь сальника КПП",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX024",
-      "defect": "DD-00019012",
-      "raised": "2026-12-20",
-      "system": "EX024.HS.PD (Hydraulic Motors / Гидромоторы)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Механическое разрушение вентилятора охлаждения ДВС с последующим повреждением (пробитием) радиатора системы охлаждения. Зафиксирована разгер",
-      "status": "Registered",
-      "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
