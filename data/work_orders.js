@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T19:48:21+00:00",
+  "generated": "2026-12-22T20:04:38+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -12621,19 +12621,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK032",
-      "defect": "DD-00018812",
-      "raised": "2026-12-17",
-      "system": "TK032.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена/ремонт гидроцилиндра вторй оси",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "CN013",
       "defect": "EB-00000114",
       "raised": "2026-12-17",
@@ -12644,6 +12631,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Andrey Taran",
+      "wo": null
+    },
+    {
+      "asset": "TK032",
+      "defect": "DD-00018812",
+      "raised": "2026-12-17",
+      "system": "TK032.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена/ремонт гидроцилиндра вторй оси",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -33759,6 +33759,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023132"
     },
     {
+      "asset": "TK155",
+      "defect": "DD-00017106",
+      "raised": "2026-11-18",
+      "system": "TK155.CH.SU (Suspension / Подвеска)",
+      "defectType": "3.12 Incorrect parameter / setpoint / Неверный параметр / уставка",
+      "descr": "Прокачать подвеску",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": null
+    },
+    {
       "asset": "CR005",
       "defect": "DD-00017097",
       "raised": "2026-11-18",
@@ -34233,19 +34246,6 @@ window.CM_WO_DATA = {
       "system": "TK155.OC (Operator Cab / Кабина оператора)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "Не исправен замок ремня безопасности",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "TK155",
-      "defect": "DD-00017106",
-      "raised": "2026-11-18",
-      "system": "TK155.CH.SU (Suspension / Подвеска)",
-      "defectType": "3.12 Incorrect parameter / setpoint / Неверный параметр / уставка",
-      "descr": "Прокачать подвеску",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Aleksandr Golovko",
