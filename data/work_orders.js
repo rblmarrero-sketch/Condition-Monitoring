@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T03:48:12+00:00",
+  "generated": "2026-12-22T04:07:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6745,6 +6745,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK092",
+      "defect": "DD-00019240",
+      "raised": "2026-12-22",
+      "system": "TK092.SS.SG (Steering Gearbox / Рулевой механизм)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена сальника рулевого механизма",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "EX019",
       "defect": "DD-00019191",
       "raised": "2026-12-22",
@@ -6901,6 +6914,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025661"
     },
     {
+      "asset": "EX023",
+      "defect": "DD-00019243",
+      "raised": "2026-12-22",
+      "system": "EX023.DRS.FS Fuel System / Топливная система",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "обледенение топливных магистралей. Нарушена проходимость топливного контура, снижена подача топлива. Следствие — потеря мощности ДВС.",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "CN009",
       "defect": "DD-00019224",
       "raised": "2026-12-22",
@@ -6914,16 +6940,16 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK092",
-      "defect": "DD-00019240",
+      "asset": "TK121",
+      "defect": "DD-00019242",
       "raised": "2026-12-22",
-      "system": "TK092.SS.SG (Steering Gearbox / Рулевой механизм)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется замена сальника рулевого механизма",
+      "system": "TK121.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Ремонт крестовины кард. вала переднего привода",
       "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -6950,6 +6976,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DZ005",
+      "defect": "DD-00015026",
+      "raised": "2026-12-22",
+      "system": "DZ005.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь из штока гидроцилиндра, левый.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Кажыбеков Бекжан",
       "wo": null
     },
     {
@@ -7302,6 +7341,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025617"
+    },
+    {
+      "asset": "TR015",
+      "defect": "DD-00019241",
+      "raised": "2026-12-22",
+      "system": "TR015.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха замена палм",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025666"
     },
     {
       "asset": "EX002",
@@ -7928,19 +7980,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "HX031",
-      "defect": "DD-00019238",
-      "raised": "2026-12-21",
-      "system": "HX031.AU.CS (Control System / Система управления)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Неисправный термостат в цепи запуска горелки",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": null
-    },
-    {
       "asset": "TK104",
       "defect": "DD-00019082",
       "raised": "2026-12-21",
@@ -8059,6 +8098,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV023",
+      "defect": "DD-00019096",
+      "raised": "2026-12-21",
+      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена правой нижней шаровой опоры",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV023",
       "defect": "DD-00019097",
       "raised": "2026-12-21",
       "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
@@ -8116,19 +8168,6 @@ window.CM_WO_DATA = {
       "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Замена левого переднего аммортизатора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "LV023",
-      "defect": "DD-00019096",
-      "raised": "2026-12-21",
-      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена правой нижней шаровой опоры",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -8215,11 +8254,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV009",
-      "defect": "DD-00019094",
+      "defect": "DD-00019093",
       "raised": "2026-12-21",
       "system": "LV009.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена / ремонт защиты ДВС",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена правой нижней шаровой опоры",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -8228,11 +8267,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV009",
-      "defect": "DD-00019093",
+      "defect": "DD-00019094",
       "raised": "2026-12-21",
       "system": "LV009.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена правой нижней шаровой опоры",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена / ремонт защиты ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -8862,6 +8901,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025612"
+    },
+    {
+      "asset": "HX031",
+      "defect": "DD-00019238",
+      "raised": "2026-12-21",
+      "system": "HX031.AU.CS (Control System / Система управления)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Неисправный термостат в цепи запуска горелки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025668"
     },
     {
       "asset": "TK006",
@@ -12140,19 +12192,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CN013",
-      "defect": "EB-00000114",
-      "raised": "2026-12-17",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Andrey Taran",
-      "wo": null
-    },
-    {
       "asset": "TK032",
       "defect": "DD-00018812",
       "raised": "2026-12-17",
@@ -12163,6 +12202,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "CN013",
+      "defect": "EB-00000114",
+      "raised": "2026-12-17",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Andrey Taran",
       "wo": null
     },
     {
@@ -23372,6 +23424,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00017960",
+      "raised": "2026-12-03",
+      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД по стреле запотевание",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00017966",
       "raised": "2026-12-03",
@@ -23430,19 +23495,6 @@ window.CM_WO_DATA = {
       "system": "EX003.HS.CV (Control Valves / Гидрораспределители)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Гидрораспределитель утечка масла сбоку из под уплотнения фланца",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00017960",
-      "raised": "2026-12-03",
-      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "РВД по стреле запотевание",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -24842,11 +24894,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK061",
-      "defect": "DD-00017814",
+      "defect": "DD-00017815",
       "raised": "2026-12-01",
-      "system": "TK061.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка воздуха.",
+      "system": "TK061.ELS.DSC (Powertrain Control System / Система управления силовой передачей)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Не включаются блокировки",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -24855,11 +24907,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK061",
-      "defect": "DD-00017815",
+      "defect": "DD-00017814",
       "raised": "2026-12-01",
-      "system": "TK061.ELS.DSC (Powertrain Control System / Система управления силовой передачей)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Не включаются блокировки",
+      "system": "TK061.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -60787,11 +60839,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009554",
+      "defect": "DD-00009555",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": null,
+      "defectType": "1.10 Rupture / Burst / Разрыв",
+      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -60800,11 +60852,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009555",
+      "defect": "DD-00009554",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "1.10 Rupture / Burst / Разрыв",
-      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": null,
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -61319,12 +61371,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE100",
-      "defect": "DD-00008841",
+      "asset": "GE101",
+      "defect": "DD-00008847",
       "raised": "2026-07-14",
-      "system": "GE100.DRS.ENG (Engine / Двигатель)",
+      "system": "GE101.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена уплотнений лобовины ДВС",
+      "descr": "Запотевание лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -61332,12 +61384,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE101",
-      "defect": "DD-00008847",
+      "asset": "GE100",
+      "defect": "DD-00008841",
       "raised": "2026-07-14",
-      "system": "GE101.DRS.ENG (Engine / Двигатель)",
+      "system": "GE100.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Запотевание лобовины ДВС",
+      "descr": "замена уплотнений лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
