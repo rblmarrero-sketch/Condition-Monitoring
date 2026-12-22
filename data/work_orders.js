@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T18:47:49+00:00",
+  "generated": "2026-12-22T19:08:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7200,17 +7200,82 @@ window.CM_WO_DATA = {
       "wo": "WO-025660"
     },
     {
+      "asset": "EX008",
+      "defect": "DD-00019235",
+      "raised": "2026-12-22",
+      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД г/ц ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025659"
+    },
+    {
       "asset": "EX023",
       "defect": "DD-00019243",
       "raised": "2026-12-22",
       "system": "EX023.DRS.FS Fuel System / Топливная система",
       "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
       "descr": "обледенение топливных магистралей. Нарушена проходимость топливного контура, снижена подача топлива. Следствие — потеря мощности ДВС.",
-      "status": "Registered",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
+      "wo": "WO-025669"
+    },
+    {
+      "asset": "GR008",
+      "defect": "DD-00019232",
+      "raised": "2026-12-22",
+      "system": "GR008.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025656"
+    },
+    {
+      "asset": "TK105",
+      "defect": "DD-00019225",
+      "raised": "2026-12-22",
+      "system": "TK105.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД подъема кузова",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025649"
+    },
+    {
+      "asset": "TK068",
+      "defect": "DD-00019228",
+      "raised": "2026-12-22",
+      "system": "TRUCK, WATER KAMAZ UST 5453K2, TK068 AXLES OldNumber (UT068)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла бортовой редуктор замена сальника",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025652"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00019210",
+      "raised": "2026-12-22",
+      "system": "TK092.OC.HE (Heating / Отопление)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не работает мотор отопителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-025635"
     },
     {
       "asset": "CN009",
@@ -7258,19 +7323,6 @@ window.CM_WO_DATA = {
       "system": "DZ007.OC.FS (Fire Suppression / Система пожаротушения)",
       "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
       "descr": "Ремонт зуммера СПТ",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "GR008",
-      "defect": "DD-00019232",
-      "raised": "2026-12-22",
-      "system": "GR008.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Потеря мощности ДВС",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
@@ -7328,19 +7380,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025686"
-    },
-    {
-      "asset": "TK105",
-      "defect": "DD-00019225",
-      "raised": "2026-12-22",
-      "system": "TK105.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД подъема кузова",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025649"
     },
     {
       "asset": "EX002",
@@ -7510,19 +7549,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025638"
-    },
-    {
-      "asset": "TK092",
-      "defect": "DD-00019210",
-      "raised": "2026-12-22",
-      "system": "TK092.OC.HE (Heating / Отопление)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "не работает мотор отопителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-025635"
     },
     {
       "asset": "TK149",
@@ -7796,32 +7822,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025666"
-    },
-    {
-      "asset": "EX008",
-      "defect": "DD-00019235",
-      "raised": "2026-12-22",
-      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД г/ц ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025659"
-    },
-    {
-      "asset": "TK068",
-      "defect": "DD-00019228",
-      "raised": "2026-12-22",
-      "system": "TRUCK, WATER KAMAZ UST 5453K2, TK068 AXLES OldNumber (UT068)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла бортовой редуктор замена сальника",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-025652"
     },
     {
       "asset": "GR001",
@@ -11750,6 +11750,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025436"
     },
     {
+      "asset": "GR009",
+      "defect": "DD-00018931",
+      "raised": "2026-12-18",
+      "system": "GR009.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отказ запуска ДВС. Стартер не срабатывает (отсутствует вращение коленчатого вала при попытке пуска).",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025398"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00018884",
       "raised": "2026-12-18",
@@ -11877,19 +11890,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "GR009",
-      "defect": "DD-00018931",
-      "raised": "2026-12-18",
-      "system": "GR009.ELS.STM (Starter Motor / Стартер)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Отказ запуска ДВС. Стартер не срабатывает (отсутствует вращение коленчатого вала при попытке пуска).",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
