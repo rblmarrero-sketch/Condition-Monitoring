@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T00:07:52+00:00",
+  "generated": "2026-12-22T00:27:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6862,19 +6862,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD007",
-      "defect": "DD-00019236",
-      "raised": "2026-12-22",
-      "system": "CD007.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Ремонт топливной системы",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "CN009",
       "defect": "DD-00019224",
       "raised": "2026-12-22",
@@ -7289,6 +7276,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025617"
+    },
+    {
+      "asset": "CD007",
+      "defect": "DD-00019236",
+      "raised": "2026-12-22",
+      "system": "CD007.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Ремонт топливной системы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025660"
     },
     {
       "asset": "EX008",
