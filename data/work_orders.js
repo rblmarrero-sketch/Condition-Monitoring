@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T15:12:50+00:00",
+  "generated": "2026-12-22T15:27:59+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6745,6 +6745,45 @@ window.CM_WO_DATA = {
       "wo": "WO-025699"
     },
     {
+      "asset": "EX019",
+      "defect": "DD-00019263",
+      "raised": "2026-12-23",
+      "system": "EX019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД гидроцилиндра ковша утечка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025700"
+    },
+    {
+      "asset": "DZ004",
+      "defect": "DD-00019265",
+      "raised": "2026-12-23",
+      "system": "DZ004.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Ремонт маячка, земена лампы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025702"
+    },
+    {
+      "asset": "SN001",
+      "defect": "DD-00019264",
+      "raised": "2026-12-23",
+      "system": "SN001.CH.SCN (Screen / Грохот)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Лопнула пружина короба грохота",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025701"
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00019230",
       "raised": "2026-12-22",
@@ -7083,19 +7122,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LD002",
-      "defect": "DD-00019226",
-      "raised": "2026-12-22",
-      "system": "Undercarriage / Ходовая часть",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Нарушение герметичности бортовых передач/ Зафиксирована активная утечка трансмиссионного масла.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025650"
-    },
-    {
       "asset": "TK143",
       "defect": "DD-00019198",
       "raised": "2026-12-22",
@@ -7382,6 +7408,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025629"
     },
     {
+      "asset": "CN005",
+      "defect": "DD-00019251",
+      "raised": "2026-12-22",
+      "system": "CN005.OC.HE (Heating / Отопление)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "отопитель дует холодным воздухом",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-025676"
+    },
+    {
       "asset": "TK127",
       "defect": "DD-00019204",
       "raised": "2026-12-22",
@@ -7393,6 +7432,19 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025628"
+    },
+    {
+      "asset": "LV014",
+      "defect": "DD-00019255",
+      "raised": "2026-12-22",
+      "system": "LV014.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка привода переднего справа",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025692"
     },
     {
       "asset": "TK125",
@@ -7434,17 +7486,17 @@ window.CM_WO_DATA = {
       "wo": "WO-025624"
     },
     {
-      "asset": "CN005",
-      "defect": "DD-00019251",
+      "asset": "LD002",
+      "defect": "DD-00019226",
       "raised": "2026-12-22",
-      "system": "CN005.OC.HE (Heating / Отопление)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "отопитель дует холодным воздухом",
+      "system": "Undercarriage / Ходовая часть",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Нарушение герметичности бортовых передач/ Зафиксирована активная утечка трансмиссионного масла.",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-025676"
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025650"
     },
     {
       "asset": "TK104",
@@ -7536,19 +7588,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025693"
-    },
-    {
-      "asset": "LV014",
-      "defect": "DD-00019255",
-      "raised": "2026-12-22",
-      "system": "LV014.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Поломка привода переднего справа",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025692"
     },
     {
       "asset": "TR015",
@@ -10801,6 +10840,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025393"
     },
     {
+      "asset": "SN001",
+      "defect": "DD-00018979",
+      "raised": "2026-12-19",
+      "system": "SN001.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "Неисправен датчик уровня гидравлики",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025433"
+    },
+    {
       "asset": "TK168",
       "defect": "DD-00018929",
       "raised": "2026-12-19",
@@ -10902,19 +10954,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "SN001",
-      "defect": "DD-00018979",
-      "raised": "2026-12-19",
-      "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
-      "defectType": "Mechanical wear of the hydraulic hose/Механический износ РВД",
-      "descr": "Замена РВД бокового конвейера",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
       "wo": null
     },
     {
