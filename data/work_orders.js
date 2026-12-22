@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T11:37:51+00:00",
+  "generated": "2026-12-22T12:12:30+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6992,19 +6992,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX016",
-      "defect": "DD-00019259",
-      "raised": "2026-12-22",
-      "system": "EX016.CH.BOO (Boom / Стрела)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Клин пальцев",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": null
-    },
-    {
       "asset": "DZ005",
       "defect": "DD-00015026",
       "raised": "2026-12-22",
@@ -7458,6 +7445,32 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025617"
+    },
+    {
+      "asset": "GR003",
+      "defect": "DD-00019260",
+      "raised": "2026-12-22",
+      "system": "GR003.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Требуется замена фена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025697"
+    },
+    {
+      "asset": "EX016",
+      "defect": "DD-00019259",
+      "raised": "2026-12-22",
+      "system": "EX016.CH.BOO (Boom / Стрела)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Клин пальцев",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025696"
     },
     {
       "asset": "TK117",
