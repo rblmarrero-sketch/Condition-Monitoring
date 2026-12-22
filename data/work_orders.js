@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T05:12:52+00:00",
+  "generated": "2026-12-22T05:43:20+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7343,6 +7343,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025617"
     },
     {
+      "asset": "TK117",
+      "defect": "DD-00019246",
+      "raised": "2026-12-22",
+      "system": "TK117.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Ремонт топливной системы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025673"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019244",
       "raised": "2026-12-22",
@@ -7861,6 +7874,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025608"
+    },
+    {
+      "asset": "HX031",
+      "defect": "DD-00019238",
+      "raised": "2026-12-21",
+      "system": "HX031.AU.CS (Control System / Система управления)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Неисправный термостат в цепи запуска горелки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025668"
     },
     {
       "asset": "SR002",
@@ -8914,19 +8940,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025612"
-    },
-    {
-      "asset": "HX031",
-      "defect": "DD-00019238",
-      "raised": "2026-12-21",
-      "system": "HX031.AU.CS (Control System / Система управления)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Неисправный термостат в цепи запуска горелки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-025668"
     },
     {
       "asset": "TK006",
@@ -60852,11 +60865,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009555",
+      "defect": "DD-00009554",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "1.10 Rupture / Burst / Разрыв",
-      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": null,
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
@@ -60865,11 +60878,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CR001",
-      "defect": "DD-00009554",
+      "defect": "DD-00009555",
       "raised": "2026-07-24",
       "system": "CR001.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": null,
+      "defectType": "1.10 Rupture / Burst / Разрыв",
+      "descr": "Разрыв патрубка интеркуллера ДВС №7Y-1182",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Rinat Musaferov",
