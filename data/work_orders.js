@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T16:17:48+00:00",
+  "generated": "2026-12-22T16:37:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6797,6 +6797,45 @@ window.CM_WO_DATA = {
       "wo": "WO-025704"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00019268",
+      "raised": "2026-12-23",
+      "system": "CR003.CH.CV (Conveyor / Конвейер)",
+      "defectType": "6.03 Structural crack / Трещина конструкции",
+      "descr": "Трещина корпуса натяжителя ведщего барабана главного конвейра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025705"
+    },
+    {
+      "asset": "CD004",
+      "defect": "DD-00019270",
+      "raised": "2026-12-23",
+      "system": "CD004.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Нагрев вальца, диагностика вибровальца",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025706"
+    },
+    {
+      "asset": "HX052",
+      "defect": "DD-00019269",
+      "raised": "2026-12-23",
+      "system": "HX052.DRS (Drive System / Система передачи)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Порыв приводных ремней",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00019230",
       "raised": "2026-12-22",
@@ -7029,6 +7068,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025683"
+    },
+    {
+      "asset": "CN005",
+      "defect": "DD-00019251",
+      "raised": "2026-12-22",
+      "system": "CN005.OC.HE (Heating / Отопление)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "отопитель дует холодным воздухом",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-025676"
     },
     {
       "asset": "EX023",
@@ -7419,19 +7471,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-025629"
-    },
-    {
-      "asset": "CN005",
-      "defect": "DD-00019251",
-      "raised": "2026-12-22",
-      "system": "CN005.OC.HE (Heating / Отопление)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "отопитель дует холодным воздухом",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-025676"
     },
     {
       "asset": "TK127",
@@ -9161,6 +9200,19 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025570"
+    },
+    {
+      "asset": "TK036",
+      "defect": "DD-00019261",
+      "raised": "2026-12-21",
+      "system": "TK036.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "ДВС демонтаж (антифриз в картере, утечка из под гильзы 5-го цилиндра, кавитация). ДВС замена на оборотный",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025698"
     },
     {
       "asset": "TK120",
@@ -25245,11 +25297,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX005",
-      "defect": "DD-00017831",
+      "defect": "DD-00017832",
       "raised": "2026-12-01",
-      "system": "EX005.CH.BOO (Boom / Стрела)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Рабочее оборудование (стрела) люфты. Необходима проверка на допуск люфтов РО, при превышении замена втулок, восстановление отверстий сочлене",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Коронки ковша износ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -25258,11 +25310,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX005",
-      "defect": "DD-00017832",
+      "defect": "DD-00017831",
       "raised": "2026-12-01",
-      "system": "EX005.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Коронки ковша износ",
+      "system": "EX005.CH.BOO (Boom / Стрела)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Рабочее оборудование (стрела) люфты. Необходима проверка на допуск люфтов РО, при превышении замена втулок, восстановление отверстий сочлене",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
