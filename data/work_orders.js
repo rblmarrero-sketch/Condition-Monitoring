@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T22:13:09+00:00",
+  "generated": "2026-12-22T22:28:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6901,16 +6901,16 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CR005",
-      "defect": "DD-00019281",
+      "asset": "GR008",
+      "defect": "DD-00019283",
       "raised": "2026-12-23",
-      "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Изноас распорнйо плиты",
+      "system": "GR008.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "обледенение топливных магистралей. Нарушена проходимость топливного контура, снижена подача топлива. Следствие — потеря мощности ДВС.",
       "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -6938,6 +6938,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025716"
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00019281",
+      "raised": "2026-12-23",
+      "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Изноас распорнйо плиты",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025720"
     },
     {
       "asset": "DR008",
@@ -8331,6 +8344,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025596"
     },
     {
+      "asset": "LV058",
+      "defect": "DD-00019130",
+      "raised": "2026-12-21",
+      "system": "LV058.BS (Braking System / Тормозная система)",
+      "defectType": "1.13 Fluid contamination (water/dirt) / Загрязнение жидкости (вода/пыль)",
+      "descr": "Замена тормозной жидкости",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025556"
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00019115",
+      "raised": "2026-12-21",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена коронки ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025536"
+    },
+    {
       "asset": "SR002",
       "defect": "DD-00019168",
       "raised": "2026-12-21",
@@ -8916,19 +8955,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025557"
     },
     {
-      "asset": "LV058",
-      "defect": "DD-00019130",
-      "raised": "2026-12-21",
-      "system": "LV058.BS (Braking System / Тормозная система)",
-      "defectType": "1.13 Fluid contamination (water/dirt) / Загрязнение жидкости (вода/пыль)",
-      "descr": "Замена тормозной жидкости",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025556"
-    },
-    {
       "asset": "GR004",
       "defect": "DD-00019129",
       "raised": "2026-12-21",
@@ -9044,19 +9070,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025539"
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00019115",
-      "raised": "2026-12-21",
-      "system": "EX003.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена коронки ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025536"
     },
     {
       "asset": "CD001",
@@ -11035,6 +11048,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025433"
     },
     {
+      "asset": "EX016",
+      "defect": "DD-00018949",
+      "raised": "2026-12-19",
+      "system": "EX016.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ремонт звукового сигнала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025408"
+    },
+    {
       "asset": "TK168",
       "defect": "DD-00018929",
       "raised": "2026-12-19",
@@ -11202,19 +11228,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025423"
-    },
-    {
-      "asset": "EX016",
-      "defect": "DD-00018949",
-      "raised": "2026-12-19",
-      "system": "EX016.ELS.AS (Alarm System / Система сигнализации)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Ремонт звукового сигнала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025408"
     },
     {
       "asset": "TK127",
@@ -119115,9 +119128,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-30",
-      "planStartDt": "2026-12-30T00:00:00",
-      "planEnd": "2026-12-30",
+      "planStart": "2026-12-28",
+      "planStartDt": "2026-12-28T00:00:00",
+      "planEnd": "2026-12-28",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
