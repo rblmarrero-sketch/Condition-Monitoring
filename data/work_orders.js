@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-22T15:47:51+00:00",
+  "generated": "2026-12-22T16:02:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6784,6 +6784,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025701"
     },
     {
+      "asset": "DZ021",
+      "defect": "DD-00019267",
+      "raised": "2026-12-23",
+      "system": "DZ021.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Долили гидравлику",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025704"
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00019230",
       "raised": "2026-12-22",
@@ -6992,6 +7005,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025682"
     },
     {
+      "asset": "TK006",
+      "defect": "DD-00019266",
+      "raised": "2026-12-22",
+      "system": "TK006.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Подкрылки сварочные работы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025703"
+    },
+    {
+      "asset": "DZ014",
+      "defect": "DD-00019253",
+      "raised": "2026-12-22",
+      "system": "DZ014.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД ГЦ подъема отвала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025683"
+    },
+    {
       "asset": "EX023",
       "defect": "DD-00019243",
       "raised": "2026-12-22",
@@ -7015,19 +7054,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
-      "wo": null
-    },
-    {
-      "asset": "TK121",
-      "defect": "DD-00019242",
-      "raised": "2026-12-22",
-      "system": "TK121.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Ремонт крестовины кард. вала переднего привода",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7263,19 +7289,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025640"
-    },
-    {
-      "asset": "DZ014",
-      "defect": "DD-00019253",
-      "raised": "2026-12-22",
-      "system": "DZ014.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД ГЦ подъема отвала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025683"
     },
     {
       "asset": "TK151",
@@ -7588,6 +7601,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025693"
+    },
+    {
+      "asset": "TK121",
+      "defect": "DD-00019242",
+      "raised": "2026-12-22",
+      "system": "TK121.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Ремонт крестовины кард. вала переднего привода",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025667"
     },
     {
       "asset": "TR015",
@@ -13362,6 +13388,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025456"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00018767",
+      "raised": "2026-12-16",
+      "system": "CR002.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Трещина корпуса гидрораспределителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025131"
+    },
+    {
       "asset": "FL003",
       "defect": "DD-00018759",
       "raised": "2026-12-16",
@@ -13542,19 +13581,6 @@ window.CM_WO_DATA = {
       "by": "Roman Besedovskiy",
       "regBy": "Беседовский Роман Иванович",
       "wo": "WO-025133"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00018767",
-      "raised": "2026-12-16",
-      "system": "CR002.HS.CV (Control Valves / Гидрораспределители)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Трещина корпуса гидрораспределителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025131"
     },
     {
       "asset": "EX023",
