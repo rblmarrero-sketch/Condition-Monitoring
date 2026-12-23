@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T15:12:50+00:00",
+  "generated": "2026-12-23T15:27:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6745,6 +6745,45 @@ window.CM_WO_DATA = {
       "wo": "WO-025846"
     },
     {
+      "asset": "TK157",
+      "defect": "DD-00019332",
+      "raised": "2026-12-24",
+      "system": "TK157.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Вибрация кабины (возможно малый кардан)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK157",
+      "defect": "DD-00019333",
+      "raised": "2026-12-24",
+      "system": "TK157.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Не открываются жалюзи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "CD006",
+      "defect": "DD-00019331",
+      "raised": "2026-12-24",
+      "system": "CD006.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Сигнализация. Звуковой сигнал неисправен. Нужна замена кнопки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025848"
+    },
+    {
       "asset": "CN015",
       "defect": "DD-00019330",
       "raised": "2026-12-24",
@@ -7187,6 +7226,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025712"
     },
     {
+      "asset": "CN013",
+      "defect": "DD-00019334",
+      "raised": "2026-12-23",
+      "system": "CN013.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Стрела телескопическая калибровка положения стрелы. Отогрев, диагностика, калибровка позиционеров. Ошибка 6-ой секции стрелы. Диагностика ба",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025849"
+    },
+    {
       "asset": "SN004",
       "defect": "DD-00019315",
       "raised": "2026-12-23",
@@ -7250,19 +7302,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-025838"
-    },
-    {
-      "asset": "TK038",
-      "defect": "DD-00019314",
-      "raised": "2026-12-23",
-      "system": "TK038.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Ремонт / замена патрубка интеркулера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025763"
     },
     {
       "asset": "TK117",
@@ -7471,6 +7510,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-025834"
+    },
+    {
+      "asset": "TK038",
+      "defect": "DD-00019314",
+      "raised": "2026-12-23",
+      "system": "TK038.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ремонт / замена патрубка интеркулера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025763"
     },
     {
       "asset": "TK148",
@@ -9501,6 +9553,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025589"
     },
     {
+      "asset": "DR009",
+      "defect": "DD-00019136",
+      "raised": "2026-12-21",
+      "system": "DR009.PS.CO (Air Compressor / Воздушный компрессор)",
+      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
+      "descr": "Ремонт датчика температуры/ ремонт ЦСС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025562"
+    },
+    {
       "asset": "SR002",
       "defect": "DD-00019168",
       "raised": "2026-12-21",
@@ -9953,19 +10018,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "DR009",
-      "defect": "DD-00019136",
-      "raised": "2026-12-21",
-      "system": "DR009.PS.CO (Air Compressor / Воздушный компрессор)",
-      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
-      "descr": "Ремонт датчика температуры/ ремонт ЦСС",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -59253,19 +59305,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -59275,6 +59314,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -60761,19 +60813,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ021",
-      "defect": "DD-00010111",
-      "raised": "2026-07-23",
-      "system": "DZ021.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Повреждение (разрыв) трубки подачи гидравлического масла ( # 185–62-17000)",
-      "status": "Registered",
-      "priority": "P1 Breakdown",
-      "by": "Andrey Shipelov",
-      "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ021",
       "defect": "DD-00010110",
       "raised": "2026-07-23",
       "system": "DZ021.DRS.COO.RAD (Radiator / Радиатор)",
@@ -60781,6 +60820,19 @@ window.CM_WO_DATA = {
       "descr": "Radiator coolant leak",
       "status": "Registered",
       "priority": "P2 Urgent",
+      "by": "Andrey Shipelov",
+      "regBy": "Шипелов Андрей Анатольевич",
+      "wo": null
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00010111",
+      "raised": "2026-07-23",
+      "system": "DZ021.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Повреждение (разрыв) трубки подачи гидравлического масла ( # 185–62-17000)",
+      "status": "Registered",
+      "priority": "P1 Breakdown",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
       "wo": null
@@ -61228,12 +61280,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE101",
-      "defect": "DD-00008847",
+      "asset": "GE100",
+      "defect": "DD-00008841",
       "raised": "2026-07-14",
-      "system": "GE101.DRS.ENG (Engine / Двигатель)",
+      "system": "GE100.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Запотевание лобовины ДВС",
+      "descr": "замена уплотнений лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -61241,12 +61293,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE100",
-      "defect": "DD-00008841",
+      "asset": "GE101",
+      "defect": "DD-00008847",
       "raised": "2026-07-14",
-      "system": "GE100.DRS.ENG (Engine / Двигатель)",
+      "system": "GE101.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена уплотнений лобовины ДВС",
+      "descr": "Запотевание лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
