@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T14:37:50+00:00",
+  "generated": "2026-12-23T14:57:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6738,7 +6738,7 @@ window.CM_WO_DATA = {
       "system": "EX024.DRS.FD (Final Drives / Конечные передачи)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "descr": "Протяжка заливной пробки",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -6751,11 +6751,11 @@ window.CM_WO_DATA = {
       "system": "CN015.ELS.AS (Alarm System / Система сигнализации)",
       "defectType": "4.02 Open circuit / Разрыв цепи",
       "descr": "Сигнализация. Звуковой сигнал кабины оператора ремонт",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
+      "wo": "WO-025847"
     },
     {
       "asset": "GR016",
