@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T00:32:54+00:00",
+  "generated": "2026-12-23T01:04:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -10502,6 +10502,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ005",
+      "defect": "DD-00018938",
+      "raised": "2026-12-19",
+      "system": "DZ005.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется полная футеровка отвала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025430"
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00018918",
       "raised": "2026-12-19",
@@ -11241,19 +11254,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
-    },
-    {
-      "asset": "DZ005",
-      "defect": "DD-00018938",
-      "raised": "2026-12-19",
-      "system": "DZ005.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется полная футеровка отвала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025430"
     },
     {
       "asset": "EX001",
@@ -186397,9 +186397,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-28",
-      "planStartDt": "2026-12-28T00:00:00",
-      "planEnd": "2026-12-29",
+      "planStart": "2026-12-27",
+      "planStartDt": "2026-12-27T00:00:00",
+      "planEnd": "2026-12-28",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -199766,9 +199766,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-28",
-      "planStartDt": "2026-12-28T00:00:00",
-      "planEnd": "2026-12-28",
+      "planStart": "2026-12-25",
+      "planStartDt": "2026-12-25T00:00:00",
+      "planEnd": "2026-12-26",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

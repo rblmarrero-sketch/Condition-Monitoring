@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T00:32:54+00:00",
+  "generated": "2026-12-23T01:04:55+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -603,7 +603,7 @@
           "MP",
           "TB"
         ],
-        "plan": "2026-12-28",
+        "plan": "2026-12-27",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -832,7 +832,7 @@
           "MP",
           "TB"
         ],
-        "plan": "2026-12-28",
+        "plan": "2026-12-25",
         "priority": "P3 Planned (PM)"
       }
     ]
@@ -1289,24 +1289,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024712",
-      "equip": "TK122",
-      "cls": "AT",
-      "comp": "",
-      "desc": "General Inspection / Magnetic Plug / Dump Body Liner",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-28",
-      "type": "8000 Hours service Planned",
-      "hours": 8000,
-      "plan": "2026-12-28",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024964",
       "equip": "TK147",
       "cls": "HT",
@@ -1316,24 +1298,6 @@
       "raised": "2026-12-28",
       "type": "250 Hours service Planned",
       "hours": 250,
-      "plan": "2026-12-28",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-024975",
-      "equip": "TK161",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-28",
-      "type": "10000 Hours service Planned",
-      "hours": 10000,
       "plan": "2026-12-28",
       "status": "Elimination scheduled",
       "request": "",
@@ -1424,6 +1388,24 @@
       "raised": "2026-12-27",
       "type": "1000 Hours service Planned",
       "hours": 1000,
+      "plan": "2026-12-27",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024712",
+      "equip": "TK122",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-27",
+      "type": "8000 Hours service Planned",
+      "hours": 8000,
       "plan": "2026-12-27",
       "status": "Elimination scheduled",
       "request": "",
@@ -1892,6 +1874,24 @@
       "raised": "2026-12-25",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2026-12-25",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024975",
+      "equip": "TK161",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Lubrication / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-25",
+      "type": "10000 Hours service Planned",
+      "hours": 10000,
       "plan": "2026-12-25",
       "status": "Elimination scheduled",
       "request": "",
@@ -30327,6 +30327,14 @@
       "x": "Требуется капитальный ремонт отвала с восстановлением геометрии шарнирных соедин"
     },
     {
+      "d": "DD-00018938",
+      "u": "DZ005",
+      "s": "DZ005.CH.BL (Blade / Отвал)",
+      "p": "P4",
+      "r": "2026-12-19",
+      "x": "Требуется полная футеровка отвала"
+    },
+    {
       "d": "DD-00018944",
       "u": "EX024",
       "s": "EX024.CH.BUC (Bucket / Ковш)",
@@ -30405,14 +30413,6 @@
       "p": "P4",
       "r": "2026-12-19",
       "x": "Посторонний стук ДВС"
-    },
-    {
-      "d": "DD-00018938",
-      "u": "DZ005",
-      "s": "DZ005.CH.BL (Blade / Отвал)",
-      "p": "P4",
-      "r": "2026-12-19",
-      "x": "Требуется полная футеровка отвала"
     },
     {
       "d": "DD-00018923",
