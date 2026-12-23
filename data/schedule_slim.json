@@ -1,6 +1,17 @@
 {
-  "generated": "2026-12-23T06:58:09+00:00",
+  "generated": "2026-12-23T07:32:36+00:00",
   "byUnit": {
+    "CN002": [
+      {
+        "wo": "WO-025798",
+        "hours": 2000,
+        "types": [
+          "INSP"
+        ],
+        "plan": "2026-12-28",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "CN007": [
       {
         "wo": "WO-017741",
@@ -242,6 +253,20 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "TK027": [
+      {
+        "wo": "WO-025794",
+        "hours": 4000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP",
+          "TB"
+        ],
+        "plan": "2026-12-30",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "TK030": [
       {
         "wo": "WO-023894",
@@ -250,6 +275,17 @@
           "MP"
         ],
         "plan": "2026-12-13",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK031": [
+      {
+        "wo": "WO-025795",
+        "hours": 500,
+        "types": [
+          "MP"
+        ],
+        "plan": "2026-12-31",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -263,6 +299,20 @@
           "MP"
         ],
         "plan": "2026-12-17",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "TK035": [
+      {
+        "wo": "WO-025793",
+        "hours": 2000,
+        "types": [
+          "FC",
+          "INSP",
+          "MP",
+          "TB"
+        ],
+        "plan": "2026-12-27",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -752,6 +802,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-025795",
+      "equip": "TK031",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-31",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-31",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-016283",
       "equip": "TK039",
       "cls": "HT",
@@ -851,6 +919,24 @@
       "raised": "2026-12-30",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2026-12-30",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025794",
+      "equip": "TK027",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-30",
+      "type": "4000 Hours service Planned",
+      "hours": 4000,
       "plan": "2026-12-30",
       "status": "Elimination scheduled",
       "request": "",
@@ -1014,6 +1100,42 @@
       "type": "3000 Hours service Planned",
       "hours": 3000,
       "plan": "2026-12-29",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025797",
+      "equip": "CD001",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-28",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-28",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025798",
+      "equip": "CN002",
+      "cls": "CRN",
+      "comp": "",
+      "desc": "General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-28",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
+      "plan": "2026-12-28",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1247,6 +1369,24 @@
       "raised": "2026-12-27",
       "type": "1000 Hours service Planned",
       "hours": 1000,
+      "plan": "2026-12-27",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025793",
+      "equip": "TK035",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-27",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
       "plan": "2026-12-27",
       "status": "Elimination scheduled",
       "request": "",
@@ -4604,24 +4744,6 @@
       "completed": "2026-12-10"
     },
     {
-      "wo": "WO-023812",
-      "equip": "EX009",
-      "cls": "EXC",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-10",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-10",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023981",
       "equip": "EX020",
       "cls": "EXC",
@@ -5304,6 +5426,24 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-12-08"
+    },
+    {
+      "wo": "WO-023812",
+      "equip": "EX009",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-07",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-07",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-07"
     },
     {
       "wo": "WO-023803",
@@ -31168,6 +31308,14 @@
       "x": "Мокрит РВД ГЦ ковша"
     },
     {
+      "d": "DD-00018605",
+      "u": "EX010",
+      "s": "EX010.OC.HE (Heating / Отопление)",
+      "p": "P4",
+      "r": "2026-12-14",
+      "x": "Требуется замена (ремонт) фена"
+    },
+    {
       "d": "DD-00018640",
       "u": "CN013",
       "s": "CN013.ELS (Electrical System / Электросистема)",
@@ -31238,14 +31386,6 @@
       "p": "P4",
       "r": "2026-12-14",
       "x": "Требуется перенести отопитель"
-    },
-    {
-      "d": "DD-00018605",
-      "u": "EX010",
-      "s": "EX010.OC.HE (Heating / Отопление)",
-      "p": "P4",
-      "r": "2026-12-14",
-      "x": "Требуется замена (ремонт) фена"
     },
     {
       "d": "DD-00018576",
