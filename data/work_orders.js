@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T15:42:49+00:00",
+  "generated": "2026-12-23T15:57:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6745,6 +6745,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025846"
     },
     {
+      "asset": "DZ014",
+      "defect": "DD-00019336",
+      "raised": "2026-12-24",
+      "system": "DZ014.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена фена, проверка отопителя салона",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025851"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019332",
       "raised": "2026-12-24",
@@ -6766,6 +6779,19 @@ window.CM_WO_DATA = {
       "descr": "Не открываются жалюзи",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK111",
+      "defect": "DD-00019337",
+      "raised": "2026-12-24",
+      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Ремонт разъема датчика давления топлива, прокачка гидроаккумуляторов азотом",
+      "status": "Registered",
+      "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
@@ -6795,6 +6821,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025847"
+    },
+    {
+      "asset": "LV073",
+      "defect": "DD-00019335",
+      "raised": "2026-12-24",
+      "system": "LV073.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Стойка передняя излом, замена. Шаровая опора замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025850"
     },
     {
       "asset": "GR016",
@@ -7109,6 +7148,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025734"
     },
     {
+      "asset": "LD005",
+      "defect": "DD-00019305",
+      "raised": "2026-12-23",
+      "system": "LD005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с пилотной гидролинии",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025745"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00019300",
       "raised": "2026-12-23",
@@ -7354,19 +7406,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025844"
-    },
-    {
-      "asset": "LD005",
-      "defect": "DD-00019305",
-      "raised": "2026-12-23",
-      "system": "LD005.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с пилотной гидролинии",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025745"
     },
     {
       "asset": "DZ004",
@@ -9559,7 +9598,7 @@ window.CM_WO_DATA = {
       "system": "DR009.PS.CO (Air Compressor / Воздушный компрессор)",
       "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
       "descr": "Ремонт датчика температуры/ ремонт ЦСС",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -60813,19 +60852,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ021",
-      "defect": "DD-00010110",
-      "raised": "2026-07-23",
-      "system": "DZ021.DRS.COO.RAD (Radiator / Радиатор)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Radiator coolant leak",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Andrey Shipelov",
-      "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ021",
       "defect": "DD-00010111",
       "raised": "2026-07-23",
       "system": "DZ021.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -60833,6 +60859,19 @@ window.CM_WO_DATA = {
       "descr": "Повреждение (разрыв) трубки подачи гидравлического масла ( # 185–62-17000)",
       "status": "Registered",
       "priority": "P1 Breakdown",
+      "by": "Andrey Shipelov",
+      "regBy": "Шипелов Андрей Анатольевич",
+      "wo": null
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00010110",
+      "raised": "2026-07-23",
+      "system": "DZ021.DRS.COO.RAD (Radiator / Радиатор)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Radiator coolant leak",
+      "status": "Registered",
+      "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
       "wo": null
