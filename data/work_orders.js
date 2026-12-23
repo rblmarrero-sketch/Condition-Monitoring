@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T16:47:47+00:00",
+  "generated": "2026-12-23T17:02:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -34448,19 +34448,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024775"
     },
     {
-      "asset": "CD005",
-      "defect": "DD-00017137",
-      "raised": "2026-11-19",
-      "system": "CD005.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена подшипников",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022933"
-    },
-    {
       "asset": "TK112",
       "defect": "DD-00017155",
       "raised": "2026-11-19",
@@ -34472,6 +34459,19 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-023132"
+    },
+    {
+      "asset": "CD005",
+      "defect": "DD-00017137",
+      "raised": "2026-11-19",
+      "system": "CD005.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена подшипников",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022933"
     },
     {
       "asset": "TK155",
