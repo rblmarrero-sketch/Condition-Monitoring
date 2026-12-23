@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T13:07:43+00:00",
+  "generated": "2026-12-23T13:22:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7200,6 +7200,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025764"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00019321",
+      "raised": "2026-12-23",
+      "system": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "порыв РВД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025837"
+    },
+    {
       "asset": "LV060",
       "defect": "DD-00019322",
       "raised": "2026-12-23",
@@ -7265,17 +7278,17 @@ window.CM_WO_DATA = {
       "wo": "WO-025762"
     },
     {
-      "asset": "EX005",
-      "defect": "DD-00019321",
+      "asset": "TK088",
+      "defect": "DD-00019328",
       "raised": "2026-12-23",
-      "system": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "system": "TK088.BS.PU (Pneumatic Control / Пневмоуправление)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "порыв РВД",
+      "descr": "Пневмосистема. Утечка воздуха. Шланг тормозной камеры повреждение, утечка",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025837"
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025844"
     },
     {
       "asset": "LD005",
