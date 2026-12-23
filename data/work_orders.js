@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T22:13:05+00:00",
+  "generated": "2026-12-23T22:33:28+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6798,6 +6798,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK157",
+      "defect": "DD-00019362",
+      "raised": "2026-12-24",
+      "system": "TK157.DRS.COO.TOC Transmission Oil Cooler / Маслоохладитель трансмиссии",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь антифриза с теплообменики КПП",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK157",
       "defect": "DD-00019332",
       "raised": "2026-12-24",
       "system": "TK157.OC (Operator Cab / Кабина оператора)",
@@ -6811,6 +6824,32 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK157",
+      "defect": "DD-00019361",
+      "raised": "2026-12-24",
+      "system": "TK157.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с хвоставика КПП",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK157",
+      "defect": "DD-00019359",
+      "raised": "2026-12-24",
+      "system": "TK157.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт карданного вала МОМ-КПП",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK157",
       "defect": "DD-00019333",
       "raised": "2026-12-24",
       "system": "TK157.ELS.WH (Wiring Harness / Жгут проводов)",
@@ -6820,6 +6859,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK157",
+      "defect": "DD-00019360",
+      "raised": "2026-12-24",
+      "system": "TK157.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с левой бортовой передачи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -6901,19 +6953,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CR005",
-      "defect": "DD-00019342",
-      "raised": "2026-12-24",
-      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "еисправные компоненты выявленные в процессе детальной инспекции",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": null
-    },
-    {
       "asset": "EX001",
       "defect": "DD-00019352",
       "raised": "2026-12-24",
@@ -6990,6 +7029,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "GR001",
+      "defect": "DD-00019364",
+      "raised": "2026-12-24",
+      "system": "GR001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025932"
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00019342",
+      "raised": "2026-12-24",
+      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "еисправные компоненты выявленные в процессе детальной инспекции",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025895"
     },
     {
       "asset": "DZ006",
@@ -8838,6 +8903,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025599"
     },
     {
+      "asset": "TK157",
+      "defect": "DD-00019058",
+      "raised": "2026-12-21",
+      "system": "TK157.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена рулевого ГЦ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK157",
+      "defect": "DD-00019056",
+      "raised": "2026-12-21",
+      "system": "TK157.DRS.AXL.RAX Rear Axle Group / Задний мост",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена сальника заднего моста",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "EX015",
       "defect": "DD-00019116",
       "raised": "2026-12-21",
@@ -9888,32 +9979,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "TK157",
-      "defect": "DD-00019058",
-      "raised": "2026-12-21",
-      "system": "TK157.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена рулевого ГЦ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "TK157",
-      "defect": "DD-00019056",
-      "raised": "2026-12-21",
-      "system": "TK157.DRS.AXL.RAX Rear Axle Group / Задний мост",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена сальника заднего моста",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -58836,6 +58901,19 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -58937,19 +59015,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -59617,19 +59682,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000079",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000078",
       "raised": "2026-08-13",
       "system": null,
@@ -59639,6 +59691,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Sergey Gulin",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000079",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -60214,8 +60279,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -60227,8 +60292,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
