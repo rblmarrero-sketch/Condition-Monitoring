@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T03:08:27+00:00",
+  "generated": "2026-12-23T03:23:33+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6992,6 +6992,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK117",
+      "defect": "DD-00019306",
+      "raised": "2026-12-23",
+      "system": "TK117.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Низкое давление в энергоаккумуляторах тормозной системы",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "CD001",
       "defect": "DD-00019298",
       "raised": "2026-12-23",
@@ -7081,6 +7094,32 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025716"
+    },
+    {
+      "asset": "LD005",
+      "defect": "DD-00019305",
+      "raised": "2026-12-23",
+      "system": "LD005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с пилотной гидролинии",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025745"
+    },
+    {
+      "asset": "TK143",
+      "defect": "DD-00019304",
+      "raised": "2026-12-23",
+      "system": "TK143.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с сальника КПП",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025744"
     },
     {
       "asset": "LV029",
@@ -7603,6 +7642,45 @@ window.CM_WO_DATA = {
       "wo": "WO-025673"
     },
     {
+      "asset": "LV015",
+      "defect": "DD-00019257",
+      "raised": "2026-12-22",
+      "system": "LV015.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Отказ генератора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025694"
+    },
+    {
+      "asset": "LV014",
+      "defect": "DD-00019255",
+      "raised": "2026-12-22",
+      "system": "LV014.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка привода переднего справа",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025692"
+    },
+    {
+      "asset": "TK165",
+      "defect": "DD-00019258",
+      "raised": "2026-12-22",
+      "system": "TK165.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Освещение АЦ ремонт, электропроводка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025695"
+    },
+    {
       "asset": "CN009",
       "defect": "DD-00019224",
       "raised": "2026-12-22",
@@ -7928,19 +8006,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025628"
     },
     {
-      "asset": "LV014",
-      "defect": "DD-00019255",
-      "raised": "2026-12-22",
-      "system": "LV014.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Поломка привода переднего справа",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025692"
-    },
-    {
       "asset": "TK125",
       "defect": "DD-00019203",
       "raised": "2026-12-22",
@@ -8030,32 +8095,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-025696"
-    },
-    {
-      "asset": "LV015",
-      "defect": "DD-00019257",
-      "raised": "2026-12-22",
-      "system": "LV015.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Отказ генератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025694"
-    },
-    {
-      "asset": "TK165",
-      "defect": "DD-00019258",
-      "raised": "2026-12-22",
-      "system": "TK165.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Освещение АЦ ремонт, электропроводка",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025695"
     },
     {
       "asset": "TK121",
@@ -12023,6 +12062,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025398"
     },
     {
+      "asset": "TK007",
+      "defect": "DD-00018906",
+      "raised": "2026-12-18",
+      "system": "TK007.BS.RCH (Brake Chambers / Тормозные камеры)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Клинит энергоаккумулятор",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025377"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00018884",
       "raised": "2026-12-18",
@@ -12242,19 +12294,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025350"
-    },
-    {
-      "asset": "TK007",
-      "defect": "DD-00018906",
-      "raised": "2026-12-18",
-      "system": "TK007.BS.RCH (Brake Chambers / Тормозные камеры)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Клинит энергоаккумулятор",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025377"
     },
     {
       "asset": "CR004",
@@ -60084,12 +60123,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX003",
-      "defect": "DD-00009814",
+      "asset": "EX001",
+      "defect": "DD-00009831",
       "raised": "2026-07-29",
-      "system": "EX003.OC.GL (Glass / Стекла)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещина стекла",
+      "system": "EX001.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Отсутствует защита опорных катков слева и справа",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -60097,12 +60136,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX001",
-      "defect": "DD-00009831",
+      "asset": "EX003",
+      "defect": "DD-00009814",
       "raised": "2026-07-29",
-      "system": "EX001.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Отсутствует защита опорных катков слева и справа",
+      "system": "EX003.OC.GL (Glass / Стекла)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещина стекла",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
