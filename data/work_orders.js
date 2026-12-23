@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T23:38:02+00:00",
+  "generated": "2026-12-23T23:52:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6979,19 +6979,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK035",
-      "defect": "DD-00019344",
-      "raised": "2026-12-24",
-      "system": "TK035.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Деформация борта кузова",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "TK004",
       "defect": "DD-00019374",
       "raised": "2026-12-24",
@@ -7135,32 +7122,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK097",
-      "defect": "DD-00019346",
-      "raised": "2026-12-24",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK097 PNEUMATIC OldNumber (UT097)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка воздуха из пневмосистемы",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "TK097",
-      "defect": "DD-00019347",
-      "raised": "2026-12-24",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Требуется дефектовка/замена вискомуфты вентилятора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "DR009",
       "defect": "DD-00019340",
       "raised": "2026-12-24",
@@ -7172,6 +7133,45 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "TK097",
+      "defect": "DD-00019347",
+      "raised": "2026-12-24",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Требуется дефектовка/замена вискомуфты вентилятора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025943"
+    },
+    {
+      "asset": "TK097",
+      "defect": "DD-00019346",
+      "raised": "2026-12-24",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK097 PNEUMATIC OldNumber (UT097)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха из пневмосистемы",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025942"
+    },
+    {
+      "asset": "TK035",
+      "defect": "DD-00019344",
+      "raised": "2026-12-24",
+      "system": "TK035.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Деформация борта кузова",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025936"
     },
     {
       "asset": "DZ005",
@@ -10606,19 +10606,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025541"
     },
     {
-      "asset": "TK119",
-      "defect": "DD-00019108",
-      "raised": "2026-12-21",
-      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Низкое давление топлива, диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025525"
-    },
-    {
       "asset": "PU010",
       "defect": "DD-00019106",
       "raised": "2026-12-21",
@@ -10630,6 +10617,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025523"
+    },
+    {
+      "asset": "TK119",
+      "defect": "DD-00019108",
+      "raised": "2026-12-21",
+      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Низкое давление топлива, диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025525"
     },
     {
       "asset": "TK111",
@@ -35553,19 +35553,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK035",
-      "defect": "DD-00017101",
-      "raised": "2026-11-18",
-      "system": "TK035.OC.HE (Heating / Отопление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена радиатора отопителя",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "TK120",
       "defect": "DD-00017083",
       "raised": "2026-11-18",
@@ -35668,6 +35655,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "TK035",
+      "defect": "DD-00017101",
+      "raised": "2026-11-18",
+      "system": "TK035.OC.HE (Heating / Отопление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена радиатора отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025935"
     },
     {
       "asset": "TK004",
@@ -40421,11 +40421,11 @@ window.CM_WO_DATA = {
       "system": "TRUCK, WATER URAL 4672M1-20, TK097 TIE ROD ENDS OldNumber (UT097)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
       "descr": "Люфты и стуки в передних рулевых тягах, наконечниках",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
+      "wo": "WO-025941"
     },
     {
       "asset": "TK037",
@@ -46941,58 +46941,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK097",
-      "defect": "DD-00016158",
-      "raised": "2026-11-02",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка топлива (район ТНВД)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK097",
-      "defect": "DD-00016160",
-      "raised": "2026-11-02",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена патрубков ПЖД (утечка ОЖ)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK097",
-      "defect": "DD-00016162",
-      "raised": "2026-11-02",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена прокладки (кольца) на трубопроводе от интеркулера на ТКР",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK097",
-      "defect": "DD-00016159",
-      "raised": "2026-11-02",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена патрубков радиатора (нижних)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "DZ021",
       "defect": "DD-00016173",
       "raised": "2026-11-02",
@@ -47095,6 +47043,58 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "TK097",
+      "defect": "DD-00016162",
+      "raised": "2026-11-02",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена прокладки (кольца) на трубопроводе от интеркулера на ТКР",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025940"
+    },
+    {
+      "asset": "TK097",
+      "defect": "DD-00016160",
+      "raised": "2026-11-02",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена патрубков ПЖД (утечка ОЖ)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025939"
+    },
+    {
+      "asset": "TK097",
+      "defect": "DD-00016159",
+      "raised": "2026-11-02",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена патрубков радиатора (нижних)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025938"
+    },
+    {
+      "asset": "TK097",
+      "defect": "DD-00016158",
+      "raised": "2026-11-02",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива (район ТНВД)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025937"
     },
     {
       "asset": "BS007",
@@ -50503,6 +50503,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022257"
     },
     {
+      "asset": "EX006",
+      "defect": "DD-00015893",
+      "raised": "2026-10-29",
+      "system": "EX006.CH.BOO (Boom / Стрела)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "монтаж уплотнительных шайб пальца стрела-рукоять",
+      "status": "In progress",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025512"
+    },
+    {
       "asset": "TK155",
       "defect": "DD-00015912",
       "raised": "2026-10-29",
@@ -50553,19 +50566,6 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
-    },
-    {
-      "asset": "EX006",
-      "defect": "DD-00015893",
-      "raised": "2026-10-29",
-      "system": "EX006.CH.BOO (Boom / Стрела)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "монтаж уплотнительных шайб пальца стрела-рукоять",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025512"
     },
     {
       "asset": "EX009",
