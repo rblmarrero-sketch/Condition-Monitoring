@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T01:45:17+00:00",
+  "generated": "2026-12-23T02:03:29+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6888,6 +6888,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025711"
     },
     {
+      "asset": "DZ008",
+      "defect": "DD-00019294",
+      "raised": "2026-12-23",
+      "system": "DZ008.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "нужна замена коронки рыхлителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025736"
+    },
+    {
       "asset": "HX052",
       "defect": "DD-00019269",
       "raised": "2026-12-23",
@@ -6925,6 +6938,32 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "DR010",
+      "defect": "DD-00019292",
+      "raised": "2026-12-23",
+      "system": "DR010.CH.MT (Mast / Мачта)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Ремонт системы пылеподавления/Отогрев",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00019293",
+      "raised": "2026-12-23",
+      "system": "EX019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД г/ц ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025735"
     },
     {
       "asset": "LV001",
@@ -7016,6 +7055,32 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025720"
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00019296",
+      "raised": "2026-12-23",
+      "system": "EX010.DRS.ENG.AIS (Air Intake System / Система впуска воздуха)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "требуется замена возд/фильтра, салонного фильтра.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025738"
+    },
+    {
+      "asset": "EX016",
+      "defect": "DD-00019295",
+      "raised": "2026-12-23",
+      "system": "EX016.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Монтаж фиксатора пальца сочленения рукоять-ковш",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025737"
     },
     {
       "asset": "DR008",
@@ -11139,6 +11204,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025408"
     },
     {
+      "asset": "EX001",
+      "defect": "DD-00018977",
+      "raised": "2026-12-19",
+      "system": "EX001.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "утечка гидравлической жидкости с рвд",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025431"
+    },
+    {
       "asset": "TK168",
       "defect": "DD-00018929",
       "raised": "2026-12-19",
@@ -11267,19 +11345,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
-    },
-    {
-      "asset": "EX001",
-      "defect": "DD-00018977",
-      "raised": "2026-12-19",
-      "system": "EX001.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "утечка гидравлической жидкости с рвд",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-025431"
     },
     {
       "asset": "DZ018",
