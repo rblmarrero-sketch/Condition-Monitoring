@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T19:18:19+00:00",
+  "generated": "2026-12-23T19:38:20+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -14259,6 +14259,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025061"
     },
     {
+      "asset": "LV055",
+      "defect": "DD-00018752",
+      "raised": "2026-12-16",
+      "system": "LV055.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Излом полуоси.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025268"
+    },
+    {
       "asset": "FL003",
       "defect": "DD-00018759",
       "raised": "2026-12-16",
@@ -14374,19 +14387,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": "WO-025290"
-    },
-    {
-      "asset": "LV055",
-      "defect": "DD-00018752",
-      "raised": "2026-12-16",
-      "system": "LV055.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Излом полуоси.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-025268"
     },
     {
       "asset": "CN014",
@@ -24776,19 +24776,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024276"
     },
     {
-      "asset": "GR005",
-      "defect": "DD-00017877",
-      "raised": "2026-12-02",
-      "system": "GR005.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт тандема (замена чулка)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023889"
-    },
-    {
       "asset": "TK034",
       "defect": "DD-00017846",
       "raised": "2026-12-02",
@@ -25424,6 +25411,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": null
+    },
+    {
+      "asset": "GR005",
+      "defect": "DD-00017877",
+      "raised": "2026-12-02",
+      "system": "GR005.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт тандема (замена чулка)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023889"
     },
     {
       "asset": "LV078",
