@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T22:51:54+00:00",
+  "generated": "2026-12-23T23:19:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6875,6 +6875,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00019368",
+      "raised": "2026-12-24",
+      "system": "DZ019.CH.BL (Blade / Отвал)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт брус-отвал",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "CN009",
       "defect": "DD-00019353",
       "raised": "2026-12-24",
@@ -6914,6 +6927,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "GE030",
+      "defect": "DD-00019371",
+      "raised": "2026-12-24",
+      "system": "GE030.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отогрев, запуск, дефектовка",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "TK027",
       "defect": "DD-00019345",
       "raised": "2026-12-24",
@@ -6940,6 +6966,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK004",
+      "defect": "DD-00019374",
+      "raised": "2026-12-24",
+      "system": "TK004.BS (Braking System / Тормозная система)",
+      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
+      "descr": "Неверная индикация износа тормозных колодок",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00019373",
+      "raised": "2026-12-24",
+      "system": "EX011.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена линии смазки",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "LD007",
       "defect": "DD-00019341",
       "raised": "2026-12-24",
@@ -6953,12 +7005,51 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ016",
+      "defect": "DD-00019366",
+      "raised": "2026-12-24",
+      "system": "DZ016.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Требуется замена реле стартера",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DZ016",
+      "defect": "DD-00019367",
+      "raised": "2026-12-24",
+      "system": "DZ016.OC.DO (Doors / Двери)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется ремонт/замена дверного замка",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00019352",
       "raised": "2026-12-24",
       "system": "EX001.CH.BUC (Bucket / Ковш)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Требуется ремонт ковша с заменой изношенных элементов",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "LV041",
+      "defect": "DD-00019369",
+      "raised": "2026-12-24",
+      "system": "LV041.BS (Braking System / Тормозная система)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Диагностика/ремонт стояночного тормоза (предположительно клинит трос)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -6979,12 +7070,51 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV041",
+      "defect": "DD-00019365",
+      "raised": "2026-12-24",
+      "system": "LV041.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Стук задней подвески",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "LV063",
+      "defect": "DD-00019370",
+      "raised": "2026-12-24",
+      "system": "LV063.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.02 Contamination / Contamination",
+      "descr": "Удаление сажевого фильтра DPF, перепрошивка, удаление ошибок",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "LV067",
       "defect": "DD-00019349",
       "raised": "2026-12-24",
       "system": "LV067.CH.SU (Suspension / Подвеска)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Замена правого переднего амортизатора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "WE005",
+      "defect": "DD-00019372",
+      "raised": "2026-12-24",
+      "system": "WE005.DRS (Drive System / Система передачи)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Неисправность компрессора -ремонт",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -7629,6 +7759,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CN013",
+      "defect": "DD-00019334",
+      "raised": "2026-12-23",
+      "system": "CN013.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Стрела телескопическая калибровка положения стрелы. Отогрев, диагностика, калибровка позиционеров. Ошибка 6-ой секции стрелы. Диагностика ба",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025849"
+    },
+    {
       "asset": "EX019",
       "defect": "DD-00019293",
       "raised": "2026-12-23",
@@ -7653,19 +7796,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025712"
-    },
-    {
-      "asset": "CN013",
-      "defect": "DD-00019334",
-      "raised": "2026-12-23",
-      "system": "CN013.ELS.WH (Wiring Harness / Жгут проводов)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Стрела телескопическая калибровка положения стрелы. Отогрев, диагностика, калибровка позиционеров. Ошибка 6-ой секции стрелы. Диагностика ба",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025849"
     },
     {
       "asset": "SN004",
@@ -24933,6 +25063,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX003",
+      "defect": "DD-00017960",
+      "raised": "2026-12-03",
+      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД по стреле запотевание",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX003",
       "defect": "DD-00017958",
       "raised": "2026-12-03",
       "system": "EX003.HS.CV (Control Valves / Гидрораспределители)",
@@ -24951,19 +25094,6 @@ window.CM_WO_DATA = {
       "system": "EX003.HS.CV (Control Valves / Гидрораспределители)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Гидрораспределитель утечка масла сбоку из под уплотнения фланца",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00017960",
-      "raised": "2026-12-03",
-      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "РВД по стреле запотевание",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
