@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T17:47:46+00:00",
+  "generated": "2026-12-23T18:02:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6771,6 +6771,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025852"
     },
     {
+      "asset": "TK109",
+      "defect": "DD-00019338",
+      "raised": "2026-12-24",
+      "system": "TK109.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Прокачать гидроаккумуляторы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025853"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019332",
       "raised": "2026-12-24",
@@ -7174,6 +7187,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025835"
     },
     {
+      "asset": "TK148",
+      "defect": "DD-00019326",
+      "raised": "2026-12-23",
+      "system": "TK148.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Регулировка тепловых зазоров клапанов ГРМ при ТО-10000",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025842"
+    },
+    {
+      "asset": "DZ004",
+      "defect": "DD-00019320",
+      "raised": "2026-12-23",
+      "system": "DZ004.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Капот излом шарнира (сварочные работы)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025836"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00019300",
       "raised": "2026-12-23",
@@ -7421,19 +7460,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025844"
     },
     {
-      "asset": "DZ004",
-      "defect": "DD-00019320",
-      "raised": "2026-12-23",
-      "system": "DZ004.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Капот излом шарнира (сварочные работы)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025836"
-    },
-    {
       "asset": "TK171",
       "defect": "DD-00019312",
       "raised": "2026-12-23",
@@ -7562,19 +7588,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025763"
-    },
-    {
-      "asset": "TK148",
-      "defect": "DD-00019326",
-      "raised": "2026-12-23",
-      "system": "TK148.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Регулировка тепловых зазоров клапанов ГРМ при ТО-10000",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025842"
     },
     {
       "asset": "DZ016",
