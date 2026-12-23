@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T12:07:47+00:00",
+  "generated": "2026-12-23T12:22:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -13349,19 +13349,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025356"
     },
     {
-      "asset": "TK034",
-      "defect": "DD-00018863",
-      "raised": "2026-12-17",
-      "system": "TK034.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Стояночный тормоз неисправен, утечка воздуха (низкая температура)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025344"
-    },
-    {
       "asset": "LV039",
       "defect": "DD-00018849",
       "raised": "2026-12-17",
@@ -13451,6 +13438,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025241"
+    },
+    {
+      "asset": "TK034",
+      "defect": "DD-00018863",
+      "raised": "2026-12-17",
+      "system": "TK034.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Стояночный тормоз неисправен, утечка воздуха (низкая температура)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025344"
     },
     {
       "asset": "TK107",
