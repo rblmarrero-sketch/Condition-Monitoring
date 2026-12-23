@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T03:38:34+00:00",
+  "generated": "2026-12-23T03:58:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6992,19 +6992,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK117",
-      "defect": "DD-00019306",
-      "raised": "2026-12-23",
-      "system": "TK117.BS (Braking System / Тормозная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Низкое давление в энергоаккумуляторах тормозной системы",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "CD001",
       "defect": "DD-00019298",
       "raised": "2026-12-23",
@@ -7081,6 +7068,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025712"
+    },
+    {
+      "asset": "TK117",
+      "defect": "DD-00019306",
+      "raised": "2026-12-23",
+      "system": "TK117.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Низкое давление в энергоаккумуляторах тормозной системы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025746"
     },
     {
       "asset": "TK101",
@@ -10476,6 +10476,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025469"
     },
     {
+      "asset": "TK084",
+      "defect": "DD-00018990",
+      "raised": "2026-12-20",
+      "system": "TK084.DRS.CLU (Clutch / Сцепление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Сцепление замена в сборе",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025444"
+    },
+    {
+      "asset": "LV108",
+      "defect": "DD-00018988",
+      "raised": "2026-12-20",
+      "system": "LV108.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла кр.клапанов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025442"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019035",
       "raised": "2026-12-20",
@@ -10619,19 +10645,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025462"
     },
     {
-      "asset": "LV108",
-      "defect": "DD-00018988",
-      "raised": "2026-12-20",
-      "system": "LV108.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла кр.клапанов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025442"
-    },
-    {
       "asset": "GR015",
       "defect": "DD-00019016",
       "raised": "2026-12-20",
@@ -10643,19 +10656,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025467"
-    },
-    {
-      "asset": "TK084",
-      "defect": "DD-00018990",
-      "raised": "2026-12-20",
-      "system": "TK084.DRS.CLU (Clutch / Сцепление)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Сцепление замена в сборе",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025444"
     },
     {
       "asset": "TK115",
