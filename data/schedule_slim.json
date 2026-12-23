@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T01:08:00+00:00",
+  "generated": "2026-12-23T01:39:52+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -757,7 +757,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-30",
+        "plan": "2026-12-28",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1037,24 +1037,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024970",
-      "equip": "TK153",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-30",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-30",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024763",
       "equip": "DZ009",
       "cls": "DOZ",
@@ -1291,6 +1273,24 @@
     {
       "wo": "WO-024964",
       "equip": "TK147",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-28",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2026-12-28",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024970",
+      "equip": "TK153",
       "cls": "HT",
       "comp": "",
       "desc": "Magnetic Plug",
@@ -10285,6 +10285,14 @@
       "p": "P2",
       "r": "2026-12-23",
       "x": "Порыв приводных ремней"
+    },
+    {
+      "d": "DD-00019291",
+      "u": "TK109",
+      "s": "TK109.DRS.FUE (Fuel System / Топливная система)",
+      "p": "P2",
+      "r": "2026-12-23",
+      "x": "Низкое давление топлива"
     },
     {
       "d": "DD-00019276",
