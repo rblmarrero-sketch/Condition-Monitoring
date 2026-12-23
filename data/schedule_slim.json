@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T05:28:57+00:00",
+  "generated": "2026-12-23T05:57:36+00:00",
   "byUnit": {
     "CN007": [
       {
@@ -380,26 +380,6 @@
           "TB"
         ],
         "plan": "2026-12-02",
-        "priority": "P3 Planned (PM)"
-      },
-      {
-        "wo": "WO-024728",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-22",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK104": [
-      {
-        "wo": "WO-023863",
-        "hours": 500,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-20",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -2150,12 +2130,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-22",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-22"
     },
     {
       "wo": "WO-024744",
@@ -2240,12 +2220,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-21",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-21"
     },
     {
       "wo": "WO-025236",
@@ -2554,24 +2534,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023863",
-      "equip": "TK104",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-20",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-20",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-023862",
       "equip": "TK118",
       "cls": "AT",
@@ -2636,12 +2598,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-19",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-19"
     },
     {
       "wo": "WO-023823",
@@ -2822,6 +2784,24 @@
       "cause": "",
       "pmStatus": "open",
       "completed": ""
+    },
+    {
+      "wo": "WO-023863",
+      "equip": "TK104",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2026-12-19",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2026-12-19",
+      "status": "Completed",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "complete",
+      "completed": "2026-12-19"
     },
     {
       "wo": "WO-023851",
