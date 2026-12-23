@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T08:05:53+00:00",
+  "generated": "2026-12-23T08:22:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7317,6 +7317,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025722"
     },
     {
+      "asset": "GE109",
+      "defect": "DD-00019318",
+      "raised": "2026-12-23",
+      "system": "GE109.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "ДВС глохнет через некоторое время после запуска",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025834"
+    },
+    {
+      "asset": "DZ016",
+      "defect": "DD-00019317",
+      "raised": "2026-12-23",
+      "system": "DZ016.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь 2 РВД перекоса",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025833"
+    },
+    {
       "asset": "CR005",
       "defect": "DD-00019281",
       "raised": "2026-12-23",
@@ -9567,6 +9593,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV023",
+      "defect": "DD-00019096",
+      "raised": "2026-12-21",
+      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена правой нижней шаровой опоры",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV023",
       "defect": "DD-00019097",
       "raised": "2026-12-21",
       "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
@@ -9624,19 +9663,6 @@ window.CM_WO_DATA = {
       "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Замена левого переднего аммортизатора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "LV023",
-      "defect": "DD-00019096",
-      "raised": "2026-12-21",
-      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена правой нижней шаровой опоры",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -13063,19 +13089,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CN013",
-      "defect": "EB-00000114",
-      "raised": "2026-12-17",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Andrey Taran",
-      "wo": null
-    },
-    {
       "asset": "TK032",
       "defect": "DD-00018812",
       "raised": "2026-12-17",
@@ -13086,6 +13099,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "CN013",
+      "defect": "EB-00000114",
+      "raised": "2026-12-17",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Andrey Taran",
       "wo": null
     },
     {
@@ -18432,6 +18458,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024613"
     },
     {
+      "asset": "GR001",
+      "defect": "DD-00018344",
+      "raised": "2026-12-10",
+      "system": "GR001.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь передней левой ступицы",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024649"
+    },
+    {
       "asset": "TK030",
       "defect": "DD-00018361",
       "raised": "2026-12-10",
@@ -19158,19 +19197,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024793"
-    },
-    {
-      "asset": "GR001",
-      "defect": "DD-00018344",
-      "raised": "2026-12-10",
-      "system": "GR001.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь передней левой ступицы",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024649"
     },
     {
       "asset": "WE001",
@@ -24490,6 +24516,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024276"
     },
     {
+      "asset": "GR005",
+      "defect": "DD-00017877",
+      "raised": "2026-12-02",
+      "system": "GR005.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт тандема (замена чулка)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023889"
+    },
+    {
       "asset": "TK034",
       "defect": "DD-00017846",
       "raised": "2026-12-02",
@@ -25125,19 +25164,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": null
-    },
-    {
-      "asset": "GR005",
-      "defect": "DD-00017877",
-      "raised": "2026-12-02",
-      "system": "GR005.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт тандема (замена чулка)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023889"
     },
     {
       "asset": "LV078",
@@ -27129,6 +27155,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024470"
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00017721",
+      "raised": "2026-11-29",
+      "system": "GR004.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Регулировка рулевых тяг",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024294"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -27205,19 +27244,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-023875"
-    },
-    {
-      "asset": "GR004",
-      "defect": "DD-00017721",
-      "raised": "2026-11-29",
-      "system": "GR004.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Регулировка рулевых тяг",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024294"
     },
     {
       "asset": "GE053",
@@ -56041,6 +56067,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "GR001",
+      "defect": "DD-00014146",
+      "raised": "2026-10-05",
+      "system": "GR001.ELS (Electrical System / Электросистема)",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": "Замена сигнала заднего хода",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024293"
+    },
+    {
       "asset": "LV094",
       "defect": "DD-00014100",
       "raised": "2026-10-05",
@@ -56390,19 +56429,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025270"
-    },
-    {
-      "asset": "GR001",
-      "defect": "DD-00014146",
-      "raised": "2026-10-05",
-      "system": "GR001.ELS (Electrical System / Электросистема)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": "Замена сигнала заднего хода",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024293"
     },
     {
       "asset": "TK161",
@@ -58303,6 +58329,19 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -58404,19 +58443,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -59681,8 +59707,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59694,8 +59720,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -60592,19 +60618,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ021",
-      "defect": "DD-00010111",
-      "raised": "2026-07-23",
-      "system": "DZ021.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Повреждение (разрыв) трубки подачи гидравлического масла ( # 185–62-17000)",
-      "status": "Registered",
-      "priority": "P1 Breakdown",
-      "by": "Andrey Shipelov",
-      "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ021",
       "defect": "DD-00010110",
       "raised": "2026-07-23",
       "system": "DZ021.DRS.COO.RAD (Radiator / Радиатор)",
@@ -60612,6 +60625,19 @@ window.CM_WO_DATA = {
       "descr": "Radiator coolant leak",
       "status": "Registered",
       "priority": "P2 Urgent",
+      "by": "Andrey Shipelov",
+      "regBy": "Шипелов Андрей Анатольевич",
+      "wo": null
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00010111",
+      "raised": "2026-07-23",
+      "system": "DZ021.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Повреждение (разрыв) трубки подачи гидравлического масла ( # 185–62-17000)",
+      "status": "Registered",
+      "priority": "P1 Breakdown",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
       "wo": null
@@ -138083,6 +138109,25 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-27",
       "planStartDt": "2026-12-27T00:00:00",
       "planEnd": "2026-12-27",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "GR016",
+      "cls": "GRD",
+      "woNumber": null,
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": null,
+      "cmmsStatus": "Registered",
+      "open": true,
+      "planStart": null,
+      "planStartDt": null,
+      "planEnd": null,
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
