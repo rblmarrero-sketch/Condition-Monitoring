@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T19:53:05+00:00",
+  "generated": "2026-12-23T20:08:23+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6808,6 +6808,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "CR004",
+      "defect": "DD-00019339",
+      "raised": "2026-12-24",
+      "system": "CR004.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Неисправность датчика давления топливной системы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025854"
     },
     {
       "asset": "CD006",
@@ -59357,19 +59370,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000078",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Sergey Gulin",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000079",
       "raised": "2026-08-13",
       "system": null,
@@ -59379,6 +59379,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000078",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Sergey Gulin",
       "wo": null
     },
     {
@@ -61332,12 +61345,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE100",
-      "defect": "DD-00008841",
+      "asset": "GE101",
+      "defect": "DD-00008847",
       "raised": "2026-07-14",
-      "system": "GE100.DRS.ENG (Engine / Двигатель)",
+      "system": "GE101.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена уплотнений лобовины ДВС",
+      "descr": "Запотевание лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -61345,12 +61358,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE101",
-      "defect": "DD-00008847",
+      "asset": "GE100",
+      "defect": "DD-00008841",
       "raised": "2026-07-14",
-      "system": "GE101.DRS.ENG (Engine / Двигатель)",
+      "system": "GE100.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Запотевание лобовины ДВС",
+      "descr": "замена уплотнений лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
