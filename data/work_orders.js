@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T16:12:44+00:00",
+  "generated": "2026-12-23T16:32:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6758,6 +6758,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025851"
     },
     {
+      "asset": "TK111",
+      "defect": "DD-00019337",
+      "raised": "2026-12-24",
+      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Ремонт разъема датчика давления топлива, прокачка гидроаккумуляторов азотом",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025852"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019332",
       "raised": "2026-12-24",
@@ -6779,19 +6792,6 @@ window.CM_WO_DATA = {
       "descr": "Не открываются жалюзи",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "TK111",
-      "defect": "DD-00019337",
-      "raised": "2026-12-24",
-      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Ремонт разъема датчика давления топлива, прокачка гидроаккумуляторов азотом",
-      "status": "Registered",
-      "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
@@ -10073,6 +10073,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025567"
     },
     {
+      "asset": "TK036",
+      "defect": "DD-00019261",
+      "raised": "2026-12-21",
+      "system": "TK036.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "ДВС демонтаж (антифриз в картере, утечка из под гильзы 5-го цилиндра, кавитация). ДВС замена на оборотный",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025698"
+    },
+    {
       "asset": "EX019",
       "defect": "DD-00019119",
       "raised": "2026-12-21",
@@ -10136,19 +10149,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025545"
-    },
-    {
-      "asset": "TK036",
-      "defect": "DD-00019261",
-      "raised": "2026-12-21",
-      "system": "TK036.DRS.ENG (Engine / Двигатель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "ДВС демонтаж (антифриз в картере, утечка из под гильзы 5-го цилиндра, кавитация). ДВС замена на оборотный",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025698"
     },
     {
       "asset": "TK120",
