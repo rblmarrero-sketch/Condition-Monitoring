@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T09:07:54+00:00",
+  "generated": "2026-12-23T09:27:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -2912,8 +2912,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-18",
       "detected": "2026-10-18",
-      "planStart": "2026-12-21",
-      "closed": null,
+      "planStart": "2026-12-22",
+      "closed": "2026-12-22",
       "asset": "TK148",
       "defect": "DD-00015045",
       "requestNo": "DD-00015045",
@@ -2924,7 +2924,7 @@ window.CM_WO_DATA = {
       "cause": "Фитинг/штуцер ослаб",
       "causeFrom": "wo",
       "descr": "Выявлено течь в зоне фитингов гидрораспределителя.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
@@ -2964,8 +2964,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-18",
       "detected": "2026-10-18",
-      "planStart": "2026-12-21",
-      "closed": null,
+      "planStart": "2026-12-22",
+      "closed": "2026-12-22",
       "asset": "TK148",
       "defect": "DD-00015041",
       "requestNo": "DD-00015041",
@@ -2976,7 +2976,7 @@ window.CM_WO_DATA = {
       "cause": "Разрушение от удара",
       "causeFrom": "wo",
       "descr": "Выявлено разрушения крепления фары-поворотника .",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
@@ -7252,6 +7252,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025760"
     },
     {
+      "asset": "DZ009",
+      "defect": "DD-00019319",
+      "raised": "2026-12-23",
+      "system": "DZ009.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД ГЦ перекоса",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025835"
+    },
+    {
       "asset": "LV029",
       "defect": "DD-00019290",
       "raised": "2026-12-23",
@@ -9593,19 +9606,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV023",
-      "defect": "DD-00019096",
-      "raised": "2026-12-21",
-      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена правой нижней шаровой опоры",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "LV023",
       "defect": "DD-00019097",
       "raised": "2026-12-21",
       "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
@@ -9663,6 +9663,19 @@ window.CM_WO_DATA = {
       "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Замена левого переднего аммортизатора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV023",
+      "defect": "DD-00019096",
+      "raised": "2026-12-21",
+      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена правой нижней шаровой опоры",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -16755,6 +16768,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024854"
     },
     {
+      "asset": "TK149",
+      "defect": "DD-00018498",
+      "raised": "2026-12-12",
+      "system": "TK149.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Диагностика АКПП, поиск причины неисправности",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024777"
+    },
+    {
       "asset": "TK032",
       "defect": "DD-00018499",
       "raised": "2026-12-12",
@@ -17559,19 +17585,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-024787"
-    },
-    {
-      "asset": "TK149",
-      "defect": "DD-00018498",
-      "raised": "2026-12-12",
-      "system": "TK149.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Диагностика АКПП, поиск причины неисправности",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024777"
     },
     {
       "asset": "TK158",
@@ -20749,14 +20762,14 @@ window.CM_WO_DATA = {
       "asset": "TK148",
       "defect": "DD-00018234",
       "raised": "2026-12-08",
-      "system": "TK148.DRS.AXL.RAX Rear Axle Group / Задний мост",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла с хвостовика заднего моста",
-      "status": "Registered",
+      "system": "TK148.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Восстановить оторванную подножку с левой стороны",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
+      "wo": "WO-024989"
     },
     {
       "asset": "RB006",
@@ -59097,19 +59110,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000078",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Sergey Gulin",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000079",
       "raised": "2026-08-13",
       "system": null,
@@ -59119,6 +59119,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000078",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Sergey Gulin",
       "wo": null
     },
     {
@@ -60605,19 +60618,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ021",
-      "defect": "DD-00010110",
-      "raised": "2026-07-23",
-      "system": "DZ021.DRS.COO.RAD (Radiator / Радиатор)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Radiator coolant leak",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Andrey Shipelov",
-      "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ021",
       "defect": "DD-00010111",
       "raised": "2026-07-23",
       "system": "DZ021.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -60625,6 +60625,19 @@ window.CM_WO_DATA = {
       "descr": "Повреждение (разрыв) трубки подачи гидравлического масла ( # 185–62-17000)",
       "status": "Registered",
       "priority": "P1 Breakdown",
+      "by": "Andrey Shipelov",
+      "regBy": "Шипелов Андрей Анатольевич",
+      "wo": null
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00010110",
+      "raised": "2026-07-23",
+      "system": "DZ021.DRS.COO.RAD (Radiator / Радиатор)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Radiator coolant leak",
+      "status": "Registered",
+      "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
       "wo": null
@@ -61072,12 +61085,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE100",
-      "defect": "DD-00008841",
+      "asset": "GE101",
+      "defect": "DD-00008847",
       "raised": "2026-07-14",
-      "system": "GE100.DRS.ENG (Engine / Двигатель)",
+      "system": "GE101.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена уплотнений лобовины ДВС",
+      "descr": "Запотевание лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -61085,12 +61098,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE101",
-      "defect": "DD-00008847",
+      "asset": "GE100",
+      "defect": "DD-00008841",
       "raised": "2026-07-14",
-      "system": "GE101.DRS.ENG (Engine / Двигатель)",
+      "system": "GE100.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Запотевание лобовины ДВС",
+      "descr": "замена уплотнений лобовины ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
