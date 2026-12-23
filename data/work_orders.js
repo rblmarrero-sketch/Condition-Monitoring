@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T06:43:02+00:00",
+  "generated": "2026-12-23T06:58:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -3432,8 +3432,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-13",
       "detected": "2026-10-13",
-      "planStart": "2026-12-16",
-      "closed": null,
+      "planStart": "2026-12-19",
+      "closed": "2026-12-19",
       "asset": "DZ012",
       "defect": "DD-00014679",
       "requestNo": "DD-00014679",
@@ -3444,7 +3444,7 @@ window.CM_WO_DATA = {
       "cause": "Разрушение стыка",
       "causeFrom": "wo",
       "descr": "На торце пальца гусеничной цепи шов отслоился по контуру сварного шва.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Zhomart",
       "byFull": "Zhomart Khasenov",
       "regBy": "Хасенов Жомарт",
@@ -3496,7 +3496,7 @@ window.CM_WO_DATA = {
       "cause": "Повреждение футеровки",
       "causeFrom": "wo",
       "descr": "Трещины в отвале.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Zhomart",
       "byFull": "Zhomart Khasenov",
       "regBy": "Хасенов Жомарт",
@@ -7811,6 +7811,201 @@ window.CM_WO_DATA = {
       "wo": "WO-025695"
     },
     {
+      "asset": "TK122",
+      "defect": "DD-00019201",
+      "raised": "2026-12-22",
+      "system": "TK122.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025625"
+    },
+    {
+      "asset": "TK125",
+      "defect": "DD-00019203",
+      "raised": "2026-12-22",
+      "system": "TK125.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025627"
+    },
+    {
+      "asset": "TK127",
+      "defect": "DD-00019204",
+      "raised": "2026-12-22",
+      "system": "TK127.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025628"
+    },
+    {
+      "asset": "TK143",
+      "defect": "DD-00019206",
+      "raised": "2026-12-22",
+      "system": "TK143.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025631"
+    },
+    {
+      "asset": "TK146",
+      "defect": "DD-00019207",
+      "raised": "2026-12-22",
+      "system": "TK146.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025632"
+    },
+    {
+      "asset": "TK147",
+      "defect": "DD-00019208",
+      "raised": "2026-12-22",
+      "system": "TK147.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025633"
+    },
+    {
+      "asset": "TK148",
+      "defect": "DD-00019209",
+      "raised": "2026-12-22",
+      "system": "TK148.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025634"
+    },
+    {
+      "asset": "TK149",
+      "defect": "DD-00019211",
+      "raised": "2026-12-22",
+      "system": "TK149.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025636"
+    },
+    {
+      "asset": "TK150",
+      "defect": "DD-00019213",
+      "raised": "2026-12-22",
+      "system": "TK150.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025638"
+    },
+    {
+      "asset": "TK151",
+      "defect": "DD-00019214",
+      "raised": "2026-12-22",
+      "system": "TK151.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025639"
+    },
+    {
+      "asset": "TK155",
+      "defect": "DD-00019216",
+      "raised": "2026-12-22",
+      "system": "TK155.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025641"
+    },
+    {
+      "asset": "TK156",
+      "defect": "DD-00019218",
+      "raised": "2026-12-22",
+      "system": "TK156.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025643"
+    },
+    {
+      "asset": "TK158",
+      "defect": "DD-00019219",
+      "raised": "2026-12-22",
+      "system": "TK158.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025644"
+    },
+    {
+      "asset": "TK159",
+      "defect": "DD-00019221",
+      "raised": "2026-12-22",
+      "system": "TK159.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025645"
+    },
+    {
+      "asset": "TK161",
+      "defect": "DD-00019223",
+      "raised": "2026-12-22",
+      "system": "TK161.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025648"
+    },
+    {
       "asset": "CN009",
       "defect": "DD-00019224",
       "raised": "2026-12-22",
@@ -7902,19 +8097,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025686"
     },
     {
-      "asset": "TK161",
-      "defect": "DD-00019223",
-      "raised": "2026-12-22",
-      "system": "TK161.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025648"
-    },
-    {
       "asset": "TK160",
       "defect": "DD-00019222",
       "raised": "2026-12-22",
@@ -7926,45 +8108,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025646"
-    },
-    {
-      "asset": "TK159",
-      "defect": "DD-00019221",
-      "raised": "2026-12-22",
-      "system": "TK159.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025645"
-    },
-    {
-      "asset": "TK158",
-      "defect": "DD-00019219",
-      "raised": "2026-12-22",
-      "system": "TK158.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025644"
-    },
-    {
-      "asset": "TK156",
-      "defect": "DD-00019218",
-      "raised": "2026-12-22",
-      "system": "TK156.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025643"
     },
     {
       "asset": "CR004",
@@ -7980,19 +8123,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025685"
     },
     {
-      "asset": "TK155",
-      "defect": "DD-00019216",
-      "raised": "2026-12-22",
-      "system": "TK155.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025641"
-    },
-    {
       "asset": "TK152",
       "defect": "DD-00019215",
       "raised": "2026-12-22",
@@ -8004,19 +8134,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025640"
-    },
-    {
-      "asset": "TK151",
-      "defect": "DD-00019214",
-      "raised": "2026-12-22",
-      "system": "TK151.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025639"
     },
     {
       "asset": "LV077",
@@ -8032,84 +8149,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025670"
     },
     {
-      "asset": "TK150",
-      "defect": "DD-00019213",
-      "raised": "2026-12-22",
-      "system": "TK150.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025638"
-    },
-    {
-      "asset": "TK149",
-      "defect": "DD-00019211",
-      "raised": "2026-12-22",
-      "system": "TK149.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025636"
-    },
-    {
-      "asset": "TK148",
-      "defect": "DD-00019209",
-      "raised": "2026-12-22",
-      "system": "TK148.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025634"
-    },
-    {
-      "asset": "TK147",
-      "defect": "DD-00019208",
-      "raised": "2026-12-22",
-      "system": "TK147.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025633"
-    },
-    {
-      "asset": "TK146",
-      "defect": "DD-00019207",
-      "raised": "2026-12-22",
-      "system": "TK146.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025632"
-    },
-    {
-      "asset": "TK143",
-      "defect": "DD-00019206",
-      "raised": "2026-12-22",
-      "system": "TK143.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025631"
-    },
-    {
       "asset": "GR009",
       "defect": "DD-00019205",
       "raised": "2026-12-22",
@@ -8123,32 +8162,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025629"
     },
     {
-      "asset": "TK127",
-      "defect": "DD-00019204",
-      "raised": "2026-12-22",
-      "system": "TK127.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025628"
-    },
-    {
-      "asset": "TK125",
-      "defect": "DD-00019203",
-      "raised": "2026-12-22",
-      "system": "TK125.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025627"
-    },
-    {
       "asset": "EX012",
       "defect": "DD-00019202",
       "raised": "2026-12-22",
@@ -8160,19 +8173,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025626"
-    },
-    {
-      "asset": "TK122",
-      "defect": "DD-00019201",
-      "raised": "2026-12-22",
-      "system": "TK122.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025625"
     },
     {
       "asset": "TK121",
@@ -9312,7 +9312,7 @@ window.CM_WO_DATA = {
       "system": "TK119.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Замена РВД",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
@@ -24477,6 +24477,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024025"
     },
     {
+      "asset": "DZ018",
+      "defect": "DD-00017866",
+      "raised": "2026-12-02",
+      "system": "DZ018.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД подъема рыхлителя/Течь РВД цилиндра фиксации пальца рыхлителя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024276"
+    },
+    {
       "asset": "TK034",
       "defect": "DD-00017846",
       "raised": "2026-12-02",
@@ -25164,19 +25177,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024292"
-    },
-    {
-      "asset": "DZ018",
-      "defect": "DD-00017866",
-      "raised": "2026-12-02",
-      "system": "DZ018.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД подъема рыхлителя/Течь РВД цилиндра фиксации пальца рыхлителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024276"
     },
     {
       "asset": "BS013",
@@ -54143,6 +54143,19 @@ window.CM_WO_DATA = {
       "wo": "WO-021129"
     },
     {
+      "asset": "DZ012",
+      "defect": "DD-00015220",
+      "raised": "2026-10-20",
+      "system": "DZ012.DRS.FUE.LIN (Fuel Lines / Топливопроводы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь из РВД обратной линии топливной системы",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-023656"
+    },
+    {
       "asset": "TK007",
       "defect": "DD-00015230",
       "raised": "2026-10-20",
@@ -54258,19 +54271,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-020792"
-    },
-    {
-      "asset": "DZ012",
-      "defect": "DD-00015220",
-      "raised": "2026-10-20",
-      "system": "DZ012.DRS.FUE.LIN (Fuel Lines / Топливопроводы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь из РВД обратной линии топливной системы",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-023656"
     },
     {
       "asset": "DZ012",
@@ -57575,6 +57575,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ012",
+      "defect": "DD-00012650",
+      "raised": "2026-09-15",
+      "system": "DZ012.BS (Braking System / Тормозная система)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Утечка масла с клапанных крышек ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023653"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00012661",
       "raised": "2026-09-15",
@@ -57599,19 +57612,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023648"
-    },
-    {
-      "asset": "DZ012",
-      "defect": "DD-00012650",
-      "raised": "2026-09-15",
-      "system": "DZ012.BS (Braking System / Тормозная система)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Утечка масла с клапанных крышек ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023653"
     },
     {
       "asset": "TK160",
@@ -57926,6 +57926,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ012",
+      "defect": "DD-00011853",
+      "raised": "2026-08-31",
+      "system": "DZ012.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с клапанных крышек ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023655"
+    },
+    {
       "asset": "GR015",
       "defect": "DD-00007518",
       "raised": "2026-08-31",
@@ -57950,19 +57963,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": null
-    },
-    {
-      "asset": "DZ012",
-      "defect": "DD-00011853",
-      "raised": "2026-08-31",
-      "system": "DZ012.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с клапанных крышек ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023655"
     },
     {
       "asset": "TK104",
@@ -58212,6 +58212,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ012",
+      "defect": "DD-00011362",
+      "raised": "2026-08-22",
+      "system": "DZ012.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Растрескивание воздушного патрубка турбокомпрессора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-023654"
+    },
+    {
       "asset": "TK089",
       "defect": "DD-00011334",
       "raised": "2026-08-22",
@@ -58277,45 +58290,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ012",
-      "defect": "DD-00011362",
-      "raised": "2026-08-22",
-      "system": "DZ012.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Растрескивание воздушного патрубка турбокомпрессора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-023654"
-    },
-    {
-      "asset": "DZ012",
-      "defect": "DD-00011366",
-      "raised": "2026-08-22",
-      "system": "DZ012.CH.TEN (Track Tension System / Натяжение гусениц)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещина сварного шва защиты натяжителя гусеничеой ленты",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-023644"
-    },
-    {
-      "asset": "DZ012",
-      "defect": "DD-00011367",
-      "raised": "2026-08-22",
-      "system": "DZ012.DRS.COO.RAD (Radiator / Радиатор)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещина защиты радиатора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-023643"
-    },
-    {
       "asset": "LV079",
       "defect": "DD-00011354",
       "raised": "2026-08-22",
@@ -58327,6 +58301,19 @@ window.CM_WO_DATA = {
       "by": "Ivan Popov",
       "regBy": "Попов Иван Сергеевич",
       "wo": "WO-015456"
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
+      "wo": null
     },
     {
       "asset": "TK046",
@@ -58430,19 +58417,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
-      "wo": null
-    },
-    {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -59094,19 +59068,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": null
-    },
-    {
-      "asset": "DZ012",
-      "defect": "DD-00010839",
-      "raised": "2026-08-14",
-      "system": "DZ012.DRS.EXH (Exhaust System / Система выпуска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещина на глушителе системы выпуска",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-023645"
     },
     {
       "asset": "TK027",
