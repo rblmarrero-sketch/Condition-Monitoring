@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T14:07:50+00:00",
+  "generated": "2026-12-23T14:22:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6732,6 +6732,32 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "EX024",
+      "defect": "DD-00019329",
+      "raised": "2026-12-24",
+      "system": "EX024.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Протяжка заливной пробки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025846"
+    },
+    {
+      "asset": "CN015",
+      "defect": "DD-00019330",
+      "raised": "2026-12-24",
+      "system": "CN015.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Сигнализация. Звуковой сигнал кабины оператора ремонт",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00019262",
       "raised": "2026-12-23",
@@ -7031,6 +7057,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025843"
     },
     {
+      "asset": "TK109",
+      "defect": "DD-00019291",
+      "raised": "2026-12-23",
+      "system": "TK109.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Низкое давление топлива",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025734"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00019300",
       "raised": "2026-12-23",
@@ -7146,19 +7185,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025712"
-    },
-    {
-      "asset": "TK109",
-      "defect": "DD-00019291",
-      "raised": "2026-12-23",
-      "system": "TK109.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Низкое давление топлива",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025734"
     },
     {
       "asset": "SN004",
@@ -7343,19 +7369,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025744"
     },
     {
-      "asset": "SN002",
-      "defect": "DD-00019311",
-      "raised": "2026-12-23",
-      "system": "SN002.CONV.PUL (Pulleys / Барабаны)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Изготовление и замена вала приводного барабана главного конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-025760"
-    },
-    {
       "asset": "DZ009",
       "defect": "DD-00019319",
       "raised": "2026-12-23",
@@ -7367,6 +7380,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025835"
+    },
+    {
+      "asset": "SN002",
+      "defect": "DD-00019311",
+      "raised": "2026-12-23",
+      "system": "SN002.CONV.PUL (Pulleys / Барабаны)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Изготовление и замена вала приводного барабана главного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025760"
     },
     {
       "asset": "LV029",
@@ -14246,19 +14272,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025290"
     },
     {
-      "asset": "CN014",
-      "defect": "DD-00018742",
-      "raised": "2026-12-16",
-      "system": "CN014.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Ремонт КПП",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025276"
-    },
-    {
       "asset": "LV055",
       "defect": "DD-00018752",
       "raised": "2026-12-16",
@@ -14270,6 +14283,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-025268"
+    },
+    {
+      "asset": "CN014",
+      "defect": "DD-00018742",
+      "raised": "2026-12-16",
+      "system": "CN014.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Ремонт КПП",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025276"
     },
     {
       "asset": "TK041",
@@ -30237,29 +30263,16 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK019",
-      "defect": "DD-00017472",
+      "defect": "DD-00017467",
       "raised": "2026-11-25",
-      "system": "TK019.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Неисправность освещения поворотников и повторителей, заднего хода, ходовые огни справа не горят",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025266"
-    },
-    {
-      "asset": "TK019",
-      "defect": "DD-00017470",
-      "raised": "2026-11-25",
-      "system": "TK019.DRS.TRA (Transmission / Трансмиссия)",
+      "system": "TK019.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт фланца раздатки к среднему мосту",
+      "descr": "Посторонние стуки спереди при движении по неровностям",
       "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025264"
+      "wo": "WO-025262"
     },
     {
       "asset": "TK019",
@@ -30276,19 +30289,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK019",
-      "defect": "DD-00017467",
-      "raised": "2026-11-25",
-      "system": "TK019.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Посторонние стуки спереди при движении по неровностям",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025262"
-    },
-    {
-      "asset": "TK019",
       "defect": "DD-00017466",
       "raised": "2026-11-25",
       "system": "TK019.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
@@ -30299,6 +30299,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025260"
+    },
+    {
+      "asset": "TK019",
+      "defect": "DD-00017472",
+      "raised": "2026-11-25",
+      "system": "TK019.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Неисправность освещения поворотников и повторителей, заднего хода, ходовые огни справа не горят",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025266"
+    },
+    {
+      "asset": "TK004",
+      "defect": "DD-00017464",
+      "raised": "2026-11-25",
+      "system": "TK004.BS.ABS (ABS System / Система ABS)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Проверка и ремонт системы АБС.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024466"
     },
     {
       "asset": "TK019",
@@ -30314,17 +30340,17 @@ window.CM_WO_DATA = {
       "wo": "WO-025265"
     },
     {
-      "asset": "TK004",
-      "defect": "DD-00017464",
+      "asset": "TK019",
+      "defect": "DD-00017470",
       "raised": "2026-11-25",
-      "system": "TK004.BS.ABS (ABS System / Система ABS)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Проверка и ремонт системы АБС.",
+      "system": "TK019.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт фланца раздатки к среднему мосту",
       "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024466"
+      "wo": "WO-025264"
     },
     {
       "asset": "LD008",
