@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-23T21:42:59+00:00",
+  "generated": "2026-12-23T21:57:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6920,6 +6920,19 @@ window.CM_WO_DATA = {
       "system": "EX001.CH.BUC (Bucket / Ковш)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Требуется ремонт ковша с заменой изношенных элементов",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "LV041",
+      "defect": "DD-00019358",
+      "raised": "2026-12-24",
+      "system": "LV041.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
+      "defectType": "1.13 Fluid contamination (water/dirt) / Загрязнение жидкости (вода/пыль)",
+      "descr": "Прокачка тормозной системы (Тормозит со 2 качка). Замена жидкости сцепления (Большое усилие на педали)",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
