@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T14:07:41+00:00",
+  "generated": "2026-12-24T14:22:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6732,6 +6732,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "TK127",
+      "defect": "DD-00019408",
+      "raised": "2026-12-25",
+      "system": "TK127.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Демонтаж демпфера c TK127 для монтажа на TK104",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026019"
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00019352",
       "raised": "2026-12-24",
@@ -8227,6 +8240,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025762"
     },
     {
+      "asset": "DZ016",
+      "defect": "DD-00019317",
+      "raised": "2026-12-23",
+      "system": "DZ016.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь 2 РВД перекоса",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025833"
+    },
+    {
+      "asset": "HX052",
+      "defect": "DD-00019269",
+      "raised": "2026-12-23",
+      "system": "HX052.DRS (Drive System / Система передачи)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Порыв приводных ремней",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025845"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00019300",
       "raised": "2026-12-23",
@@ -8305,6 +8344,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK104",
+      "defect": "DD-00019303",
+      "raised": "2026-12-23",
+      "system": "TK104.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "диагностика шума и вибрации в районе кабины",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025743"
+    },
+    {
       "asset": "SN002",
       "defect": "DD-00019311",
       "raised": "2026-12-23",
@@ -8329,19 +8381,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025720"
-    },
-    {
-      "asset": "TK104",
-      "defect": "DD-00019303",
-      "raised": "2026-12-23",
-      "system": "TK104.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "диагностика шума и вибрации в районе кабины",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025743"
     },
     {
       "asset": "CN013",
@@ -8381,19 +8420,6 @@ window.CM_WO_DATA = {
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
       "wo": "WO-025765"
-    },
-    {
-      "asset": "HX052",
-      "defect": "DD-00019269",
-      "raised": "2026-12-23",
-      "system": "HX052.DRS (Drive System / Система передачи)",
-      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
-      "descr": "Порыв приводных ремней",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025845"
     },
     {
       "asset": "TK101",
@@ -8485,19 +8511,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-025834"
-    },
-    {
-      "asset": "DZ016",
-      "defect": "DD-00019317",
-      "raised": "2026-12-23",
-      "system": "DZ016.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь 2 РВД перекоса",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025833"
     },
     {
       "asset": "EX016",
@@ -9267,6 +9280,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "GR003",
+      "defect": "DD-00019260",
+      "raised": "2026-12-22",
+      "system": "GR003.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Требуется замена фена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025697"
+    },
+    {
       "asset": "LV001",
       "defect": "DD-00019248",
       "raised": "2026-12-22",
@@ -9395,19 +9421,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025624"
-    },
-    {
-      "asset": "GR003",
-      "defect": "DD-00019260",
-      "raised": "2026-12-22",
-      "system": "GR003.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Требуется замена фена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025697"
     },
     {
       "asset": "TR015",
@@ -15156,6 +15169,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025268"
     },
     {
+      "asset": "BS007",
+      "defect": "DD-00018727",
+      "raised": "2026-12-16",
+      "system": "BS007.BS.RCH (Brake Chambers / Тормозные камеры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Энергоаккумулятор замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025072"
+    },
+    {
       "asset": "FL003",
       "defect": "DD-00018759",
       "raised": "2026-12-16",
@@ -15479,19 +15505,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025130"
-    },
-    {
-      "asset": "BS007",
-      "defect": "DD-00018727",
-      "raised": "2026-12-16",
-      "system": "BS007.BS.RCH (Brake Chambers / Тормозные камеры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Энергоаккумулятор замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025072"
     },
     {
       "asset": "LD017",
