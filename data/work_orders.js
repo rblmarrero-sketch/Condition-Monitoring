@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T10:07:42+00:00",
+  "generated": "2026-12-24T10:23:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6873,6 +6873,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025847"
+    },
+    {
+      "asset": "TK112",
+      "defect": "DD-00019402",
+      "raised": "2026-12-24",
+      "system": "TK112.DRS.ENG (Engine / Двигатель)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Ошибка L03",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026013"
     },
     {
       "asset": "TK157",
@@ -20057,19 +20070,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX011",
-      "defect": "DD-00018359",
-      "raised": "2026-12-10",
-      "system": "EX011.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "2.06 Abrasive wear / Абразивный износ",
-      "descr": "Высокий износ гусяничных лент",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK124",
       "defect": "DD-00018376",
       "raised": "2026-12-10",
@@ -20080,6 +20080,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00018359",
+      "raised": "2026-12-10",
+      "system": "EX011.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Высокий износ гусяничных лент",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -24646,6 +24659,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LD008",
+      "defect": "DD-00017990",
+      "raised": "2026-12-04",
+      "system": "LD008.DRS.ENG.AIS Air Intake System / Система впуска воздуха",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь турбокомпрессора /замена",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024908"
+    },
+    {
       "asset": "DZ014",
       "defect": "DD-00017993",
       "raised": "2026-12-04",
@@ -24709,19 +24735,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024081"
-    },
-    {
-      "asset": "LD008",
-      "defect": "DD-00017990",
-      "raised": "2026-12-04",
-      "system": "LD008.DRS.ENG.AIS Air Intake System / Система впуска воздуха",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь турбокомпрессора /замена",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024908"
     },
     {
       "asset": "LD006",
