@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T04:43:13+00:00",
+  "generated": "2026-12-24T04:58:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7044,6 +7044,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "HX041",
+      "defect": "DD-00019390",
+      "raised": "2026-12-24",
+      "system": "HX041.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не работает горелка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026001"
+    },
+    {
       "asset": "DZ001",
       "defect": "DD-00019389",
       "raised": "2026-12-24",
@@ -7497,6 +7510,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025850"
+    },
+    {
+      "asset": "SN003",
+      "defect": "DD-00019287",
+      "raised": "2026-12-23",
+      "system": "SN003.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Смещение и износ ленты отсевного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025726"
     },
     {
       "asset": "GR016",
@@ -7967,6 +7993,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CR005",
+      "defect": "DD-00019281",
+      "raised": "2026-12-23",
+      "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Изноас распорнйо плиты",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025720"
+    },
+    {
       "asset": "TK104",
       "defect": "DD-00019303",
       "raised": "2026-12-23",
@@ -8188,19 +8227,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025727"
     },
     {
-      "asset": "SN003",
-      "defect": "DD-00019287",
-      "raised": "2026-12-23",
-      "system": "SN003.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Смещение и износ ленты отсевного конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-025726"
-    },
-    {
       "asset": "GR008",
       "defect": "DD-00019283",
       "raised": "2026-12-23",
@@ -8251,19 +8277,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025833"
-    },
-    {
-      "asset": "CR005",
-      "defect": "DD-00019281",
-      "raised": "2026-12-23",
-      "system": "CR005.CH.CRS (Crusher Unit / Дробильный узел)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Изноас распорнйо плиты",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-025720"
     },
     {
       "asset": "EX016",
