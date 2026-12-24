@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T06:16:32+00:00",
+  "generated": "2026-12-24T06:36:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6862,6 +6862,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025932"
     },
     {
+      "asset": "CN015",
+      "defect": "DD-00019330",
+      "raised": "2026-12-24",
+      "system": "CN015.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Сигнализация. Звуковой сигнал кабины оператора ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025847"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -7042,6 +7055,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "TK017",
+      "defect": "DD-00019397",
+      "raised": "2026-12-24",
+      "system": "TK017.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Отказ питания рации",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026008"
+    },
+    {
+      "asset": "TK135",
+      "defect": "DD-00019398",
+      "raised": "2026-12-24",
+      "system": "TK135.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт автономного отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026009"
     },
     {
       "asset": "CN015",
@@ -7564,19 +7603,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025848"
     },
     {
-      "asset": "CN015",
-      "defect": "DD-00019330",
-      "raised": "2026-12-24",
-      "system": "CN015.ELS.AS (Alarm System / Система сигнализации)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Сигнализация. Звуковой сигнал кабины оператора ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025847"
-    },
-    {
       "asset": "LV073",
       "defect": "DD-00019335",
       "raised": "2026-12-24",
@@ -8006,6 +8032,45 @@ window.CM_WO_DATA = {
       "wo": "WO-025844"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00019321",
+      "raised": "2026-12-23",
+      "system": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "порыв РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025837"
+    },
+    {
+      "asset": "TK038",
+      "defect": "DD-00019314",
+      "raised": "2026-12-23",
+      "system": "TK038.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ремонт / замена патрубка интеркулера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025763"
+    },
+    {
+      "asset": "TK133",
+      "defect": "DD-00019316",
+      "raised": "2026-12-23",
+      "system": "TK133.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки воздуха",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025764"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00019300",
       "raised": "2026-12-23",
@@ -8162,19 +8227,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025765"
     },
     {
-      "asset": "TK133",
-      "defect": "DD-00019316",
-      "raised": "2026-12-23",
-      "system": "TK133.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки воздуха",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025764"
-    },
-    {
       "asset": "HX052",
       "defect": "DD-00019269",
       "raised": "2026-12-23",
@@ -8186,19 +8238,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025845"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00019321",
-      "raised": "2026-12-23",
-      "system": "EX005.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "порыв РВД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025837"
     },
     {
       "asset": "TK101",
@@ -8329,19 +8368,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-025834"
-    },
-    {
-      "asset": "TK038",
-      "defect": "DD-00019314",
-      "raised": "2026-12-23",
-      "system": "TK038.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Ремонт / замена патрубка интеркулера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025763"
     },
     {
       "asset": "DZ016",
@@ -9072,6 +9098,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025686"
     },
     {
+      "asset": "EX016",
+      "defect": "DD-00019259",
+      "raised": "2026-12-22",
+      "system": "EX016.CH.BOO (Boom / Стрела)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Клин пальцев",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025696"
+    },
+    {
       "asset": "DZ005",
       "defect": "DD-00015026",
       "raised": "2026-12-22",
@@ -9252,19 +9291,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025697"
-    },
-    {
-      "asset": "EX016",
-      "defect": "DD-00019259",
-      "raised": "2026-12-22",
-      "system": "EX016.CH.BOO (Boom / Стрела)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Клин пальцев",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025696"
     },
     {
       "asset": "TR015",
