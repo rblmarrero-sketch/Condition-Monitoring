@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T03:17:49+00:00",
+  "generated": "2026-12-24T03:36:05+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6758,6 +6758,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK004",
+      "defect": "DD-00019374",
+      "raised": "2026-12-24",
+      "system": "TK004.BS (Braking System / Тормозная система)",
+      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
+      "descr": "Неверная индикация износа тормозных колодок",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00019329",
       "raised": "2026-12-24",
@@ -6953,19 +6966,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE030",
-      "defect": "DD-00019371",
-      "raised": "2026-12-24",
-      "system": "GE030.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Отогрев, запуск, дефектовка",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "TK027",
       "defect": "DD-00019345",
       "raised": "2026-12-24",
@@ -6979,16 +6979,16 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK004",
-      "defect": "DD-00019374",
+      "asset": "TK033",
+      "defect": "DD-00019387",
       "raised": "2026-12-24",
-      "system": "TK004.BS (Braking System / Тормозная система)",
-      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
-      "descr": "Неверная индикация износа тормозных колодок",
+      "system": "TK033.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт отопителя кабины",
       "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -7031,19 +7031,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "WE005",
-      "defect": "DD-00019372",
-      "raised": "2026-12-24",
-      "system": "WE005.DRS (Drive System / Система передачи)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Неисправность компрессора -ремонт",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "LV166",
       "defect": "DD-00019380",
       "raised": "2026-12-24",
@@ -7068,6 +7055,45 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00019386",
+      "raised": "2026-12-24",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Разрушение коронки замен",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025975"
+    },
+    {
+      "asset": "WE005",
+      "defect": "DD-00019372",
+      "raised": "2026-12-24",
+      "system": "WE005.DRS (Drive System / Система передачи)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Неисправность компрессора -ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025968"
+    },
+    {
+      "asset": "GE030",
+      "defect": "DD-00019371",
+      "raised": "2026-12-24",
+      "system": "GE030.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отогрев, запуск, дефектовка",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025967"
     },
     {
       "asset": "LV063",
@@ -7811,6 +7837,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025836"
     },
     {
+      "asset": "LV060",
+      "defect": "DD-00019322",
+      "raised": "2026-12-23",
+      "system": "LV060.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "глохнет",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025838"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00019300",
       "raised": "2026-12-23",
@@ -7991,19 +8030,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-025837"
-    },
-    {
-      "asset": "LV060",
-      "defect": "DD-00019322",
-      "raised": "2026-12-23",
-      "system": "LV060.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "глохнет",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025838"
     },
     {
       "asset": "TK117",
@@ -8955,19 +8981,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV001",
-      "defect": "DD-00019248",
-      "raised": "2026-12-22",
-      "system": "LV001.DRS.AXL (Axles / Мосты)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Невключается полный привод.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "LV014",
       "defect": "DD-00019249",
       "raised": "2026-12-22",
@@ -8979,6 +8992,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "LV001",
+      "defect": "DD-00019248",
+      "raised": "2026-12-22",
+      "system": "LV001.DRS.AXL (Axles / Мосты)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Невключается полный привод.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025970"
     },
     {
       "asset": "CN009",
@@ -11737,6 +11763,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025430"
     },
     {
+      "asset": "CN013",
+      "defect": "DD-00018968",
+      "raised": "2026-12-19",
+      "system": "CN013.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает фен отопитель в кабине",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00018918",
       "raised": "2026-12-19",
@@ -12384,19 +12423,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "CN013",
-      "defect": "DD-00018968",
-      "raised": "2026-12-19",
-      "system": "CN013.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не работает фен отопитель в кабине",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
       "wo": null
     },
     {
@@ -13336,6 +13362,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV052",
+      "defect": "DD-00018835",
+      "raised": "2026-12-17",
+      "system": "LV052.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Неисправно сцепление.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00018790",
       "raised": "2026-12-17",
@@ -13996,19 +14035,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "LV052",
-      "defect": "DD-00018835",
-      "raised": "2026-12-17",
-      "system": "LV052.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Неисправно сцепление.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -15988,6 +16014,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025028"
     },
     {
+      "asset": "CN013",
+      "defect": "DD-00018640",
+      "raised": "2026-12-14",
+      "system": "CN013.ELS (Electrical System / Электросистема)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "не работает задний правый габарит не работает передний левый габарит",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
       "asset": "DZ007",
       "defect": "DD-00018597",
       "raised": "2026-12-14",
@@ -16531,19 +16570,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "CN013",
-      "defect": "DD-00018640",
-      "raised": "2026-12-14",
-      "system": "CN013.ELS (Electrical System / Электросистема)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "не работает задний правый габарит не работает передний левый габарит",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
       "wo": null
     },
     {
@@ -18316,19 +18342,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV071",
-      "defect": "DD-00018518",
-      "raised": "2026-12-12",
-      "system": "LV071.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Ремонт ходовой (Шаровая опора нижняя R люфт, Амортизатор задний R износ)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV071",
       "defect": "DD-00018549",
       "raised": "2026-12-12",
       "system": "LV071.DRS.ENG (Engine / Двигатель)",
@@ -18338,6 +18351,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV071",
+      "defect": "DD-00018518",
+      "raised": "2026-12-12",
+      "system": "LV071.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт ходовой (Шаровая опора нижняя R люфт, Амортизатор задний R износ)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -19849,19 +19875,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK124",
-      "defect": "DD-00018376",
-      "raised": "2026-12-10",
-      "system": "TK124.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь левой секции радиатора охлаждения ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
       "asset": "EX011",
       "defect": "DD-00018359",
       "raised": "2026-12-10",
@@ -19872,6 +19885,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK124",
+      "defect": "DD-00018376",
+      "raised": "2026-12-10",
+      "system": "TK124.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь левой секции радиатора охлаждения ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -26869,6 +26895,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023748"
     },
     {
+      "asset": "CN013",
+      "defect": "DD-00017753",
+      "raised": "2026-11-30",
+      "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь сальника аутригера",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "TK148",
       "defect": "DD-00017743",
       "raised": "2026-11-30",
@@ -27382,19 +27421,6 @@ window.CM_WO_DATA = {
       "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
       "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
       "descr": "Самопроизвольное подруливание задней оси",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "CN013",
-      "defect": "DD-00017753",
-      "raised": "2026-11-30",
-      "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь сальника аутригера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -53948,19 +53974,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX016",
-      "defect": "DD-00015494",
-      "raised": "2026-10-23",
-      "system": "EX016.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена РВД ковшевого цилиндра",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "EX004",
       "defect": "DD-00015447",
       "raised": "2026-10-23",
@@ -53972,6 +53985,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Gvozdev",
       "regBy": "Гвоздев Алексей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "EX016",
+      "defect": "DD-00015494",
+      "raised": "2026-10-23",
+      "system": "EX016.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "замена РВД ковшевого цилиндра",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025969"
     },
     {
       "asset": "EX004",
@@ -92643,15 +92669,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-23",
       "planStartDt": "2026-12-23T09:00:00",
       "planEnd": "2026-12-23",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-23",
+      "actualStartDt": "2026-12-23T14:50:00",
+      "actualEnd": "2026-12-23"
     },
     {
       "equip": "DZ002",
@@ -119117,13 +119143,13 @@ window.CM_WO_DATA = {
       "priority": "P3 Planned (PM)",
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-23",
-      "planStartDt": "2026-12-23T00:00:00",
-      "planEnd": "2026-12-23",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "open": false,
+      "planStart": "2026-12-24",
+      "planStartDt": "2026-12-24T00:00:00",
+      "planEnd": "2026-12-24",
+      "actualStart": "2026-12-24",
+      "actualStartDt": "2026-12-24T01:55:00",
+      "actualEnd": "2026-12-24"
     },
     {
       "equip": "FL001",
@@ -144824,15 +144850,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-23",
-      "planStartDt": "2026-12-23T00:00:00",
-      "planEnd": "2026-12-23",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
+      "planStart": "2026-12-22",
+      "planStartDt": "2026-12-22T00:00:00",
+      "planEnd": "2026-12-22",
+      "actualStart": "2026-12-22",
+      "actualStartDt": "2026-12-22T23:30:00",
+      "actualEnd": "2026-12-23"
     },
     {
       "equip": "LD008",
