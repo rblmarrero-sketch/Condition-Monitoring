@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T19:18:13+00:00",
+  "generated": "2026-12-24T19:33:16+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7057,6 +7057,58 @@ window.CM_WO_DATA = {
       "wo": "WO-025932"
     },
     {
+      "asset": "DZ005",
+      "defect": "DD-00019377",
+      "raised": "2026-12-24",
+      "system": "DZ005.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Долив масла в КПП",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025934"
+    },
+    {
+      "asset": "DZ003",
+      "defect": "DD-00019381",
+      "raised": "2026-12-24",
+      "system": "DZ003.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД гидроцилиндра подъема рыхлителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025945"
+    },
+    {
+      "asset": "DZ001",
+      "defect": "DD-00019389",
+      "raised": "2026-12-24",
+      "system": "DZ001.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена фары",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025996"
+    },
+    {
+      "asset": "LD001",
+      "defect": "DD-00019391",
+      "raised": "2026-12-24",
+      "system": "LD001.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт отопителя кабины",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026002"
+    },
+    {
       "asset": "CN015",
       "defect": "DD-00019330",
       "raised": "2026-12-24",
@@ -7068,6 +7120,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025847"
+    },
+    {
+      "asset": "DZ011",
+      "defect": "DD-00019393",
+      "raised": "2026-12-24",
+      "system": "DZ011.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД перекоса отвала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026004"
     },
     {
       "asset": "TK112",
@@ -7252,6 +7317,58 @@ window.CM_WO_DATA = {
       "wo": "WO-025897"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00019343",
+      "raised": "2026-12-24",
+      "system": "EX005.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "утечка топлива через фильтр замена фильтров",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025896"
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00019373",
+      "raised": "2026-12-24",
+      "system": "EX011.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена линии смазки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025933"
+    },
+    {
+      "asset": "DZ006",
+      "defect": "DD-00019357",
+      "raised": "2026-12-24",
+      "system": "DZ006.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Долив гидравлической жидкости",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025901"
+    },
+    {
+      "asset": "LD007",
+      "defect": "DD-00019341",
+      "raised": "2026-12-24",
+      "system": "LD007.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь пилотного РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025856"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -7353,19 +7470,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LD007",
-      "defect": "DD-00019341",
-      "raised": "2026-12-24",
-      "system": "LD007.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь пилотного РВД",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7525,19 +7629,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026005"
     },
     {
-      "asset": "DZ011",
-      "defect": "DD-00019393",
-      "raised": "2026-12-24",
-      "system": "DZ011.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД перекоса отвала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026004"
-    },
-    {
       "asset": "HX041",
       "defect": "DD-00019390",
       "raised": "2026-12-24",
@@ -7562,32 +7653,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026003"
-    },
-    {
-      "asset": "LD001",
-      "defect": "DD-00019391",
-      "raised": "2026-12-24",
-      "system": "LD001.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Ремонт отопителя кабины",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026002"
-    },
-    {
-      "asset": "DZ001",
-      "defect": "DD-00019389",
-      "raised": "2026-12-24",
-      "system": "DZ001.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Замена фары",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025996"
     },
     {
       "asset": "CR007",
@@ -7746,19 +7811,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025947"
     },
     {
-      "asset": "DZ003",
-      "defect": "DD-00019381",
-      "raised": "2026-12-24",
-      "system": "DZ003.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД гидроцилиндра подъема рыхлителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025945"
-    },
-    {
       "asset": "LV092",
       "defect": "DD-00019348",
       "raised": "2026-12-24",
@@ -7837,32 +7889,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025936"
     },
     {
-      "asset": "DZ005",
-      "defect": "DD-00019377",
-      "raised": "2026-12-24",
-      "system": "DZ005.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
-      "descr": "Долив масла в КПП",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025934"
-    },
-    {
-      "asset": "EX011",
-      "defect": "DD-00019373",
-      "raised": "2026-12-24",
-      "system": "EX011.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена линии смазки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025933"
-    },
-    {
       "asset": "CR005",
       "defect": "DD-00019342",
       "raised": "2026-12-24",
@@ -7889,19 +7915,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025900"
     },
     {
-      "asset": "DZ006",
-      "defect": "DD-00019357",
-      "raised": "2026-12-24",
-      "system": "DZ006.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
-      "descr": "Долив гидравлической жидкости",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025901"
-    },
-    {
       "asset": "TK005",
       "defect": "DD-00019355",
       "raised": "2026-12-24",
@@ -7913,19 +7926,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025899"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00019343",
-      "raised": "2026-12-24",
-      "system": "EX005.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "утечка топлива через фильтр замена фильтров",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-025896"
     },
     {
       "asset": "CD006",
