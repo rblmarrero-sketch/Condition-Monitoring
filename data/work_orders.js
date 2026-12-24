@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T04:23:16+00:00",
+  "generated": "2026-12-24T04:43:13+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7044,6 +7044,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00019389",
+      "raised": "2026-12-24",
+      "system": "DZ001.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена фары",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025996"
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00019388",
+      "raised": "2026-12-24",
+      "system": "CR007.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Неисправные электричекие компоненты выевленные в ходе детальной инспекции",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025995"
+    },
+    {
       "asset": "TK033",
       "defect": "DD-00019387",
       "raised": "2026-12-24",
@@ -7226,19 +7252,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025947"
     },
     {
-      "asset": "LV092",
-      "defect": "DD-00019348",
-      "raised": "2026-12-24",
-      "system": "LV092.DRS.ENG (Engine / Двигатель)",
-      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
-      "descr": "На приборной панели появилось сообщение \"Отказ DPF, пожалуйста, обратитесь в сервис\"",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025946"
-    },
-    {
       "asset": "DZ003",
       "defect": "DD-00019381",
       "raised": "2026-12-24",
@@ -7250,6 +7263,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025945"
+    },
+    {
+      "asset": "LV092",
+      "defect": "DD-00019348",
+      "raised": "2026-12-24",
+      "system": "LV092.DRS.ENG (Engine / Двигатель)",
+      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
+      "descr": "На приборной панели появилось сообщение \"Отказ DPF, пожалуйста, обратитесь в сервис\"",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025946"
     },
     {
       "asset": "TK150",
@@ -9241,6 +9267,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "SR002",
+      "defect": "DD-00019168",
+      "raised": "2026-12-21",
+      "system": "SR002.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "не работает рабочее оборудование.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "EX015",
       "defect": "DD-00019116",
       "raised": "2026-12-21",
@@ -10279,19 +10318,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025562"
-    },
-    {
-      "asset": "SR002",
-      "defect": "DD-00019168",
-      "raised": "2026-12-21",
-      "system": "SR002.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
-      "descr": "не работает рабочее оборудование.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
     },
     {
       "asset": "GR016",
@@ -28832,6 +28858,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024439"
     },
     {
+      "asset": "TK070",
+      "defect": "DD-00017608",
+      "raised": "2026-11-27",
+      "system": "TK070.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла, выброс антифриза с ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "TK113",
       "defect": "DD-00017574",
       "raised": "2026-11-27",
@@ -29436,19 +29475,6 @@ window.CM_WO_DATA = {
       "system": "FL013.DRS.AXL (Axles / Мосты)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка масла с моста",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "TK070",
-      "defect": "DD-00017608",
-      "raised": "2026-11-27",
-      "system": "TK070.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла, выброс антифриза с ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
@@ -55677,19 +55703,6 @@ window.CM_WO_DATA = {
       "wo": "WO-019558"
     },
     {
-      "asset": "GR009",
-      "defect": "DD-00014449",
-      "raised": "2026-10-09",
-      "system": "GR009 GD825A-2 KOMATSU",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла через уплотнения задник крышек трансмиссии",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
       "asset": "LV069",
       "defect": "DD-00014408",
       "raised": "2026-10-09",
@@ -55713,6 +55726,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "GR009",
+      "defect": "DD-00014449",
+      "raised": "2026-10-09",
+      "system": "GR009 GD825A-2 KOMATSU",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла через уплотнения задник крышек трансмиссии",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
       "wo": null
     },
     {
