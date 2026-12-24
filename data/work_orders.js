@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T23:32:16+00:00",
+  "generated": "2026-12-24T23:52:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6831,6 +6831,19 @@ window.CM_WO_DATA = {
       "descr": "Требуется ревизия стартера",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00019437",
+      "raised": "2026-12-25",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД на гидрозамок  стрелы",
+      "status": "Registered",
+      "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -83515,15 +83528,15 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-20",
       "planStartDt": "2026-12-20T07:00:00",
       "planEnd": "2026-12-20",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-20",
+      "actualStartDt": "2026-12-20T21:00:00",
+      "actualEnd": "2026-12-21"
     },
     {
       "equip": "CD004",
@@ -122342,15 +122355,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CLSD",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-19",
       "planStartDt": "2026-12-19T00:00:00",
       "planEnd": "2026-12-19",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-19",
+      "actualStartDt": "2026-12-19T23:00:00",
+      "actualEnd": "2026-12-20"
     },
     {
       "equip": "GE012",
@@ -147196,15 +147209,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-19",
       "planStartDt": "2026-12-19T07:00:00",
       "planEnd": "2026-12-19",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-20",
+      "actualStartDt": "2026-12-20T19:00:00",
+      "actualEnd": "2026-12-20"
     },
     {
       "equip": "LS002",

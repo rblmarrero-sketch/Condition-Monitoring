@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T23:32:16+00:00",
+  "generated": "2026-12-24T23:52:46+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -2808,12 +2808,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-20",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-21"
     },
     {
       "wo": "WO-024521",
@@ -3006,12 +3006,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-19",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-20"
     },
     {
       "wo": "WO-024534",
@@ -3096,12 +3096,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-19",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-20"
     },
     {
       "wo": "WO-024347",
@@ -10136,6 +10136,14 @@
       "p": "P2",
       "r": "2026-12-25",
       "x": "Освещение. Ремонт фар на стреле"
+    },
+    {
+      "d": "DD-00019437",
+      "u": "EX010",
+      "s": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-25",
+      "x": "Течь РВД на гидрозамок  стрелы"
     },
     {
       "d": "DD-00019434",
