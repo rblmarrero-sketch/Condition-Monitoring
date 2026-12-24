@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T20:37:58+00:00",
+  "generated": "2026-12-24T20:53:06+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7642,19 +7642,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026007"
     },
     {
-      "asset": "HX041",
-      "defect": "DD-00019390",
-      "raised": "2026-12-24",
-      "system": "HX041.DRS.FS (Fuel System / Топливная система)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "не работает горелка",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-026001"
-    },
-    {
       "asset": "TK002",
       "defect": "DD-00019392",
       "raised": "2026-12-24",
@@ -7666,6 +7653,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026003"
+    },
+    {
+      "asset": "HX041",
+      "defect": "DD-00019390",
+      "raised": "2026-12-24",
+      "system": "HX041.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не работает горелка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026001"
     },
     {
       "asset": "CR007",
@@ -7692,6 +7692,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025968"
+    },
+    {
+      "asset": "CD004",
+      "defect": "DD-00019384",
+      "raised": "2026-12-24",
+      "system": "CD004.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы вальца",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025956"
     },
     {
       "asset": "GE030",
@@ -7783,19 +7796,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025957"
-    },
-    {
-      "asset": "CD004",
-      "defect": "DD-00019384",
-      "raised": "2026-12-24",
-      "system": "CD004.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы вальца",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025956"
     },
     {
       "asset": "TK069",
