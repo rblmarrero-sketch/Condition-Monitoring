@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T08:32:45+00:00",
+  "generated": "2026-12-24T08:52:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7031,19 +7031,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX002",
-      "defect": "DD-00019400",
-      "raised": "2026-12-24",
-      "system": "EX002.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка гидравлики с РВД ГЦ подъёма стрелы",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": null
-    },
-    {
       "asset": "LV166",
       "defect": "DD-00019380",
       "raised": "2026-12-24",
@@ -7068,6 +7055,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "EX002",
+      "defect": "DD-00019400",
+      "raised": "2026-12-24",
+      "system": "EX002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка гидравлики с РВД ГЦ подъёма стрелы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-026011"
     },
     {
       "asset": "GR003",
@@ -8214,6 +8214,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "SN002",
+      "defect": "DD-00019311",
+      "raised": "2026-12-23",
+      "system": "SN002.CONV.PUL (Pulleys / Барабаны)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Изготовление и замена вала приводного барабана главного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025760"
+    },
+    {
       "asset": "CR005",
       "defect": "DD-00019281",
       "raised": "2026-12-23",
@@ -8329,19 +8342,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025744"
-    },
-    {
-      "asset": "SN002",
-      "defect": "DD-00019311",
-      "raised": "2026-12-23",
-      "system": "SN002.CONV.PUL (Pulleys / Барабаны)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Изготовление и замена вала приводного барабана главного конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-025760"
     },
     {
       "asset": "LV029",
