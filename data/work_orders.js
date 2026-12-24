@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T18:44:31+00:00",
+  "generated": "2026-12-24T19:03:22+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6888,6 +6888,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00019425",
+      "raised": "2026-12-25",
+      "system": "CR002.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Перепускает распределитель",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-026030"
+    },
+    {
       "asset": "EX006",
       "defect": "DD-00019416",
       "raised": "2026-12-25",
@@ -7226,6 +7239,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026022"
     },
     {
+      "asset": "LV059",
+      "defect": "DD-00019351",
+      "raised": "2026-12-24",
+      "system": "LV059.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена стойки амортизатора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025897"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -7489,7 +7515,7 @@ window.CM_WO_DATA = {
       "asset": "EX003",
       "defect": "DD-00019394",
       "raised": "2026-12-24",
-      "system": "EX003 EX1200-7BH HITACHI",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Замена корнонки ковша",
       "status": "Elimination scheduled",
@@ -7889,26 +7915,13 @@ window.CM_WO_DATA = {
       "wo": "WO-025899"
     },
     {
-      "asset": "LV059",
-      "defect": "DD-00019351",
-      "raised": "2026-12-24",
-      "system": "LV059.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена стойки амортизатора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025897"
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00019343",
       "raised": "2026-12-24",
       "system": "EX005.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "утечка топлива через фильтр замена фильтров",
-      "status": "Elimination scheduled",
+      "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
