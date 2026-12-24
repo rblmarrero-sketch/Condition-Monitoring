@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T17:47:44+00:00",
+  "generated": "2026-12-24T18:07:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6810,6 +6810,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX016",
+      "defect": "DD-00019424",
+      "raised": "2026-12-25",
+      "system": "EX016.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Освещение. Ремонт фар на стреле",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
       "asset": "DZ002",
       "defect": "DD-00019411",
       "raised": "2026-12-25",
@@ -9475,6 +9488,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK035",
+      "defect": "DD-00019422",
+      "raised": "2026-12-22",
+      "system": "TK035.OC.HE (Heating / Отопление)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отопитель воздушный ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026027"
+    },
+    {
       "asset": "LV001",
       "defect": "DD-00019248",
       "raised": "2026-12-22",
@@ -12008,6 +12034,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025487"
+    },
+    {
+      "asset": "TK030",
+      "defect": "DD-00019423",
+      "raised": "2026-12-20",
+      "system": "TK030.BS.RCH (Brake Chambers / Тормозные камеры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Пневмосистема. Утечка с передней тормозной камеры",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026028"
     },
     {
       "asset": "TK153",
