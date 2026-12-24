@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T22:42:56+00:00",
+  "generated": "2026-12-24T22:58:11+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -193,17 +193,6 @@
           "INSP"
         ],
         "plan": "2026-12-27",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK002": [
-      {
-        "wo": "WO-024509",
-        "hours": 500,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-20",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -2899,12 +2888,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-20",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-20"
     },
     {
       "wo": "WO-024529",
@@ -10173,6 +10162,14 @@
       "p": "P2",
       "r": "2026-12-25",
       "x": "Освещение. Ремонт фар на стреле"
+    },
+    {
+      "d": "DD-00019434",
+      "u": "LD005",
+      "s": "LD005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-25",
+      "x": "Утечка с тормозного РВД"
     },
     {
       "d": "DD-00019411",
