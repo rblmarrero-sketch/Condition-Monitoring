@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T09:07:42+00:00",
+  "generated": "2026-12-24T09:23:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -31159,6 +31159,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LD008",
+      "defect": "DD-00017481",
+      "raised": "2026-11-25",
+      "system": "Bucket / Ковш",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется уплотнение ковша, замена тавотниц, замена коронок и ножей (высокий износ)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024909"
+    },
+    {
       "asset": "TK019",
       "defect": "DD-00017467",
       "raised": "2026-11-25",
@@ -31248,19 +31261,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025264"
-    },
-    {
-      "asset": "LD008",
-      "defect": "DD-00017481",
-      "raised": "2026-11-25",
-      "system": "Bucket / Ковш",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется уплотнение ковша, замена тавотниц, замена коронок и ножей (высокий износ)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024909"
     },
     {
       "asset": "EX015",
