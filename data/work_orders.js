@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T14:37:49+00:00",
+  "generated": "2026-12-24T14:52:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6745,6 +6745,71 @@ window.CM_WO_DATA = {
       "wo": "WO-026019"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00019413",
+      "raised": "2026-12-25",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026020"
+    },
+    {
+      "asset": "DZ002",
+      "defect": "DD-00019411",
+      "raised": "2026-12-25",
+      "system": "DZ002.CH.BL (Blade/Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Разбиты пальцы соединения брус-отвал",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "DZ002",
+      "defect": "DD-00019410",
+      "raised": "2026-12-25",
+      "system": "DZ002.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь правого сальника оси качания",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "DZ002",
+      "defect": "DD-00019409",
+      "raised": "2026-12-25",
+      "system": "DZ002.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь ГЦ перекоса",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "DZ014",
+      "defect": "DD-00019412",
+      "raised": "2026-12-25",
+      "system": "DZ014.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД правого масляного фильтра ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00019352",
       "raised": "2026-12-24",
@@ -6925,6 +6990,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026017"
+    },
+    {
+      "asset": "GR003",
+      "defect": "DD-00019399",
+      "raised": "2026-12-24",
+      "system": "GR003.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена ножей отвала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026010"
     },
     {
       "asset": "TK157",
@@ -7172,19 +7250,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-026011"
-    },
-    {
-      "asset": "GR003",
-      "defect": "DD-00019399",
-      "raised": "2026-12-24",
-      "system": "GR003.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена ножей отвала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026010"
     },
     {
       "asset": "TK017",
@@ -9241,6 +9306,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025696"
     },
     {
+      "asset": "GR003",
+      "defect": "DD-00019260",
+      "raised": "2026-12-22",
+      "system": "GR003.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Требуется замена фена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025697"
+    },
+    {
       "asset": "DZ005",
       "defect": "DD-00015026",
       "raised": "2026-12-22",
@@ -9278,19 +9356,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
-    },
-    {
-      "asset": "GR003",
-      "defect": "DD-00019260",
-      "raised": "2026-12-22",
-      "system": "GR003.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Требуется замена фена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025697"
     },
     {
       "asset": "LV001",
@@ -55522,6 +55587,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV050",
+      "defect": "DD-00014699",
+      "raised": "2026-10-14",
+      "system": "LV050.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Зазор в шаровых пальцах.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025251"
+    },
+    {
+      "asset": "LV050",
       "defect": "DD-00014701",
       "raised": "2026-10-14",
       "system": "LV050.DRS.ENG (Engine / Двигатель)",
@@ -55545,19 +55623,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-025252"
-    },
-    {
-      "asset": "LV050",
-      "defect": "DD-00014699",
-      "raised": "2026-10-14",
-      "system": "LV050.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Зазор в шаровых пальцах.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-025251"
     },
     {
       "asset": "LV026",
