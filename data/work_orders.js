@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T18:07:42+00:00",
+  "generated": "2026-12-24T18:22:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6797,6 +6797,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026026"
     },
     {
+      "asset": "EX016",
+      "defect": "DD-00019424",
+      "raised": "2026-12-25",
+      "system": "EX016.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Освещение. Ремонт фар на стреле",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026029"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -6807,19 +6820,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "EX016",
-      "defect": "DD-00019424",
-      "raised": "2026-12-25",
-      "system": "EX016.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Освещение. Ремонт фар на стреле",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -7213,6 +7213,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026015"
     },
     {
+      "asset": "CD004",
+      "defect": "DD-00019415",
+      "raised": "2026-12-24",
+      "system": "CD004.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "ГРМ клапанная крышка утечка масла",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026022"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -7393,19 +7406,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025898"
-    },
-    {
-      "asset": "CD004",
-      "defect": "DD-00019415",
-      "raised": "2026-12-24",
-      "system": "CD004.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "ГРМ клапанная крышка утечка масла",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026022"
     },
     {
       "asset": "LV073",
@@ -8461,6 +8461,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025737"
     },
     {
+      "asset": "LV001",
+      "defect": "DD-00019276",
+      "raised": "2026-12-23",
+      "system": "LV001.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Сажевый фильтр (катализатор) удаление. Прошивка ЭБУ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025712"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00019300",
       "raised": "2026-12-23",
@@ -8589,19 +8602,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025849"
-    },
-    {
-      "asset": "LV001",
-      "defect": "DD-00019276",
-      "raised": "2026-12-23",
-      "system": "LV001.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Сажевый фильтр (катализатор) удаление. Прошивка ЭБУ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025712"
     },
     {
       "asset": "SN004",
