@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T09:52:40+00:00",
+  "generated": "2026-12-24T10:07:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6966,19 +6966,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CN010",
-      "defect": "DD-00019356",
-      "raised": "2026-12-24",
-      "system": "CN010.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "разрушение наконечников замен",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": null
-    },
-    {
       "asset": "TK027",
       "defect": "DD-00019345",
       "raised": "2026-12-24",
@@ -7055,6 +7042,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "LV108",
+      "defect": "DD-00019401",
+      "raised": "2026-12-24",
+      "system": "LV108.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "ДВС плохо \"тянет\"",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-026012"
     },
     {
       "asset": "EX002",
@@ -7536,6 +7536,19 @@ window.CM_WO_DATA = {
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
       "wo": "WO-025895"
+    },
+    {
+      "asset": "CN010",
+      "defect": "DD-00019356",
+      "raised": "2026-12-24",
+      "system": "CN010.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "разрушение наконечников замен",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025900"
     },
     {
       "asset": "DZ006",
