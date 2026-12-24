@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T15:37:48+00:00",
+  "generated": "2026-12-24T15:52:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6810,6 +6810,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX006",
+      "defect": "DD-00019416",
+      "raised": "2026-12-25",
+      "system": "EX006.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Палец гусеничной ленты вышел с посадочного места",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026023"
+    },
+    {
       "asset": "TK121",
       "defect": "DD-00019414",
       "raised": "2026-12-25",
@@ -7044,6 +7057,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025975"
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00019339",
+      "raised": "2026-12-24",
+      "system": "CR004.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Неисправность датчика давления топливной системы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025854"
+    },
+    {
+      "asset": "TK134",
+      "defect": "DD-00019385",
+      "raised": "2026-12-24",
+      "system": "TK134.BS (Braking System / Тормозная система)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Обслуживание пневмосистемы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025959"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -7213,6 +7252,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CD004",
+      "defect": "DD-00019415",
+      "raised": "2026-12-24",
+      "system": "CD004.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "ГРМ клапанная крышка утечка масла",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026022"
+    },
+    {
       "asset": "LV073",
       "defect": "DD-00019335",
       "raised": "2026-12-24",
@@ -7341,19 +7393,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026006"
-    },
-    {
-      "asset": "TK134",
-      "defect": "DD-00019385",
-      "raised": "2026-12-24",
-      "system": "TK134.BS (Braking System / Тормозная система)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Обслуживание пневмосистемы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025959"
     },
     {
       "asset": "EX003",
@@ -7796,19 +7835,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025896"
-    },
-    {
-      "asset": "CR004",
-      "defect": "DD-00019339",
-      "raised": "2026-12-24",
-      "system": "CR004.ELS.SNS (Sensors & Switches / Датчики и выключатели)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Неисправность датчика давления топливной системы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025854"
     },
     {
       "asset": "CD006",
