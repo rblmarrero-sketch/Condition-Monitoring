@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T06:48:06+00:00",
+  "generated": "2026-12-24T07:03:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -8064,11 +8064,50 @@ window.CM_WO_DATA = {
       "system": "TK133.BS (Braking System / Тормозная система)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Устранение утечки воздуха",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025764"
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00019293",
+      "raised": "2026-12-23",
+      "system": "EX019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД г/ц ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025735"
+    },
+    {
+      "asset": "EX004",
+      "defect": "DD-00019301",
+      "raised": "2026-12-23",
+      "system": "EX004.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла замена РВД стрелы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025742"
+    },
+    {
+      "asset": "EX016",
+      "defect": "DD-00019313",
+      "raised": "2026-12-23",
+      "system": "EX016.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена коронки ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025762"
     },
     {
       "asset": "EX025",
@@ -8188,19 +8227,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025849"
     },
     {
-      "asset": "EX019",
-      "defect": "DD-00019293",
-      "raised": "2026-12-23",
-      "system": "EX019.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД г/ц ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025735"
-    },
-    {
       "asset": "LV001",
       "defect": "DD-00019276",
       "raised": "2026-12-23",
@@ -8253,19 +8279,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025716"
     },
     {
-      "asset": "EX016",
-      "defect": "DD-00019313",
-      "raised": "2026-12-23",
-      "system": "EX016.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена коронки ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025762"
-    },
-    {
       "asset": "TK171",
       "defect": "DD-00019312",
       "raised": "2026-12-23",
@@ -8316,19 +8329,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025728"
-    },
-    {
-      "asset": "EX004",
-      "defect": "DD-00019301",
-      "raised": "2026-12-23",
-      "system": "EX004.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла замена РВД стрелы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-025742"
     },
     {
       "asset": "TK107",
@@ -11698,6 +11698,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025601"
     },
     {
+      "asset": "HX002",
+      "defect": "DD-00019042",
+      "raised": "2026-12-20",
+      "system": "HX002.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Незапускается горелка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-025487"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019035",
       "raised": "2026-12-20",
@@ -11813,19 +11826,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
-    },
-    {
-      "asset": "HX002",
-      "defect": "DD-00019042",
-      "raised": "2026-12-20",
-      "system": "HX002.DRS.FS (Fuel System / Топливная система)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Незапускается горелка",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-025487"
     },
     {
       "asset": "DZ006",
