@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T10:42:54+00:00",
+  "generated": "2026-12-24T10:58:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6979,6 +6979,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK007",
+      "defect": "DD-00019403",
+      "raised": "2026-12-24",
+      "system": "TK007.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Обрыв перекидки АБС на прицеп",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": null
+    },
+    {
       "asset": "TK027",
       "defect": "DD-00019345",
       "raised": "2026-12-24",
@@ -7538,19 +7551,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025933"
     },
     {
-      "asset": "CR005",
-      "defect": "DD-00019342",
-      "raised": "2026-12-24",
-      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "еисправные компоненты выявленные в процессе детальной инспекции",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-025895"
-    },
-    {
       "asset": "CN010",
       "defect": "DD-00019356",
       "raised": "2026-12-24",
@@ -7562,6 +7562,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025900"
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00019342",
+      "raised": "2026-12-24",
+      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "еисправные компоненты выявленные в процессе детальной инспекции",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025895"
     },
     {
       "asset": "DZ006",
@@ -10685,6 +10698,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV023",
+      "defect": "DD-00019096",
+      "raised": "2026-12-21",
+      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена правой нижней шаровой опоры",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LV023",
       "defect": "DD-00019097",
       "raised": "2026-12-21",
       "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
@@ -10742,19 +10768,6 @@ window.CM_WO_DATA = {
       "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Замена левого переднего аммортизатора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "LV023",
-      "defect": "DD-00019096",
-      "raised": "2026-12-21",
-      "system": "LV023.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена правой нижней шаровой опоры",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -58641,19 +58654,6 @@ window.CM_WO_DATA = {
       "wo": "WO-015456"
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000082",
-      "raised": "2026-08-21",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Eduard Shapoval",
-      "regBy": "Eduard Shapoval",
-      "wo": null
-    },
-    {
       "asset": "TK046",
       "defect": "DD-00011270",
       "raised": "2026-08-21",
@@ -58755,6 +58755,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
+      "wo": null
+    },
+    {
+      "asset": "H04",
+      "defect": "EB-00000082",
+      "raised": "2026-08-21",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Eduard Shapoval",
+      "regBy": "Eduard Shapoval",
       "wo": null
     },
     {
@@ -59422,19 +59435,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "H07",
-      "defect": "EB-00000078",
-      "raised": "2026-08-13",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Sergey Gulin",
-      "wo": null
-    },
-    {
-      "asset": "H07",
       "defect": "EB-00000079",
       "raised": "2026-08-13",
       "system": null,
@@ -59444,6 +59444,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Eduard Shapoval",
       "regBy": "Eduard Shapoval",
+      "wo": null
+    },
+    {
+      "asset": "H07",
+      "defect": "EB-00000078",
+      "raised": "2026-08-13",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Sergey Gulin",
       "wo": null
     },
     {
