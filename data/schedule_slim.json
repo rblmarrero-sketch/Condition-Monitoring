@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T23:13:06+00:00",
+  "generated": "2026-12-24T23:28:23+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -241,19 +241,6 @@
         "priority": "P3 Planned (PM)"
       }
     ],
-    "TK005": [
-      {
-        "wo": "WO-024507",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-14",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
     "TK027": [
       {
         "wo": "WO-025794",
@@ -287,19 +274,6 @@
           "MP"
         ],
         "plan": "2026-12-31",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "TK033": [
-      {
-        "wo": "WO-024351",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-17",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -2852,12 +2826,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-20",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-20"
     },
     {
       "wo": "WO-024517",
@@ -2906,12 +2880,12 @@
       "type": "2000 Hours service Planned",
       "hours": 2000,
       "plan": "2026-12-20",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-21"
     },
     {
       "wo": "WO-023862",
@@ -3428,12 +3402,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-17",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-18"
     },
     {
       "wo": "WO-024346",
@@ -4166,12 +4140,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-14",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-15"
     },
     {
       "wo": "WO-024350",
