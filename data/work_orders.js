@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T20:17:58+00:00",
+  "generated": "2026-12-24T20:37:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7525,6 +7525,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00019387",
+      "raised": "2026-12-24",
+      "system": "TK033.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт отопителя кабины",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025979"
+    },
+    {
       "asset": "CN010",
       "defect": "DD-00019350",
       "raised": "2026-12-24",
@@ -7666,19 +7679,6 @@ window.CM_WO_DATA = {
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
       "wo": "WO-025995"
-    },
-    {
-      "asset": "TK033",
-      "defect": "DD-00019387",
-      "raised": "2026-12-24",
-      "system": "TK033.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Ремонт отопителя кабины",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025979"
     },
     {
       "asset": "WE005",
@@ -133296,15 +133296,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-23",
       "planStartDt": "2026-12-23T00:00:00",
       "planEnd": "2026-12-23",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-24",
+      "actualStartDt": "2026-12-24T01:00:00",
+      "actualEnd": "2026-12-24"
     },
     {
       "equip": "GR001",
