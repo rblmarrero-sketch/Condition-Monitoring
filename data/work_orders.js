@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T13:07:42+00:00",
+  "generated": "2026-12-24T13:22:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7083,6 +7083,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV073",
+      "defect": "DD-00019335",
+      "raised": "2026-12-24",
+      "system": "LV073.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Стойка передняя излом, замена. Шаровая опора замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025850"
+    },
+    {
       "asset": "CN024",
       "defect": "DD-00019407",
       "raised": "2026-12-24",
@@ -7718,19 +7731,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025848"
-    },
-    {
-      "asset": "LV073",
-      "defect": "DD-00019335",
-      "raised": "2026-12-24",
-      "system": "LV073.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Стойка передняя излом, замена. Шаровая опора замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025850"
     },
     {
       "asset": "SN003",
