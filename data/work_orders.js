@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T01:43:22+00:00",
+  "generated": "2026-12-24T02:03:02+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6784,6 +6784,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025853"
     },
     {
+      "asset": "GR001",
+      "defect": "DD-00019364",
+      "raised": "2026-12-24",
+      "system": "GR001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-025932"
+    },
+    {
       "asset": "LV092",
       "defect": "DD-00019348",
       "raised": "2026-12-24",
@@ -6950,6 +6963,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "GE027",
+      "defect": "DD-00019379",
+      "raised": "2026-12-24",
+      "system": "GE027.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отогрев / запуск ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -7122,6 +7148,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV166",
+      "defect": "DD-00019380",
+      "raised": "2026-12-24",
+      "system": "LV166.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
+      "descr": "Неисправность световой сигнализации.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "DR009",
       "defect": "DD-00019340",
       "raised": "2026-12-24",
@@ -7133,6 +7172,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "TK150",
+      "defect": "DD-00019378",
+      "raised": "2026-12-24",
+      "system": "TK150.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
+      "descr": "Ремонт эл.двигателя жалюзи радиатора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025944"
     },
     {
       "asset": "TK097",
@@ -7198,19 +7250,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025933"
-    },
-    {
-      "asset": "GR001",
-      "defect": "DD-00019364",
-      "raised": "2026-12-24",
-      "system": "GR001.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-025932"
     },
     {
       "asset": "CR005",
@@ -20694,6 +20733,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00018259",
+      "raised": "2026-12-09",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь пилотного РВД 209-62-43111",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024792"
+    },
+    {
       "asset": "CN002",
       "defect": "DD-00018307",
       "raised": "2026-12-09",
@@ -20744,19 +20796,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024438"
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00018259",
-      "raised": "2026-12-09",
-      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь пилотного РВД 209-62-43111",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024792"
     },
     {
       "asset": "DZ021",
@@ -59707,8 +59746,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H04",
-      "defect": "EB-00000076",
+      "asset": "H07",
+      "defect": "EB-00000075",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
@@ -59720,8 +59759,8 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "H07",
-      "defect": "EB-00000075",
+      "asset": "H04",
+      "defect": "EB-00000076",
       "raised": "2026-08-07",
       "system": null,
       "defectType": null,
