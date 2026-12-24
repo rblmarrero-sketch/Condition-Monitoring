@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T19:48:20+00:00",
+  "generated": "2026-12-24T20:03:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7603,19 +7603,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026011"
     },
     {
-      "asset": "CN015",
-      "defect": "DD-00019396",
-      "raised": "2026-12-24",
-      "system": "CN015.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
-      "descr": "Диагностика  / ремонт ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026007"
-    },
-    {
       "asset": "EX003",
       "defect": "DD-00019394",
       "raised": "2026-12-24",
@@ -7627,6 +7614,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026005"
+    },
+    {
+      "asset": "CN015",
+      "defect": "DD-00019396",
+      "raised": "2026-12-24",
+      "system": "CN015.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "Диагностика  / ремонт ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026007"
     },
     {
       "asset": "HX041",
