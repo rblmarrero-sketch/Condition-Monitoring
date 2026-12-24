@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-24T05:46:10+00:00",
+  "generated": "2026-12-24T06:16:32+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -7044,6 +7044,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CN015",
+      "defect": "DD-00019396",
+      "raised": "2026-12-24",
+      "system": "CN015.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "Диагностика  / ремонт ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026007"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00019395",
+      "raised": "2026-12-24",
+      "system": "TK033.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки ДТ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026006"
+    },
+    {
       "asset": "TK134",
       "defect": "DD-00019385",
       "raised": "2026-12-24",
@@ -7967,6 +7993,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025746"
     },
     {
+      "asset": "TK088",
+      "defect": "DD-00019328",
+      "raised": "2026-12-23",
+      "system": "TK088.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Пневмосистема. Утечка воздуха. Шланг тормозной камеры повреждение, утечка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025844"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00019300",
       "raised": "2026-12-23",
@@ -8186,19 +8225,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025762"
-    },
-    {
-      "asset": "TK088",
-      "defect": "DD-00019328",
-      "raised": "2026-12-23",
-      "system": "TK088.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Пневмосистема. Утечка воздуха. Шланг тормозной камеры повреждение, утечка",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025844"
     },
     {
       "asset": "TK171",
