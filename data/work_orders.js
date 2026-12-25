@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T19:07:55+00:00",
+  "generated": "2026-12-25T19:28:19+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -15689,6 +15689,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025344"
     },
     {
+      "asset": "DZ011",
+      "defect": "DD-00015946",
+      "raised": "2026-12-16",
+      "system": "DZ011.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "6.06 Foundation / anchor bolt issue / Проблема фундамента / анкерных болтов",
+      "descr": "Требуется шиповка гусениц",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Besedovskiy",
+      "regBy": "Беседовский Роман Иванович",
+      "wo": "WO-025133"
+    },
+    {
       "asset": "TK099",
       "defect": "DD-00018716",
       "raised": "2026-12-16",
@@ -16506,19 +16519,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025161"
-    },
-    {
-      "asset": "DZ011",
-      "defect": "DD-00015946",
-      "raised": "2026-12-16",
-      "system": "DZ011.CH.TRK (Tracks / Гусеницы)",
-      "defectType": "6.06 Foundation / anchor bolt issue / Проблема фундамента / анкерных болтов",
-      "descr": "Требуется шиповка гусениц",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Besedovskiy",
-      "regBy": "Беседовский Роман Иванович",
-      "wo": "WO-025133"
     },
     {
       "asset": "EX023",
