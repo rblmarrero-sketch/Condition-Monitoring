@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T19:46:37+00:00",
+  "generated": "2026-12-25T19:57:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7720,6 +7720,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026039"
     },
     {
+      "asset": "TK088",
+      "defect": "DD-00019427",
+      "raised": "2026-12-25",
+      "system": "TK088.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечек",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026032"
+    },
+    {
       "asset": "GE012",
       "defect": "DD-00019430",
       "raised": "2026-12-25",
@@ -7744,19 +7757,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026033"
-    },
-    {
-      "asset": "TK088",
-      "defect": "DD-00019427",
-      "raised": "2026-12-25",
-      "system": "TK088.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечек",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026032"
     },
     {
       "asset": "TK016",
