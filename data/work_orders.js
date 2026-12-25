@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T03:48:36+00:00",
+  "generated": "2026-12-25T04:03:25+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6924,6 +6924,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "LV055",
+      "defect": "DD-00019445",
+      "raised": "2026-12-25",
+      "system": "LV055.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Неисправность передних амотризаторов.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV071",
+      "defect": "DD-00019446",
+      "raised": "2026-12-25",
+      "system": "LV071.OC.AC (Air Conditioning / Кондиционирование)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Излом заслонки воздухозабора.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -25101,6 +25127,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025664"
     },
     {
+      "asset": "LD008",
+      "defect": "DD-00017990",
+      "raised": "2026-12-04",
+      "system": "LD008.DRS.ENG.AIS Air Intake System / Система впуска воздуха",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь турбокомпрессора /замена",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024908"
+    },
+    {
       "asset": "DZ020",
       "defect": "DD-00018000",
       "raised": "2026-12-04",
@@ -25203,19 +25242,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": null
-    },
-    {
-      "asset": "LD008",
-      "defect": "DD-00017990",
-      "raised": "2026-12-04",
-      "system": "LD008.DRS.ENG.AIS Air Intake System / Система впуска воздуха",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь турбокомпрессора /замена",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024908"
     },
     {
       "asset": "DZ014",
@@ -31640,6 +31666,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023267"
     },
     {
+      "asset": "LD008",
+      "defect": "DD-00017481",
+      "raised": "2026-11-25",
+      "system": "Bucket / Ковш",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется уплотнение ковша, замена тавотниц, замена коронок и ножей (высокий износ)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024909"
+    },
+    {
       "asset": "TK016",
       "defect": "DD-00017473",
       "raised": "2026-11-25",
@@ -31729,19 +31768,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "LD008",
-      "defect": "DD-00017481",
-      "raised": "2026-11-25",
-      "system": "Bucket / Ковш",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется уплотнение ковша, замена тавотниц, замена коронок и ножей (высокий износ)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024909"
     },
     {
       "asset": "TK019",
@@ -145959,14 +145985,14 @@ window.CM_WO_DATA = {
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
       "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-24",
       "planStartDt": "2026-12-24T00:00:00",
       "planEnd": "2026-12-24",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-24",
+      "actualStartDt": "2026-12-24T00:00:00",
+      "actualEnd": "2026-12-24"
     },
     {
       "equip": "LD009",
