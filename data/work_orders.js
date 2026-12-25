@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T17:42:42+00:00",
+  "generated": "2026-12-25T17:57:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7018,6 +7018,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026077"
     },
     {
+      "asset": "TK109",
+      "defect": "DD-00019478",
+      "raised": "2026-12-26",
+      "system": "TK109.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Треснуло зеркало",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026078"
+    },
+    {
       "asset": "HX003",
       "defect": "DD-00019469",
       "raised": "2026-12-26",
@@ -7187,19 +7200,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026055"
     },
     {
-      "asset": "TK121",
-      "defect": "DD-00019414",
-      "raised": "2026-12-25",
-      "system": "TK121.BS.CV (Control Valve / Управляющий клапан)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Не правильная работа клапана EPC",
-      "status": "In progress",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026021"
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00019464",
       "raised": "2026-12-25",
@@ -7276,6 +7276,32 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026062"
+    },
+    {
+      "asset": "TK121",
+      "defect": "DD-00019414",
+      "raised": "2026-12-25",
+      "system": "TK121.BS.CV (Control Valve / Управляющий клапан)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Не правильная работа клапана EPC",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026021"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00019431",
+      "raised": "2026-12-25",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы адаптера коронки ковша",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026036"
     },
     {
       "asset": "LV077",
@@ -7679,19 +7705,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026039"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00019431",
-      "raised": "2026-12-25",
-      "system": "EX005.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы адаптера коронки ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026036"
     },
     {
       "asset": "GE012",
@@ -14038,19 +14051,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025594"
     },
     {
-      "asset": "EX020",
-      "defect": "DD-00018909",
-      "raised": "2026-12-18",
-      "system": "EX020.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Главный насос утечка. Отогрев замороженного экскаватора. Запуск. Диагностика утечки. РВД изготовление и замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025380"
-    },
-    {
       "asset": "DZ019",
       "defect": "DD-00018855",
       "raised": "2026-12-18",
@@ -14725,6 +14725,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": null
+    },
+    {
+      "asset": "EX020",
+      "defect": "DD-00018909",
+      "raised": "2026-12-18",
+      "system": "EX020.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Главный насос утечка. Отогрев замороженного экскаватора. Запуск. Диагностика утечки. РВД изготовление и замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025380"
     },
     {
       "asset": "EX002",
