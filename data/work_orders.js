@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T23:42:59+00:00",
+  "generated": "2026-12-25T23:55:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7057,6 +7057,45 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CN008",
+      "defect": "DD-00019495",
+      "raised": "2026-12-26",
+      "system": "CN008.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ремонт задней правой ступицы, утечка",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "CN008",
+      "defect": "DD-00019494",
+      "raised": "2026-12-26",
+      "system": "CN008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки масла с заднего левого и переднего правого аутригеров",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "CN008",
+      "defect": "DD-00019496",
+      "raised": "2026-12-26",
+      "system": "CN008.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ремонт / замена г/ц поворота правого колеса, утечка",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "CN019",
       "defect": "DD-00019493",
       "raised": "2026-12-26",
@@ -7080,19 +7119,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00019479",
-      "raised": "2026-12-26",
-      "system": "EX015.ELS.ALT (Alternator / Генератор)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Порвался ремень генератора",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7185,6 +7211,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026081"
+    },
+    {
+      "asset": "EX015",
+      "defect": "DD-00019479",
+      "raised": "2026-12-26",
+      "system": "EX015.ELS.ALT (Alternator / Генератор)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Порвался ремень генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026079"
     },
     {
       "asset": "GR012",
@@ -14116,6 +14155,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK127",
+      "defect": "DD-00018943",
+      "raised": "2026-12-19",
+      "system": "TK127.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "При осмотре системы охлаждения выявлена разгерметизация радиатора ДВС. Наблюдается активная утечка антифриза",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025403"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00018968",
       "raised": "2026-12-19",
@@ -14166,19 +14218,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025423"
-    },
-    {
-      "asset": "TK127",
-      "defect": "DD-00018943",
-      "raised": "2026-12-19",
-      "system": "TK127.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "При осмотре системы охлаждения выявлена разгерметизация радиатора ДВС. Наблюдается активная утечка антифриза",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025403"
     },
     {
       "asset": "TK156",
@@ -19888,6 +19927,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024803"
     },
     {
+      "asset": "DR011",
+      "defect": "DD-00018478",
+      "raised": "2026-12-12",
+      "system": "DR011.PS.AL (Air Lines / Воздухопроводы)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ шламового рукава",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024683"
+    },
+    {
       "asset": "LV095",
       "defect": "DD-00018514",
       "raised": "2026-12-12",
@@ -20003,19 +20055,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": null
-    },
-    {
-      "asset": "DR011",
-      "defect": "DD-00018478",
-      "raised": "2026-12-12",
-      "system": "DR011.PS.AL (Air Lines / Воздухопроводы)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ шламового рукава",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024683"
     },
     {
       "asset": "EX025",
@@ -21799,6 +21838,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024648"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00018297",
+      "raised": "2026-12-09",
+      "system": "EX010.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Замена коронок ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024425"
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00018319",
       "raised": "2026-12-09",
@@ -22592,19 +22644,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024770"
     },
     {
-      "asset": "EX010",
-      "defect": "DD-00018297",
-      "raised": "2026-12-09",
-      "system": "EX010.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.06 Abrasive wear / Абразивный износ",
-      "descr": "Замена коронок ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024425"
-    },
-    {
       "asset": "CR004",
       "defect": "DD-00018292",
       "raised": "2026-12-09",
@@ -22681,6 +22720,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024333"
+    },
+    {
+      "asset": "TK127",
+      "defect": "DD-00018233",
+      "raised": "2026-12-08",
+      "system": "TK127.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устаранение утечки ОЖ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
     },
     {
       "asset": "EX001",
@@ -23369,19 +23421,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK127",
-      "defect": "DD-00018233",
-      "raised": "2026-12-08",
-      "system": "TK127.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устаранение утечки ОЖ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -38010,10 +38049,10 @@ window.CM_WO_DATA = {
       "wo": "WO-022711"
     },
     {
-      "asset": "CN008",
-      "defect": "DD-00017038",
+      "asset": "CN013",
+      "defect": "DD-00017036",
       "raised": "2026-11-17",
-      "system": "CN008.DRS.ENG (Engine / Двигатель)",
+      "system": "CN013.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "замена впускного воздушного патрубка ДВС",
       "status": "Registered",
@@ -38023,10 +38062,10 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CN013",
-      "defect": "DD-00017036",
+      "asset": "CN008",
+      "defect": "DD-00017038",
       "raised": "2026-11-17",
-      "system": "CN013.DRS.ENG (Engine / Двигатель)",
+      "system": "CN008.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "замена впускного воздушного патрубка ДВС",
       "status": "Registered",
