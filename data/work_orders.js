@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T06:49:20+00:00",
+  "generated": "2026-12-25T06:58:32+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6940,6 +6940,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CD009",
+      "defect": "DD-00019459",
+      "raised": "2026-12-25",
+      "system": "CD009.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
+      "descr": "Неисправность генератора.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "CD010",
+      "defect": "DD-00019460",
+      "raised": "2026-12-25",
+      "system": "CD010.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
+      "descr": "Неисправность генератора.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "BS019",
       "defect": "DD-00019450",
       "raised": "2026-12-25",
@@ -6963,19 +6989,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00019457",
-      "raised": "2026-12-25",
-      "system": "CR003.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "3.06 Sensor failure / Отказ датчика",
-      "descr": "Замена датчика давления",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
       "wo": null
     },
     {
@@ -7107,6 +7120,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026057"
+    },
+    {
+      "asset": "CR004",
+      "defect": "DD-00019457",
+      "raised": "2026-12-25",
+      "system": "CR004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "Замена датчика давления",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026060"
     },
     {
       "asset": "CD006",
@@ -39232,6 +39258,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022655"
     },
     {
+      "asset": "TK032",
+      "defect": "DD-00016875",
+      "raised": "2026-11-14",
+      "system": "TK032.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена ОЖ, промывка системы",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024451"
+    },
+    {
       "asset": "GE058",
       "defect": "DD-00016872",
       "raised": "2026-11-14",
@@ -39347,19 +39386,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025267"
-    },
-    {
-      "asset": "TK032",
-      "defect": "DD-00016875",
-      "raised": "2026-11-14",
-      "system": "TK032.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена ОЖ, промывка системы",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024451"
     },
     {
       "asset": "TK032",
