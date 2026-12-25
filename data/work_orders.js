@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T09:52:32+00:00",
+  "generated": "2026-12-25T10:10:21+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7083,6 +7083,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK121",
+      "defect": "DD-00019462",
+      "raised": "2026-12-25",
+      "system": "TK121.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка тормозных РВД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026062"
+    },
+    {
+      "asset": "BS016",
+      "defect": "DD-00019461",
+      "raised": "2026-12-25",
+      "system": "BS016.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "плохо работает сцепление",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-026061"
+    },
+    {
       "asset": "LV129",
       "defect": "DD-00019458",
       "raised": "2026-12-25",
@@ -10008,6 +10034,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV067",
+      "defect": "DD-00019250",
+      "raised": "2026-12-22",
+      "system": "LV067.BS (Braking System / Тормозная система)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Неисправен стояночный тормоз.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025948"
+    },
+    {
       "asset": "TK035",
       "defect": "DD-00019422",
       "raised": "2026-12-22",
@@ -10045,19 +10084,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025953"
-    },
-    {
-      "asset": "LV067",
-      "defect": "DD-00019250",
-      "raised": "2026-12-22",
-      "system": "LV067.BS (Braking System / Тормозная система)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Неисправен стояночный тормоз.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-025948"
     },
     {
       "asset": "TK160",
@@ -50867,19 +50893,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK003",
-      "defect": "DD-00015942",
-      "raised": "2026-10-30",
-      "system": "TK003.BS.TV (Treadle Valve / Педальный тормозной клапан)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "При торможении тянет вправо",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025296"
-    },
-    {
       "asset": "LV016",
       "defect": "DD-00015937",
       "raised": "2026-10-30",
@@ -50891,6 +50904,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025292"
+    },
+    {
+      "asset": "TK003",
+      "defect": "DD-00015942",
+      "raised": "2026-10-30",
+      "system": "TK003.BS.TV (Treadle Valve / Педальный тормозной клапан)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "При торможении тянет вправо",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025296"
     },
     {
       "asset": "LV016",
