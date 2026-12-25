@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T22:42:50+00:00",
+  "generated": "2026-12-25T22:57:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7044,6 +7044,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026088"
     },
     {
+      "asset": "TK152",
+      "defect": "DD-00019491",
+      "raised": "2026-12-26",
+      "system": "TK152.AU.CS (Control System / Система управления)",
+      "defectType": "2.15 Brittle fracture / embrittlement / Хрупкое разрушение / охрупчивание",
+      "descr": "Cannibalism/Демонтаж селектора КПП с ТК160 для монтажа на ТК 152/Разрушение селектора передач КПП",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK003",
       "defect": "DD-00019481",
       "raised": "2026-12-26",
@@ -7159,6 +7172,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026081"
+    },
+    {
+      "asset": "GR012",
+      "defect": "DD-00019492",
+      "raised": "2026-12-26",
+      "system": "GR012.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Лопнул РВД на наклон отвала/РВД рулевых ГЦ (множественные утечки)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026091"
     },
     {
       "asset": "TK109",
@@ -33369,6 +33395,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024290"
     },
     {
+      "asset": "TK044",
+      "defect": "DD-00017402",
+      "raised": "2026-11-24",
+      "system": "TK044.OC.GL (Glass / Стекла)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется регулировка фар (светят вверх)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024028"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017412",
       "raised": "2026-11-24",
@@ -33562,19 +33601,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024029"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017402",
-      "raised": "2026-11-24",
-      "system": "TK044.OC.GL (Glass / Стекла)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется регулировка фар (светят вверх)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024028"
     },
     {
       "asset": "TK044",
@@ -51530,6 +51556,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024453"
     },
     {
+      "asset": "TK005",
+      "defect": "DD-00015933",
+      "raised": "2026-10-30",
+      "system": "TK005.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Диагностика ходовой части (вибрации по кабине)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024440"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00015945",
       "raised": "2026-10-30",
@@ -51645,19 +51684,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025291"
-    },
-    {
-      "asset": "TK005",
-      "defect": "DD-00015933",
-      "raised": "2026-10-30",
-      "system": "TK005.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Диагностика ходовой части (вибрации по кабине)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024440"
     },
     {
       "asset": "DR011",
@@ -60225,19 +60251,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": null
-    },
-    {
-      "asset": "TK027",
-      "defect": "DD-00010862",
-      "raised": "2026-08-14",
-      "system": "TK027.ELS (Electrical System / Электросистема)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Не работает подогрев зеркал заднего вида",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-024449"
     },
     {
       "asset": "H07",
