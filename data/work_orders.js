@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T03:13:16+00:00",
+  "generated": "2026-12-25T03:33:07+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6940,6 +6940,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV161",
+      "defect": "DD-00019444",
+      "raised": "2026-12-25",
+      "system": "LV161.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Отогрев и запуск ДВС.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026047"
+    },
+    {
+      "asset": "EX016",
+      "defect": "DD-00019443",
+      "raised": "2026-12-25",
+      "system": "EX016.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена фары рабочего освещения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026046"
+    },
+    {
       "asset": "TK042",
       "defect": "DD-00019438",
       "raised": "2026-12-25",
@@ -6979,6 +7005,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026043"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00019437",
+      "raised": "2026-12-25",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД на гидрозамок  стрелы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026038"
+    },
+    {
       "asset": "TK112",
       "defect": "DD-00019435",
       "raised": "2026-12-25",
@@ -7003,19 +7042,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026039"
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00019437",
-      "raised": "2026-12-25",
-      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД на гидрозамок  стрелы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026038"
     },
     {
       "asset": "EX005",
@@ -20577,6 +20603,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024591"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00018339",
+      "raised": "2026-12-10",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД ковшевого ГЦ",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024793"
+    },
+    {
       "asset": "GE080",
       "defect": "DD-00018419",
       "raised": "2026-12-10",
@@ -20783,19 +20822,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-024559"
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00018339",
-      "raised": "2026-12-10",
-      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД ковшевого ГЦ",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024793"
     },
     {
       "asset": "WE001",
@@ -111734,15 +111760,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-24",
       "planStartDt": "2026-12-24T00:00:00",
       "planEnd": "2026-12-24",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-24",
+      "actualStartDt": "2026-12-24T08:00:00",
+      "actualEnd": "2026-12-24"
     },
     {
       "equip": "EX011",
