@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T23:13:06+00:00",
+  "generated": "2026-12-25T23:28:02+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7057,6 +7057,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CN019",
+      "defect": "DD-00019493",
+      "raised": "2026-12-26",
+      "system": "CN019.CH.WC (Winch / Лебедка)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется замена сальника лебедки",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "TK003",
       "defect": "DD-00019481",
       "raised": "2026-12-26",
@@ -9566,6 +9579,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025765"
     },
     {
+      "asset": "TK107",
+      "defect": "DD-00019288",
+      "raised": "2026-12-23",
+      "system": "TK107.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка РВД зарядного клапана (тормозной системы)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025727"
+    },
+    {
+      "asset": "GR008",
+      "defect": "DD-00019283",
+      "raised": "2026-12-23",
+      "system": "GR008.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "обледенение топливных магистралей. Нарушена проходимость топливного контура, снижена подача топлива. Следствие — потеря мощности ДВС.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025722"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00019300",
       "raised": "2026-12-23",
@@ -9761,19 +9800,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025744"
     },
     {
-      "asset": "TK107",
-      "defect": "DD-00019288",
-      "raised": "2026-12-23",
-      "system": "TK107.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка РВД зарядного клапана (тормозной системы)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025727"
-    },
-    {
       "asset": "SN003",
       "defect": "DD-00019286",
       "raised": "2026-12-23",
@@ -9785,19 +9811,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025725"
-    },
-    {
-      "asset": "GR008",
-      "defect": "DD-00019283",
-      "raised": "2026-12-23",
-      "system": "GR008.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "обледенение топливных магистралей. Нарушена проходимость топливного контура, снижена подача топлива. Следствие — потеря мощности ДВС.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025722"
     },
     {
       "asset": "GE109",
@@ -11854,6 +11867,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025525"
     },
     {
+      "asset": "TK111",
+      "defect": "DD-00019085",
+      "raised": "2026-12-21",
+      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Низкое давление в топливной системе/Ошибка l03/Утечка масла с тормозной линии",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025517"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00019066",
       "raised": "2026-12-21",
@@ -12359,19 +12385,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025523"
-    },
-    {
-      "asset": "TK111",
-      "defect": "DD-00019085",
-      "raised": "2026-12-21",
-      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Низкое давление в топливной системе/Ошибка l03/Утечка масла с тормозной линии",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025517"
     },
     {
       "asset": "GR001",
@@ -13154,6 +13167,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026028"
     },
     {
+      "asset": "DZ006",
+      "defect": "DD-00019008",
+      "raised": "2026-12-20",
+      "system": "DZ006.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "¶Разгерметизация РВД /Требуется демонтаж броней для устранение течи",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025462"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019035",
       "raised": "2026-12-20",
@@ -13321,19 +13347,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025529"
-    },
-    {
-      "asset": "DZ006",
-      "defect": "DD-00019008",
-      "raised": "2026-12-20",
-      "system": "DZ006.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "¶Разгерметизация РВД /Требуется демонтаж броней для устранение течи",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025462"
     },
     {
       "asset": "GR015",
@@ -19998,11 +20011,11 @@ window.CM_WO_DATA = {
       "system": "DR011.PS.AL (Air Lines / Воздухопроводы)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Износ шламового рукава",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
+      "wo": "WO-024683"
     },
     {
       "asset": "EX025",
@@ -20694,6 +20707,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024917"
     },
     {
+      "asset": "TK167",
+      "defect": "DD-00018458",
+      "raised": "2026-12-11",
+      "system": "TK167.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "P2 Колодки тормозные замена. Гидромотор СВН устранение утечки. Отопитель воздушный неисправен",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024663"
+    },
+    {
+      "asset": "LV088",
+      "defect": "DD-00018439",
+      "raised": "2026-12-11",
+      "system": "LV088.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Пробуксовка сцепления.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024798"
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00018391",
       "raised": "2026-12-11",
@@ -20926,32 +20965,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025125"
-    },
-    {
-      "asset": "LV088",
-      "defect": "DD-00018439",
-      "raised": "2026-12-11",
-      "system": "LV088.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Пробуксовка сцепления.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-024798"
-    },
-    {
-      "asset": "TK167",
-      "defect": "DD-00018458",
-      "raised": "2026-12-11",
-      "system": "TK167.BS.BPC (Brake Packs / Тормозные пакеты)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "P2 Колодки тормозные замена. Гидромотор СВН устранение утечки. Отопитель воздушный неисправен",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024663"
     },
     {
       "asset": "CN023",
@@ -21516,9 +21529,9 @@ window.CM_WO_DATA = {
       "asset": "TK124",
       "defect": "DD-00018376",
       "raised": "2026-12-10",
-      "system": "TK124.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь левой секции радиатора охлаждения ДВС",
+      "system": "TK124.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Поломка крепления правой фары дальнего света",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
@@ -31900,6 +31913,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023428"
     },
     {
+      "asset": "TK005",
+      "defect": "DD-00017562",
+      "raised": "2026-11-26",
+      "system": "TK005.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с крышки сапуна",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": "WO-024443"
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00017517",
       "raised": "2026-11-26",
@@ -32002,19 +32028,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023437"
-    },
-    {
-      "asset": "TK005",
-      "defect": "DD-00017562",
-      "raised": "2026-11-26",
-      "system": "TK005.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла с крышки сапуна",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": "WO-024443"
     },
     {
       "asset": "DZ005",
@@ -35098,6 +35111,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024446"
     },
     {
+      "asset": "TK027",
+      "defect": "DD-00017264",
+      "raised": "2026-11-21",
+      "system": "TK027.BS.TV (Treadle Valve / Педальный тормозной клапан)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Не работает горный тормоз",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024445"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017278",
       "raised": "2026-11-21",
@@ -35343,19 +35369,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-023022"
-    },
-    {
-      "asset": "TK027",
-      "defect": "DD-00017264",
-      "raised": "2026-11-21",
-      "system": "TK027.BS.TV (Treadle Valve / Педальный тормозной клапан)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Не работает горный тормоз",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024445"
     },
     {
       "asset": "TK027",
@@ -40012,6 +40025,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024452"
     },
     {
+      "asset": "TK005",
+      "defect": "DD-00016865",
+      "raised": "2026-11-14",
+      "system": "TK005.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Необходима замена рулевой тяги",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024442"
+    },
+    {
       "asset": "GE058",
       "defect": "DD-00016872",
       "raised": "2026-11-14",
@@ -40127,19 +40153,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025267"
-    },
-    {
-      "asset": "TK005",
-      "defect": "DD-00016865",
-      "raised": "2026-11-14",
-      "system": "TK005.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Необходима замена рулевой тяги",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024442"
     },
     {
       "asset": "DZ022",
@@ -47305,6 +47318,19 @@ window.CM_WO_DATA = {
       "wo": "WO-021808"
     },
     {
+      "asset": "TK005",
+      "defect": "DD-00016272",
+      "raised": "2026-11-04",
+      "system": "TK005.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Подклинивает заднее колесо",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024441"
+    },
+    {
       "asset": "SR001",
       "defect": "DD-00016298",
       "raised": "2026-11-04",
@@ -47394,19 +47420,6 @@ window.CM_WO_DATA = {
       "by": "Roman Besedovskiy",
       "regBy": "Беседовский Роман Иванович",
       "wo": "WO-024579"
-    },
-    {
-      "asset": "TK005",
-      "defect": "DD-00016272",
-      "raised": "2026-11-04",
-      "system": "TK005.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Подклинивает заднее колесо",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024441"
     },
     {
       "asset": "TK040",
@@ -56481,19 +56494,6 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": null
-    },
-    {
-      "asset": "CD010",
-      "defect": "DD-00014603",
-      "raised": "2026-10-12",
-      "system": "CD010.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Разрушение вибрационных подушек.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-021723"
     },
     {
       "asset": "CD010",
