@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T04:38:51+00:00",
+  "generated": "2026-12-25T04:53:15+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6849,6 +6849,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026049"
     },
     {
+      "asset": "GR016",
+      "defect": "DD-00019451",
+      "raised": "2026-12-25",
+      "system": "GR016.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "долив масла гидравлики/устранение течи",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026051"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -6885,6 +6898,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "BS019",
+      "defect": "DD-00019450",
+      "raised": "2026-12-25",
+      "system": "BS019.OC.DO (Doors / Двери)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Нет уплотнения.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -6990,6 +7016,19 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
+    },
+    {
+      "asset": "LV018",
+      "defect": "DD-00019449",
+      "raised": "2026-12-25",
+      "system": "LV018.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не запускается ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026050"
     },
     {
       "asset": "LV161",
@@ -8805,7 +8844,7 @@ window.CM_WO_DATA = {
       "system": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
       "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
       "descr": "Замена неисправных элементов в ходе детальной инспекции",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
@@ -9761,6 +9800,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025670"
     },
     {
+      "asset": "GR009",
+      "defect": "DD-00019205",
+      "raised": "2026-12-22",
+      "system": "GR009.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не запускается ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-025629"
+    },
+    {
       "asset": "DZ005",
       "defect": "DD-00015026",
       "raised": "2026-12-22",
@@ -9889,19 +9941,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025640"
-    },
-    {
-      "asset": "GR009",
-      "defect": "DD-00019205",
-      "raised": "2026-12-22",
-      "system": "GR009.ELS.STM (Starter Motor / Стартер)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "не запускается ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-025629"
     },
     {
       "asset": "EX012",
@@ -21513,6 +21552,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024951"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00018259",
+      "raised": "2026-12-09",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь пилотного РВД 209-62-43111",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024792"
+    },
+    {
       "asset": "LV086",
       "defect": "DD-00018295",
       "raised": "2026-12-09",
@@ -21654,19 +21706,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-024419"
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00018259",
-      "raised": "2026-12-09",
-      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь пилотного РВД 209-62-43111",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024792"
     },
     {
       "asset": "CN002",
