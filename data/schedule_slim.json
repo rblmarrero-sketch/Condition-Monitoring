@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T22:18:42+00:00",
+  "generated": "2026-12-25T22:28:00+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -555,7 +555,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2026-12-24",
+        "plan": "2027-01-17",
         "priority": "P3 Planned (PM)"
       },
       {
@@ -564,7 +564,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2027-01-05",
+        "plan": "2027-01-31",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1196,6 +1196,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-021922",
+      "equip": "TK101",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-31",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2027-01-31",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-022347",
       "equip": "TK089",
       "cls": "HT",
@@ -1224,6 +1242,24 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2027-01-19",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-021277",
+      "equip": "TK101",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-17",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-17",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1889,24 +1925,6 @@
       "raised": "2027-01-05",
       "type": "250 Hours service Planned",
       "hours": 250,
-      "plan": "2027-01-05",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-021922",
-      "equip": "TK101",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-05",
-      "type": "500 Hours service Planned",
-      "hours": 500,
       "plan": "2027-01-05",
       "status": "Elimination scheduled",
       "request": "",
@@ -4002,24 +4020,6 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-12-24"
-    },
-    {
-      "wo": "WO-021277",
-      "equip": "TK101",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-24",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-24",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
     },
     {
       "wo": "WO-024708",
@@ -12014,6 +12014,14 @@
       "x": "Сварочные работы замков коронок"
     },
     {
+      "d": "DD-00019490",
+      "u": "EX016",
+      "s": "EX016.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-26",
+      "x": "Замена коронки ковша"
+    },
+    {
       "d": "DD-00019479",
       "u": "EX015",
       "s": "EX015.ELS.ALT (Alternator / Генератор)",
@@ -12030,6 +12038,14 @@
       "x": "Течь масла с РВД упр.стрелой"
     },
     {
+      "d": "DD-00019489",
+      "u": "DZ022",
+      "s": "DZ022.HS (Hydraulic System / Гидравлическая система)",
+      "p": "P2",
+      "r": "2026-12-26",
+      "x": "Долив гидрдавлики /Сброс ошибок ЭБУ"
+    },
+    {
       "d": "DD-00019485",
       "u": "TK119",
       "s": "TK119.DRS.FUE (Fuel System / Топливная система)",
@@ -12044,6 +12060,14 @@
       "p": "P2",
       "r": "2026-12-26",
       "x": "нет зарядки"
+    },
+    {
+      "d": "DD-00019488",
+      "u": "HX048",
+      "s": "HX048.DRS.FS (Fuel System / Топливная система)",
+      "p": "P2",
+      "r": "2026-12-26",
+      "x": "Отогрев запуск в работу"
     },
     {
       "d": "DD-00019483",
@@ -34918,20 +34942,20 @@
       "x": "Восстановить оторванную подножку с левой стороны"
     },
     {
-      "d": "DD-00018206",
-      "u": "TK019",
-      "s": "TK019.CH.STR (Superstructure / Надстройка)",
-      "p": "P4",
-      "r": "2026-12-08",
-      "x": "Диагностика КМУ"
-    },
-    {
       "d": "DD-00018229",
       "u": "RB006",
       "s": "RB006.HS.ACC (Accumulators / Гидроаккумуляторы)",
       "p": "P4",
       "r": "2026-12-08",
       "x": "Утечка азота."
+    },
+    {
+      "d": "DD-00018206",
+      "u": "TK019",
+      "s": "TK019.AU.CS (Control System / Система управления)",
+      "p": "P4",
+      "r": "2026-12-08",
+      "x": "Погнута поперечная рулевая тяга"
     },
     {
       "d": "DD-00016629",
@@ -34982,6 +35006,14 @@
       "x": "замена ленты главного конвейера"
     },
     {
+      "d": "DD-00018213",
+      "u": "TK101",
+      "s": "TK101.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-12-08",
+      "x": "Замена масла после замены ДВС"
+    },
+    {
       "d": "DD-00018245",
       "u": "CR007",
       "s": "CR007.CH.CV (Conveyor / Конвейер)",
@@ -35004,14 +35036,6 @@
       "p": "P4",
       "r": "2026-12-08",
       "x": "Утечка масла со средней-левой бортовой передачи"
-    },
-    {
-      "d": "DD-00018213",
-      "u": "TK101",
-      "s": "TK101.DRS.ENG (Engine / Двигатель)",
-      "p": "P4",
-      "r": "2026-12-08",
-      "x": "Замена масла после замены ДВС"
     },
     {
       "d": "DD-00018250",
@@ -36446,6 +36470,14 @@
       "x": "Требуется замена гидроцилиндра выдвижения отвала"
     },
     {
+      "d": "DD-00017655",
+      "u": "BS014",
+      "s": "BS014.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "p": "P4",
+      "r": "2026-11-28",
+      "x": "Утечка воздуха."
+    },
+    {
       "d": "DD-00017633",
       "u": "TK167",
       "s": "TK167.CH.STR (Superstructure / Надстройка)",
@@ -36484,14 +36516,6 @@
       "p": "P4",
       "r": "2026-11-28",
       "x": "Трещина лобового стекла"
-    },
-    {
-      "d": "DD-00017655",
-      "u": "BS014",
-      "s": "BS014.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "p": "P4",
-      "r": "2026-11-28",
-      "x": "Утечка воздуха."
     },
     {
       "d": "DD-00017653",

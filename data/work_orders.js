@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T22:18:42+00:00",
+  "generated": "2026-12-25T22:28:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7031,6 +7031,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026083"
     },
     {
+      "asset": "EX016",
+      "defect": "DD-00019490",
+      "raised": "2026-12-26",
+      "system": "EX016.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена коронки ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026088"
+    },
+    {
       "asset": "TK003",
       "defect": "DD-00019481",
       "raised": "2026-12-26",
@@ -7070,6 +7083,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ022",
+      "defect": "DD-00019489",
+      "raised": "2026-12-26",
+      "system": "DZ022.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Долив гидрдавлики /Сброс ошибок ЭБУ",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK119",
       "defect": "DD-00019485",
       "raised": "2026-12-26",
@@ -7094,6 +7120,19 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-026085"
+    },
+    {
+      "asset": "HX048",
+      "defect": "DD-00019488",
+      "raised": "2026-12-26",
+      "system": "HX048.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отогрев запуск в работу",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-026089"
     },
     {
       "asset": "EX005",
@@ -23229,19 +23268,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024989"
     },
     {
-      "asset": "TK019",
-      "defect": "DD-00018206",
-      "raised": "2026-12-08",
-      "system": "TK019.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Диагностика КМУ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
       "asset": "RB006",
       "defect": "DD-00018229",
       "raised": "2026-12-08",
@@ -23252,6 +23278,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "TK019",
+      "defect": "DD-00018206",
+      "raised": "2026-12-08",
+      "system": "TK019.AU.CS (Control System / Система управления)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Погнута поперечная рулевая тяга",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
@@ -23333,6 +23372,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK101",
+      "defect": "DD-00018213",
+      "raised": "2026-12-08",
+      "system": "TK101.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена масла после замены ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024322"
+    },
+    {
       "asset": "CR007",
       "defect": "DD-00018245",
       "raised": "2026-12-08",
@@ -23383,19 +23435,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024327"
-    },
-    {
-      "asset": "TK101",
-      "defect": "DD-00018213",
-      "raised": "2026-12-08",
-      "system": "TK101.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена масла после замены ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024322"
     },
     {
       "asset": "SN004",
@@ -30366,6 +30405,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024324"
     },
     {
+      "asset": "BS014",
+      "defect": "DD-00017655",
+      "raised": "2026-11-28",
+      "system": "BS014.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024439"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017633",
       "raised": "2026-11-28",
@@ -30429,19 +30481,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
-    },
-    {
-      "asset": "BS014",
-      "defect": "DD-00017655",
-      "raised": "2026-11-28",
-      "system": "BS014.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка воздуха.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-024439"
     },
     {
       "asset": "LV032",
@@ -167616,9 +167655,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2026-12-24",
-      "planStartDt": "2026-12-24T00:00:00",
-      "planEnd": "2026-12-24",
+      "planStart": "2027-01-17",
+      "planStartDt": "2027-01-17T00:00:00",
+      "planEnd": "2027-01-17",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -167637,9 +167676,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-05",
-      "planStartDt": "2027-01-05T00:00:00",
-      "planEnd": "2027-01-05",
+      "planStart": "2027-01-31",
+      "planStartDt": "2027-01-31T00:00:00",
+      "planEnd": "2027-01-31",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
