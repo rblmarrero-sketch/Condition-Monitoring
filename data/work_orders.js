@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T18:17:44+00:00",
+  "generated": "2026-12-25T18:32:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7297,11 +7297,24 @@ window.CM_WO_DATA = {
       "system": "EX005.CH.BUC (Bucket / Ковш)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Сварочные работы адаптера коронки ковша",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026036"
+    },
+    {
+      "asset": "TK104",
+      "defect": "DD-00019429",
+      "raised": "2026-12-25",
+      "system": "TK104.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы системы подогрева кузова",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026034"
     },
     {
       "asset": "LV077",
@@ -7718,19 +7731,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026035"
-    },
-    {
-      "asset": "TK104",
-      "defect": "DD-00019429",
-      "raised": "2026-12-25",
-      "system": "TK104.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы системы подогрева кузова",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026034"
     },
     {
       "asset": "CD001",
@@ -11659,6 +11659,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025562"
     },
     {
+      "asset": "TK119",
+      "defect": "DD-00019108",
+      "raised": "2026-12-21",
+      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Низкое давление топлива, диагностика и ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025525"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00019066",
       "raised": "2026-12-21",
@@ -12164,19 +12177,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025523"
-    },
-    {
-      "asset": "TK119",
-      "defect": "DD-00019108",
-      "raised": "2026-12-21",
-      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Низкое давление топлива, диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025525"
     },
     {
       "asset": "TK111",
