@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T04:23:18+00:00",
+  "generated": "2026-12-25T04:38:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 816,
@@ -6823,6 +6823,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026037"
     },
     {
+      "asset": "TK148",
+      "defect": "DD-00019447",
+      "raised": "2026-12-25",
+      "system": "TK148.HS.HOI.TNK Hoist Hydraulic Tank / Бак гидросистемы подъема",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Сильная течь масла с гидробака",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026048"
+    },
+    {
+      "asset": "TK161",
+      "defect": "DD-00019448",
+      "raised": "2026-12-25",
+      "system": "TK161.HS.HOI.TNK Hoist Hydraulic Tank / Бак гидросистемы подъема",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Долив гидравлики",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026049"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -8773,6 +8799,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025741"
     },
     {
+      "asset": "SN004",
+      "defect": "DD-00019315",
+      "raised": "2026-12-23",
+      "system": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Замена неисправных элементов в ходе детальной инспекции",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025765"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00019300",
       "raised": "2026-12-23",
@@ -8888,19 +8927,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025849"
-    },
-    {
-      "asset": "SN004",
-      "defect": "DD-00019315",
-      "raised": "2026-12-23",
-      "system": "SN004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "Замена неисправных элементов в ходе детальной инспекции",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-025765"
     },
     {
       "asset": "TK101",
@@ -14675,6 +14701,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025342"
     },
     {
+      "asset": "LV039",
+      "defect": "DD-00018849",
+      "raised": "2026-12-17",
+      "system": "LV039.OC.MR (Multimedia / Radio / Мультимедиа / Радио)",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Радиостанция монтаж",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025332"
+    },
+    {
       "asset": "GE109",
       "defect": "DD-00018807",
       "raised": "2026-12-17",
@@ -14881,19 +14920,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025356"
-    },
-    {
-      "asset": "LV039",
-      "defect": "DD-00018849",
-      "raised": "2026-12-17",
-      "system": "LV039.OC.MR (Multimedia / Radio / Мультимедиа / Радио)",
-      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
-      "descr": "Радиостанция монтаж",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025332"
     },
     {
       "asset": "CR004",
@@ -19017,6 +19043,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024682"
     },
     {
+      "asset": "CN010",
+      "defect": "DD-00018524",
+      "raised": "2026-12-12",
+      "system": "CN010.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "Неисправность гидросистемы.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024803"
+    },
+    {
       "asset": "LV095",
       "defect": "DD-00018514",
       "raised": "2026-12-12",
@@ -19210,19 +19249,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024851"
-    },
-    {
-      "asset": "CN010",
-      "defect": "DD-00018524",
-      "raised": "2026-12-12",
-      "system": "CN010.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
-      "descr": "Неисправность гидросистемы.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-024803"
     },
     {
       "asset": "CN012",
@@ -30964,6 +30990,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023626"
     },
     {
+      "asset": "GE025",
+      "defect": "DD-00017537",
+      "raised": "2026-11-26",
+      "system": "GENERATOR, CATERPILLAR C18, GE025 ENGINE OldNumber (GN025)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Монтаж радиатора ОЖ",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-023428"
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00017517",
       "raised": "2026-11-26",
@@ -31105,19 +31144,6 @@ window.CM_WO_DATA = {
       "by": "Roman Chernienko",
       "regBy": "Черниенко Роман Юрьевич",
       "wo": "WO-023386"
-    },
-    {
-      "asset": "GE025",
-      "defect": "DD-00017537",
-      "raised": "2026-11-26",
-      "system": "GENERATOR, CATERPILLAR C18, GE025 ENGINE OldNumber (GN025)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Монтаж радиатора ОЖ",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-023428"
     },
     {
       "asset": "TK135",
@@ -145984,7 +146010,7 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
+      "woStatus": "CNF",
       "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-12-24",
@@ -185098,15 +185124,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-25",
       "planStartDt": "2026-12-25T09:00:00",
       "planEnd": "2026-12-25",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-24",
+      "actualStartDt": "2026-12-24T19:30:00",
+      "actualEnd": "2026-12-24"
     },
     {
       "equip": "TK121",
