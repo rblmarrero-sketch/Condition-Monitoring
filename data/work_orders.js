@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T16:12:44+00:00",
+  "generated": "2026-12-25T16:32:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6901,6 +6901,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026063"
     },
     {
+      "asset": "EX008",
+      "defect": "DD-00019470",
+      "raised": "2026-12-26",
+      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД ковшевого цилиндра утечка. АКБ и клеммы замен",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026070"
+    },
+    {
+      "asset": "DR008",
+      "defect": "DD-00019471",
+      "raised": "2026-12-26",
+      "system": "DR008.PS (Pneumatic System / Пневмосистема)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Циклон пылеподавления абразивный износ сварочные работы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026071"
+    },
+    {
       "asset": "HX003",
       "defect": "DD-00019469",
       "raised": "2026-12-26",
@@ -6912,6 +6938,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026069"
+    },
+    {
+      "asset": "TK148",
+      "defect": "DD-00019472",
+      "raised": "2026-12-26",
+      "system": "TK148.HS.HOI.TNK Hoist Hydraulic Tank / Бак гидросистемы подъема",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Сильная течь масла с гидробака",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026072"
     },
     {
       "asset": "TK104",
@@ -8071,6 +8110,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025900"
     },
     {
+      "asset": "TK150",
+      "defect": "DD-00019378",
+      "raised": "2026-12-24",
+      "system": "TK150.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
+      "descr": "Ремонт эл.двигателя жалюзи радиатора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025944"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -8589,19 +8641,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025946"
-    },
-    {
-      "asset": "TK150",
-      "defect": "DD-00019378",
-      "raised": "2026-12-24",
-      "system": "TK150.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
-      "descr": "Ремонт эл.двигателя жалюзи радиатора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025944"
     },
     {
       "asset": "TK097",
