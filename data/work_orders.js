@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T10:42:45+00:00",
+  "generated": "2026-12-25T10:57:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -6888,6 +6888,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026055"
     },
     {
+      "asset": "TK121",
+      "defect": "DD-00019414",
+      "raised": "2026-12-25",
+      "system": "TK121.BS.CV (Control Valve / Управляющий клапан)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Не правильная работа клапана EPC",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026021"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -7406,19 +7419,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026023"
-    },
-    {
-      "asset": "TK121",
-      "defect": "DD-00019414",
-      "raised": "2026-12-25",
-      "system": "TK121.BS.CV (Control Valve / Управляющий клапан)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Не правильная работа клапана EPC",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026021"
     },
     {
       "asset": "EX001",
@@ -15247,19 +15247,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ011",
-      "defect": "DD-00015946",
-      "raised": "2026-12-16",
-      "system": "DZ011.CH.TRK (Tracks / Гусеницы)",
-      "defectType": "6.06 Foundation / anchor bolt issue / Проблема фундамента / анкерных болтов",
-      "descr": "Требуется шиповка гусениц",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Besedovskiy",
-      "regBy": "Беседовский Роман Иванович",
-      "wo": "WO-025133"
-    },
-    {
       "asset": "TK099",
       "defect": "DD-00018716",
       "raised": "2026-12-16",
@@ -16077,6 +16064,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025161"
+    },
+    {
+      "asset": "DZ011",
+      "defect": "DD-00015946",
+      "raised": "2026-12-16",
+      "system": "DZ011.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "6.06 Foundation / anchor bolt issue / Проблема фундамента / анкерных болтов",
+      "descr": "Требуется шиповка гусениц",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Besedovskiy",
+      "regBy": "Беседовский Роман Иванович",
+      "wo": "WO-025133"
     },
     {
       "asset": "EX023",
@@ -19667,19 +19667,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024652"
     },
     {
-      "asset": "TK167",
-      "defect": "DD-00018458",
-      "raised": "2026-12-11",
-      "system": "TK167.BS.BPC (Brake Packs / Тормозные пакеты)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "P2 Колодки тормозные замена. Гидромотор СВН устранение утечки. Отопитель воздушный неисправен",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024663"
-    },
-    {
       "asset": "DZ014",
       "defect": "DD-00018431",
       "raised": "2026-12-11",
@@ -20081,6 +20068,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024917"
+    },
+    {
+      "asset": "TK167",
+      "defect": "DD-00018458",
+      "raised": "2026-12-11",
+      "system": "TK167.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "P2 Колодки тормозные замена. Гидромотор СВН устранение утечки. Отопитель воздушный неисправен",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024663"
     },
     {
       "asset": "DR008",
