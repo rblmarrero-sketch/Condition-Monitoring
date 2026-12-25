@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-25T07:48:06+00:00",
+  "generated": "2026-12-25T08:02:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 818,
@@ -7096,6 +7096,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026058"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00019425",
+      "raised": "2026-12-25",
+      "system": "CR002.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Перепускает распределитель",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-026030"
+    },
+    {
       "asset": "CD005",
       "defect": "DD-00019455",
       "raised": "2026-12-25",
@@ -7354,19 +7367,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026031"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00019425",
-      "raised": "2026-12-25",
-      "system": "CR002.HS.CV (Control Valves / Гидрораспределители)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Перепускает распределитель",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-026030"
     },
     {
       "asset": "EX006",
