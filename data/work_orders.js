@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T05:43:59+00:00",
+  "generated": "2026-12-26T05:52:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6953,6 +6953,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026081"
     },
     {
+      "asset": "TK042",
+      "defect": "DD-00019509",
+      "raised": "2026-12-26",
+      "system": "TK042.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт редуктора среднего моста",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026095"
+    },
+    {
       "asset": "TK154",
       "defect": "DD-00019463",
       "raised": "2026-12-26",
@@ -7458,19 +7471,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026096"
-    },
-    {
-      "asset": "TK042",
-      "defect": "DD-00019509",
-      "raised": "2026-12-26",
-      "system": "TK042.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт редуктора среднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026095"
     },
     {
       "asset": "TK120",
