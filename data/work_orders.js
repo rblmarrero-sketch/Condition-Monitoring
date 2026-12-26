@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T09:32:44+00:00",
+  "generated": "2026-12-26T09:52:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7301,6 +7301,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
+      "asset": "TK017",
+      "defect": "DD-00019517",
+      "raised": "2026-12-26",
+      "system": "TK017.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Перегорел плафон в салоне",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -16872,6 +16885,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025072"
     },
     {
+      "asset": "HX059",
+      "defect": "DD-00018760",
+      "raised": "2026-12-16",
+      "system": "HEATER, MOBILE AIR, TEPLOROD С-175/DG HX059 DRIVE SYSTEM",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "техническое обслуживание",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025123"
+    },
+    {
       "asset": "FL003",
       "defect": "DD-00018759",
       "raised": "2026-12-16",
@@ -17143,19 +17169,6 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-025114"
-    },
-    {
-      "asset": "HX059",
-      "defect": "DD-00018760",
-      "raised": "2026-12-16",
-      "system": "HEATER, MOBILE AIR, TEPLOROD С-175/DG HX059 DRIVE SYSTEM",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "техническое обслуживание",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-025123"
     },
     {
       "asset": "EX023",
@@ -23661,9 +23674,9 @@ window.CM_WO_DATA = {
       "asset": "TK019",
       "defect": "DD-00018206",
       "raised": "2026-12-08",
-      "system": "TK019.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла ГУР",
+      "system": "TK019.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Диагностика КМУ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -28065,32 +28078,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023889"
     },
     {
-      "asset": "LV078",
-      "defect": "DD-00017907",
-      "raised": "2026-12-02",
-      "system": "LV078.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Передний правый привод посторонний шум. Утечка сальника с правого привода",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025303"
-    },
-    {
-      "asset": "LV078",
-      "defect": "DD-00017906",
-      "raised": "2026-12-02",
-      "system": "LV078.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Выжимной подшипник посторонний шум",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025302"
-    },
-    {
       "asset": "BS013",
       "defect": "DD-00017872",
       "raised": "2026-12-02",
@@ -28128,6 +28115,32 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-023872"
+    },
+    {
+      "asset": "LV078",
+      "defect": "DD-00017907",
+      "raised": "2026-12-02",
+      "system": "LV078.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Передний правый привод посторонний шум. Утечка сальника с правого привода",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025303"
+    },
+    {
+      "asset": "LV078",
+      "defect": "DD-00017906",
+      "raised": "2026-12-02",
+      "system": "LV078.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Выжимной подшипник посторонний шум",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025302"
     },
     {
       "asset": "CN005",
