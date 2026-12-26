@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T03:48:01+00:00",
+  "generated": "2026-12-26T04:03:34+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7343,6 +7343,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026069"
     },
     {
+      "asset": "TK120",
+      "defect": "DD-00019502",
+      "raised": "2026-12-26",
+      "system": "TK120.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "2.15 Brittle fracture / embrittlement / Хрупкое разрушение / охрупчивание",
+      "descr": "Разрушение кардан. вала между средним и задним мостом",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026093"
+    },
+    {
       "asset": "TK127",
       "defect": "DD-00019408",
       "raised": "2026-12-25",
@@ -7694,6 +7707,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026031"
     },
     {
+      "asset": "LV161",
+      "defect": "DD-00019444",
+      "raised": "2026-12-25",
+      "system": "LV161.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Отогрев и запуск ДВС.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026047"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -7952,19 +7978,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026060"
-    },
-    {
-      "asset": "LV161",
-      "defect": "DD-00019444",
-      "raised": "2026-12-25",
-      "system": "LV161.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Отогрев и запуск ДВС.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026047"
     },
     {
       "asset": "EX016",
@@ -26856,6 +26869,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023921"
     },
     {
+      "asset": "CN008",
+      "defect": "DD-00017939",
+      "raised": "2026-12-03",
+      "system": "CN008.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "3.03 Out of adjustment / Неверная настройка",
+      "descr": "EKT inspection",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Попов Иван Сергеевич",
+      "wo": "WO-024022"
+    },
+    {
       "asset": "TK159",
       "defect": "DD-00017931",
       "raised": "2026-12-03",
@@ -27114,19 +27140,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-023929"
-    },
-    {
-      "asset": "CN008",
-      "defect": "DD-00017939",
-      "raised": "2026-12-03",
-      "system": "CN008.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "3.03 Out of adjustment / Неверная настройка",
-      "descr": "EKT inspection",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Попов Иван Сергеевич",
-      "wo": "WO-024022"
     },
     {
       "asset": "LV.C002",
@@ -27727,6 +27740,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024292"
     },
     {
+      "asset": "EX002",
+      "defect": "DD-00018257",
+      "raised": "2026-12-02",
+      "system": "EX002.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ковш №15 трещина режущей кромки (сквозная) демонтаж с EX002. Сварочные работы трещин по режущей кромки. Полная футеровка режущей кромки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024368"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00017867",
       "raised": "2026-12-02",
@@ -27868,19 +27894,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025302"
-    },
-    {
-      "asset": "EX002",
-      "defect": "DD-00018257",
-      "raised": "2026-12-02",
-      "system": "EX002.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ковш №15 трещина режущей кромки (сквозная) демонтаж с EX002. Сварочные работы трещин по режущей кромки. Полная футеровка режущей кромки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024368"
     },
     {
       "asset": "BS013",
@@ -61917,19 +61930,6 @@ window.CM_WO_DATA = {
       "wo": "WO-011461"
     },
     {
-      "asset": "EX013",
-      "defect": "DD-00007878",
-      "raised": "2026-06-28",
-      "system": "EX013.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Неисправностьредуктора хода",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Kiselev",
-      "regBy": "Киселев Алексей Александрович",
-      "wo": "WO-011478"
-    },
-    {
       "asset": "DR002",
       "defect": "EB-00000051",
       "raised": "2026-06-28",
@@ -61941,6 +61941,19 @@ window.CM_WO_DATA = {
       "by": "maksim olshevskiy",
       "regBy": "maksim olshevskiy",
       "wo": "WO-011472"
+    },
+    {
+      "asset": "EX013",
+      "defect": "DD-00007878",
+      "raised": "2026-06-28",
+      "system": "EX013.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Неисправностьредуктора хода",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Kiselev",
+      "regBy": "Киселев Алексей Александрович",
+      "wo": "WO-011478"
     },
     {
       "asset": "TK088",
@@ -82706,7 +82719,7 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-28",
@@ -85633,7 +85646,7 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2026-12-28",
