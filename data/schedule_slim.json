@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T05:03:07+00:00",
+  "generated": "2026-12-26T05:23:22+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -155,19 +155,6 @@
           "UC"
         ],
         "plan": "2026-12-23",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "DZ022": [
-      {
-        "wo": "WO-024740",
-        "hours": 4000,
-        "types": [
-          "FC",
-          "INSP",
-          "UC"
-        ],
-        "plan": "2026-12-25",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -653,16 +640,6 @@
       }
     ],
     "TK110": [
-      {
-        "wo": "WO-024734",
-        "hours": 1000,
-        "types": [
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-25",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-025863",
         "hours": 250,
@@ -3506,12 +3483,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-26",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-25"
     },
     {
       "wo": "WO-025516",
@@ -3686,12 +3663,12 @@
       "type": "4000 Hours service Planned",
       "hours": 4000,
       "plan": "2026-12-25",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-26"
     },
     {
       "wo": "WO-025221",
@@ -3848,12 +3825,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-25",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-25"
     },
     {
       "wo": "WO-024748",
@@ -11688,6 +11665,14 @@
   ],
   "firDefects": [
     {
+      "d": "DD-00019482",
+      "u": "EX023",
+      "s": "EX023.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-26",
+      "x": "Потеря пальца коронки"
+    },
+    {
       "d": "DD-00019463",
       "u": "TK154",
       "s": "TK154.DRS.ENG (Engine / Двигатель)",
@@ -11862,14 +11847,6 @@
       "p": "P2",
       "r": "2026-12-26",
       "x": "Отогрев запуск в работу"
-    },
-    {
-      "d": "DD-00019482",
-      "u": "EX023",
-      "s": "EX023.CH.BUC (Bucket / Ковш)",
-      "p": "P2",
-      "r": "2026-12-26",
-      "x": "Потеря пальца коронки"
     },
     {
       "d": "DD-00019485",
