@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T01:37:49+00:00",
+  "generated": "2026-12-26T01:52:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7071,6 +7071,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CN008",
+      "defect": "DD-00019498",
+      "raised": "2026-12-26",
+      "system": "CN008.ELS (Electrical System / Электросистема)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Замена неисправных контактов колодки предохранителей",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "CN008",
       "defect": "DD-00019495",
       "raised": "2026-12-26",
       "system": "CN008.DRS.FD (Final Drives / Конечные передачи)",
@@ -7132,6 +7145,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "TK106",
+      "defect": "DD-00019497",
+      "raised": "2026-12-26",
+      "system": "TK106.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "4.16 Starter motor fault / Неисправность стартера",
+      "descr": "Отказ стартера /Отсутсвует запуск",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK126",
+      "defect": "DD-00019499",
+      "raised": "2026-12-26",
+      "system": "TK126.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.15 Abnormal smoke / abnormal exhaust / Дымность / ненормальный выхлоп",
+      "descr": "Утечка выхлопных газов с системы выпуска",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -23375,9 +23414,9 @@ window.CM_WO_DATA = {
       "asset": "TK019",
       "defect": "DD-00018206",
       "raised": "2026-12-08",
-      "system": "TK019.AU.CS (Control System / Система управления)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Погнута поперечная рулевая тяга",
+      "system": "TK019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла ГУР",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -38049,10 +38088,10 @@ window.CM_WO_DATA = {
       "wo": "WO-022711"
     },
     {
-      "asset": "CN013",
-      "defect": "DD-00017036",
+      "asset": "CN008",
+      "defect": "DD-00017038",
       "raised": "2026-11-17",
-      "system": "CN013.DRS.ENG (Engine / Двигатель)",
+      "system": "CN008.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "замена впускного воздушного патрубка ДВС",
       "status": "Registered",
@@ -38062,10 +38101,10 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CN008",
-      "defect": "DD-00017038",
+      "asset": "CN013",
+      "defect": "DD-00017036",
       "raised": "2026-11-17",
-      "system": "CN008.DRS.ENG (Engine / Двигатель)",
+      "system": "CN013.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "замена впускного воздушного патрубка ДВС",
       "status": "Registered",
@@ -131660,15 +131699,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-24",
       "planStartDt": "2026-12-24T00:00:00",
       "planEnd": "2026-12-24",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-25",
+      "actualStartDt": "2026-12-25T01:00:00",
+      "actualEnd": "2026-12-25"
     },
     {
       "equip": "GE100",
