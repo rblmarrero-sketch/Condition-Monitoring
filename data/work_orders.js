@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T21:12:57+00:00",
+  "generated": "2026-12-26T21:33:02+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7070,6 +7070,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00019549",
+      "raised": "2026-12-27",
+      "system": "DZ001.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Установка доп.отопителя салона",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "DZ011",
       "defect": "DD-00019534",
       "raised": "2026-12-27",
@@ -7109,6 +7122,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV003",
+      "defect": "DD-00019547",
+      "raised": "2026-12-27",
+      "system": "LV003.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет зарядки.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "DR010",
       "defect": "DD-00019532",
       "raised": "2026-12-27",
@@ -7133,6 +7159,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-026124"
+    },
+    {
+      "asset": "TK099",
+      "defect": "DD-00019548",
+      "raised": "2026-12-27",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK099 WATER PUMP OldNumber (UT099)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Замена СВН",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026125"
     },
     {
       "asset": "LV037",
