@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T11:42:43+00:00",
+  "generated": "2026-12-26T11:57:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7198,6 +7198,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026092"
+    },
+    {
+      "asset": "DZ005",
+      "defect": "DD-00019520",
+      "raised": "2026-12-26",
+      "system": "DZ005.OC.HE (Heating / Отопление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки ОЖ в кабине",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026103"
     },
     {
       "asset": "GR014",
@@ -16001,19 +16014,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK032",
-      "defect": "DD-00018812",
-      "raised": "2026-12-17",
-      "system": "TK032.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена/ремонт гидроцилиндра вторй оси",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "CN020",
       "defect": "EB-00000114",
       "raised": "2026-12-17",
@@ -16024,6 +16024,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Andrey Taran",
+      "wo": null
+    },
+    {
+      "asset": "TK032",
+      "defect": "DD-00018812",
+      "raised": "2026-12-17",
+      "system": "TK032.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена/ремонт гидроцилиндра вторй оси",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
