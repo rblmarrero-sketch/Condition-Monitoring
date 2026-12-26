@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T22:37:44+00:00",
+  "generated": "2026-12-26T22:52:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7148,6 +7148,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BS006",
+      "defect": "DD-00019555",
+      "raised": "2026-12-27",
+      "system": "BS006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026132"
+    },
+    {
       "asset": "HX054",
       "defect": "DD-00019554",
       "raised": "2026-12-27",
@@ -9267,6 +9280,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026018"
     },
     {
+      "asset": "CR007",
+      "defect": "DD-00019388",
+      "raised": "2026-12-24",
+      "system": "CR007.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Неисправные электричекие компоненты выевленные в ходе детальной инспекции",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025995"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -9525,19 +9551,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-026001"
-    },
-    {
-      "asset": "CR007",
-      "defect": "DD-00019388",
-      "raised": "2026-12-24",
-      "system": "CR007.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "Неисправные электричекие компоненты выевленные в ходе детальной инспекции",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-025995"
     },
     {
       "asset": "CN012",
@@ -19966,6 +19979,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK122",
+      "defect": "DD-00018575",
+      "raised": "2026-12-13",
+      "system": "TK122.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД за кабиной",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024883"
+    },
+    {
       "asset": "CD010",
       "defect": "DD-00018602",
       "raised": "2026-12-13",
@@ -20003,19 +20029,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024884"
-    },
-    {
-      "asset": "TK122",
-      "defect": "DD-00018575",
-      "raised": "2026-12-13",
-      "system": "TK122.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД за кабиной",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024883"
     },
     {
       "asset": "TK033",
