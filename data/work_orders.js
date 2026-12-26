@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T18:12:41+00:00",
+  "generated": "2026-12-26T18:27:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7109,6 +7109,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV037",
+      "defect": "DD-00019544",
+      "raised": "2026-12-27",
+      "system": "LV037.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Стойка передняя излом, замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026122"
+    },
+    {
+      "asset": "LV055",
+      "defect": "DD-00019543",
+      "raised": "2026-12-27",
+      "system": "LV055.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Стойка передняя излом, замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026121"
+    },
+    {
       "asset": "EX007",
       "defect": "DD-00019538",
       "raised": "2026-12-27",
@@ -7770,6 +7796,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026069"
+    },
+    {
+      "asset": "LV021",
+      "defect": "DD-00019542",
+      "raised": "2026-12-26",
+      "system": "LV021.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Передняя стойка замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026120"
     },
     {
       "asset": "TK084",
