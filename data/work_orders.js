@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T09:17:50+00:00",
+  "generated": "2026-12-26T09:32:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -17145,19 +17145,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025114"
     },
     {
-      "asset": "CR003",
-      "defect": "DD-00018739",
-      "raised": "2026-12-16",
-      "system": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
-      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
-      "descr": "Замена тавотниц подшипниковых узлов ведущего барабана главного конвейера, изменить положение корпуса подшипника в горизонтальное положение т",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025113"
-    },
-    {
       "asset": "HX059",
       "defect": "DD-00018760",
       "raised": "2026-12-16",
@@ -17169,19 +17156,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025123"
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00018733",
-      "raised": "2026-12-16",
-      "system": "CR003.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Нарушение герметичности гидроцилиндра аутригера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025112"
     },
     {
       "asset": "EX023",
@@ -17208,6 +17182,32 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025128"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00018733",
+      "raised": "2026-12-16",
+      "system": "CR003.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Нарушение герметичности гидроцилиндра аутригера",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025112"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00018739",
+      "raised": "2026-12-16",
+      "system": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
+      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
+      "descr": "Замена тавотниц подшипниковых узлов ведущего барабана главного конвейера, изменить положение корпуса подшипника в горизонтальное положение т",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025113"
     },
     {
       "asset": "BS019",
