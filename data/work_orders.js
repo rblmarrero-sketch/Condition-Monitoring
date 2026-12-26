@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T14:17:41+00:00",
+  "generated": "2026-12-26T14:37:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6953,6 +6953,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ009",
+      "defect": "DD-00019522",
+      "raised": "2026-12-27",
+      "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка коронки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026105"
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00019523",
+      "raised": "2026-12-27",
+      "system": "DZ021.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка ОЖ и гидравлики",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026106"
+    },
+    {
       "asset": "EX023",
       "defect": "DD-00019482",
       "raised": "2026-12-26",
@@ -8981,19 +9007,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DR009",
-      "defect": "DD-00019340",
-      "raised": "2026-12-24",
-      "system": "DR009.CH.MT (Mast / Мачта)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Ошибка бурового става, показывает, что став находится в скважине",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK033",
       "defect": "DD-00019387",
       "raised": "2026-12-24",
@@ -9369,6 +9382,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025899"
+    },
+    {
+      "asset": "DR009",
+      "defect": "DD-00019340",
+      "raised": "2026-12-24",
+      "system": "DR009.CH.MT (Mast / Мачта)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Ошибка бурового става, показывает, что став находится в скважине",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025855"
     },
     {
       "asset": "CD006",
