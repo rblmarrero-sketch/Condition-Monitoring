@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T20:44:04+00:00",
+  "generated": "2026-12-26T20:52:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7564,6 +7564,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026093"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00019483",
+      "raised": "2026-12-26",
+      "system": "EX005.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ремонт катушки ЦСС (замена РВД)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026082"
+    },
+    {
+      "asset": "TK167",
+      "defect": "DD-00019514",
+      "raised": "2026-12-26",
+      "system": "TK167.OC.HE (Heating / Отопление)",
+      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
+      "descr": "не работает фен,ПЖД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026098"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -7798,19 +7824,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026085"
     },
     {
-      "asset": "EX005",
-      "defect": "DD-00019483",
-      "raised": "2026-12-26",
-      "system": "EX005.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Ремонт катушки ЦСС (замена РВД)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026082"
-    },
-    {
       "asset": "LV041",
       "defect": "DD-00019480",
       "raised": "2026-12-26",
@@ -7913,19 +7926,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-026099"
-    },
-    {
-      "asset": "TK167",
-      "defect": "DD-00019514",
-      "raised": "2026-12-26",
-      "system": "TK167.OC.HE (Heating / Отопление)",
-      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
-      "descr": "не работает фен,ПЖД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-026098"
     },
     {
       "asset": "TK113",
@@ -8370,6 +8370,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026052"
     },
     {
+      "asset": "CD001",
+      "defect": "DD-00019428",
+      "raised": "2026-12-25",
+      "system": "CD001.ELS (Electrical System / Электросистема)",
+      "defectType": "3.07 Actuator / control valve fault / Отказ исполнительного механизма / регулирующего клапана",
+      "descr": "Отказ виброрежима, диагностика и ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026033"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -8615,19 +8628,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-026045"
-    },
-    {
-      "asset": "CD001",
-      "defect": "DD-00019428",
-      "raised": "2026-12-25",
-      "system": "CD001.ELS (Electrical System / Электросистема)",
-      "defectType": "3.07 Actuator / control valve fault / Отказ исполнительного механизма / регулирующего клапана",
-      "descr": "Отказ виброрежима, диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026033"
     },
     {
       "asset": "EX010",
@@ -9150,6 +9150,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025947"
     },
     {
+      "asset": "CN024",
+      "defect": "DD-00019407",
+      "raised": "2026-12-24",
+      "system": "CN024.OC.HE (Heating / Отопление)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отопитель воздушный неисправен кабина оператора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026018"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -9330,19 +9343,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025898"
-    },
-    {
-      "asset": "CN024",
-      "defect": "DD-00019407",
-      "raised": "2026-12-24",
-      "system": "CN024.OC.HE (Heating / Отопление)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Отопитель воздушный неисправен кабина оператора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026018"
     },
     {
       "asset": "TK007",
@@ -10320,6 +10320,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025834"
     },
     {
+      "asset": "CN013",
+      "defect": "DD-00019334",
+      "raised": "2026-12-23",
+      "system": "CN013.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Стрела телескопическая калибровка положения стрелы. Отогрев, диагностика, калибровка позиционеров. Ошибка 6-ой секции стрелы. Диагностика ба",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025849"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00019300",
       "raised": "2026-12-23",
@@ -10435,19 +10448,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025720"
-    },
-    {
-      "asset": "CN013",
-      "defect": "DD-00019334",
-      "raised": "2026-12-23",
-      "system": "CN013.ELS.WH (Wiring Harness / Жгут проводов)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Стрела телескопическая калибровка положения стрелы. Отогрев, диагностика, калибровка позиционеров. Ошибка 6-ой секции стрелы. Диагностика ба",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025849"
     },
     {
       "asset": "EX025",
