@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T02:12:49+00:00",
+  "generated": "2026-12-26T02:27:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7162,6 +7162,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK126",
+      "defect": "DD-00019501",
+      "raised": "2026-12-26",
+      "system": "TK126.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Низкое давление в энергоаккумуляторах",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK126",
       "defect": "DD-00019499",
       "raised": "2026-12-26",
       "system": "TK126.DRS.ENG (Engine / Двигатель)",
@@ -7197,6 +7210,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "GE095",
+      "defect": "DD-00019500",
+      "raised": "2026-12-26",
+      "system": "GE095.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска требуется замена ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
       "wo": null
     },
     {
@@ -8487,6 +8513,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025956"
     },
     {
+      "asset": "LV073",
+      "defect": "DD-00019335",
+      "raised": "2026-12-24",
+      "system": "LV073.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Стойка передняя излом, замена. Шаровая опора замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025850"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -8680,19 +8719,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025898"
-    },
-    {
-      "asset": "LV073",
-      "defect": "DD-00019335",
-      "raised": "2026-12-24",
-      "system": "LV073.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Стойка передняя излом, замена. Шаровая опора замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025850"
     },
     {
       "asset": "CN024",
@@ -9683,6 +9709,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025722"
     },
     {
+      "asset": "GE109",
+      "defect": "DD-00019318",
+      "raised": "2026-12-23",
+      "system": "GE109.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "ДВС глохнет через некоторое время после запуска",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025834"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00019300",
       "raised": "2026-12-23",
@@ -9889,19 +9928,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025725"
-    },
-    {
-      "asset": "GE109",
-      "defect": "DD-00019318",
-      "raised": "2026-12-23",
-      "system": "GE109.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "ДВС глохнет через некоторое время после запуска",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025834"
     },
     {
       "asset": "CR005",
@@ -21877,19 +21903,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024648"
     },
     {
-      "asset": "EX010",
-      "defect": "DD-00018297",
-      "raised": "2026-12-09",
-      "system": "EX010.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.06 Abrasive wear / Абразивный износ",
-      "descr": "Замена коронок ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024425"
-    },
-    {
       "asset": "EX003",
       "defect": "DD-00018319",
       "raised": "2026-12-09",
@@ -22564,6 +22577,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": null
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00018297",
+      "raised": "2026-12-09",
+      "system": "EX010.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Замена коронок ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024425"
     },
     {
       "asset": "CR004",
@@ -85226,15 +85252,15 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-22",
       "planStartDt": "2026-12-22T00:00:00",
       "planEnd": "2026-12-22",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-22",
+      "actualStartDt": "2026-12-22T19:00:00",
+      "actualEnd": "2026-12-24"
     },
     {
       "equip": "CN001",
@@ -87600,15 +87626,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-23",
       "planStartDt": "2026-12-23T00:00:00",
       "planEnd": "2026-12-23",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-24",
+      "actualStartDt": "2026-12-24T01:00:00",
+      "actualEnd": "2026-12-24"
     },
     {
       "equip": "CN019",
@@ -139543,6 +139569,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-22"
     },
     {
+      "equip": "GR016",
+      "cls": "GRD",
+      "woNumber": "WO-024736",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2026-12-31",
+      "planStartDt": "2026-12-31T00:00:00",
+      "planEnd": "2026-12-31",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "HX039",
       "cls": "GEN",
       "woNumber": "GD-006019",
@@ -148443,15 +148488,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-21",
       "planStartDt": "2026-12-21T00:00:00",
       "planEnd": "2026-12-21",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-22",
+      "actualStartDt": "2026-12-22T01:00:00",
+      "actualEnd": "2026-12-22"
     },
     {
       "equip": "LS010",
