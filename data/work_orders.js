@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T06:37:56+00:00",
+  "generated": "2026-12-26T06:53:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -8201,6 +8201,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026045"
     },
     {
+      "asset": "CD001",
+      "defect": "DD-00019428",
+      "raised": "2026-12-25",
+      "system": "CD001.ELS (Electrical System / Электросистема)",
+      "defectType": "3.07 Actuator / control valve fault / Отказ исполнительного механизма / регулирующего клапана",
+      "descr": "Отказ виброрежима, диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026033"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00019437",
       "raised": "2026-12-25",
@@ -8251,19 +8264,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026032"
-    },
-    {
-      "asset": "CD001",
-      "defect": "DD-00019428",
-      "raised": "2026-12-25",
-      "system": "CD001.ELS (Electrical System / Электросистема)",
-      "defectType": "3.07 Actuator / control valve fault / Отказ исполнительного механизма / регулирующего клапана",
-      "descr": "Отказ виброрежима, диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026033"
     },
     {
       "asset": "CN009",
