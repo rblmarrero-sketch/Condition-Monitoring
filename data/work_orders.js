@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T18:42:50+00:00",
+  "generated": "2026-12-26T19:02:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7512,6 +7512,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026119"
     },
     {
+      "asset": "TK119",
+      "defect": "DD-00019485",
+      "raised": "2026-12-26",
+      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Ошибка L03(неисправность датчика давления нагнетания воздуха).",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026084"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -7733,19 +7746,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026089"
     },
     {
-      "asset": "TK119",
-      "defect": "DD-00019485",
-      "raised": "2026-12-26",
-      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Ошибка L03(неисправность датчика давления нагнетания воздуха).",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026084"
-    },
-    {
       "asset": "CD008",
       "defect": "DD-00019486",
       "raised": "2026-12-26",
@@ -7798,6 +7798,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026069"
     },
     {
+      "asset": "TK153",
+      "defect": "DD-00019519",
+      "raised": "2026-12-26",
+      "system": "TK153.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Ошибка по КПП",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026102"
+    },
+    {
+      "asset": "TK004",
+      "defect": "DD-00019513",
+      "raised": "2026-12-26",
+      "system": "TK004.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Замена термостата",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026097"
+    },
+    {
       "asset": "LV021",
       "defect": "DD-00019542",
       "raised": "2026-12-26",
@@ -7837,19 +7863,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026109"
     },
     {
-      "asset": "TK153",
-      "defect": "DD-00019519",
-      "raised": "2026-12-26",
-      "system": "TK153.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
-      "descr": "Ошибка по КПП",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026102"
-    },
-    {
       "asset": "BS011",
       "defect": "DD-00019515",
       "raised": "2026-12-26",
@@ -7874,19 +7887,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-026098"
-    },
-    {
-      "asset": "TK004",
-      "defect": "DD-00019513",
-      "raised": "2026-12-26",
-      "system": "TK004.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Замена термостата",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026097"
     },
     {
       "asset": "TK113",
