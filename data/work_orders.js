@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T22:07:44+00:00",
+  "generated": "2026-12-26T22:22:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7146,6 +7146,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "HX054",
+      "defect": "DD-00019554",
+      "raised": "2026-12-27",
+      "system": "HX054.DRS (Drive System / Система передачи)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Замена ремня привода вентилятора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026131"
     },
     {
       "asset": "CD006",
@@ -56444,19 +56457,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD010",
-      "defect": "DD-00014573",
-      "raised": "2026-10-11",
-      "system": "CD010  SR26-C5 SHANTUI",
-      "defectType": "2.03 Fatigue / Усталость материала",
-      "descr": "Разрушение (разрыв) резинометаллических амортизаторов подвески вальца",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Kuznetsov",
-      "regBy": "Кузнецов Александр Андреевич",
-      "wo": null
-    },
-    {
       "asset": "HX019",
       "defect": "DD-00014530",
       "raised": "2026-10-11",
@@ -56467,6 +56467,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "CD010",
+      "defect": "DD-00014573",
+      "raised": "2026-10-11",
+      "system": "CD010  SR26-C5 SHANTUI",
+      "defectType": "2.03 Fatigue / Усталость материала",
+      "descr": "Разрушение (разрыв) резинометаллических амортизаторов подвески вальца",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Kuznetsov",
+      "regBy": "Кузнецов Александр Андреевич",
       "wo": null
     },
     {
