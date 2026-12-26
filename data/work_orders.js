@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T15:12:43+00:00",
+  "generated": "2026-12-26T15:32:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6979,6 +6979,45 @@ window.CM_WO_DATA = {
       "wo": "WO-026106"
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00019528",
+      "raised": "2026-12-27",
+      "system": "EX011.CH.BUC (Bucket / Ковш)",
+      "defectType": "6.05 Loose/missing structural fasteners / Ослабленные/отсутствующие крепежи конструкции",
+      "descr": "Выпал палец коронки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026111"
+    },
+    {
+      "asset": "HX038",
+      "defect": "DD-00019527",
+      "raised": "2026-12-27",
+      "system": "HX038.ELS (Electrical System / Электросистема)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Нет запуска",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-026110"
+    },
+    {
+      "asset": "DZ009",
+      "defect": "DD-00019525",
+      "raised": "2026-12-27",
+      "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка рыхлителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026107"
+    },
+    {
       "asset": "EX023",
       "defect": "DD-00019482",
       "raised": "2026-12-26",
@@ -7265,6 +7304,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026101"
     },
     {
+      "asset": "CD005",
+      "defect": "DD-00019524",
+      "raised": "2026-12-26",
+      "system": "CD005.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Электрооборудование ремонт. Низкое напряжение в системе",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026108"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -7434,19 +7486,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD005",
-      "defect": "DD-00019524",
-      "raised": "2026-12-26",
-      "system": "CD005.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
-      "descr": "Электрооборудование ремонт. Низкое напряжение в системе",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
       "asset": "EX006",
       "defect": "DD-00019508",
       "raised": "2026-12-26",
@@ -7562,6 +7601,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026069"
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00019526",
+      "raised": "2026-12-26",
+      "system": "EX010.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Адаптеры ковша №26 восстановление посадочного места под палец (сварочные работы)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026109"
     },
     {
       "asset": "TK153",
@@ -25860,7 +25912,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-05",
       "system": "LV070.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Износ втулок рессор",
+      "descr": "Люфт шаровых опор",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
