@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T03:17:54+00:00",
+  "generated": "2026-12-26T03:33:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7668,6 +7668,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026053"
     },
     {
+      "asset": "GE012",
+      "defect": "DD-00019430",
+      "raised": "2026-12-25",
+      "system": "GE012.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Отогрев/запуск ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026035"
+    },
+    {
+      "asset": "TK016",
+      "defect": "DD-00019426",
+      "raised": "2026-12-25",
+      "system": "TK016.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена энергоаккумулятора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026031"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -8045,19 +8071,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026032"
     },
     {
-      "asset": "GE012",
-      "defect": "DD-00019430",
-      "raised": "2026-12-25",
-      "system": "GE012.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Отогрев/запуск ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026035"
-    },
-    {
       "asset": "CD001",
       "defect": "DD-00019428",
       "raised": "2026-12-25",
@@ -8069,19 +8082,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026033"
-    },
-    {
-      "asset": "TK016",
-      "defect": "DD-00019426",
-      "raised": "2026-12-25",
-      "system": "TK016.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена энергоаккумулятора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026031"
     },
     {
       "asset": "CN009",
