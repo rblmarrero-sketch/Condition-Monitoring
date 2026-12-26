@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T06:08:07+00:00",
+  "generated": "2026-12-26T06:23:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7382,6 +7382,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "HX044",
+      "defect": "DD-00019512",
+      "raised": "2026-12-26",
+      "system": "HEATER, MOBILE AIR, TEPLOROD C-120, HX044 SUPERSTRUCTURE OldNumber (MH007)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Неисправность горелки.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "HX048",
       "defect": "DD-00019488",
       "raised": "2026-12-26",
@@ -7458,6 +7471,32 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026069"
+    },
+    {
+      "asset": "TK167",
+      "defect": "DD-00019514",
+      "raised": "2026-12-26",
+      "system": "TK167.OC.HE (Heating / Отопление)",
+      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
+      "descr": "не работает фен,ПЖД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026098"
+    },
+    {
+      "asset": "TK004",
+      "defect": "DD-00019513",
+      "raised": "2026-12-26",
+      "system": "TK004.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Замена термостата",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026097"
     },
     {
       "asset": "TK113",
@@ -8136,19 +8175,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026060"
     },
     {
-      "asset": "TK042",
-      "defect": "DD-00019438",
-      "raised": "2026-12-25",
-      "system": "TK042.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Заклинил дифиренциал.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-026045"
-    },
-    {
       "asset": "GE054",
       "defect": "DD-00019442",
       "raised": "2026-12-25",
@@ -8160,6 +8186,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-026044"
+    },
+    {
+      "asset": "TK042",
+      "defect": "DD-00019438",
+      "raised": "2026-12-25",
+      "system": "TK042.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Заклинил дифиренциал.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-026045"
     },
     {
       "asset": "EX010",
@@ -25691,7 +25730,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-05",
       "system": "LV070.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт шаровых опор",
+      "descr": "Износ втулок рессор",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -37776,19 +37815,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK035",
-      "defect": "DD-00017101",
-      "raised": "2026-11-18",
-      "system": "TK035.OC.HE (Heating / Отопление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена радиатора отопителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025935"
-    },
-    {
       "asset": "CR008",
       "defect": "DD-00017072",
       "raised": "2026-11-18",
@@ -37839,6 +37865,19 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-022867"
+    },
+    {
+      "asset": "TK035",
+      "defect": "DD-00017101",
+      "raised": "2026-11-18",
+      "system": "TK035.OC.HE (Heating / Отопление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена радиатора отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025935"
     },
     {
       "asset": "EX009",
@@ -49178,19 +49217,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK097",
-      "defect": "DD-00016162",
-      "raised": "2026-11-02",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена прокладки (кольца) на трубопроводе от интеркулера на ТКР",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025940"
-    },
-    {
-      "asset": "TK097",
       "defect": "DD-00016160",
       "raised": "2026-11-02",
       "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
@@ -49214,6 +49240,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025938"
+    },
+    {
+      "asset": "TK097",
+      "defect": "DD-00016162",
+      "raised": "2026-11-02",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена прокладки (кольца) на трубопроводе от интеркулера на ТКР",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025940"
     },
     {
       "asset": "TK097",
@@ -54390,19 +54429,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX016",
-      "defect": "DD-00015494",
-      "raised": "2026-10-23",
-      "system": "EX016.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "замена РВД ковшевого цилиндра",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025969"
-    },
-    {
       "asset": "EX004",
       "defect": "DD-00015491",
       "raised": "2026-10-23",
@@ -54414,6 +54440,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025247"
+    },
+    {
+      "asset": "EX016",
+      "defect": "DD-00015494",
+      "raised": "2026-10-23",
+      "system": "EX016.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "замена РВД ковшевого цилиндра",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025969"
     },
     {
       "asset": "TK030",
@@ -57134,11 +57173,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK126",
-      "defect": "DD-00013945",
+      "defect": "DD-00013936",
       "raised": "2026-10-03",
-      "system": "TK126.DRS.TRA (Transmission / Трансмиссия)",
+      "system": "TK126.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла из коробки передач",
+      "descr": "Течь масла из под ГБЦ 1-го цилиндра ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
@@ -57147,11 +57186,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK126",
-      "defect": "DD-00013936",
+      "defect": "DD-00013945",
       "raised": "2026-10-03",
-      "system": "TK126.DRS.ENG (Engine / Двигатель)",
+      "system": "TK126.DRS.TRA (Transmission / Трансмиссия)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла из под ГБЦ 1-го цилиндра ДВС",
+      "descr": "Течь масла из коробки передач",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
