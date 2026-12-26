@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T02:42:56+00:00",
+  "generated": "2026-12-26T02:57:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7239,6 +7239,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026089"
     },
     {
+      "asset": "EX023",
+      "defect": "DD-00019482",
+      "raised": "2026-12-26",
+      "system": "EX023.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Потеря пальца коронки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026081"
+    },
+    {
       "asset": "TK119",
       "defect": "DD-00019485",
       "raised": "2026-12-26",
@@ -7276,19 +7289,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026082"
-    },
-    {
-      "asset": "EX023",
-      "defect": "DD-00019482",
-      "raised": "2026-12-26",
-      "system": "EX023 CLG970E LIUGONG",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Потеря пальца коронки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026081"
     },
     {
       "asset": "GR012",
@@ -7629,6 +7629,45 @@ window.CM_WO_DATA = {
       "wo": "WO-026034"
     },
     {
+      "asset": "EX006",
+      "defect": "DD-00019416",
+      "raised": "2026-12-25",
+      "system": "EX006.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Палец гусеничной ленты вышел с посадочного места",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026023"
+    },
+    {
+      "asset": "TK047",
+      "defect": "DD-00019456",
+      "raised": "2026-12-25",
+      "system": "TK047.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Отогрев/запуск ДВС, диагностика утечки масла ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026057"
+    },
+    {
+      "asset": "CD006",
+      "defect": "DD-00019454",
+      "raised": "2026-12-25",
+      "system": "CD006.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт скребка вальца",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026053"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -7876,19 +7915,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026056"
     },
     {
-      "asset": "TK047",
-      "defect": "DD-00019456",
-      "raised": "2026-12-25",
-      "system": "TK047.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Отогрев/запуск ДВС, диагностика утечки масла ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026057"
-    },
-    {
       "asset": "CR004",
       "defect": "DD-00019457",
       "raised": "2026-12-25",
@@ -7900,19 +7926,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026060"
-    },
-    {
-      "asset": "CD006",
-      "defect": "DD-00019454",
-      "raised": "2026-12-25",
-      "system": "CD006.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт скребка вальца",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026053"
     },
     {
       "asset": "LV161",
@@ -8069,19 +8082,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026031"
-    },
-    {
-      "asset": "EX006",
-      "defect": "DD-00019416",
-      "raised": "2026-12-25",
-      "system": "EX006.CH.TRK (Tracks / Гусеницы)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Палец гусеничной ленты вышел с посадочного места",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026023"
     },
     {
       "asset": "CN009",
@@ -8526,6 +8526,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025850"
     },
     {
+      "asset": "EX002",
+      "defect": "DD-00019400",
+      "raised": "2026-12-24",
+      "system": "EX002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка гидравлики с РВД ГЦ подъёма стрелы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-026011"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -8758,19 +8771,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-026012"
-    },
-    {
-      "asset": "EX002",
-      "defect": "DD-00019400",
-      "raised": "2026-12-24",
-      "system": "EX002.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка гидравлики с РВД ГЦ подъёма стрелы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-026011"
     },
     {
       "asset": "EX003",
@@ -109216,15 +109216,15 @@ window.CM_WO_DATA = {
         "UC"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-21",
       "planStartDt": "2026-12-21T07:00:00",
       "planEnd": "2026-12-22",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-22",
+      "actualStartDt": "2026-12-22T07:00:00",
+      "actualEnd": "2026-12-22"
     },
     {
       "equip": "EX007",
@@ -127659,15 +127659,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-26",
       "planStartDt": "2026-12-26T00:00:00",
       "planEnd": "2026-12-26",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-26",
+      "actualStartDt": "2026-12-26T00:00:00",
+      "actualEnd": "2026-12-26"
     },
     {
       "equip": "GE057",
