@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T16:47:49+00:00",
+  "generated": "2026-12-26T17:07:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7018,6 +7018,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026113"
     },
     {
+      "asset": "DR008",
+      "defect": "DD-00019533",
+      "raised": "2026-12-27",
+      "system": "DR008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Выброс масла",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026115"
+    },
+    {
+      "asset": "DR010",
+      "defect": "DD-00019532",
+      "raised": "2026-12-27",
+      "system": "DR010.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Выдавило кольцо, устранение утечки",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "HX038",
       "defect": "DD-00019527",
       "raised": "2026-12-27",
@@ -7627,6 +7653,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026069"
+    },
+    {
+      "asset": "TK084",
+      "defect": "DD-00019531",
+      "raised": "2026-12-26",
+      "system": "TK084.SS.SP (Steering Pump / Насос рулевого управления)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "ГУР утечка масла. Генератор замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026114"
     },
     {
       "asset": "EX010",
@@ -23843,9 +23882,9 @@ window.CM_WO_DATA = {
       "asset": "TK019",
       "defect": "DD-00018206",
       "raised": "2026-12-08",
-      "system": "TK019.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Диагностика КМУ",
+      "system": "TK019.AU.CS (Control System / Система управления)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Погнута поперечная рулевая тяга",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
