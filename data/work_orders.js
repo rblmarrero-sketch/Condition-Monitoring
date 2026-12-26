@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T17:37:43+00:00",
+  "generated": "2026-12-26T17:52:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7044,6 +7044,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026117"
     },
     {
+      "asset": "CD004",
+      "defect": "DD-00019539",
+      "raised": "2026-12-27",
+      "system": "CD004.DRS.PD (Pump Drive / Привод насоса)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Греются подшипники вибратора вальца",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "DZ011",
       "defect": "DD-00019534",
       "raised": "2026-12-27",
@@ -7070,16 +7083,16 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX007",
-      "defect": "DD-00019538",
+      "asset": "EX006",
+      "defect": "DD-00019540",
       "raised": "2026-12-27",
-      "system": "EX007.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Коронка утеря. Сварочные работы",
+      "system": "EX006.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.05 Misalignment / incorrect adjustment / Несоосность / неправильная регулировка",
+      "descr": "Подклинивает левая педаль хода",
       "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
@@ -7094,6 +7107,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "EX007",
+      "defect": "DD-00019538",
+      "raised": "2026-12-27",
+      "system": "EX007.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Нож планировочного ковша излом",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026118"
     },
     {
       "asset": "EX016",
@@ -7434,6 +7460,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026108"
     },
     {
+      "asset": "TK017",
+      "defect": "DD-00019517",
+      "raised": "2026-12-26",
+      "system": "TK017.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Перегорел плафон в салоне",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026100"
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00019541",
+      "raised": "2026-12-26",
+      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД утечка через уплотнительное кольцо",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026119"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -7757,19 +7809,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026102"
-    },
-    {
-      "asset": "TK017",
-      "defect": "DD-00019517",
-      "raised": "2026-12-26",
-      "system": "TK017.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Перегорел плафон в салоне",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026100"
     },
     {
       "asset": "BS011",
