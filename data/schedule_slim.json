@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T23:37:55+00:00",
+  "generated": "2026-12-26T23:52:51+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -635,7 +635,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2027-01-10",
+        "plan": "2027-01-07",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -646,7 +646,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2027-01-07",
+        "plan": "2027-01-05",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -667,7 +667,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2027-01-09",
+        "plan": "2027-01-08",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -687,7 +687,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2027-01-08",
+        "plan": "2027-01-07",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -788,7 +788,7 @@
           "INSP",
           "MP"
         ],
-        "plan": "2027-01-06",
+        "plan": "2027-01-04",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -823,7 +823,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2027-01-08",
+        "plan": "2027-01-06",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -856,7 +856,7 @@
           "MP",
           "TB"
         ],
-        "plan": "2027-01-09",
+        "plan": "2027-01-12",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -877,7 +877,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2027-01-07",
+        "plan": "2027-01-06",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1259,6 +1259,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-025859",
+      "equip": "TK125",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-12",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
+      "plan": "2027-01-12",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-025687",
       "equip": "TK146",
       "cls": "HT",
@@ -1322,24 +1340,6 @@
       "raised": "2027-01-10",
       "type": "1000 Hours service Planned",
       "hours": 1000,
-      "plan": "2027-01-10",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-025864",
-      "equip": "TK109",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-10",
-      "type": "250 Hours service Planned",
-      "hours": 250,
       "plan": "2027-01-10",
       "status": "Elimination scheduled",
       "request": "",
@@ -1439,42 +1439,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-025862",
-      "equip": "TK111",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-09",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2027-01-09",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-025859",
-      "equip": "TK125",
-      "cls": "AT",
-      "comp": "",
-      "desc": "General Inspection / Magnetic Plug / Dump Body Liner",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-09",
-      "type": "2000 Hours service Planned",
-      "hours": 2000,
-      "plan": "2027-01-09",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-025713",
       "equip": "TK154",
       "cls": "HT",
@@ -1565,26 +1529,8 @@
       "completed": ""
     },
     {
-      "wo": "WO-025861",
-      "equip": "TK112",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-08",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2027-01-08",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-025891",
-      "equip": "TK122",
+      "wo": "WO-025862",
+      "equip": "TK111",
       "cls": "AT",
       "comp": "",
       "desc": "Magnetic Plug",
@@ -1727,8 +1673,8 @@
       "completed": ""
     },
     {
-      "wo": "WO-025863",
-      "equip": "TK110",
+      "wo": "WO-025864",
+      "equip": "TK109",
       "cls": "AT",
       "comp": "",
       "desc": "Magnetic Plug",
@@ -1745,8 +1691,8 @@
       "completed": ""
     },
     {
-      "wo": "WO-025858",
-      "equip": "TK126",
+      "wo": "WO-025861",
+      "equip": "TK112",
       "cls": "AT",
       "comp": "",
       "desc": "Magnetic Plug",
@@ -1817,15 +1763,33 @@
       "completed": ""
     },
     {
-      "wo": "WO-025873",
-      "equip": "TK120",
+      "wo": "WO-025891",
+      "equip": "TK122",
       "cls": "AT",
       "comp": "",
-      "desc": "General Inspection / Magnetic Plug",
+      "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
       "raised": "2027-01-06",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-06",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025858",
+      "equip": "TK126",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-06",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2027-01-06",
       "status": "Elimination scheduled",
       "request": "",
@@ -1898,6 +1862,24 @@
       "raised": "2027-01-05",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2027-01-05",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025863",
+      "equip": "TK110",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-05",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2027-01-05",
       "status": "Elimination scheduled",
       "request": "",
@@ -2024,6 +2006,24 @@
       "raised": "2027-01-04",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2027-01-04",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025873",
+      "equip": "TK120",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-04",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
       "plan": "2027-01-04",
       "status": "Elimination scheduled",
       "request": "",
@@ -10718,7 +10718,7 @@
       "raised": "2026-10-04",
       "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "hours": null,
-      "plan": "2027-01-06",
+      "plan": "2027-01-04",
       "status": "Elimination scheduled",
       "request": "DD-00014031",
       "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
@@ -11727,14 +11727,6 @@
       "x": "Утечка топлива замена фильтра"
     },
     {
-      "d": "DD-00019557",
-      "u": "HX031",
-      "s": "HX031.AU.CS (Control System / Система управления)",
-      "p": "P2",
-      "r": "2026-12-27",
-      "x": "Неисправный термостат в цепи запуска горелки"
-    },
-    {
       "d": "DD-00019549",
       "u": "DZ001",
       "s": "DZ001.OC.HE (Heating / Отопление)",
@@ -11749,6 +11741,22 @@
       "p": "P2",
       "r": "2026-12-27",
       "x": "Выдавило кольцо, устранение утечки"
+    },
+    {
+      "d": "DD-00019558",
+      "u": "GR008",
+      "s": "GR008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2026-12-27",
+      "x": "Многочисленые утечки РВД рабочего оборудования"
+    },
+    {
+      "d": "DD-00019557",
+      "u": "HX031",
+      "s": "HX031.AU.CS (Control System / Система управления)",
+      "p": "P2",
+      "r": "2026-12-27",
+      "x": "Неисправный термостат в цепи запуска горелки"
     },
     {
       "d": "DD-00019555",
@@ -31135,14 +31143,6 @@
       "x": "Греются подшипники вибратора вальца"
     },
     {
-      "d": "DD-00019556",
-      "u": "CR003",
-      "s": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
-      "p": "P4",
-      "r": "2026-12-27",
-      "x": "Замена поддерживающих роликов"
-    },
-    {
       "d": "DD-00019534",
       "u": "DZ011",
       "s": "DZ011.CH.UC (Undercarriage / Ходовая часть)",
@@ -31173,6 +31173,14 @@
       "p": "P4",
       "r": "2026-12-27",
       "x": "Нет зарядки."
+    },
+    {
+      "d": "DD-00019556",
+      "u": "CR003",
+      "s": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
+      "p": "P4",
+      "r": "2026-12-27",
+      "x": "Замена поддерживающих роликов"
     },
     {
       "d": "DD-00019505",
@@ -34380,7 +34388,7 @@
       "s": "LV086.DRS.ENG (Engine / Двигатель)",
       "p": "P4",
       "r": "2026-12-09",
-      "x": "Утечка масла с теплообменника."
+      "x": "Утечка масла с радиатора охлождения масла ДВС"
     },
     {
       "d": "DD-00018288",
@@ -35567,6 +35575,14 @@
       "x": "Утечка с РВД ГЦ ковша"
     },
     {
+      "d": "DD-00017868",
+      "u": "CN015",
+      "s": "CN015.ELS.AS (Alarm System / Система сигнализации)",
+      "p": "P4",
+      "r": "2026-12-02",
+      "x": "Неисправность поворотников."
+    },
+    {
       "d": "DD-00017867",
       "u": "DZ018",
       "s": "DZ018.HS.CYL (Cylinders / Гидроцилиндры)",
@@ -35645,14 +35661,6 @@
       "p": "P4",
       "r": "2026-12-02",
       "x": "Лом колесных шпилек."
-    },
-    {
-      "d": "DD-00017868",
-      "u": "CN015",
-      "s": "CN015.ELS.AS (Alarm System / Система сигнализации)",
-      "p": "P4",
-      "r": "2026-12-02",
-      "x": "Неисправность поворотников."
     },
     {
       "d": "DD-00017863",
@@ -36095,6 +36103,22 @@
       "x": "Регулировка рулевых тяг"
     },
     {
+      "d": "DD-00017722",
+      "u": "CN015",
+      "s": "CN015.CH.UC (Undercarriage / Ходовая часть)",
+      "p": "P4",
+      "r": "2026-11-29",
+      "x": "лом листа рессоры."
+    },
+    {
+      "d": "DD-00017723",
+      "u": "CN015",
+      "s": "CN015.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P4",
+      "r": "2026-11-29",
+      "x": "Устранение утечки с гидросистемы"
+    },
+    {
       "d": "DD-00017713",
       "u": "TK035",
       "s": "TK035.DRS.ENG (Engine / Двигатель)",
@@ -36117,22 +36141,6 @@
       "p": "P4",
       "r": "2026-11-29",
       "x": "Течи опорных катков"
-    },
-    {
-      "d": "DD-00017722",
-      "u": "CN015",
-      "s": "CN015.CH.UC (Undercarriage / Ходовая часть)",
-      "p": "P4",
-      "r": "2026-11-29",
-      "x": "лом листа рессоры."
-    },
-    {
-      "d": "DD-00017723",
-      "u": "CN015",
-      "s": "CN015.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P4",
-      "r": "2026-11-29",
-      "x": "Устранение утечки с гидросистемы"
     },
     {
       "d": "DD-00017720",
@@ -37591,6 +37599,14 @@
       "x": "Выхлопные газы тянет в кабину"
     },
     {
+      "d": "DD-00017137",
+      "u": "CD005",
+      "s": "CD005.DRS.AXL (Axles / Мосты)",
+      "p": "P4",
+      "r": "2026-11-19",
+      "x": "Замена подшипников"
+    },
+    {
       "d": "DD-00017160",
       "u": "LV092",
       "s": "LV092.CH.SU (Suspension / Подвеска)",
@@ -37725,14 +37741,6 @@
       "p": "P4",
       "r": "2026-11-19",
       "x": "Утечка выхлопных газов"
-    },
-    {
-      "d": "DD-00017137",
-      "u": "CD005",
-      "s": "CD005.DRS.AXL (Axles / Мосты)",
-      "p": "P4",
-      "r": "2026-11-19",
-      "x": "Замена подшипников"
     },
     {
       "d": "DD-00017069",

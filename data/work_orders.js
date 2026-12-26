@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T23:37:55+00:00",
+  "generated": "2026-12-26T23:52:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -3926,7 +3926,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-04",
       "detected": "2026-10-04",
-      "planStart": "2027-01-06",
+      "planStart": "2027-01-04",
       "closed": null,
       "asset": "TK120",
       "defect": "DD-00014031",
@@ -3944,7 +3944,7 @@ window.CM_WO_DATA = {
       "regBy": "Таганов Слам Джумамуратович",
       "raisedBy": "ГДК Баимская",
       "woNumber": "WO-025684",
-      "maintType": "Mining Unplanned",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -7070,19 +7070,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "HX031",
-      "defect": "DD-00019557",
-      "raised": "2026-12-27",
-      "system": "HX031.AU.CS (Control System / Система управления)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Неисправный термостат в цепи запуска горелки",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": null
-    },
-    {
       "asset": "CD004",
       "defect": "DD-00019539",
       "raised": "2026-12-27",
@@ -7093,19 +7080,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00019556",
-      "raised": "2026-12-27",
-      "system": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена поддерживающих роликов",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
       "wo": null
     },
     {
@@ -7185,6 +7159,45 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "GR008",
+      "defect": "DD-00019558",
+      "raised": "2026-12-27",
+      "system": "GR008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Многочисленые утечки РВД рабочего оборудования",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026135"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00019556",
+      "raised": "2026-12-27",
+      "system": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена поддерживающих роликов",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026134"
+    },
+    {
+      "asset": "HX031",
+      "defect": "DD-00019557",
+      "raised": "2026-12-27",
+      "system": "HX031.AU.CS (Control System / Система управления)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Неисправный термостат в цепи запуска горелки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-026133"
     },
     {
       "asset": "BS006",
@@ -23182,7 +23195,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-09",
       "system": "LV086.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с теплообменника.",
+      "descr": "Утечка масла с радиатора охлождения масла ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Viktor Nizhebovskiy",
@@ -28481,6 +28494,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024368"
     },
     {
+      "asset": "CN015",
+      "defect": "DD-00017868",
+      "raised": "2026-12-02",
+      "system": "CN015.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": "Неисправность поворотников.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023874"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00017867",
       "raised": "2026-12-02",
@@ -28609,19 +28635,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-024474"
-    },
-    {
-      "asset": "CN015",
-      "defect": "DD-00017868",
-      "raised": "2026-12-02",
-      "system": "CN015.ELS.AS (Alarm System / Система сигнализации)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": "Неисправность поворотников.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023874"
     },
     {
       "asset": "CR008",
@@ -30600,6 +30613,32 @@ window.CM_WO_DATA = {
       "wo": "WO-024294"
     },
     {
+      "asset": "CN015",
+      "defect": "DD-00017722",
+      "raised": "2026-11-29",
+      "system": "CN015.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "лом листа рессоры.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-023876"
+    },
+    {
+      "asset": "CN015",
+      "defect": "DD-00017723",
+      "raised": "2026-11-29",
+      "system": "CN015.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки с гидросистемы",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-023875"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -30650,32 +30689,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
-    },
-    {
-      "asset": "CN015",
-      "defect": "DD-00017722",
-      "raised": "2026-11-29",
-      "system": "CN015.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "лом листа рессоры.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-023876"
-    },
-    {
-      "asset": "CN015",
-      "defect": "DD-00017723",
-      "raised": "2026-11-29",
-      "system": "CN015.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечки с гидросистемы",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-023875"
     },
     {
       "asset": "GE053",
@@ -37425,6 +37438,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023431"
     },
     {
+      "asset": "CD005",
+      "defect": "DD-00017137",
+      "raised": "2026-11-19",
+      "system": "CD005.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена подшипников",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022933"
+    },
+    {
       "asset": "LV092",
       "defect": "DD-00017160",
       "raised": "2026-11-19",
@@ -37644,19 +37670,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-023132"
-    },
-    {
-      "asset": "CD005",
-      "defect": "DD-00017137",
-      "raised": "2026-11-19",
-      "system": "CD005.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена подшипников",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022933"
     },
     {
       "asset": "TK155",
@@ -176085,9 +176098,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-10",
-      "planStartDt": "2027-01-10T09:00:00",
-      "planEnd": "2027-01-10",
+      "planStart": "2027-01-07",
+      "planStartDt": "2027-01-07T09:00:00",
+      "planEnd": "2027-01-07",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -177391,9 +177404,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-07",
-      "planStartDt": "2027-01-07T00:00:00",
-      "planEnd": "2027-01-07",
+      "planStart": "2027-01-05",
+      "planStartDt": "2027-01-05T00:00:00",
+      "planEnd": "2027-01-05",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -177668,9 +177681,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-09",
-      "planStartDt": "2027-01-09T09:00:00",
-      "planEnd": "2027-01-09",
+      "planStart": "2027-01-08",
+      "planStartDt": "2027-01-08T09:00:00",
+      "planEnd": "2027-01-08",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -178908,9 +178921,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-08",
-      "planStartDt": "2027-01-08T09:00:00",
-      "planEnd": "2027-01-08",
+      "planStart": "2027-01-07",
+      "planStartDt": "2027-01-07T09:00:00",
+      "planEnd": "2027-01-07",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -188362,9 +188375,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-06",
-      "planStartDt": "2027-01-06T00:00:00",
-      "planEnd": "2027-01-06",
+      "planStart": "2027-01-04",
+      "planStartDt": "2027-01-04T00:00:00",
+      "planEnd": "2027-01-04",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -190736,9 +190749,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-08",
-      "planStartDt": "2027-01-08T09:00:00",
-      "planEnd": "2027-01-08",
+      "planStart": "2027-01-06",
+      "planStartDt": "2027-01-06T09:00:00",
+      "planEnd": "2027-01-06",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -194565,9 +194578,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-09",
-      "planStartDt": "2027-01-09T00:00:00",
-      "planEnd": "2027-01-09",
+      "planStart": "2027-01-12",
+      "planStartDt": "2027-01-12T00:00:00",
+      "planEnd": "2027-01-12",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -195826,9 +195839,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-07",
-      "planStartDt": "2027-01-07T09:00:00",
-      "planEnd": "2027-01-07",
+      "planStart": "2027-01-06",
+      "planStartDt": "2027-01-06T09:00:00",
+      "planEnd": "2027-01-06",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
