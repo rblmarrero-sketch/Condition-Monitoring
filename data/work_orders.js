@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T10:07:43+00:00",
+  "generated": "2026-12-26T10:22:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7304,19 +7304,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK017",
-      "defect": "DD-00019517",
-      "raised": "2026-12-26",
-      "system": "TK017.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Перегорел плафон в салоне",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
       "asset": "TK003",
       "defect": "DD-00019481",
       "raised": "2026-12-26",
@@ -7497,6 +7484,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026069"
+    },
+    {
+      "asset": "TK017",
+      "defect": "DD-00019517",
+      "raised": "2026-12-26",
+      "system": "TK017.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Перегорел плафон в салоне",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026100"
     },
     {
       "asset": "BS011",
