@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-26T19:32:53+00:00",
+  "generated": "2026-12-26T20:02:35+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7538,6 +7538,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026084"
     },
     {
+      "asset": "EX023",
+      "defect": "DD-00019482",
+      "raised": "2026-12-26",
+      "system": "EX023.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Потеря пальца коронки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026081"
+    },
+    {
       "asset": "TK120",
       "defect": "DD-00019502",
       "raised": "2026-12-26",
@@ -7783,19 +7796,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-026085"
-    },
-    {
-      "asset": "EX023",
-      "defect": "DD-00019482",
-      "raised": "2026-12-26",
-      "system": "EX023.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Потеря пальца коронки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026081"
     },
     {
       "asset": "EX005",
