@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T08:07:41+00:00",
+  "generated": "2026-12-27T08:22:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -43393,19 +43393,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK037",
-      "defect": "DD-00016699",
-      "raised": "2026-11-11",
-      "system": "TK037.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь заднего сальника среднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025287"
-    },
-    {
-      "asset": "TK037",
       "defect": "DD-00016700",
       "raised": "2026-11-11",
       "system": "TK037.DRS.ENG (Engine / Двигатель)",
@@ -43416,6 +43403,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025289"
+    },
+    {
+      "asset": "TK037",
+      "defect": "DD-00016699",
+      "raised": "2026-11-11",
+      "system": "TK037.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь заднего сальника среднего моста",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025287"
     },
     {
       "asset": "TK061",
