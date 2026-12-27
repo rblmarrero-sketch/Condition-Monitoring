@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T21:40:24+00:00",
+  "generated": "2026-12-27T21:52:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7069,6 +7069,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026169"
     },
     {
+      "asset": "TK075",
+      "defect": "DD-00019601",
+      "raised": "2026-12-28",
+      "system": "TK075.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена мотора отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026185"
+    },
+    {
       "asset": "DZ009",
       "defect": "DD-00019522",
       "raised": "2026-12-27",
@@ -9019,6 +9032,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026032"
     },
     {
+      "asset": "EX023",
+      "defect": "DD-00019440",
+      "raised": "2026-12-25",
+      "system": "EX023.DRS.FS Fuel System / Топливная система",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "обледенение топливных магистралей. Нарушена проходимость топливного контура, снижена подача топлива. Следствие — потеря мощности ДВС.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026042"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -9029,19 +9055,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "EX023",
-      "defect": "DD-00019440",
-      "raised": "2026-12-25",
-      "system": "EX023.DRS.FS Fuel System / Топливная система",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "обледенение топливных магистралей. Нарушена проходимость топливного контура, снижена подача топлива. Следствие — потеря мощности ДВС.",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -16143,19 +16156,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GR005",
-      "defect": "DD-00018875",
-      "raised": "2026-12-18",
-      "system": "GR005.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Требуется замена редуктора 222-18-02000 ETR WR2027",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": null
-    },
-    {
       "asset": "TK098",
       "defect": "DD-00018887",
       "raised": "2026-12-18",
@@ -16258,6 +16258,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025350"
+    },
+    {
+      "asset": "GR005",
+      "defect": "DD-00018875",
+      "raised": "2026-12-18",
+      "system": "GR005.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Требуется замена редуктора 222-18-02000 ETR WR2027",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-026186"
     },
     {
       "asset": "CR004",
@@ -21181,7 +21194,7 @@ window.CM_WO_DATA = {
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Ошибки КПП/Отказ переключения скоростей",
       "status": "Registered",
-      "priority": "P2 Urgent",
+      "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -27375,6 +27388,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK147",
+      "defect": "DD-00018008",
+      "raised": "2026-12-04",
+      "system": "TK147.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Ошибка КПП /Блокируется передачи",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024081"
+    },
+    {
       "asset": "GR012",
       "defect": "DD-00017978",
       "raised": "2026-12-04",
@@ -27438,19 +27464,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024978"
-    },
-    {
-      "asset": "TK147",
-      "defect": "DD-00018008",
-      "raised": "2026-12-04",
-      "system": "TK147.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Ошибка КПП /Блокируется передачи",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024081"
     },
     {
       "asset": "CO009",
