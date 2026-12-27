@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T16:17:39+00:00",
+  "generated": "2026-12-27T16:32:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6940,6 +6940,45 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "DZ008",
+      "defect": "DD-00019590",
+      "raised": "2026-12-28",
+      "system": "DZ008.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Износ коронки рыхлителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026173"
+    },
+    {
+      "asset": "DR007",
+      "defect": "DD-00019588",
+      "raised": "2026-12-28",
+      "system": "DR007.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Заломы болтов рабочего стола (сварочные работы)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026171"
+    },
+    {
+      "asset": "GE031",
+      "defect": "DD-00019591",
+      "raised": "2026-12-28",
+      "system": "GE031.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Отогрев. Запуск. ДВС замена масла",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026175"
+    },
+    {
       "asset": "LV159",
       "defect": "DD-00019589",
       "raised": "2026-12-28",
@@ -6951,19 +6990,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026172"
-    },
-    {
-      "asset": "DR007",
-      "defect": "DD-00019588",
-      "raised": "2026-12-28",
-      "system": "DR007.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Заломы болтов (сварочные работы)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026171"
     },
     {
       "asset": "TK117",
@@ -7551,6 +7577,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026132"
     },
     {
+      "asset": "TK060",
+      "defect": "DD-00019585",
+      "raised": "2026-12-27",
+      "system": "TK060.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Утечка воздуха с шлангов рабочих тормозов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-026168"
+    },
+    {
       "asset": "HX054",
       "defect": "DD-00019554",
       "raised": "2026-12-27",
@@ -7575,19 +7614,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026130"
-    },
-    {
-      "asset": "TK060",
-      "defect": "DD-00019585",
-      "raised": "2026-12-27",
-      "system": "TK060.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Утечка воздуха с шлангов рабочих тормозов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-026168"
     },
     {
       "asset": "WC1001",
@@ -8344,19 +8370,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX010",
-      "defect": "DD-00019516",
-      "raised": "2026-12-26",
-      "system": "EX010.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ адапреров, вылетают пальцы коронок",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
       "asset": "EX006",
       "defect": "DD-00019508",
       "raised": "2026-12-26",
@@ -8446,6 +8459,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026114"
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00019516",
+      "raised": "2026-12-26",
+      "system": "EX010.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ адапреров, вылетают пальцы коронок",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026174"
     },
     {
       "asset": "TK153",
