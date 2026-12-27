@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T02:12:54+00:00",
+  "generated": "2026-12-27T02:32:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -358,7 +358,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 618,
+  "duplicateRowsCollapsed": 621,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -7044,6 +7044,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026117"
     },
     {
+      "asset": "EX007",
+      "defect": "DD-00019538",
+      "raised": "2026-12-27",
+      "system": "EX007.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Нож планировочного ковша излом",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026118"
+    },
+    {
       "asset": "EX016",
       "defect": "DD-00019536",
       "raised": "2026-12-27",
@@ -7367,19 +7380,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026121"
-    },
-    {
-      "asset": "EX007",
-      "defect": "DD-00019538",
-      "raised": "2026-12-27",
-      "system": "EX007.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Нож планировочного ковша излом",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026118"
     },
     {
       "asset": "HX038",
@@ -168453,6 +168453,29 @@ window.CM_WO_DATA = {
     {
       "equip": "TK104",
       "cls": "AT",
+      "woNumber": null,
+      "maintType": "4000 Hours service Planned",
+      "hours": 4000,
+      "cmLabel": "General Inspection / Magnetic Plug / Dump Body Liner",
+      "cmTypes": [
+        "INSP",
+        "MP",
+        "TB"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": null,
+      "cmmsStatus": null,
+      "open": true,
+      "planStart": null,
+      "planStartDt": null,
+      "planEnd": null,
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK104",
+      "cls": "AT",
       "woNumber": "GD-001881",
       "maintType": "500 Hours service Planned",
       "hours": 500,
@@ -199460,9 +199483,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-12",
-      "planStartDt": "2027-01-12T09:00:00",
-      "planEnd": "2027-01-12",
+      "planStart": "2027-01-16",
+      "planStartDt": "2027-01-16T09:00:00",
+      "planEnd": "2027-01-16",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -200370,9 +200393,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-13",
-      "planStartDt": "2027-01-13T05:00:00",
-      "planEnd": "2027-01-13",
+      "planStart": "2027-01-14",
+      "planStartDt": "2027-01-14T00:00:00",
+      "planEnd": "2027-01-14",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

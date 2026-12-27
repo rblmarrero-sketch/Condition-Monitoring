@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T02:12:54+00:00",
+  "generated": "2026-12-27T02:32:46+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -909,7 +909,7 @@
         "types": [
           "MP"
         ],
-        "plan": "2027-01-12",
+        "plan": "2027-01-16",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -941,7 +941,7 @@
           "LUBE",
           "MP"
         ],
-        "plan": "2027-01-13",
+        "plan": "2027-01-14",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1241,6 +1241,42 @@
       "completed": ""
     },
     {
+      "wo": "WO-025687",
+      "equip": "TK146",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-16",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-16",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025688",
+      "equip": "TK148",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Lubrication / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-14",
+      "type": "1500 Hours service Planned",
+      "hours": 1500,
+      "plan": "2027-01-14",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-025872",
       "equip": "EX021",
       "cls": "EXC",
@@ -1259,24 +1295,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-025688",
-      "equip": "TK148",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Lubrication / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-13",
-      "type": "1500 Hours service Planned",
-      "hours": 1500,
-      "plan": "2027-01-13",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-025859",
       "equip": "TK125",
       "cls": "AT",
@@ -1286,24 +1304,6 @@
       "raised": "2027-01-12",
       "type": "2000 Hours service Planned",
       "hours": 2000,
-      "plan": "2027-01-12",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-025687",
-      "equip": "TK146",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-12",
-      "type": "250 Hours service Planned",
-      "hours": 250,
       "plan": "2027-01-12",
       "status": "Elimination scheduled",
       "request": "",
@@ -11567,6 +11567,14 @@
       "x": "Замена РВД подъема кузова, утечка выхлопных газов"
     },
     {
+      "d": "DD-00019538",
+      "u": "EX007",
+      "s": "EX007.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-27",
+      "x": "Нож планировочного ковша излом"
+    },
+    {
       "d": "DD-00019536",
       "u": "EX016",
       "s": "EX016.CH.BUC (Bucket / Ковш)",
@@ -11717,14 +11725,6 @@
       "p": "P2",
       "r": "2026-12-27",
       "x": "Стойка передняя излом, замена"
-    },
-    {
-      "d": "DD-00019538",
-      "u": "EX007",
-      "s": "EX007.CH.BUC (Bucket / Ковш)",
-      "p": "P2",
-      "r": "2026-12-27",
-      "x": "Нож планировочного ковша излом"
     },
     {
       "d": "DD-00019527",
