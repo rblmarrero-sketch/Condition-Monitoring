@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T15:17:40+00:00",
+  "generated": "2026-12-27T15:32:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6940,6 +6940,32 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "LV159",
+      "defect": "DD-00019589",
+      "raised": "2026-12-28",
+      "system": "LV159.ELS.RPS (Radio Power System / Система питания радиосвязи)",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Рация установка",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026172"
+    },
+    {
+      "asset": "DR007",
+      "defect": "DD-00019588",
+      "raised": "2026-12-28",
+      "system": "DR007.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Заломы болтов (сварочные работы)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026171"
+    },
+    {
       "asset": "TK117",
       "defect": "DD-00019586",
       "raised": "2026-12-28",
@@ -7219,7 +7245,7 @@ window.CM_WO_DATA = {
       "system": "EX003.CH.BUC (Bucket / Ковш)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Коронка излом",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
@@ -7250,6 +7276,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026153"
+    },
+    {
+      "asset": "LV018",
+      "defect": "DD-00019572",
+      "raised": "2026-12-27",
+      "system": "LV018.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "подсос воздуха замена фильтра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-026157"
     },
     {
       "asset": "LV090",
@@ -7432,19 +7471,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026159"
-    },
-    {
-      "asset": "LV018",
-      "defect": "DD-00019572",
-      "raised": "2026-12-27",
-      "system": "LV018.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "подсос воздуха замена фильтра",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-026157"
     },
     {
       "asset": "DZ005",
@@ -13531,19 +13557,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026000"
     },
     {
-      "asset": "EX005",
-      "defect": "DD-00019171",
-      "raised": "2026-12-21",
-      "system": "EX005.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт опорных катков.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-025992"
-    },
-    {
       "asset": "TK157",
       "defect": "DD-00019056",
       "raised": "2026-12-21",
@@ -13672,6 +13685,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025598"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00019171",
+      "raised": "2026-12-21",
+      "system": "EX005.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт опорных катков.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025992"
     },
     {
       "asset": "TK113",
