@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T07:17:00+00:00",
+  "generated": "2026-12-27T07:32:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -8019,6 +8019,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026097"
     },
     {
+      "asset": "EX004",
+      "defect": "DD-00019577",
+      "raised": "2026-12-26",
+      "system": "EX004.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Поворотный редуктор доливка масла. РВД по стреле утечка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026161"
+    },
+    {
+      "asset": "TK084",
+      "defect": "DD-00019578",
+      "raised": "2026-12-26",
+      "system": "TK084.ELS.BAT (Batteries / Аккумуляторные батареи)",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "АКБ замена. Топливная система завоздушивание, прокачка. Компьтерная диагностика ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026162"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -8185,19 +8211,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "EX004",
-      "defect": "DD-00019577",
-      "raised": "2026-12-26",
-      "system": "EX004.DRS.SW (Swing Drive / Привод поворота)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Поворотный редуктор доливка масла. РВД по стреле утечка",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
