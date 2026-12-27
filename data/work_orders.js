@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T22:37:52+00:00",
+  "generated": "2026-12-27T22:52:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -15324,6 +15324,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK127",
+      "defect": "DD-00018943",
+      "raised": "2026-12-19",
+      "system": "TK127.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "При осмотре системы охлаждения выявлена разгерметизация радиатора ДВС. Наблюдается активная утечка антифриза",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00018960",
       "raised": "2026-12-19",
@@ -15400,19 +15413,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
-    },
-    {
-      "asset": "TK127",
-      "defect": "DD-00018943",
-      "raised": "2026-12-19",
-      "system": "TK127.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "При осмотре системы охлаждения выявлена разгерметизация радиатора ДВС. Наблюдается активная утечка антифриза",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025403"
     },
     {
       "asset": "CN013",
@@ -20336,7 +20336,7 @@ window.CM_WO_DATA = {
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка антифриза/Требуется замена радиатора охлаждения ДВС",
       "status": "Registered",
-      "priority": "P2 Urgent",
+      "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -58620,11 +58620,11 @@ window.CM_WO_DATA = {
       "system": "TK116 HM400 KOMATSU",
       "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
       "descr": "Установка на оборудование демонтированных компонентов: Радиатор ТК116-ТК106; ТНВД ТК116-ТК107; Установка демпфера",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
-      "wo": null
+      "wo": "WO-016546"
     },
     {
       "asset": "TK172",
@@ -62241,19 +62241,6 @@ window.CM_WO_DATA = {
       "wo": "WO-011461"
     },
     {
-      "asset": "DR002",
-      "defect": "EB-00000051",
-      "raised": "2026-06-28",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Elimination scheduled",
-      "priority": "P5 shutdown",
-      "by": "maksim olshevskiy",
-      "regBy": "maksim olshevskiy",
-      "wo": "WO-011472"
-    },
-    {
       "asset": "EX013",
       "defect": "DD-00007878",
       "raised": "2026-06-28",
@@ -62265,6 +62252,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Kiselev",
       "regBy": "Киселев Алексей Александрович",
       "wo": "WO-011478"
+    },
+    {
+      "asset": "DR002",
+      "defect": "EB-00000051",
+      "raised": "2026-06-28",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Elimination scheduled",
+      "priority": "P5 shutdown",
+      "by": "maksim olshevskiy",
+      "regBy": "maksim olshevskiy",
+      "wo": "WO-011472"
     },
     {
       "asset": "TK088",
