@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T05:18:09+00:00",
+  "generated": "2026-12-27T05:33:37+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7135,6 +7135,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026158"
     },
     {
+      "asset": "LV055",
+      "defect": "DD-00019543",
+      "raised": "2026-12-27",
+      "system": "LV055.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Стойка передняя излом, замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026121"
+    },
+    {
+      "asset": "LV037",
+      "defect": "DD-00019544",
+      "raised": "2026-12-27",
+      "system": "LV037.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Стойка передняя излом, замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026122"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -7497,32 +7523,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026125"
-    },
-    {
-      "asset": "LV037",
-      "defect": "DD-00019544",
-      "raised": "2026-12-27",
-      "system": "LV037.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Стойка передняя излом, замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026122"
-    },
-    {
-      "asset": "LV055",
-      "defect": "DD-00019543",
-      "raised": "2026-12-27",
-      "system": "LV055.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Стойка передняя излом, замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026121"
     },
     {
       "asset": "HX038",
@@ -7967,6 +7967,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026089"
     },
     {
+      "asset": "TK004",
+      "defect": "DD-00019513",
+      "raised": "2026-12-26",
+      "system": "TK004.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Замена термостата",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026097"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -8238,19 +8251,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026102"
-    },
-    {
-      "asset": "TK004",
-      "defect": "DD-00019513",
-      "raised": "2026-12-26",
-      "system": "TK004.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Замена термостата",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026097"
     },
     {
       "asset": "LV021",
@@ -8721,6 +8721,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026033"
     },
     {
+      "asset": "TK088",
+      "defect": "DD-00019427",
+      "raised": "2026-12-25",
+      "system": "TK088.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечек",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026032"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -9005,19 +9018,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026039"
-    },
-    {
-      "asset": "TK088",
-      "defect": "DD-00019427",
-      "raised": "2026-12-25",
-      "system": "TK088.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Устранение утечек",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026032"
     },
     {
       "asset": "CN009",
@@ -12920,6 +12920,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025517"
     },
     {
+      "asset": "TK036",
+      "defect": "DD-00019261",
+      "raised": "2026-12-21",
+      "system": "TK036.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "ДВС демонтаж (антифриз в картере, утечка из под гильзы 5-го цилиндра, кавитация). ДВС замена на оборотный",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025698"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00019066",
       "raised": "2026-12-21",
@@ -13321,19 +13334,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
-    },
-    {
-      "asset": "TK036",
-      "defect": "DD-00019261",
-      "raised": "2026-12-21",
-      "system": "TK036.DRS.ENG (Engine / Двигатель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "ДВС демонтаж (антифриз в картере, утечка из под гильзы 5-го цилиндра, кавитация). ДВС замена на оборотный",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025698"
     },
     {
       "asset": "SR002",
@@ -17613,6 +17613,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025123"
     },
     {
+      "asset": "H06",
+      "defect": "DD-00018754",
+      "raised": "2026-12-16",
+      "system": "WORKSHOP EOC, HANGAR #6",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Изготовление противооткатных упоров для парка техника: КАМАЗ, HM400, УРАЛ (всего 20 пар)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-025117"
+    },
+    {
       "asset": "FL003",
       "defect": "DD-00018759",
       "raised": "2026-12-16",
@@ -17858,19 +17871,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025675"
-    },
-    {
-      "asset": "H06",
-      "defect": "DD-00018754",
-      "raised": "2026-12-16",
-      "system": "WORKSHOP EOC, HANGAR #6",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Изготовление противооткатных упоров для парка техника: КАМАЗ, HM400, УРАЛ (всего 20 пар)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-025117"
     },
     {
       "asset": "CR003",
@@ -20070,6 +20070,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024863"
     },
     {
+      "asset": "LD007",
+      "defect": "DD-00018588",
+      "raised": "2026-12-13",
+      "system": "LD007.WE.BUC (Bucket / Ковш)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Высокий износ подпятников и межзубьевой защиты",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024884"
+    },
+    {
       "asset": "CN009",
       "defect": "DD-00018541",
       "raised": "2026-12-13",
@@ -20237,19 +20250,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024902"
-    },
-    {
-      "asset": "LD007",
-      "defect": "DD-00018588",
-      "raised": "2026-12-13",
-      "system": "LD007.WE.BUC (Bucket / Ковш)",
-      "defectType": "2.06 Abrasive wear / Абразивный износ",
-      "descr": "Высокий износ подпятников и межзубьевой защиты",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024884"
     },
     {
       "asset": "TK033",
@@ -28689,6 +28689,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023874"
     },
     {
+      "asset": "GR005",
+      "defect": "DD-00017877",
+      "raised": "2026-12-02",
+      "system": "GR005.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт тандема (замена чулка)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023889"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00017867",
       "raised": "2026-12-02",
@@ -28791,19 +28804,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-023873"
-    },
-    {
-      "asset": "GR005",
-      "defect": "DD-00017877",
-      "raised": "2026-12-02",
-      "system": "GR005.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт тандема (замена чулка)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023889"
     },
     {
       "asset": "BS013",
@@ -34461,6 +34461,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024429"
     },
     {
+      "asset": "TK044",
+      "defect": "DD-00017408",
+      "raised": "2026-11-24",
+      "system": "TK044.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Выхлопные газы поступают в кабину",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024032"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017412",
       "raised": "2026-11-24",
@@ -34706,19 +34719,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-023229"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017408",
-      "raised": "2026-11-24",
-      "system": "TK044.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Выхлопные газы поступают в кабину",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024032"
     },
     {
       "asset": "LV016",
