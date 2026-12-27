@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T22:22:46+00:00",
+  "generated": "2026-12-27T22:37:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7420,6 +7420,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026128"
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00019549",
+      "raised": "2026-12-27",
+      "system": "DZ001.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Установка доп.отопителя салона",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026126"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -7495,19 +7508,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ001",
-      "defect": "DD-00019549",
-      "raised": "2026-12-27",
-      "system": "DZ001.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Установка доп.отопителя салона",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -8304,6 +8304,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026102"
     },
     {
+      "asset": "TK104",
+      "defect": "DD-00019507",
+      "raised": "2026-12-26",
+      "system": "TK104.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Низкое давление топлива/Потеря мощности",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026094"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -8418,19 +8431,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "TK104",
-      "defect": "DD-00019507",
-      "raised": "2026-12-26",
-      "system": "TK104.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Низкое давление топлива/Потеря мощности",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -8666,6 +8666,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026037"
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00019437",
+      "raised": "2026-12-25",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД на гидрозамок  стрелы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026038"
     },
     {
       "asset": "TK148",
@@ -9045,6 +9058,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026042"
     },
     {
+      "asset": "TK126",
+      "defect": "DD-00019436",
+      "raised": "2026-12-25",
+      "system": "TK126.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности ДВС/Требуется замена датчика надува воздуха",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026039"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -9279,19 +9305,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026045"
     },
     {
-      "asset": "EX010",
-      "defect": "DD-00019437",
-      "raised": "2026-12-25",
-      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД на гидрозамок  стрелы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026038"
-    },
-    {
       "asset": "TK112",
       "defect": "DD-00019435",
       "raised": "2026-12-25",
@@ -9303,19 +9316,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026040"
-    },
-    {
-      "asset": "TK126",
-      "defect": "DD-00019436",
-      "raised": "2026-12-25",
-      "system": "TK126.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Потеря мощности ДВС/Требуется замена датчика надува воздуха",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026039"
     },
     {
       "asset": "EX024",
@@ -33193,7 +33193,7 @@ window.CM_WO_DATA = {
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Многочисленные утечки /утечка масла с бортовых редукторов, утечка масла с поворотного редуктора, разбиты шарнирные соединения на передней по",
       "status": "Registered",
-      "priority": "P2 Urgent",
+      "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -58620,11 +58620,11 @@ window.CM_WO_DATA = {
       "system": "TK116 HM400 KOMATSU",
       "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
       "descr": "Установка на оборудование демонтированных компонентов: Радиатор ТК116-ТК106; ТНВД ТК116-ТК107; Установка демпфера",
-      "status": "Elimination scheduled",
+      "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
-      "wo": "WO-016546"
+      "wo": null
     },
     {
       "asset": "TK172",
