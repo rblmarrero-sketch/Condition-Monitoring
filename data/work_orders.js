@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T03:44:35+00:00",
+  "generated": "2026-12-27T04:12:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7083,6 +7083,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026139"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00019565",
+      "raised": "2026-12-27",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь срелового РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026151"
+    },
+    {
+      "asset": "EX022",
+      "defect": "DD-00019566",
+      "raised": "2026-12-27",
+      "system": "EX022.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь ковшевого РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026152"
+    },
+    {
       "asset": "TK146",
       "defect": "DD-00019561",
       "raised": "2026-12-27",
@@ -7211,6 +7237,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00019564",
+      "raised": "2026-12-27",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы замков коронок ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026150"
     },
     {
       "asset": "EX023",
@@ -8084,6 +8123,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026069"
     },
     {
+      "asset": "TK084",
+      "defect": "DD-00019531",
+      "raised": "2026-12-26",
+      "system": "TK084.SS.SP (Steering Pump / Насос рулевого управления)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "ГУР утечка масла. Генератор замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026114"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019519",
       "raised": "2026-12-26",
@@ -8121,19 +8173,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026120"
-    },
-    {
-      "asset": "TK084",
-      "defect": "DD-00019531",
-      "raised": "2026-12-26",
-      "system": "TK084.SS.SP (Steering Pump / Насос рулевого управления)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "ГУР утечка масла. Генератор замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026114"
     },
     {
       "asset": "BS011",
@@ -88061,15 +88100,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-24",
       "planStartDt": "2026-12-24T00:00:00",
       "planEnd": "2026-12-24",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-24",
+      "actualStartDt": "2026-12-24T19:00:00",
+      "actualEnd": "2026-12-25"
     },
     {
       "equip": "CN020",
