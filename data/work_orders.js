@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T16:47:37+00:00",
+  "generated": "2026-12-27T17:07:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6966,6 +6966,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026171"
     },
     {
+      "asset": "LD006",
+      "defect": "DD-00019593",
+      "raised": "2026-12-28",
+      "system": "LD006.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Ремонт головного освещения",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": null
+    },
+    {
+      "asset": "DZ005",
+      "defect": "DD-00019592",
+      "raised": "2026-12-28",
+      "system": "DZ005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД ГЦ рыхлителя и ГЦ перекоса",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026176"
+    },
+    {
       "asset": "GE031",
       "defect": "DD-00019591",
       "raised": "2026-12-28",
@@ -7317,6 +7343,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026157"
     },
     {
+      "asset": "TK126",
+      "defect": "DD-00019580",
+      "raised": "2026-12-27",
+      "system": "TK126.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Повреждение выхлопной трубы (гофра)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026164"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -7538,6 +7577,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026148"
     },
     {
+      "asset": "LV060",
+      "defect": "DD-00019575",
+      "raised": "2026-12-27",
+      "system": "LV060.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт передних стоек амортизаторов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026160"
+    },
+    {
       "asset": "GR008",
       "defect": "DD-00019558",
       "raised": "2026-12-27",
@@ -7681,19 +7733,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026125"
     },
     {
-      "asset": "LV060",
-      "defect": "DD-00019575",
-      "raised": "2026-12-27",
-      "system": "LV060.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт передних стоек амортизаторов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026160"
-    },
-    {
       "asset": "LV055",
       "defect": "DD-00019584",
       "raised": "2026-12-27",
@@ -7731,19 +7770,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026107"
-    },
-    {
-      "asset": "TK126",
-      "defect": "DD-00019580",
-      "raised": "2026-12-27",
-      "system": "TK126.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Повреждение выхлопной трубы (гофра)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026164"
     },
     {
       "asset": "TK122",
