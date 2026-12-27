@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T17:37:50+00:00",
+  "generated": "2026-12-27T17:52:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -11930,6 +11930,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025666"
+    },
+    {
+      "asset": "EX020",
+      "defect": "DD-00019594",
+      "raised": "2026-12-22",
+      "system": "EX020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "ДВС 6HK1 № 913492 (39147 м/ч) замена на новый ДВС 6HK1 № 969689 (0 м/ч). РПН утечка масла в ДВС. Демонтаж РПН, ДВС. Сальник РПН замена",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
     },
     {
       "asset": "DZ005",
