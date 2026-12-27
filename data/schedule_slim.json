@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T00:13:02+00:00",
+  "generated": "2026-12-27T00:33:04+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -1457,6 +1457,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-025887",
+      "equip": "DZ003",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-08",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-08",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-025885",
       "equip": "DZ009",
       "cls": "DOZ",
@@ -1557,42 +1575,6 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2027-01-08",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-025887",
-      "equip": "DZ003",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-07",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2027-01-07",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-025886",
-      "equip": "DZ004",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-07",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2027-01-07",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1719,6 +1701,24 @@
       "type": "1500 Hours service Planned",
       "hours": 1500,
       "plan": "2027-01-07",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025886",
+      "equip": "DZ004",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-06",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-06",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -32445,20 +32445,20 @@
       "x": "Рация монтаж, подключение"
     },
     {
-      "d": "DD-00018942",
-      "u": "TK112",
-      "s": "TK112.DRS.COO.RAD Radiator / Радиатор",
-      "p": "P4",
-      "r": "2026-12-19",
-      "x": "Продуть радиатор печи"
-    },
-    {
       "d": "DD-00018955",
       "u": "DZ001",
       "s": "DZ001.CH.BL (Blade/Отвал)",
       "p": "P4",
       "r": "2026-12-19",
       "x": "Требуется капитальный ремонт отвала с восстановлением геометрии шарнирных соедин"
+    },
+    {
+      "d": "DD-00018942",
+      "u": "TK112",
+      "s": "TK112.DRS.COO.RAD Radiator / Радиатор",
+      "p": "P4",
+      "r": "2026-12-19",
+      "x": "Продуть радиатор печи"
     },
     {
       "d": "DD-00018947",

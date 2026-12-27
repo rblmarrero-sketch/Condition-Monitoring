@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T00:13:02+00:00",
+  "generated": "2026-12-27T00:33:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -15065,19 +15065,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025392"
     },
     {
-      "asset": "TK112",
-      "defect": "DD-00018942",
-      "raised": "2026-12-19",
-      "system": "TK112.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "5.07 Dust ingress / Попадание пыли",
-      "descr": "Продуть радиатор печи",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025679"
-    },
-    {
       "asset": "DZ001",
       "defect": "DD-00018955",
       "raised": "2026-12-19",
@@ -15089,6 +15076,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025597"
+    },
+    {
+      "asset": "TK112",
+      "defect": "DD-00018942",
+      "raised": "2026-12-19",
+      "system": "TK112.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "descr": "Продуть радиатор печи",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025679"
     },
     {
       "asset": "DZ003",
@@ -95586,9 +95586,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-07",
-      "planStartDt": "2027-01-07T09:00:00",
-      "planEnd": "2027-01-07",
+      "planStart": "2027-01-08",
+      "planStartDt": "2027-01-08T09:00:00",
+      "planEnd": "2027-01-08",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -96733,9 +96733,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-07",
-      "planStartDt": "2027-01-07T09:00:00",
-      "planEnd": "2027-01-07",
+      "planStart": "2027-01-06",
+      "planStartDt": "2027-01-06T09:00:00",
+      "planEnd": "2027-01-06",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
