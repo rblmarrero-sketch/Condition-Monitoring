@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T13:48:05+00:00",
+  "generated": "2026-12-27T14:02:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7590,17 +7590,17 @@ window.CM_WO_DATA = {
       "wo": "WO-026125"
     },
     {
-      "asset": "TK060",
-      "defect": "DD-00019585",
+      "asset": "LV060",
+      "defect": "DD-00019575",
       "raised": "2026-12-27",
-      "system": "TK060.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
+      "system": "LV060.CH.SU (Suspension / Подвеска)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Утечка воздуха с шлангов рабочих тормозов",
+      "descr": "Ремонт передних стоек амортизаторов",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-026168"
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026160"
     },
     {
       "asset": "LV055",
@@ -7614,6 +7614,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026167"
+    },
+    {
+      "asset": "TK060",
+      "defect": "DD-00019585",
+      "raised": "2026-12-27",
+      "system": "TK060.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Утечка воздуха с шлангов рабочих тормозов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-026168"
     },
     {
       "asset": "HX038",
@@ -7666,19 +7679,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026163"
-    },
-    {
-      "asset": "LV060",
-      "defect": "DD-00019575",
-      "raised": "2026-12-27",
-      "system": "LV060.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт передних стоек амортизаторов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026160"
     },
     {
       "asset": "TK042",
