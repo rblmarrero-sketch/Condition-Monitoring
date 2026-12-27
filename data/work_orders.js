@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T06:42:50+00:00",
+  "generated": "2026-12-27T07:14:25+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7304,6 +7304,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV058",
+      "defect": "DD-00019576",
+      "raised": "2026-12-27",
+      "system": "LV058.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Неисправность передней подвески.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "DR010",
       "defect": "DD-00019532",
       "raised": "2026-12-27",
@@ -8172,6 +8185,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "EX004",
+      "defect": "DD-00019577",
+      "raised": "2026-12-26",
+      "system": "EX004.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Поворотный редуктор доливка масла. РВД по стреле утечка",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -30847,6 +30873,32 @@ window.CM_WO_DATA = {
       "wo": "WO-023875"
     },
     {
+      "asset": "GE053",
+      "defect": "DD-00017720",
+      "raised": "2026-11-29",
+      "system": "GE053.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Выявление дефектов",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024020"
+    },
+    {
+      "asset": "GE052",
+      "defect": "DD-00017719",
+      "raised": "2026-11-29",
+      "system": "GE052.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Выявление дефектов",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024018"
+    },
+    {
       "asset": "TK151",
       "defect": "DD-00017710",
       "raised": "2026-11-29",
@@ -30897,32 +30949,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
-    },
-    {
-      "asset": "GE053",
-      "defect": "DD-00017720",
-      "raised": "2026-11-29",
-      "system": "GE053.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Выявление дефектов",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-024020"
-    },
-    {
-      "asset": "GE052",
-      "defect": "DD-00017719",
-      "raised": "2026-11-29",
-      "system": "GE052.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Выявление дефектов",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-024018"
     },
     {
       "asset": "DR010",
@@ -31523,6 +31549,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024439"
     },
     {
+      "asset": "LV032",
+      "defect": "DD-00017653",
+      "raised": "2026-11-28",
+      "system": "LV032.OC.HE (Heating / Отопление)",
+      "defectType": "4.01 Short circuiting / Короткое замыкание",
+      "descr": "Оплавление проводов.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-023613"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017633",
       "raised": "2026-11-28",
@@ -31586,19 +31625,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
-    },
-    {
-      "asset": "LV032",
-      "defect": "DD-00017653",
-      "raised": "2026-11-28",
-      "system": "LV032.OC.HE (Heating / Отопление)",
-      "defectType": "4.01 Short circuiting / Короткое замыкание",
-      "descr": "Оплавление проводов.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-023613"
     },
     {
       "asset": "TK113",
@@ -56795,19 +56821,6 @@ window.CM_WO_DATA = {
       "wo": "WO-023202"
     },
     {
-      "asset": "GE064",
-      "defect": "DD-00014224",
-      "raised": "2026-10-06",
-      "system": "GE064.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "ДВС не проворачивается.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-024021"
-    },
-    {
       "asset": "LV094",
       "defect": "DD-00014100",
       "raised": "2026-10-05",
@@ -65828,19 +65841,6 @@ window.CM_WO_DATA = {
       "by": "Amanzhan Kunaev",
       "regBy": "Кунаев Аманжан",
       "wo": null
-    },
-    {
-      "asset": "GE071",
-      "defect": "DD-00001744",
-      "raised": "2026-03-28",
-      "system": "GE071.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Поступление диз топлива в масляный картер ДВС дизельного генератора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Amanzhan Kunaev",
-      "regBy": "Кунаев Аманжан",
-      "wo": "WO-024024"
     },
     {
       "asset": "H06",
