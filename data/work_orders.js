@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T05:47:47+00:00",
+  "generated": "2026-12-27T06:19:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7304,6 +7304,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV090",
+      "defect": "DD-00019574",
+      "raised": "2026-12-27",
+      "system": "LV090.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Осмотр после ДТП",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026159"
+    },
+    {
       "asset": "LV018",
       "defect": "DD-00019572",
       "raised": "2026-12-27",
@@ -7549,6 +7562,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026107"
+    },
+    {
+      "asset": "LV060",
+      "defect": "DD-00019575",
+      "raised": "2026-12-27",
+      "system": "LV060.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт передних стоек амортизаторов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026160"
     },
     {
       "asset": "TK042",
@@ -16924,19 +16950,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025344"
     },
     {
-      "asset": "DZ011",
-      "defect": "DD-00015946",
-      "raised": "2026-12-16",
-      "system": "DZ011.CH.TRK (Tracks / Гусеницы)",
-      "defectType": "6.06 Foundation / anchor bolt issue / Проблема фундамента / анкерных болтов",
-      "descr": "Требуется шиповка гусениц",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Besedovskiy",
-      "regBy": "Беседовский Роман Иванович",
-      "wo": "WO-025133"
-    },
-    {
       "asset": "TK099",
       "defect": "DD-00018716",
       "raised": "2026-12-16",
@@ -17624,6 +17637,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025117"
+    },
+    {
+      "asset": "DZ011",
+      "defect": "DD-00015946",
+      "raised": "2026-12-16",
+      "system": "DZ011.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "6.06 Foundation / anchor bolt issue / Проблема фундамента / анкерных болтов",
+      "descr": "Требуется шиповка гусениц",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Besedovskiy",
+      "regBy": "Беседовский Роман Иванович",
+      "wo": "WO-025133"
     },
     {
       "asset": "FL003",
@@ -29404,6 +29430,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024467"
     },
     {
+      "asset": "EX009",
+      "defect": "DD-00017821",
+      "raised": "2026-12-01",
+      "system": "EX009.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Ковш №8 восстановление (сварочные работы). Угловые защиты замена (8шт.). Межзубъевые защиты замена (4шт.). Футеровка днища ковша частичная з",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-023749"
+    },
+    {
       "asset": "TK091",
       "defect": "DD-00017806",
       "raised": "2026-12-01",
@@ -29558,19 +29597,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
-    },
-    {
-      "asset": "EX009",
-      "defect": "DD-00017821",
-      "raised": "2026-12-01",
-      "system": "EX009.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Ковш №8 восстановление (сварочные работы). Угловые защиты замена (8шт.). Межзубъевые защиты замена (4шт.). Футеровка днища ковша частичная з",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-023749"
     },
     {
       "asset": "TK091",
@@ -34474,6 +34500,71 @@ window.CM_WO_DATA = {
       "wo": "WO-024032"
     },
     {
+      "asset": "TK044",
+      "defect": "DD-00017401",
+      "raised": "2026-11-24",
+      "system": "TK044.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Не включаются передачи (5,6 выскакивают)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024027"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00017403",
+      "raised": "2026-11-24",
+      "system": "TK044.OC.GL (Glass / Стекла)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется замена щёток стеклоочистителя",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024029"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00017406",
+      "raised": "2026-11-24",
+      "system": "TK044.CH.BED (Bed / Кузов)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется регулировка боковых направляющих кузова",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024031"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00017405",
+      "raised": "2026-11-24",
+      "system": "TK044.OC.CO (Console / Консоль)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Требуется замена кнопки освещения салона",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024030"
+    },
+    {
+      "asset": "TK044",
+      "defect": "DD-00017409",
+      "raised": "2026-11-24",
+      "system": "TK044.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Требуется доп.освещения заднего хода",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024033"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017412",
       "raised": "2026-11-24",
@@ -34641,71 +34732,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025305"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017409",
-      "raised": "2026-11-24",
-      "system": "TK044.ELS.WH (Wiring Harness / Жгут проводов)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Требуется доп.освещения заднего хода",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024033"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017403",
-      "raised": "2026-11-24",
-      "system": "TK044.OC.GL (Glass / Стекла)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется замена щёток стеклоочистителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024029"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017401",
-      "raised": "2026-11-24",
-      "system": "TK044.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Не включаются передачи (5,6 выскакивают)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024027"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017405",
-      "raised": "2026-11-24",
-      "system": "TK044.OC.CO (Console / Консоль)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Требуется замена кнопки освещения салона",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024030"
-    },
-    {
-      "asset": "TK044",
-      "defect": "DD-00017406",
-      "raised": "2026-11-24",
-      "system": "TK044.CH.BED (Bed / Кузов)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется регулировка боковых направляющих кузова",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024031"
     },
     {
       "asset": "DZ020",
