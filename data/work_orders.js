@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T06:22:20+00:00",
+  "generated": "2026-12-27T06:42:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7161,6 +7161,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026122"
     },
     {
+      "asset": "HX031",
+      "defect": "DD-00019557",
+      "raised": "2026-12-27",
+      "system": "HX031.AU.CS (Control System / Система управления)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Неисправный термостат в цепи запуска горелки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-026133"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -7419,19 +7432,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026134"
-    },
-    {
-      "asset": "HX031",
-      "defect": "DD-00019557",
-      "raised": "2026-12-27",
-      "system": "HX031.AU.CS (Control System / Система управления)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Неисправный термостат в цепи запуска горелки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-026133"
     },
     {
       "asset": "BS006",
@@ -20941,6 +20941,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024683"
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00018507",
+      "raised": "2026-12-12",
+      "system": "DZ019.CH.CRW (Crawler Chassis / Гусеничное шасси)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Шиповка грунтозацепов гусеничной ленты",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Boyko",
+      "regBy": "Бойко Сергей Владимирович",
+      "wo": "WO-024881"
+    },
+    {
       "asset": "LV095",
       "defect": "DD-00018514",
       "raised": "2026-12-12",
@@ -21134,19 +21147,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024887"
-    },
-    {
-      "asset": "DZ019",
-      "defect": "DD-00018507",
-      "raised": "2026-12-12",
-      "system": "DZ019.CH.CRW (Crawler Chassis / Гусеничное шасси)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Шиповка грунтозацепов гусеничной ленты",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Boyko",
-      "regBy": "Бойко Сергей Владимирович",
-      "wo": "WO-024881"
     },
     {
       "asset": "EX012",
@@ -27103,6 +27103,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024908"
     },
     {
+      "asset": "LD006",
+      "defect": "DD-00017992",
+      "raised": "2026-12-04",
+      "system": "LD006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь  масла из под 1й крышки клапанов",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024907"
+    },
+    {
       "asset": "DZ020",
       "defect": "DD-00018000",
       "raised": "2026-12-04",
@@ -27283,19 +27296,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024081"
-    },
-    {
-      "asset": "LD006",
-      "defect": "DD-00017992",
-      "raised": "2026-12-04",
-      "system": "LD006.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь  масла из под 1й крышки клапанов",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024907"
     },
     {
       "asset": "CO009",
@@ -68922,19 +68922,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": null
-    },
-    {
-      "asset": "GE080",
-      "defect": "GD-00000004",
-      "raised": "2026-01-01",
-      "system": "GE080.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Нет запуска ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Сабитов Ильшат Рашидович",
-      "wo": "WO-024035"
     },
     {
       "asset": "GE059",
@@ -145292,15 +145279,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-25",
       "planStartDt": "2026-12-25T00:00:00",
       "planEnd": "2026-12-25",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-25",
+      "actualStartDt": "2026-12-25T04:30:00",
+      "actualEnd": "2026-12-25"
     },
     {
       "equip": "LD007",
@@ -203106,15 +203093,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-19",
       "planStartDt": "2026-12-19T00:00:00",
       "planEnd": "2026-12-19",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-26",
+      "actualStartDt": "2026-12-26T03:00:00",
+      "actualEnd": "2026-12-26"
     },
     {
       "equip": "TK154",
