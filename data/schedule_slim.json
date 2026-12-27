@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T01:17:40+00:00",
+  "generated": "2026-12-27T01:27:26+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -1403,24 +1403,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-025884",
-      "equip": "EX010",
-      "cls": "EXC",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-09",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2027-01-09",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-025888",
       "equip": "EX011",
       "cls": "EXC",
@@ -1601,24 +1583,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-025890",
-      "equip": "DZ021",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-07",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2027-01-07",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-025889",
       "equip": "EX012",
       "cls": "EXC",
@@ -1727,6 +1691,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-025876",
+      "equip": "DZ022",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-06",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-06",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024745",
       "equip": "LD003",
       "cls": "LDR",
@@ -1808,6 +1790,42 @@
       "raised": "2027-01-05",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2027-01-05",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025890",
+      "equip": "DZ021",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-05",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-05",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025884",
+      "equip": "EX010",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-05",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2027-01-05",
       "status": "Elimination scheduled",
       "request": "",
@@ -1934,24 +1952,6 @@
       "raised": "2027-01-04",
       "type": "1000 Hours service Planned",
       "hours": 1000,
-      "plan": "2027-01-04",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-025876",
-      "equip": "DZ022",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-04",
-      "type": "250 Hours service Planned",
-      "hours": 250,
       "plan": "2027-01-04",
       "status": "Elimination scheduled",
       "request": "",
@@ -8567,6 +8567,24 @@
       "completed": "2026-12-03"
     },
     {
+      "wo": "WO-026137",
+      "equip": "DZ019",
+      "cls": "",
+      "comp": "DZ019.CH.UC (Undercarriage / Ходовая часть)",
+      "desc": "Залом болта бугеля правого опорного катка (внутренняя сторона)",
+      "priority": "P4 Planned (Repair)",
+      "raised": "2026-12-02",
+      "type": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "hours": null,
+      "plan": "2027-01-07",
+      "status": "Elimination scheduled",
+      "request": "DD-00017875",
+      "defType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "cause": "Отсутствует крепеж",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-023384",
       "equip": "BL006",
       "cls": "GEN",
@@ -11563,6 +11581,14 @@
       "p": "P2",
       "r": "2026-12-27",
       "x": "Утечка топлива замена фильтра"
+    },
+    {
+      "d": "DD-00019559",
+      "u": "GE021",
+      "s": "GE021.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-27",
+      "x": "Требуется отогрев двигателя. запуск двигателя."
     },
     {
       "d": "DD-00019549",
@@ -33557,6 +33583,14 @@
       "x": "Пыльник левого пальца балансирной балки вышел из посадочного места."
     },
     {
+      "d": "DD-00018391",
+      "u": "DR008",
+      "s": "DR008.CH.MT (Mast / Мачта)",
+      "p": "P4",
+      "r": "2026-12-11",
+      "x": "Течь РВД гидромотора вращателя"
+    },
+    {
       "d": "DD-00018393",
       "u": "EX012",
       "s": "EX012.CH.BUC (Bucket / Ковш)",
@@ -33587,14 +33621,6 @@
       "p": "P4",
       "r": "2026-12-11",
       "x": "Пробуксовка сцепления."
-    },
-    {
-      "d": "DD-00018391",
-      "u": "DR008",
-      "s": "DR008.CH.MT (Mast / Мачта)",
-      "p": "P4",
-      "r": "2026-12-11",
-      "x": "Течь РВД гидромотора вращателя"
     },
     {
       "d": "DD-00018440",
@@ -34581,6 +34607,14 @@
       "x": "Неисправность смазчика"
     },
     {
+      "d": "DD-00018072",
+      "u": "DR007",
+      "s": "DR007.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "p": "P4",
+      "r": "2026-12-06",
+      "x": "Не работает распределитель смазки"
+    },
+    {
       "d": "DD-00018105",
       "u": "TK122",
       "s": "TK122.CH.UC (Undercarriage / Ходовая часть)",
@@ -34627,14 +34661,6 @@
       "p": "P4",
       "r": "2026-12-06",
       "x": "Люфт в проушинах подъёма кузова"
-    },
-    {
-      "d": "DD-00018072",
-      "u": "DR007",
-      "s": "DR007.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "p": "P4",
-      "r": "2026-12-06",
-      "x": "Не работает распределитель смазки"
     },
     {
       "d": "DD-00018064",

@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T01:17:40+00:00",
+  "generated": "2026-12-27T01:27:26+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -449,8 +449,8 @@ window.CM_WO_DATA = {
     "planStart": 0
   },
   "cmCauseFrom": {
-    "wo": 165,
-    "wr": 84,
+    "wo": 166,
+    "wr": 83,
     "cert": 0,
     "none": 0
   },
@@ -806,7 +806,7 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-12-02",
       "detected": "2026-12-02",
-      "planStart": null,
+      "planStart": "2027-01-07",
       "closed": null,
       "asset": "DZ019",
       "defect": "DD-00017875",
@@ -816,15 +816,15 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
       "cause": "Отсутствует крепеж",
-      "causeFrom": "wr",
+      "causeFrom": "wo",
       "descr": "Залом болта бугеля правого опорного катка (внутренняя сторона)",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
       "raisedBy": "ГДК Баимская",
-      "woNumber": null,
-      "maintType": null,
+      "woNumber": "WO-026137",
+      "maintType": "P4 Planned Repair",
       "planned": false
     },
     {
@@ -7063,6 +7063,19 @@ window.CM_WO_DATA = {
       "system": "TC001.DRS (Drive System / Система передачи)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка топлива замена фильтра",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
+      "asset": "GE021",
+      "defect": "DD-00019559",
+      "raised": "2026-12-27",
+      "system": "GE021.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Требуется отогрев двигателя. запуск двигателя.",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
@@ -21006,6 +21019,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024693"
     },
     {
+      "asset": "DR008",
+      "defect": "DD-00018391",
+      "raised": "2026-12-11",
+      "system": "DR008.CH.MT (Mast / Мачта)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД гидромотора вращателя",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00018412",
       "raised": "2026-12-11",
@@ -21576,19 +21602,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-024798"
-    },
-    {
-      "asset": "DR008",
-      "defect": "DD-00018391",
-      "raised": "2026-12-11",
-      "system": "DR008.CH.MT (Mast / Мачта)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД гидромотора вращателя",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
     },
     {
       "asset": "EX022",
@@ -25595,6 +25608,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024326"
     },
     {
+      "asset": "DR007",
+      "defect": "DD-00018072",
+      "raised": "2026-12-06",
+      "system": "DR007.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Не работает распределитель смазки",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025662"
+    },
+    {
       "asset": "TK122",
       "defect": "DD-00018105",
       "raised": "2026-12-06",
@@ -25671,19 +25697,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": "WO-024462"
-    },
-    {
-      "asset": "DR007",
-      "defect": "DD-00018072",
-      "raised": "2026-12-06",
-      "system": "DR007.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Не работает распределитель смазки",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025662"
     },
     {
       "asset": "CN020",
@@ -105529,9 +105542,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-07",
-      "planStartDt": "2027-01-07T09:00:00",
-      "planEnd": "2027-01-07",
+      "planStart": "2027-01-05",
+      "planStartDt": "2027-01-05T09:00:00",
+      "planEnd": "2027-01-05",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -105628,9 +105641,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-04",
-      "planStartDt": "2027-01-04T09:00:00",
-      "planEnd": "2027-01-04",
+      "planStart": "2027-01-06",
+      "planStartDt": "2027-01-06T09:00:00",
+      "planEnd": "2027-01-06",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -112723,9 +112736,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-09",
-      "planStartDt": "2027-01-09T00:00:00",
-      "planEnd": "2027-01-09",
+      "planStart": "2027-01-05",
+      "planStartDt": "2027-01-05T00:00:00",
+      "planEnd": "2027-01-05",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
