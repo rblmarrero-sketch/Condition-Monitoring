@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T15:47:39+00:00",
+  "generated": "2026-12-27T16:02:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7577,6 +7577,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026130"
     },
     {
+      "asset": "TK060",
+      "defect": "DD-00019585",
+      "raised": "2026-12-27",
+      "system": "TK060.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Утечка воздуха с шлангов рабочих тормозов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-026168"
+    },
+    {
       "asset": "WC1001",
       "defect": "DD-00019551",
       "raised": "2026-12-27",
@@ -7666,19 +7679,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026167"
-    },
-    {
-      "asset": "TK060",
-      "defect": "DD-00019585",
-      "raised": "2026-12-27",
-      "system": "TK060.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Утечка воздуха с шлангов рабочих тормозов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-026168"
     },
     {
       "asset": "HX038",
