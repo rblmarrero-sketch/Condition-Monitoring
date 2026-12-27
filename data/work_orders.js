@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T04:43:20+00:00",
+  "generated": "2026-12-27T05:03:31+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -521,7 +521,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-23",
       "detected": "2026-12-23",
       "planStart": "2027-01-12",
-      "closed": null,
+      "closed": "2026-12-22",
       "asset": "DZ006",
       "defect": "DD-00017522",
       "requestNo": "DD-00017522",
@@ -532,7 +532,7 @@ window.CM_WO_DATA = {
       "cause": "Разрушение от удара",
       "causeFrom": "wo",
       "descr": "Отсутствует приварная ступенька с правой стороны на брусе отвала",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
@@ -7122,6 +7122,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026129"
     },
     {
+      "asset": "DZ008",
+      "defect": "DD-00019573",
+      "raised": "2026-12-27",
+      "system": "DZ008.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронки рыхлителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026158"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -7263,6 +7276,32 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "LV018",
+      "defect": "DD-00019572",
+      "raised": "2026-12-27",
+      "system": "LV018.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "подсос воздуха замена фильтра",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-026157"
+    },
+    {
+      "asset": "DZ005",
+      "defect": "DD-00019570",
+      "raised": "2026-12-27",
+      "system": "DZ005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД опускания рыхлителя /Течь РВД перекоса отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026155"
     },
     {
       "asset": "TK125",
@@ -7915,6 +7954,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026096"
     },
     {
+      "asset": "HX048",
+      "defect": "DD-00019488",
+      "raised": "2026-12-26",
+      "system": "HX048.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отогрев запуск в работу",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-026089"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -8121,19 +8173,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
-    },
-    {
-      "asset": "HX048",
-      "defect": "DD-00019488",
-      "raised": "2026-12-26",
-      "system": "HX048.DRS.FS (Fuel System / Топливная система)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Отогрев запуск в работу",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-026089"
     },
     {
       "asset": "CD008",
@@ -9488,6 +9527,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025898"
     },
     {
+      "asset": "TK002",
+      "defect": "DD-00019392",
+      "raised": "2026-12-24",
+      "system": "TK002.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы кронштейна  крепления крыла",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026003"
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00019394",
       "raised": "2026-12-24",
@@ -9499,6 +9551,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026005"
+    },
+    {
+      "asset": "TK005",
+      "defect": "DD-00019355",
+      "raised": "2026-12-24",
+      "system": "TK005.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы борта кузова",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025899"
     },
     {
       "asset": "TK157",
@@ -9707,19 +9772,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026007"
-    },
-    {
-      "asset": "TK002",
-      "defect": "DD-00019392",
-      "raised": "2026-12-24",
-      "system": "TK002.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы кронштейна  крепления крыла",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026003"
     },
     {
       "asset": "HX041",
@@ -9967,19 +10019,6 @@ window.CM_WO_DATA = {
       "by": "Kirill Soldatenkov",
       "regBy": "Солдатенков Кирилл Сергеевич",
       "wo": "WO-025895"
-    },
-    {
-      "asset": "TK005",
-      "defect": "DD-00019355",
-      "raised": "2026-12-24",
-      "system": "TK005.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы борта кузова",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025899"
     },
     {
       "asset": "DR009",
@@ -14181,6 +14220,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025462"
     },
     {
+      "asset": "GR015",
+      "defect": "DD-00019016",
+      "raised": "2026-12-20",
+      "system": "GR015.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Нестабильная работа ДВС/Плавают обороты/Потеря мощности",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025467"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019035",
       "raised": "2026-12-20",
@@ -14348,19 +14400,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025529"
-    },
-    {
-      "asset": "GR015",
-      "defect": "DD-00019016",
-      "raised": "2026-12-20",
-      "system": "GR015.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Нестабильная работа ДВС/Плавают обороты/Потеря мощности",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025467"
     },
     {
       "asset": "TK115",
@@ -16573,6 +16612,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025394"
     },
     {
+      "asset": "LV052",
+      "defect": "DD-00018835",
+      "raised": "2026-12-17",
+      "system": "LV052.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Неисправно сцепление.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025976"
+    },
+    {
       "asset": "GE109",
       "defect": "DD-00018807",
       "raised": "2026-12-17",
@@ -16753,19 +16805,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": null
-    },
-    {
-      "asset": "LV052",
-      "defect": "DD-00018835",
-      "raised": "2026-12-17",
-      "system": "LV052.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Неисправно сцепление.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-025976"
     },
     {
       "asset": "PU009",
@@ -34409,6 +34448,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024028"
     },
     {
+      "asset": "EX015",
+      "defect": "DD-00017373",
+      "raised": "2026-11-24",
+      "system": "EX015.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется футеровка ковша",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024429"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017412",
       "raised": "2026-11-24",
@@ -34576,19 +34628,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025305"
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00017373",
-      "raised": "2026-11-24",
-      "system": "EX015.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется футеровка ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024429"
     },
     {
       "asset": "TK044",
@@ -87055,15 +87094,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-21",
       "planStartDt": "2026-12-21T00:00:00",
       "planEnd": "2026-12-21",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-22",
+      "actualStartDt": "2026-12-22T13:00:00",
+      "actualEnd": "2026-12-23"
     },
     {
       "equip": "CN013",
