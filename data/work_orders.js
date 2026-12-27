@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T20:48:15+00:00",
+  "generated": "2026-12-27T21:19:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6952,17 +6952,30 @@ window.CM_WO_DATA = {
       "wo": "WO-026177"
     },
     {
+      "asset": "EX004",
+      "defect": "DD-00019597",
+      "raised": "2026-12-28",
+      "system": "EX004.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026181"
+    },
+    {
       "asset": "TK110",
       "defect": "DD-00019596",
       "raised": "2026-12-28",
       "system": "TK110.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь РВД охлаждения тормозов",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
+      "wo": "WO-026179"
     },
     {
       "asset": "SR002",
@@ -9799,19 +9812,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026001"
     },
     {
-      "asset": "CR005",
-      "defect": "DD-00019342",
-      "raised": "2026-12-24",
-      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "Неисправные компоненты выявленные в процессе детальной инспекции",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-025895"
-    },
-    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -10239,6 +10239,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025936"
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00019342",
+      "raised": "2026-12-24",
+      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Неисправные компоненты выявленные в процессе детальной инспекции",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025895"
     },
     {
       "asset": "DR009",
@@ -23527,6 +23540,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024792"
     },
     {
+      "asset": "EX021",
+      "defect": "DD-00018280",
+      "raised": "2026-12-09",
+      "system": "EX021.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Демонтаж/монтаж ковша",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024401"
+    },
+    {
       "asset": "LV086",
       "defect": "DD-00018295",
       "raised": "2026-12-09",
@@ -23733,19 +23759,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024436"
-    },
-    {
-      "asset": "EX021",
-      "defect": "DD-00018280",
-      "raised": "2026-12-09",
-      "system": "EX021.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Демонтаж/монтаж ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024401"
     },
     {
       "asset": "EX025",
@@ -46901,6 +46914,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024463"
     },
     {
+      "asset": "EX021",
+      "defect": "DD-00016417",
+      "raised": "2026-11-06",
+      "system": "EX021.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Осевой люфт проушин ковша",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-024402"
+    },
+    {
       "asset": "TK032",
       "defect": "DD-00016439",
       "raised": "2026-11-06",
@@ -46977,19 +47003,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Kiselev",
       "regBy": "Киселев Алексей Александрович",
       "wo": "WO-024430"
-    },
-    {
-      "asset": "EX021",
-      "defect": "DD-00016417",
-      "raised": "2026-11-06",
-      "system": "EX021.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.06 Abrasive wear / Абразивный износ",
-      "descr": "Осевой люфт проушин ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-024402"
     },
     {
       "asset": "TK089",
