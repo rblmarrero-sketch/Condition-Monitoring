@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T21:19:41+00:00",
+  "generated": "2026-12-27T21:37:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6950,6 +6950,45 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026177"
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00019600",
+      "raised": "2026-12-28",
+      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Плохой контакт (пыль) в цепи запуска главного конвейера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-026184"
+    },
+    {
+      "asset": "TK166",
+      "defect": "DD-00019599",
+      "raised": "2026-12-28",
+      "system": "TK166.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Диагностика и ремонт тормозной системы среднего моста",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026183"
+    },
+    {
+      "asset": "CD005",
+      "defect": "DD-00019598",
+      "raised": "2026-12-28",
+      "system": "CD005.DRS (Drive System / Система передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Проверка уровня технических жидкостей, доливка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026182"
     },
     {
       "asset": "EX004",
@@ -21135,6 +21174,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK158",
+      "defect": "DD-00018495",
+      "raised": "2026-12-12",
+      "system": "TK158.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Ошибки КПП/Отказ переключения скоростей",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX022",
       "defect": "DD-00018489",
       "raised": "2026-12-12",
@@ -21354,19 +21406,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-024787"
-    },
-    {
-      "asset": "TK158",
-      "defect": "DD-00018495",
-      "raised": "2026-12-12",
-      "system": "TK158.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Ошибки КПП/Отказ переключения скоростей",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024693"
     },
     {
       "asset": "EX001",
