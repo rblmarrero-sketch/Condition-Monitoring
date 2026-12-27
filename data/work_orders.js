@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T08:57:43+00:00",
+  "generated": "2026-12-27T09:29:13+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7575,6 +7575,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026107"
+    },
+    {
+      "asset": "TK126",
+      "defect": "DD-00019580",
+      "raised": "2026-12-27",
+      "system": "TK126.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Повреждение выхлопной трубы (гофра)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026164"
     },
     {
       "asset": "TK122",
@@ -57146,19 +57159,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025515"
     },
     {
-      "asset": "LV062",
-      "defect": "DD-00014104",
-      "raised": "2026-10-05",
-      "system": "LV062.BS (Braking System / Тормозная система)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025316"
-    },
-    {
       "asset": "LV013",
       "defect": "DD-00014117",
       "raised": "2026-10-05",
@@ -57222,6 +57222,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025270"
+    },
+    {
+      "asset": "LV062",
+      "defect": "DD-00014104",
+      "raised": "2026-10-05",
+      "system": "LV062.BS (Braking System / Тормозная система)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025316"
     },
     {
       "asset": "TK161",
