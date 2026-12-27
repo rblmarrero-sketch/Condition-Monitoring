@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T23:42:47+00:00",
+  "generated": "2026-12-27T23:57:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6965,17 +6965,30 @@ window.CM_WO_DATA = {
       "wo": "WO-026184"
     },
     {
-      "asset": "TK166",
-      "defect": "DD-00019599",
+      "asset": "EX003",
+      "defect": "DD-00019602",
       "raised": "2026-12-28",
-      "system": "TK166.BS (Braking System / Тормозная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Диагностика и ремонт тормозной системы среднего моста",
-      "status": "Elimination scheduled",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы замков коронок ковша",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026183"
+      "wo": "WO-026187"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00019603",
+      "raised": "2026-12-28",
+      "system": "EX005.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы стопора пальца гусеничной ленты",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
     },
     {
       "asset": "CD005",
@@ -7030,17 +7043,17 @@ window.CM_WO_DATA = {
       "wo": "WO-026180"
     },
     {
-      "asset": "EX003",
-      "defect": "DD-00019602",
+      "asset": "TK166",
+      "defect": "DD-00019599",
       "raised": "2026-12-28",
-      "system": "EX003.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы замков коронок ковша",
+      "system": "TK166.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Диагностика и ремонт тормозной системы среднего моста",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026187"
+      "wo": "WO-026183"
     },
     {
       "asset": "GE031",
@@ -27817,19 +27830,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024044"
     },
     {
-      "asset": "CR007",
-      "defect": "DD-00017909",
-      "raised": "2026-12-03",
-      "system": "CR007.ELS.WH (Wiring Harness / Жгут проводов)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Необходимо произвести подключение ДВС модуля новой модификации.",
-      "status": "In progress",
-      "priority": "P1 Breakdown",
-      "by": "Nikolay Khrapov",
-      "regBy": "Храпов Николай Алексеевич",
-      "wo": "WO-023917"
-    },
-    {
       "asset": "DZ019",
       "defect": "DD-00017924",
       "raised": "2026-12-03",
@@ -28010,6 +28010,19 @@ window.CM_WO_DATA = {
       "by": "Ilshat Sabitov",
       "regBy": "Попов Иван Сергеевич",
       "wo": "WO-024022"
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00017909",
+      "raised": "2026-12-03",
+      "system": "CR007.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Необходимо произвести подключение ДВС модуля новой модификации.",
+      "status": "Completed",
+      "priority": "P1 Breakdown",
+      "by": "Nikolay Khrapov",
+      "regBy": "Храпов Николай Алексеевич",
+      "wo": "WO-023917"
     },
     {
       "asset": "TK159",
