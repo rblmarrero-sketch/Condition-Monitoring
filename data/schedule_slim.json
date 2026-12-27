@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T01:37:51+00:00",
+  "generated": "2026-12-27T01:57:51+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -224,7 +224,7 @@
           "FC",
           "INSP"
         ],
-        "plan": "2027-01-10",
+        "plan": "2027-01-13",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -248,7 +248,7 @@
           "FC",
           "INSP"
         ],
-        "plan": "2027-01-12",
+        "plan": "2027-01-17",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1205,6 +1205,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-024729",
+      "equip": "GR002",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-17",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2027-01-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-021277",
       "equip": "TK101",
       "cls": "AT",
@@ -1223,6 +1241,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-025872",
+      "equip": "EX021",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-13",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
+      "plan": "2027-01-13",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-025688",
       "equip": "TK148",
       "cls": "HT",
@@ -1233,24 +1269,6 @@
       "type": "1500 Hours service Planned",
       "hours": 1500,
       "plan": "2027-01-13",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-024729",
-      "equip": "GR002",
-      "cls": "GRD",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-12",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
-      "plan": "2027-01-12",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1313,15 +1331,15 @@
       "completed": ""
     },
     {
-      "wo": "WO-025872",
-      "equip": "EX021",
+      "wo": "WO-025889",
+      "equip": "EX012",
       "cls": "EXC",
       "comp": "",
-      "desc": "Filter Cut / General Inspection",
+      "desc": "250h service",
       "priority": "P3 Planned (PM)",
       "raised": "2027-01-10",
-      "type": "2000 Hours service Planned",
-      "hours": 2000,
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2027-01-10",
       "status": "Elimination scheduled",
       "request": "",
@@ -1403,9 +1421,9 @@
       "completed": ""
     },
     {
-      "wo": "WO-025888",
-      "equip": "EX011",
-      "cls": "EXC",
+      "wo": "WO-025868",
+      "equip": "GR015",
+      "cls": "GRD",
       "comp": "",
       "desc": "250h service",
       "priority": "P3 Planned (PM)",
@@ -1493,42 +1511,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-025868",
-      "equip": "GR015",
-      "cls": "GRD",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-08",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2027-01-08",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-025866",
-      "equip": "LD007",
-      "cls": "LDR",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-08",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2027-01-08",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-025862",
       "equip": "TK111",
       "cls": "AT",
@@ -1583,8 +1565,8 @@
       "completed": ""
     },
     {
-      "wo": "WO-025889",
-      "equip": "EX012",
+      "wo": "WO-025888",
+      "equip": "EX011",
       "cls": "EXC",
       "comp": "",
       "desc": "250h service",
@@ -1604,6 +1586,24 @@
       "wo": "WO-025875",
       "equip": "GR014",
       "cls": "GRD",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-07",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2027-01-07",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024745",
+      "equip": "LD003",
+      "cls": "LDR",
       "comp": "",
       "desc": "500h service",
       "priority": "P3 Planned (PM)",
@@ -1709,15 +1709,15 @@
       "completed": ""
     },
     {
-      "wo": "WO-024745",
-      "equip": "LD003",
+      "wo": "WO-025867",
+      "equip": "LD004",
       "cls": "LDR",
       "comp": "",
-      "desc": "500h service",
+      "desc": "250h service",
       "priority": "P3 Planned (PM)",
       "raised": "2027-01-06",
-      "type": "500 Hours service Planned",
-      "hours": 500,
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2027-01-06",
       "status": "Elimination scheduled",
       "request": "",
@@ -1835,26 +1835,8 @@
       "completed": ""
     },
     {
-      "wo": "WO-025867",
-      "equip": "LD004",
-      "cls": "LDR",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-05",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2027-01-05",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
-      "wo": "WO-025880",
-      "equip": "LD008",
+      "wo": "WO-025866",
+      "equip": "LD007",
       "cls": "LDR",
       "comp": "",
       "desc": "250h service",
@@ -1970,6 +1952,24 @@
       "raised": "2027-01-04",
       "type": "2000 Hours service Planned",
       "hours": 2000,
+      "plan": "2027-01-04",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-025880",
+      "equip": "LD008",
+      "cls": "LDR",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-04",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2027-01-04",
       "status": "Elimination scheduled",
       "request": "",
@@ -11575,6 +11575,22 @@
       "x": "Коронка утеря. Сварочные работы"
     },
     {
+      "d": "DD-00019560",
+      "u": "TK010",
+      "s": "TK010.CH (Structure & Chassis / Рама и конструкция)",
+      "p": "P2",
+      "r": "2026-12-27",
+      "x": "Сварочные работы петли"
+    },
+    {
+      "d": "DD-00019561",
+      "u": "TK146",
+      "s": "TK146.DRS.COO.TOC Transmission Oil Cooler / Маслоохладитель трансмиссии",
+      "p": "P2",
+      "r": "2026-12-27",
+      "x": "Наличие моторного масла в системе охлаждения (в охлаждающей жидкости). Подозрени"
+    },
+    {
       "d": "DD-00019545",
       "u": "TC001",
       "s": "TC001.DRS (Drive System / Система передачи)",
@@ -11605,6 +11621,14 @@
       "p": "P2",
       "r": "2026-12-27",
       "x": "Выдавило кольцо, устранение утечки"
+    },
+    {
+      "d": "DD-00019552",
+      "u": "LD017",
+      "s": "LD017.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-27",
+      "x": "Отогрев / запуск"
     },
     {
       "d": "DD-00019558",
@@ -11645,14 +11669,6 @@
       "p": "P2",
       "r": "2026-12-27",
       "x": "Отгрев / запуск ДВС"
-    },
-    {
-      "d": "DD-00019552",
-      "u": "LD017",
-      "s": "Погрузчик фронтальный с манипулятором для шин LIUGONG VIN: CLGF330ZTSL830868 / front wheel loader",
-      "p": "P2",
-      "r": "2026-12-27",
-      "x": "Отогрев / запуск"
     },
     {
       "d": "DD-00019551",
@@ -12748,7 +12764,7 @@
       "s": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
       "p": "P2",
       "r": "2026-12-24",
-      "x": "еисправные компоненты выявленные в процессе детальной инспекции"
+      "x": "Неисправные компоненты выявленные в процессе детальной инспекции"
     },
     {
       "d": "DD-00019355",
@@ -34337,10 +34353,10 @@
     {
       "d": "DD-00018206",
       "u": "TK019",
-      "s": "TK019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "s": "TK019.AU.CS (Control System / Система управления)",
       "p": "P4",
       "r": "2026-12-08",
-      "x": "Утечка масла ГУР"
+      "x": "Погнута поперечная рулевая тяга"
     },
     {
       "d": "DD-00016629",
@@ -35959,6 +35975,14 @@
       "x": "Замена основного отопителя"
     },
     {
+      "d": "DD-00017605",
+      "u": "LV043",
+      "s": "LV043.DRS.TRA (Transmission / Трансмиссия)",
+      "p": "P4",
+      "r": "2026-11-27",
+      "x": "Неисправность сцепления"
+    },
+    {
       "d": "DD-00017585",
       "u": "TK166",
       "s": "TK166.DRS.TRA (Transmission / Трансмиссия)",
@@ -35981,14 +36005,6 @@
       "p": "P4",
       "r": "2026-11-27",
       "x": "Утечка масла, выброс антифриза с ДВС"
-    },
-    {
-      "d": "DD-00017605",
-      "u": "LV043",
-      "s": "LV043.DRS.TRA (Transmission / Трансмиссия)",
-      "p": "P4",
-      "r": "2026-11-27",
-      "x": "Неисправность сцепления"
     },
     {
       "d": "DD-00017524",
