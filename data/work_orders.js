@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T00:48:27+00:00",
+  "generated": "2026-12-27T01:02:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -101058,9 +101058,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-06",
-      "planStartDt": "2027-01-06T00:00:00",
-      "planEnd": "2027-01-06",
+      "planStart": "2027-01-05",
+      "planStartDt": "2027-01-05T00:00:00",
+      "planEnd": "2027-01-05",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

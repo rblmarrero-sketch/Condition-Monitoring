@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T00:48:27+00:00",
+  "generated": "2026-12-27T01:02:52+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -1727,24 +1727,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-024743",
-      "equip": "DZ008",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2027-01-06",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2027-01-06",
-      "status": "Elimination scheduled",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "open",
-      "completed": ""
-    },
-    {
       "wo": "WO-024745",
       "equip": "LD003",
       "cls": "LDR",
@@ -1809,6 +1791,24 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2027-01-06",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024743",
+      "equip": "DZ008",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-05",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-05",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
