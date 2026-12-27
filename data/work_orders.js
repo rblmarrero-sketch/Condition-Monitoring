@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T20:14:17+00:00",
+  "generated": "2026-12-27T20:31:25+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6952,6 +6952,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026177"
     },
     {
+      "asset": "TK110",
+      "defect": "DD-00019596",
+      "raised": "2026-12-28",
+      "system": "TK110.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД охлаждения тормозов",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "SR002",
+      "defect": "DD-00019595",
+      "raised": "2026-12-28",
+      "system": "SR002.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Замена масла гидросистемы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026180"
+    },
+    {
       "asset": "GE031",
       "defect": "DD-00019591",
       "raised": "2026-12-28",
@@ -7381,19 +7407,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LD001",
-      "defect": "DD-00019571",
-      "raised": "2026-12-27",
-      "system": "LD001.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Замена доп.отопителя салона",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "LD003",
       "defect": "DD-00019582",
       "raised": "2026-12-27",
@@ -7535,6 +7548,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026150"
+    },
+    {
+      "asset": "LD001",
+      "defect": "DD-00019571",
+      "raised": "2026-12-27",
+      "system": "LD001.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена доп.отопителя салона",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026156"
     },
     {
       "asset": "EX023",
@@ -9773,6 +9799,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026001"
     },
     {
+      "asset": "CR005",
+      "defect": "DD-00019342",
+      "raised": "2026-12-24",
+      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Неисправные компоненты выявленные в процессе детальной инспекции",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025895"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -10200,19 +10239,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025936"
-    },
-    {
-      "asset": "CR005",
-      "defect": "DD-00019342",
-      "raised": "2026-12-24",
-      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "Неисправные компоненты выявленные в процессе детальной инспекции",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-025895"
     },
     {
       "asset": "DR009",
@@ -23709,6 +23735,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024436"
     },
     {
+      "asset": "EX021",
+      "defect": "DD-00018280",
+      "raised": "2026-12-09",
+      "system": "EX021.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Демонтаж/монтаж ковша",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Kostin",
+      "regBy": "Костин Павел Александрович",
+      "wo": "WO-024401"
+    },
+    {
       "asset": "EX025",
       "defect": "DD-00018281",
       "raised": "2026-12-09",
@@ -23811,19 +23850,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024437"
-    },
-    {
-      "asset": "EX021",
-      "defect": "DD-00018280",
-      "raised": "2026-12-09",
-      "system": "EX021.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Демонтаж/монтаж ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Kostin",
-      "regBy": "Костин Павел Александрович",
-      "wo": "WO-024401"
     },
     {
       "asset": "CR004",
