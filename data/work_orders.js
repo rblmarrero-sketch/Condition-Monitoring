@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T02:32:46+00:00",
+  "generated": "2026-12-27T02:52:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -99996,6 +99996,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ007",
+      "cls": "DOZ",
+      "woNumber": "WO-026141",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-10",
+      "planStartDt": "2027-01-10T00:00:00",
+      "planEnd": "2027-01-10",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ008",
       "cls": "DOZ",
       "woNumber": null,
@@ -169691,6 +169710,29 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "TK104",
+      "cls": "AT",
+      "woNumber": "WO-026145",
+      "maintType": "4000 Hours service Planned",
+      "hours": 4000,
+      "cmLabel": "General Inspection / Magnetic Plug / Dump Body Liner",
+      "cmTypes": [
+        "INSP",
+        "MP",
+        "TB"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-10",
+      "planStartDt": "2027-01-10T00:00:00",
+      "planEnd": "2027-01-10",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK105",
       "cls": "AT",
       "woNumber": null,
@@ -182047,6 +182089,27 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "TK115",
+      "cls": "AT",
+      "woNumber": "WO-026146",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-08",
+      "planStartDt": "2027-01-08T00:00:00",
+      "planEnd": "2027-01-08",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK116",
       "cls": "AT",
       "woNumber": null,
@@ -191494,6 +191557,27 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-01",
       "planStartDt": "2027-01-01T00:00:00",
       "planEnd": "2027-01-01",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK123",
+      "cls": "AT",
+      "woNumber": "WO-026147",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-09",
+      "planStartDt": "2027-01-09T00:00:00",
+      "planEnd": "2027-01-09",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

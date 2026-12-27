@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T02:32:46+00:00",
+  "generated": "2026-12-27T02:52:51+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -564,6 +564,17 @@
         ],
         "plan": "2026-12-30",
         "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-026145",
+        "hours": 4000,
+        "types": [
+          "INSP",
+          "MP",
+          "TB"
+        ],
+        "plan": "2027-01-10",
+        "priority": "P3 Planned (PM)"
       }
     ],
     "TK105": [
@@ -732,6 +743,15 @@
         ],
         "plan": "2026-12-29",
         "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-026146",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2027-01-08",
+        "priority": "P3 Planned (PM)"
       }
     ],
     "TK116": [
@@ -835,6 +855,15 @@
           "MP"
         ],
         "plan": "2027-01-01",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-026147",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2027-01-09",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1313,6 +1342,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026141",
+      "equip": "DZ007",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-10",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-10",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-025879",
       "equip": "DZ020",
       "cls": "DOZ",
@@ -1358,6 +1405,24 @@
       "raised": "2027-01-10",
       "type": "1000 Hours service Planned",
       "hours": 1000,
+      "plan": "2027-01-10",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026145",
+      "equip": "TK104",
+      "cls": "AT",
+      "comp": "",
+      "desc": "General Inspection / Magnetic Plug / Dump Body Liner",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-10",
+      "type": "4000 Hours service Planned",
+      "hours": 4000,
       "plan": "2027-01-10",
       "status": "Elimination scheduled",
       "request": "",
@@ -1426,6 +1491,24 @@
       "cls": "GRD",
       "comp": "",
       "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-09",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-09",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026147",
+      "equip": "TK123",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
       "priority": "P3 Planned (PM)",
       "raised": "2027-01-09",
       "type": "250 Hours service Planned",
@@ -1513,6 +1596,24 @@
     {
       "wo": "WO-025862",
       "equip": "TK111",
+      "cls": "AT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-08",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-08",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026146",
+      "equip": "TK115",
       "cls": "AT",
       "comp": "",
       "desc": "Magnetic Plug",
