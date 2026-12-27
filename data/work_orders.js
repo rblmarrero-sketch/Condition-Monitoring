@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T17:07:42+00:00",
+  "generated": "2026-12-27T17:22:39+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6940,6 +6940,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "DZ005",
+      "defect": "DD-00019592",
+      "raised": "2026-12-28",
+      "system": "DZ005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД ГЦ рыхлителя и ГЦ перекоса",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026176"
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00019590",
       "raised": "2026-12-28",
@@ -6972,24 +6985,11 @@ window.CM_WO_DATA = {
       "system": "LD006.ELS.LIG (Head Lighting System / Система головного освещения)",
       "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
       "descr": "Ремонт головного освещения",
-      "status": "Registered",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
-      "wo": null
-    },
-    {
-      "asset": "DZ005",
-      "defect": "DD-00019592",
-      "raised": "2026-12-28",
-      "system": "DZ005.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД ГЦ рыхлителя и ГЦ перекоса",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026176"
+      "wo": "WO-026177"
     },
     {
       "asset": "GE031",
@@ -7356,6 +7356,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026164"
     },
     {
+      "asset": "DZ005",
+      "defect": "DD-00019570",
+      "raised": "2026-12-27",
+      "system": "DZ005.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД опускания рыхлителя /Течь РВД перекоса отвала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026155"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -7536,19 +7549,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026159"
-    },
-    {
-      "asset": "DZ005",
-      "defect": "DD-00019570",
-      "raised": "2026-12-27",
-      "system": "DZ005.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД опускания рыхлителя /Течь РВД перекоса отвала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026155"
     },
     {
       "asset": "EX003",
@@ -8240,6 +8240,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026162"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00019516",
+      "raised": "2026-12-26",
+      "system": "EX010.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ адапреров, вылетают пальцы коронок",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026174"
+    },
+    {
+      "asset": "TK153",
+      "defect": "DD-00019519",
+      "raised": "2026-12-26",
+      "system": "TK153.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Ошибка по КПП",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026102"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -8485,32 +8511,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026114"
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00019516",
-      "raised": "2026-12-26",
-      "system": "EX010.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ адапреров, вылетают пальцы коронок",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026174"
-    },
-    {
-      "asset": "TK153",
-      "defect": "DD-00019519",
-      "raised": "2026-12-26",
-      "system": "TK153.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
-      "descr": "Ошибка по КПП",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026102"
     },
     {
       "asset": "LV021",
