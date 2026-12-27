@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T09:31:29+00:00",
+  "generated": "2026-12-27T10:44:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -9657,6 +9657,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025899"
     },
     {
+      "asset": "HX041",
+      "defect": "DD-00019390",
+      "raised": "2026-12-24",
+      "system": "HX041.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не работает горелка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026001"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -9863,19 +9876,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026007"
-    },
-    {
-      "asset": "HX041",
-      "defect": "DD-00019390",
-      "raised": "2026-12-24",
-      "system": "HX041.DRS.FS (Fuel System / Топливная система)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "не работает горелка",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-026001"
     },
     {
       "asset": "CN012",
@@ -15169,6 +15169,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK112",
+      "defect": "DD-00018942",
+      "raised": "2026-12-19",
+      "system": "TK112.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "descr": "Продуть радиатор печи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00018960",
       "raised": "2026-12-19",
@@ -15349,19 +15362,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025597"
-    },
-    {
-      "asset": "TK112",
-      "defect": "DD-00018942",
-      "raised": "2026-12-19",
-      "system": "TK112.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "5.07 Dust ingress / Попадание пыли",
-      "descr": "Продуть радиатор печи",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025679"
     },
     {
       "asset": "DZ003",
@@ -35306,6 +35306,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK112",
+      "defect": "DD-00017339",
+      "raised": "2026-11-23",
+      "system": "TK112.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Люфт заднего хвостовика среднего моста",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": null
+    },
+    {
       "asset": "LD002",
       "defect": "DD-00017323",
       "raised": "2026-11-23",
@@ -35317,19 +35330,6 @@ window.CM_WO_DATA = {
       "by": "Vladimir Ladik",
       "regBy": "Ладик Владимир Владимирович",
       "wo": null
-    },
-    {
-      "asset": "TK112",
-      "defect": "DD-00017339",
-      "raised": "2026-11-23",
-      "system": "TK112.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Люфт заднего хвостовика среднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023131"
     },
     {
       "asset": "DZ018",
@@ -37841,6 +37841,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK112",
+      "defect": "DD-00017155",
+      "raised": "2026-11-19",
+      "system": "TK112.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка выхлопных газов",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": null
+    },
+    {
       "asset": "TK120",
       "defect": "DD-00017170",
       "raised": "2026-11-19",
@@ -37930,19 +37943,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-024775"
-    },
-    {
-      "asset": "TK112",
-      "defect": "DD-00017155",
-      "raised": "2026-11-19",
-      "system": "TK112.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка выхлопных газов",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023132"
     },
     {
       "asset": "TK155",
