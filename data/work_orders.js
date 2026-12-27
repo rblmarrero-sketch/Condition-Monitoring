@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-27T23:13:08+00:00",
+  "generated": "2026-12-27T23:28:13+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7030,6 +7030,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026180"
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00019602",
+      "raised": "2026-12-28",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы замков коронок ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026187"
+    },
+    {
       "asset": "GE031",
       "defect": "DD-00019591",
       "raised": "2026-12-28",
@@ -7433,6 +7446,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026126"
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00019564",
+      "raised": "2026-12-27",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы замков коронок ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026150"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -7600,19 +7626,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026159"
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00019564",
-      "raised": "2026-12-27",
-      "system": "EX003.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы замков коронок ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026150"
     },
     {
       "asset": "LD001",
@@ -62248,7 +62261,7 @@ window.CM_WO_DATA = {
       "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "descr": "Неисправностьредуктора хода",
       "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
+      "priority": "P4 Planned (Repair)",
       "by": "Aleksey Kiselev",
       "regBy": "Киселев Алексей Александрович",
       "wo": "WO-011478"
