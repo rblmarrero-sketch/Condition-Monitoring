@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T03:42:44+00:00",
+  "generated": "2026-12-28T04:03:00+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -692,15 +692,6 @@
       }
     ],
     "TK114": [
-      {
-        "wo": "WO-024755",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-26",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-025883",
         "hours": 500,
@@ -3359,12 +3350,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-27",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-27"
     },
     {
       "wo": "WO-024731",
@@ -3629,12 +3620,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-26",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-25"
     },
     {
       "wo": "WO-024998",
@@ -3971,12 +3962,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-24",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-26"
     },
     {
       "wo": "WO-024655",
