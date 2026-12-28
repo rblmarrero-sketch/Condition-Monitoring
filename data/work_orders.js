@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T04:17:45+00:00",
+  "generated": "2026-12-28T04:33:23+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6991,6 +6991,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026190"
     },
     {
+      "asset": "TK109",
+      "defect": "DD-00019609",
+      "raised": "2026-12-28",
+      "system": "TK109.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь бортовой передачи/проверка уровня жидкости/долив масла",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026195"
+    },
+    {
+      "asset": "DZ008",
+      "defect": "DD-00019610",
+      "raised": "2026-12-28",
+      "system": "DZ008.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "износ коронки рыхлителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026196"
+    },
+    {
       "asset": "TK156",
       "defect": "DD-00019607",
       "raised": "2026-12-28",
@@ -7602,6 +7628,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BS006",
+      "defect": "DD-00019555",
+      "raised": "2026-12-27",
+      "system": "BS006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена ДВС",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "CD004",
       "defect": "DD-00019539",
       "raised": "2026-12-27",
@@ -7706,19 +7745,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026159"
     },
     {
-      "asset": "LD001",
-      "defect": "DD-00019571",
-      "raised": "2026-12-27",
-      "system": "LD001.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Замена доп.отопителя салона",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026156"
-    },
-    {
       "asset": "EX023",
       "defect": "DD-00019562",
       "raised": "2026-12-27",
@@ -7730,6 +7756,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026148"
+    },
+    {
+      "asset": "LD001",
+      "defect": "DD-00019571",
+      "raised": "2026-12-27",
+      "system": "LD001.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена доп.отопителя салона",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026156"
     },
     {
       "asset": "LV060",
@@ -7769,19 +7808,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026134"
-    },
-    {
-      "asset": "BS006",
-      "defect": "DD-00019555",
-      "raised": "2026-12-27",
-      "system": "BS006.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026132"
     },
     {
       "asset": "TK060",
@@ -22864,6 +22890,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024793"
     },
     {
+      "asset": "EX024",
+      "defect": "DD-00018357",
+      "raised": "2026-12-10",
+      "system": "EX024.DRS.CS (Cooling System / Система охлаждения)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "Требуется дигностика датчика вращения диффузора охлаждения радиатора",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025126"
+    },
+    {
       "asset": "GE080",
       "defect": "DD-00018419",
       "raised": "2026-12-10",
@@ -23044,19 +23083,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025304"
-    },
-    {
-      "asset": "EX024",
-      "defect": "DD-00018357",
-      "raised": "2026-12-10",
-      "system": "EX024.DRS.CS (Cooling System / Система охлаждения)",
-      "defectType": "3.06 Sensor failure / Отказ датчика",
-      "descr": "Требуется дигностика датчика вращения диффузора охлаждения радиатора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025126"
     },
     {
       "asset": "TK016",
@@ -53973,19 +53999,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX011",
-      "defect": "DD-00015677",
-      "raised": "2026-10-26",
-      "system": "EX011.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка по РВД сочленения стрела/рукоять",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-024797"
-    },
-    {
       "asset": "TK157",
       "defect": "DD-00015637",
       "raised": "2026-10-25",
@@ -56428,19 +56441,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
-    },
-    {
-      "asset": "EX023",
-      "defect": "DD-00014207",
-      "raised": "2026-10-06",
-      "system": "EX023.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Изготовление рукавов высокого давления",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-023202"
     },
     {
       "asset": "LV094",
@@ -113474,15 +113474,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-27",
       "planStartDt": "2026-12-27T00:00:00",
       "planEnd": "2026-12-27",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-27",
+      "actualStartDt": "2026-12-27T14:50:00",
+      "actualEnd": "2026-12-27"
     },
     {
       "equip": "EX011",
@@ -138602,15 +138602,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-25",
       "planStartDt": "2026-12-25T00:00:00",
       "planEnd": "2026-12-25",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-25",
+      "actualStartDt": "2026-12-25T03:00:00",
+      "actualEnd": "2026-12-26"
     },
     {
       "equip": "GR014",
@@ -138820,15 +138820,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-27",
       "planStartDt": "2026-12-27T00:00:00",
       "planEnd": "2026-12-27",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-27",
+      "actualStartDt": "2026-12-27T22:00:00",
+      "actualEnd": "2026-12-28"
     },
     {
       "equip": "GR015",
