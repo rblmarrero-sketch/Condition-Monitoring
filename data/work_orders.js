@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T20:38:08+00:00",
+  "generated": "2026-12-28T20:53:15+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7056,19 +7056,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ005",
-      "defect": "DD-00019643",
-      "raised": "2026-12-29",
-      "system": "DZ005.CH.TEN (Track Tension System / Натяжение гусениц)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Ослабление натежения гусеничных лент",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "LV017",
       "defect": "DD-00019626",
       "raised": "2026-12-29",
@@ -7145,6 +7132,32 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026209"
+    },
+    {
+      "asset": "TK105",
+      "defect": "DD-00019644",
+      "raised": "2026-12-29",
+      "system": "TK105.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "течь 2х рвд подъема кузова",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026224"
+    },
+    {
+      "asset": "DZ005",
+      "defect": "DD-00019643",
+      "raised": "2026-12-29",
+      "system": "DZ005.CH.TEN (Track Tension System / Натяжение гусениц)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Ослабление натежения гусеничных лент",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026223"
     },
     {
       "asset": "LV032",
@@ -11736,6 +11749,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025724"
     },
     {
+      "asset": "EX012",
+      "defect": "DD-00019202",
+      "raised": "2026-12-22",
+      "system": "EX012.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Увеличивается уровень масла в ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025626"
+    },
+    {
       "asset": "LV049",
       "defect": "DD-00019256",
       "raised": "2026-12-22",
@@ -12605,19 +12631,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025640"
-    },
-    {
-      "asset": "EX012",
-      "defect": "DD-00019202",
-      "raised": "2026-12-22",
-      "system": "EX012.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Увеличивается уровень масла в ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025626"
     },
     {
       "asset": "TK121",
