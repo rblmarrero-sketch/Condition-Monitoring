@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T15:17:57+00:00",
+  "generated": "2026-12-28T15:32:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6926,19 +6926,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026208"
     },
     {
-      "asset": "EX012",
-      "defect": "DD-00019624",
-      "raised": "2026-12-29",
-      "system": "EX012.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
-      "descr": "Обрыв ремня генератора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026209"
-    },
-    {
       "asset": "DZ004",
       "defect": "DD-00019622",
       "raised": "2026-12-29",
@@ -6950,6 +6937,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026207"
+    },
+    {
+      "asset": "EX012",
+      "defect": "DD-00019624",
+      "raised": "2026-12-29",
+      "system": "EX012.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Обрыв ремня генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026209"
     },
     {
       "asset": "DZ008",
