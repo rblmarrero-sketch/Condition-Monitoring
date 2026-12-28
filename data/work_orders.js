@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T05:08:04+00:00",
+  "generated": "2026-12-28T05:24:31+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -2834,7 +2834,7 @@ window.CM_WO_DATA = {
       "raised": "2026-10-20",
       "detected": "2026-10-20",
       "planStart": "2026-12-28",
-      "closed": null,
+      "closed": "2026-12-27",
       "asset": "TK112",
       "defect": "DD-00015238",
       "requestNo": "DD-00015238",
@@ -2845,7 +2845,7 @@ window.CM_WO_DATA = {
       "cause": "Поврежден шкива",
       "causeFrom": "wo",
       "descr": "Износ шкива.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Bekzhan",
       "byFull": "Bekzhan Kazhybekov",
       "regBy": "Кажыбеков Бекжан",
@@ -15441,6 +15441,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025431"
     },
     {
+      "asset": "TK112",
+      "defect": "DD-00018942",
+      "raised": "2026-12-19",
+      "system": "TK112.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "5.07 Dust ingress / Попадание пыли",
+      "descr": "Продуть радиатор печи",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025679"
+    },
+    {
       "asset": "TK168",
       "defect": "DD-00018929",
       "raised": "2026-12-19",
@@ -15634,19 +15647,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025597"
-    },
-    {
-      "asset": "TK112",
-      "defect": "DD-00018942",
-      "raised": "2026-12-19",
-      "system": "TK112.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "5.07 Dust ingress / Попадание пыли",
-      "descr": "Продуть радиатор печи",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025679"
     },
     {
       "asset": "DZ003",
@@ -18028,6 +18028,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025113"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00018733",
+      "raised": "2026-12-16",
+      "system": "CR003.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Нарушение герметичности гидроцилиндра аутригера",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025112"
+    },
+    {
+      "asset": "SN001",
+      "defect": "DD-00018745",
+      "raised": "2026-12-16",
+      "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Абразивный износ стенок направляющего лотка левого бокового конвейера",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025116"
+    },
+    {
       "asset": "FL003",
       "defect": "DD-00018759",
       "raised": "2026-12-16",
@@ -18236,19 +18262,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025118"
     },
     {
-      "asset": "SN001",
-      "defect": "DD-00018745",
-      "raised": "2026-12-16",
-      "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "Абразивный износ стенок направляющего лотка левого бокового конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025116"
-    },
-    {
       "asset": "BS018",
       "defect": "DD-00018770",
       "raised": "2026-12-16",
@@ -18299,19 +18312,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025128"
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00018733",
-      "raised": "2026-12-16",
-      "system": "CR003.HS.CYL (Cylinders / Гидроцилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Нарушение герметичности гидроцилиндра аутригера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025112"
     },
     {
       "asset": "BS019",
@@ -37931,6 +37931,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022933"
     },
     {
+      "asset": "TK112",
+      "defect": "DD-00017155",
+      "raised": "2026-11-19",
+      "system": "TK112.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка выхлопных газов",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023132"
+    },
+    {
       "asset": "LV092",
       "defect": "DD-00017160",
       "raised": "2026-11-19",
@@ -38137,19 +38150,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-024775"
-    },
-    {
-      "asset": "TK112",
-      "defect": "DD-00017155",
-      "raised": "2026-11-19",
-      "system": "TK112.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка выхлопных газов",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023132"
     },
     {
       "asset": "CR005",
@@ -177610,13 +177610,13 @@ window.CM_WO_DATA = {
       "priority": "P3 Planned (PM)",
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "open": false,
       "planStart": "2026-12-28",
       "planStartDt": "2026-12-28T18:00:00",
       "planEnd": "2026-12-28",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-28",
+      "actualStartDt": "2026-12-28T18:30:00",
+      "actualEnd": "2026-12-28"
     },
     {
       "equip": "TK112",
@@ -200299,15 +200299,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2027-01-03",
       "planStartDt": "2027-01-03T00:00:00",
       "planEnd": "2027-01-03",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2027-01-27",
+      "actualStartDt": "2027-01-27T21:30:00",
+      "actualEnd": "2027-01-28"
     },
     {
       "equip": "TK151",
