@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T10:42:46+00:00",
+  "generated": "2026-12-28T10:57:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7030,6 +7030,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026181"
     },
     {
+      "asset": "DR011",
+      "defect": "DD-00019617",
+      "raised": "2026-12-28",
+      "system": "DR011.PS.CV (Control Valves / Клапаны управления)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ шламоотводящей трубки продувочного клапана.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026201"
+    },
+    {
       "asset": "TK156",
       "defect": "DD-00019607",
       "raised": "2026-12-28",
@@ -7066,19 +7079,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
-      "wo": null
-    },
-    {
-      "asset": "DR011",
-      "defect": "DD-00019617",
-      "raised": "2026-12-28",
-      "system": "DR011.PS.CV (Control Valves / Клапаны управления)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ шламоотводящей трубки продувочного клапана.",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -7145,6 +7145,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026180"
+    },
+    {
+      "asset": "DZ006",
+      "defect": "DD-00019618",
+      "raised": "2026-12-28",
+      "system": "DZ006.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка пальца фиксатора рыхлителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026202"
     },
     {
       "asset": "EX008",
@@ -8525,6 +8538,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026094"
     },
     {
+      "asset": "CD008",
+      "defect": "DD-00019486",
+      "raised": "2026-12-26",
+      "system": "CD008.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "нет зарядки",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026085"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -8744,19 +8770,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026114"
-    },
-    {
-      "asset": "CD008",
-      "defect": "DD-00019486",
-      "raised": "2026-12-26",
-      "system": "CD008.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "нет зарядки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-026085"
     },
     {
       "asset": "LV021",
@@ -10254,19 +10267,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025979"
     },
     {
-      "asset": "TK007",
-      "defect": "DD-00019403",
-      "raised": "2026-12-24",
-      "system": "TK007.ELS.WH (Wiring Harness / Жгут проводов)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Обрыв перекидки АБС на прицеп",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-026014"
-    },
-    {
       "asset": "LV108",
       "defect": "DD-00019401",
       "raised": "2026-12-24",
@@ -10512,6 +10512,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025936"
+    },
+    {
+      "asset": "TK007",
+      "defect": "DD-00019403",
+      "raised": "2026-12-24",
+      "system": "TK007.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Обрыв перекидки АБС на прицеп",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-026014"
     },
     {
       "asset": "DR009",
@@ -17157,19 +17170,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK032",
-      "defect": "DD-00018812",
-      "raised": "2026-12-17",
-      "system": "TK032.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена/ремонт гидроцилиндра вторй оси",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "CN020",
       "defect": "EB-00000114",
       "raised": "2026-12-17",
@@ -17180,6 +17180,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Andrey Taran",
+      "wo": null
+    },
+    {
+      "asset": "TK032",
+      "defect": "DD-00018812",
+      "raised": "2026-12-17",
+      "system": "TK032.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена/ремонт гидроцилиндра вторй оси",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
