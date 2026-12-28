@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T04:48:07+00:00",
+  "generated": "2026-12-28T05:08:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7043,6 +7043,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "GE012",
+      "defect": "DD-00019611",
+      "raised": "2026-12-28",
+      "system": "GE012.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Замена ремня генератора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026197"
+    },
+    {
+      "asset": "GE099",
+      "defect": "DD-00019608",
+      "raised": "2026-12-28",
+      "system": "GE099.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отказ пуска ДВС, диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026194"
+    },
+    {
       "asset": "CD005",
       "defect": "DD-00019598",
       "raised": "2026-12-28",
@@ -7093,19 +7119,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026180"
-    },
-    {
-      "asset": "GE099",
-      "defect": "DD-00019608",
-      "raised": "2026-12-28",
-      "system": "GE099.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Отказ пуска ДВС, диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026194"
     },
     {
       "asset": "EX008",
@@ -17989,6 +18002,32 @@ window.CM_WO_DATA = {
       "wo": "WO-025133"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00018740",
+      "raised": "2026-12-16",
+      "system": "CR003.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ревизия гидравлических РВД на наличие утечек/замена",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025114"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00018739",
+      "raised": "2026-12-16",
+      "system": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
+      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
+      "descr": "Замена тавотниц подшипниковых узлов ведущего барабана главного конвейера, изменить положение корпуса подшипника в горизонтальное положение т",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025113"
+    },
+    {
       "asset": "FL003",
       "defect": "DD-00018759",
       "raised": "2026-12-16",
@@ -18236,19 +18275,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025675"
     },
     {
-      "asset": "CR003",
-      "defect": "DD-00018740",
-      "raised": "2026-12-16",
-      "system": "CR003.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Ревизия гидравлических РВД на наличие утечек/замена",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025114"
-    },
-    {
       "asset": "EX023",
       "defect": "DD-00012950",
       "raised": "2026-12-16",
@@ -18286,19 +18312,6 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-025112"
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00018739",
-      "raised": "2026-12-16",
-      "system": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
-      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
-      "descr": "Замена тавотниц подшипниковых узлов ведущего барабана главного конвейера, изменить положение корпуса подшипника в горизонтальное положение т",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025113"
     },
     {
       "asset": "BS019",
@@ -18860,6 +18873,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024946"
     },
     {
+      "asset": "TK152",
+      "defect": "DD-00018678",
+      "raised": "2026-12-15",
+      "system": "TK152.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД тормозной системы /РВД гидроаккумулятора /ЗАМЕНИТЬ",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024977"
+    },
+    {
       "asset": "TK108",
       "defect": "DD-00018676",
       "raised": "2026-12-15",
@@ -18988,19 +19014,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025678"
-    },
-    {
-      "asset": "TK152",
-      "defect": "DD-00018678",
-      "raised": "2026-12-15",
-      "system": "TK152.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД тормозной системы /РВД гидроаккумулятора /ЗАМЕНИТЬ",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024977"
     },
     {
       "asset": "BL006",
@@ -27401,6 +27414,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024907"
     },
     {
+      "asset": "TK152",
+      "defect": "DD-00017988",
+      "raised": "2026-12-04",
+      "system": "TK152.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Накачать стойки амортизаторы",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024978"
+    },
+    {
       "asset": "DZ020",
       "defect": "DD-00018000",
       "raised": "2026-12-04",
@@ -27568,19 +27594,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-024196"
-    },
-    {
-      "asset": "TK152",
-      "defect": "DD-00017988",
-      "raised": "2026-12-04",
-      "system": "TK152.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Накачать стойки амортизаторы",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024978"
     },
     {
       "asset": "CO009",
@@ -43482,6 +43495,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK015",
+      "defect": "DD-00016715",
+      "raised": "2026-11-11",
+      "system": "TK015.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Восстановление",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "TK044",
       "defect": "DD-00016708",
       "raised": "2026-11-11",
@@ -43505,19 +43531,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "TK015",
-      "defect": "DD-00016715",
-      "raised": "2026-11-11",
-      "system": "TK015.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Восстановление",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
@@ -115787,15 +115800,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-28",
       "planStartDt": "2026-12-28T09:00:00",
       "planEnd": "2026-12-28",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-27",
+      "actualStartDt": "2026-12-27T19:43:00",
+      "actualEnd": "2026-12-27"
     },
     {
       "equip": "EX015",
@@ -201203,15 +201216,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-25",
       "planStartDt": "2026-12-25T09:00:00",
       "planEnd": "2026-12-25",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-27",
+      "actualStartDt": "2026-12-27T12:00:00",
+      "actualEnd": "2026-12-27"
     },
     {
       "equip": "TK152",
