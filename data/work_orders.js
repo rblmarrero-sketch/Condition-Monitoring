@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T18:02:53+00:00",
+  "generated": "2026-12-28T18:24:31+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6978,6 +6978,45 @@ window.CM_WO_DATA = {
       "wo": "WO-026216"
     },
     {
+      "asset": "EX002",
+      "defect": "DD-00019637",
+      "raised": "2026-12-29",
+      "system": "EX002.ELS.MW (Machine Wiring / Электропроводка машины)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Электрооборудование. Ремонт переключателя хода",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026219"
+    },
+    {
+      "asset": "EX004",
+      "defect": "DD-00019638",
+      "raised": "2026-12-29",
+      "system": "EX004.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Ремень генератора натяжение",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026220"
+    },
+    {
+      "asset": "TK010",
+      "defect": "DD-00019639",
+      "raised": "2026-12-29",
+      "system": "TK010.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка ОЖ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "LD001",
       "defect": "DD-00019631",
       "raised": "2026-12-29",
@@ -7015,6 +7054,19 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
+    },
+    {
+      "asset": "CN002",
+      "defect": "DD-00019636",
+      "raised": "2026-12-29",
+      "system": "CN002.CH.WC (Winch / Лебедка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Тросовая заделка сварочные работы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026218"
     },
     {
       "asset": "DZ004",
