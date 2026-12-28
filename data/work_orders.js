@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T06:07:48+00:00",
+  "generated": "2026-12-28T06:22:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7017,6 +7017,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026196"
     },
     {
+      "asset": "EX004",
+      "defect": "DD-00019597",
+      "raised": "2026-12-28",
+      "system": "EX004.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026181"
+    },
+    {
       "asset": "TK156",
       "defect": "DD-00019607",
       "raised": "2026-12-28",
@@ -7080,19 +7093,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026182"
-    },
-    {
-      "asset": "EX004",
-      "defect": "DD-00019597",
-      "raised": "2026-12-28",
-      "system": "EX004.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026181"
     },
     {
       "asset": "TK110",
@@ -7576,6 +7576,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026150"
     },
     {
+      "asset": "EX023",
+      "defect": "DD-00019562",
+      "raised": "2026-12-27",
+      "system": "EX023.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы адаптера коронки ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026148"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -7756,19 +7769,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026159"
-    },
-    {
-      "asset": "EX023",
-      "defect": "DD-00019562",
-      "raised": "2026-12-27",
-      "system": "EX023.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы адаптера коронки ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026148"
     },
     {
       "asset": "LD001",
