@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T20:08:49+00:00",
+  "generated": "2026-12-28T20:23:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7056,6 +7056,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ005",
+      "defect": "DD-00019643",
+      "raised": "2026-12-29",
+      "system": "DZ005.CH.TEN (Track Tension System / Натяжение гусениц)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Ослабление натежения гусеничных лент",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "LV017",
       "defect": "DD-00019626",
       "raised": "2026-12-29",
@@ -7197,6 +7210,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026217"
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00019619",
+      "raised": "2026-12-28",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Коронка и палец излом, межзубьевая защита излом сварочные работы. Стеклоочиститель замена щеток",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026204"
     },
     {
       "asset": "DZ008",
@@ -7418,19 +7444,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026182"
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00019619",
-      "raised": "2026-12-28",
-      "system": "EX003.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Коронка и палец излом, межзубьевая защита излом сварочные работы. Стеклоочиститель замена щеток",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026204"
     },
     {
       "asset": "TK117",
