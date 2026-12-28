@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T17:47:35+00:00",
+  "generated": "2026-12-28T18:02:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6965,6 +6965,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026214"
     },
     {
+      "asset": "EX006",
+      "defect": "DD-00019634",
+      "raised": "2026-12-29",
+      "system": "EX006.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Освещение. Фара стрелы ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026216"
+    },
+    {
       "asset": "LD001",
       "defect": "DD-00019631",
       "raised": "2026-12-29",
@@ -7080,6 +7093,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026198"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00019635",
+      "raised": "2026-12-28",
+      "system": "EX005.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Поворотные редуктора долив масла. Ходовая часть крепежные работы. ФОВ продувка. Смазка РО. Заправка АЦСС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026217"
     },
     {
       "asset": "DZ008",
@@ -7251,19 +7277,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD005",
-      "defect": "DD-00019633",
-      "raised": "2026-12-28",
-      "system": "CD005.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Вибровалец утечка масла. Долив. Диагностика утечки",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
       "asset": "GE012",
       "defect": "DD-00019611",
       "raised": "2026-12-28",
@@ -7353,6 +7366,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026180"
+    },
+    {
+      "asset": "CD005",
+      "defect": "DD-00019633",
+      "raised": "2026-12-28",
+      "system": "CD005.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Вибровалец утечка масла. Долив. Диагностика утечки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026215"
     },
     {
       "asset": "DZ006",
@@ -7901,6 +7927,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026163"
     },
     {
+      "asset": "DZ009",
+      "defect": "DD-00019525",
+      "raised": "2026-12-27",
+      "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка рыхлителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026107"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -8081,19 +8120,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026159"
-    },
-    {
-      "asset": "DZ009",
-      "defect": "DD-00019525",
-      "raised": "2026-12-27",
-      "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Поломка рыхлителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026107"
     },
     {
       "asset": "LV060",
