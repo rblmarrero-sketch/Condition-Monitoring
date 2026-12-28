@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T13:07:48+00:00",
+  "generated": "2026-12-28T13:27:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -15792,6 +15792,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025594"
     },
     {
+      "asset": "EX020",
+      "defect": "DD-00018909",
+      "raised": "2026-12-18",
+      "system": "EX020.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Главный насос утечка. Отогрев замороженного экскаватора. Запуск. Диагностика утечки. РВД изготовление и замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025380"
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00018855",
       "raised": "2026-12-18",
@@ -16455,19 +16468,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX020",
-      "defect": "DD-00018909",
-      "raised": "2026-12-18",
-      "system": "EX020.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Главный насос утечка. Отогрев замороженного экскаватора. Запуск. Диагностика утечки. РВД изготовление и замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025380"
-    },
-    {
       "asset": "EX002",
       "defect": "DD-00018933",
       "raised": "2026-12-18",
@@ -16544,6 +16544,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025364"
+    },
+    {
+      "asset": "CN020",
+      "defect": "DD-00018833",
+      "raised": "2026-12-17",
+      "system": "CN020.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика / устранение утечки воздуха",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025293"
     },
     {
       "asset": "EX010",
@@ -17376,19 +17389,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025288"
-    },
-    {
-      "asset": "CN020",
-      "defect": "DD-00018833",
-      "raised": "2026-12-17",
-      "system": "CN020.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Диагностика / устранение утечки воздуха",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025293"
     },
     {
       "asset": "TK061",
