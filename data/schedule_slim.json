@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T03:12:48+00:00",
+  "generated": "2026-12-28T03:27:56+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -1086,19 +1086,6 @@
       }
     ],
     "TK161": [
-      {
-        "wo": "WO-024975",
-        "hours": 10000,
-        "types": [
-          "FC",
-          "INSP",
-          "LUBE",
-          "MP",
-          "TB"
-        ],
-        "plan": "2026-12-25",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-025715",
         "hours": 250,
@@ -3930,12 +3917,12 @@
       "type": "10000 Hours service Planned",
       "hours": 10000,
       "plan": "2026-12-25",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-27"
     },
     {
       "wo": "WO-025220",
@@ -11432,6 +11419,14 @@
       "p": "P2",
       "r": "2026-12-28",
       "x": "Замена масла гидросистемы"
+    },
+    {
+      "d": "DD-00019608",
+      "u": "GE099",
+      "s": "GE099.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-28",
+      "x": "Отказ пуска ДВС, диагностика и ремонт"
     },
     {
       "d": "DD-00019606",
