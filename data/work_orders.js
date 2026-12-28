@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T00:13:04+00:00",
+  "generated": "2026-12-28T00:28:00+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6978,19 +6978,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026187"
     },
     {
-      "asset": "EX005",
-      "defect": "DD-00019603",
-      "raised": "2026-12-28",
-      "system": "EX005.CH.TRK (Tracks / Гусеницы)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы стопора пальца гусеничной ленты",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "CD005",
       "defect": "DD-00019598",
       "raised": "2026-12-28",
@@ -7041,6 +7028,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026180"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00019603",
+      "raised": "2026-12-28",
+      "system": "EX005.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы стопора пальца гусеничной ленты",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026188"
     },
     {
       "asset": "TK166",
@@ -9890,6 +9890,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026001"
     },
     {
+      "asset": "CR005",
+      "defect": "DD-00019342",
+      "raised": "2026-12-24",
+      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Неисправные компоненты выявленные в процессе детальной инспекции",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025895"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -10317,19 +10330,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025936"
-    },
-    {
-      "asset": "CR005",
-      "defect": "DD-00019342",
-      "raised": "2026-12-24",
-      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "Неисправные компоненты выявленные в процессе детальной инспекции",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-025895"
     },
     {
       "asset": "DR009",
