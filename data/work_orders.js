@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T21:08:41+00:00",
+  "generated": "2026-12-28T21:22:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7173,6 +7173,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026222"
     },
     {
+      "asset": "TK161",
+      "defect": "DD-00019621",
+      "raised": "2026-12-28",
+      "system": "TK161.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "ГРМ регулировка тепловых зазоров клапанов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026206"
+    },
+    {
       "asset": "TK110",
       "defect": "DD-00019596",
       "raised": "2026-12-28",
@@ -7418,19 +7431,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026197"
-    },
-    {
-      "asset": "TK161",
-      "defect": "DD-00019621",
-      "raised": "2026-12-28",
-      "system": "TK161.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "ГРМ регулировка тепловых зазоров клапанов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026206"
     },
     {
       "asset": "GE099",
@@ -9887,7 +9887,7 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025943"
+      "wo": "0"
     },
     {
       "asset": "EX024",
@@ -22188,19 +22188,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024646"
     },
     {
-      "asset": "TK023",
-      "defect": "DD-00018402",
-      "raised": "2026-12-11",
-      "system": "TK023.BS.BPC (Brake Packs / Тормозные пакеты)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Шпильки колес замена. Колодки тормозные замена",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024624"
-    },
-    {
       "asset": "TK091",
       "defect": "DD-00018464",
       "raised": "2026-12-11",
@@ -22797,6 +22784,19 @@ window.CM_WO_DATA = {
       "by": "Rickie Marrero",
       "regBy": "Rickie Marrero",
       "wo": "WO-024643"
+    },
+    {
+      "asset": "TK023",
+      "defect": "DD-00018402",
+      "raised": "2026-12-11",
+      "system": "TK023.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Шпильки колес замена. Колодки тормозные замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024624"
     },
     {
       "asset": "LV049",
