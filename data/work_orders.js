@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T12:17:35+00:00",
+  "generated": "2026-12-28T12:37:14+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -17430,6 +17430,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025356"
     },
     {
+      "asset": "TK031",
+      "defect": "DD-00018797",
+      "raised": "2026-12-16",
+      "system": "TK031.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "ДВС утечка масла",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025161"
+    },
+    {
       "asset": "TK099",
       "defect": "DD-00018716",
       "raised": "2026-12-16",
@@ -18338,19 +18351,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025255"
-    },
-    {
-      "asset": "TK031",
-      "defect": "DD-00018797",
-      "raised": "2026-12-16",
-      "system": "TK031.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "ДВС утечка масла",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025161"
     },
     {
       "asset": "EX023",
