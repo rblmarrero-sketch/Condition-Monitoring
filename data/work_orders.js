@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T21:57:52+00:00",
+  "generated": "2026-12-28T22:13:18+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7030,6 +7030,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK031",
+      "defect": "DD-00019645",
+      "raised": "2026-12-29",
+      "system": "TK031.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Утечка топлива.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "LD001",
       "defect": "DD-00019631",
       "raised": "2026-12-29",
@@ -7053,6 +7066,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "CD005",
+      "defect": "DD-00019646",
+      "raised": "2026-12-29",
+      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -7132,6 +7158,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026209"
+    },
+    {
+      "asset": "TK111",
+      "defect": "DD-00019647",
+      "raised": "2026-12-29",
+      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Ошибка E03, низкое давление топлива",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026225"
     },
     {
       "asset": "TK105",
@@ -8122,19 +8161,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "BS006",
-      "defect": "DD-00019555",
-      "raised": "2026-12-27",
-      "system": "BS006.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена ДВС",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "CD004",
       "defect": "DD-00019539",
       "raised": "2026-12-27",
@@ -8276,6 +8302,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026134"
+    },
+    {
+      "asset": "BS006",
+      "defect": "DD-00019555",
+      "raised": "2026-12-27",
+      "system": "BS006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026132"
     },
     {
       "asset": "TK060",
@@ -28610,6 +28649,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "FL001",
       "defect": "DD-00017968",
       "raised": "2026-12-03",
@@ -28633,19 +28685,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
