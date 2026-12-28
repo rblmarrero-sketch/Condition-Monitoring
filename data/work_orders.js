@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T11:12:57+00:00",
+  "generated": "2026-12-28T11:27:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7043,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026201"
     },
     {
+      "asset": "DR007",
+      "defect": "DD-00019620",
+      "raised": "2026-12-28",
+      "system": "DR007.PS.AL (Air Lines / Воздухопроводы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "абразивный износ гофры пылеподавления",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": null
+    },
+    {
       "asset": "TK156",
       "defect": "DD-00019607",
       "raised": "2026-12-28",
@@ -7079,6 +7092,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
+      "wo": null
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00019619",
+      "raised": "2026-12-28",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Коронка и палец излом, межзубьевая защита излом сварочные работы. Стеклоочиститель замена щеток",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -7132,6 +7158,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026179"
+    },
+    {
+      "asset": "TK117",
+      "defect": "DD-00019586",
+      "raised": "2026-12-28",
+      "system": "TK117.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с сальника среднего моста",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026169"
     },
     {
       "asset": "SR002",
@@ -7275,19 +7314,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026198"
-    },
-    {
-      "asset": "TK117",
-      "defect": "DD-00019586",
-      "raised": "2026-12-28",
-      "system": "TK117.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с сальника среднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026169"
     },
     {
       "asset": "TK075",
@@ -10449,19 +10475,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025951"
     },
     {
-      "asset": "LV092",
-      "defect": "DD-00019348",
-      "raised": "2026-12-24",
-      "system": "LV092.DRS.ENG (Engine / Двигатель)",
-      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
-      "descr": "На приборной панели появилось сообщение \"Отказ DPF, пожалуйста, обратитесь в сервис\"",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025946"
-    },
-    {
       "asset": "TK097",
       "defect": "DD-00019347",
       "raised": "2026-12-24",
@@ -10486,6 +10499,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025942"
+    },
+    {
+      "asset": "LV092",
+      "defect": "DD-00019348",
+      "raised": "2026-12-24",
+      "system": "LV092.DRS.ENG (Engine / Двигатель)",
+      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
+      "descr": "На приборной панели появилось сообщение \"Отказ DPF, пожалуйста, обратитесь в сервис\"",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025946"
     },
     {
       "asset": "LV067",
@@ -50307,6 +50333,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025985"
     },
     {
+      "asset": "TK097",
+      "defect": "DD-00016159",
+      "raised": "2026-11-02",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена патрубков радиатора (нижних)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025938"
+    },
+    {
       "asset": "TK162",
       "defect": "DD-00016153",
       "raised": "2026-11-02",
@@ -50331,19 +50370,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025939"
-    },
-    {
-      "asset": "TK097",
-      "defect": "DD-00016159",
-      "raised": "2026-11-02",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена патрубков радиатора (нижних)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025938"
     },
     {
       "asset": "TK097",
