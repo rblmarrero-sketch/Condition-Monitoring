@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T15:32:54+00:00",
+  "generated": "2026-12-28T15:52:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6926,6 +6926,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026208"
     },
     {
+      "asset": "LV026",
+      "defect": "DD-00019625",
+      "raised": "2026-12-29",
+      "system": "LV026.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Заглох, не запускается",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "DZ004",
       "defect": "DD-00019622",
       "raised": "2026-12-29",
@@ -7316,6 +7329,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026175"
     },
     {
+      "asset": "TK108",
+      "defect": "DD-00019616",
+      "raised": "2026-12-28",
+      "system": "TK108.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка выхлопных газов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026203"
+    },
+    {
       "asset": "LV159",
       "defect": "DD-00019589",
       "raised": "2026-12-28",
@@ -7353,19 +7379,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026198"
-    },
-    {
-      "asset": "TK108",
-      "defect": "DD-00019616",
-      "raised": "2026-12-28",
-      "system": "TK108.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка выхлопных газов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026203"
     },
     {
       "asset": "TK075",
