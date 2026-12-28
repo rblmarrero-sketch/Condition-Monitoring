@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T16:12:52+00:00",
+  "generated": "2026-12-28T16:32:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6926,6 +6926,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026208"
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00019628",
+      "raised": "2026-12-29",
+      "system": "DZ001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД ГЦ подъема отвала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026210"
+    },
+    {
+      "asset": "LV017",
+      "defect": "DD-00019626",
+      "raised": "2026-12-29",
+      "system": "LV017.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Заглох, не запускается",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "LV026",
       "defect": "DD-00019625",
       "raised": "2026-12-29",
@@ -6937,6 +6963,19 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
+    },
+    {
+      "asset": "LD006",
+      "defect": "DD-00019627",
+      "raised": "2026-12-29",
+      "system": "Bucket / Ковш",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Оторвало адаптер ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026211"
     },
     {
       "asset": "DZ004",
@@ -7392,6 +7431,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026185"
+    },
+    {
+      "asset": "LD001",
+      "defect": "DD-00019571",
+      "raised": "2026-12-27",
+      "system": "LD001.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена доп.отопителя салона",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026156"
     },
     {
       "asset": "DZ009",
@@ -7964,19 +8016,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026159"
-    },
-    {
-      "asset": "LD001",
-      "defect": "DD-00019571",
-      "raised": "2026-12-27",
-      "system": "LD001.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Замена доп.отопителя салона",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026156"
     },
     {
       "asset": "DZ009",
@@ -9630,6 +9669,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026040"
     },
     {
+      "asset": "TK097",
+      "defect": "DD-00019347",
+      "raised": "2026-12-24",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Требуется дефектовка/замена вискомуфты вентилятора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025943"
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00019329",
       "raised": "2026-12-24",
@@ -10538,19 +10590,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025951"
-    },
-    {
-      "asset": "TK097",
-      "defect": "DD-00019347",
-      "raised": "2026-12-24",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK097 ENGINE OldNumber (UT097)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Требуется дефектовка/замена вискомуфты вентилятора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025943"
     },
     {
       "asset": "TK097",
@@ -17274,19 +17313,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CN020",
-      "defect": "EB-00000114",
-      "raised": "2026-12-17",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Andrey Taran",
-      "wo": null
-    },
-    {
       "asset": "TK032",
       "defect": "DD-00018812",
       "raised": "2026-12-17",
@@ -17297,6 +17323,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "CN020",
+      "defect": "EB-00000114",
+      "raised": "2026-12-17",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Andrey Taran",
       "wo": null
     },
     {
@@ -39036,6 +39075,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK035",
+      "defect": "DD-00017101",
+      "raised": "2026-11-18",
+      "system": "TK035.OC.HE (Heating / Отопление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена радиатора отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025935"
+    },
+    {
       "asset": "CR008",
       "defect": "DD-00017072",
       "raised": "2026-11-18",
@@ -39086,19 +39138,6 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-022867"
-    },
-    {
-      "asset": "TK035",
-      "defect": "DD-00017101",
-      "raised": "2026-11-18",
-      "system": "TK035.OC.HE (Heating / Отопление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена радиатора отопителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025935"
     },
     {
       "asset": "EX005",
