@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T09:42:47+00:00",
+  "generated": "2026-12-28T09:57:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7849,6 +7849,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026156"
     },
     {
+      "asset": "DZ009",
+      "defect": "DD-00019525",
+      "raised": "2026-12-27",
+      "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Поломка рыхлителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026107"
+    },
+    {
       "asset": "LV060",
       "defect": "DD-00019575",
       "raised": "2026-12-27",
@@ -8003,19 +8016,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-026110"
-    },
-    {
-      "asset": "DZ009",
-      "defect": "DD-00019525",
-      "raised": "2026-12-27",
-      "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Поломка рыхлителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026107"
     },
     {
       "asset": "TK154",
@@ -38166,19 +38166,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK075",
-      "defect": "DD-00017154",
-      "raised": "2026-11-19",
-      "system": "TK075.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "LINCOLN происходит выдавливание смазки (слева в районе кабины)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025311"
-    },
-    {
-      "asset": "TK075",
       "defect": "DD-00017156",
       "raised": "2026-11-19",
       "system": "TK075.DRS.ENG (Engine / Двигатель)",
@@ -38189,6 +38176,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025312"
+    },
+    {
+      "asset": "TK075",
+      "defect": "DD-00017154",
+      "raised": "2026-11-19",
+      "system": "TK075.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "LINCOLN происходит выдавливание смазки (слева в районе кабины)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025311"
     },
     {
       "asset": "DZ009",
