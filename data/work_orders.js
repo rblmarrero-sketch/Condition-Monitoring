@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T01:12:52+00:00",
+  "generated": "2026-12-28T01:28:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6976,6 +6976,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026187"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00019604",
+      "raised": "2026-12-28",
+      "system": "CR003.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена неподвижной дробящей плиты",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": null
     },
     {
       "asset": "CD005",
