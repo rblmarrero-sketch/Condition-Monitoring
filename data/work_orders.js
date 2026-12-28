@@ -2,10 +2,10 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T23:18:12+00:00",
+  "generated": "2026-12-28T23:53:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
-  "unitsInWorkbook": 819,
+  "unitsInWorkbook": 820,
   "unitsKept": [
     "BL001",
     "BL002",
@@ -7108,6 +7108,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "H09",
+      "defect": "EB-00000117",
+      "raised": "2026-12-29",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tatarkin",
+      "regBy": "Sergey Burik",
+      "wo": null
+    },
+    {
       "asset": "CN002",
       "defect": "DD-00019636",
       "raised": "2026-12-29",
@@ -7160,6 +7173,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026209"
     },
     {
+      "asset": "CD002",
+      "defect": "DD-00019650",
+      "raised": "2026-12-29",
+      "system": "CD002.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Отогрев и запуск в условиях низких температур",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026228"
+    },
+    {
+      "asset": "TK111",
+      "defect": "DD-00019647",
+      "raised": "2026-12-29",
+      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Ошибка E03, низкое давление топлива",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026225"
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00019649",
       "raised": "2026-12-29",
@@ -7184,19 +7223,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026226"
-    },
-    {
-      "asset": "TK111",
-      "defect": "DD-00019647",
-      "raised": "2026-12-29",
-      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Ошибка E03, низкое давление топлива",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026225"
     },
     {
       "asset": "TK105",
