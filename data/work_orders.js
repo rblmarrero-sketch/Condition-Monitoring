@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T12:40:02+00:00",
+  "generated": "2026-12-28T12:52:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -17404,19 +17404,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025274"
     },
     {
-      "asset": "TK034",
-      "defect": "DD-00018863",
-      "raised": "2026-12-17",
-      "system": "TK034.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Стояночный тормоз неисправен, утечка воздуха (низкая температура)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025344"
-    },
-    {
       "asset": "LV026",
       "defect": "DD-00018808",
       "raised": "2026-12-17",
@@ -17428,6 +17415,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025356"
+    },
+    {
+      "asset": "TK034",
+      "defect": "DD-00018863",
+      "raised": "2026-12-17",
+      "system": "TK034.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Стояночный тормоз неисправен, утечка воздуха (низкая температура). Сцепление отсутствует. Главный цилиндр сцепления утечка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025344"
     },
     {
       "asset": "TK031",
@@ -19900,6 +19900,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025028"
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00018590",
+      "raised": "2026-12-13",
+      "system": "TK033.DRS.CLU (Clutch / Сцепление)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "КПП отсутствует включение скоростей. Стояночный тормоз неисправен",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024865"
+    },
+    {
       "asset": "DZ004",
       "defect": "DD-00018535",
       "raised": "2026-12-13",
@@ -20730,19 +20743,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024902"
-    },
-    {
-      "asset": "TK033",
-      "defect": "DD-00018590",
-      "raised": "2026-12-13",
-      "system": "TK033.DRS.CLU (Clutch / Сцепление)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "КПП отсутствует включение скоростей. Стояночный тормоз неисправен",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024865"
     },
     {
       "asset": "CN014",
