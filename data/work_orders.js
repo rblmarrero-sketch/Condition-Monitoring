@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T08:17:51+00:00",
+  "generated": "2026-12-28T08:32:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7043,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "HX042",
+      "defect": "DD-00019613",
+      "raised": "2026-12-28",
+      "system": "HX042 С-175/DG TEPLOROD",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "отказ реле контроля напряжения и фаз",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Temir Marochko",
+      "regBy": "Марочко Темир",
+      "wo": null
+    },
+    {
       "asset": "CR003",
       "defect": "DD-00019604",
       "raised": "2026-12-28",
@@ -7184,6 +7197,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026172"
+    },
+    {
+      "asset": "TK161",
+      "defect": "DD-00019614",
+      "raised": "2026-12-28",
+      "system": "TK161.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает регуллятор отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026199"
     },
     {
       "asset": "TK126",
@@ -8642,19 +8668,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD008",
-      "defect": "DD-00019486",
-      "raised": "2026-12-26",
-      "system": "CD008.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "нет зарядки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-026085"
-    },
-    {
       "asset": "LV041",
       "defect": "DD-00019480",
       "raised": "2026-12-26",
@@ -8692,6 +8705,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026114"
+    },
+    {
+      "asset": "CD008",
+      "defect": "DD-00019486",
+      "raised": "2026-12-26",
+      "system": "CD008.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "нет зарядки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026085"
     },
     {
       "asset": "LV021",
@@ -43508,19 +43534,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK015",
-      "defect": "DD-00016715",
-      "raised": "2026-11-11",
-      "system": "TK015.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Восстановление",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "TK044",
       "defect": "DD-00016708",
       "raised": "2026-11-11",
@@ -43531,6 +43544,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "TK015",
+      "defect": "DD-00016715",
+      "raised": "2026-11-11",
+      "system": "TK015.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Восстановление",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
