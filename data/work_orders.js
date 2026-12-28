@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T02:03:04+00:00",
+  "generated": "2026-12-28T02:22:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6991,6 +6991,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026190"
     },
     {
+      "asset": "TK156",
+      "defect": "DD-00019607",
+      "raised": "2026-12-28",
+      "system": "TK156.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Отказ коробки перемены передач (КПП). Зафиксированы ошибки КПП, отсутствует движение техники",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "CR003",
       "defect": "DD-00019604",
       "raised": "2026-12-28",
@@ -7054,6 +7067,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026180"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00019606",
+      "raised": "2026-12-28",
+      "system": "EX008.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена проблескового маячка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026191"
     },
     {
       "asset": "EX005",
@@ -9916,6 +9942,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026001"
     },
     {
+      "asset": "CR005",
+      "defect": "DD-00019342",
+      "raised": "2026-12-24",
+      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
+      "descr": "Неисправные компоненты выявленные в процессе детальной инспекции",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Kirill Soldatenkov",
+      "regBy": "Солдатенков Кирилл Сергеевич",
+      "wo": "WO-025895"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -10343,19 +10382,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025936"
-    },
-    {
-      "asset": "CR005",
-      "defect": "DD-00019342",
-      "raised": "2026-12-24",
-      "system": "CR005.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "4.09 Relay / contactor failure / Отказ реле / контактора",
-      "descr": "Неисправные компоненты выявленные в процессе детальной инспекции",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Kirill Soldatenkov",
-      "regBy": "Солдатенков Кирилл Сергеевич",
-      "wo": "WO-025895"
     },
     {
       "asset": "DR009",
@@ -14726,6 +14752,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025680"
     },
     {
+      "asset": "TK156",
+      "defect": "DD-00018934",
+      "raised": "2026-12-19",
+      "system": "TK156.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Разгерметизация контура охлаждения предпускового жидкостного подогревателя (ПЖД). Зафиксирована активная утечка антифриза.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025399"
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00018918",
       "raised": "2026-12-19",
@@ -15517,19 +15556,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025423"
-    },
-    {
-      "asset": "TK156",
-      "defect": "DD-00018934",
-      "raised": "2026-12-19",
-      "system": "TK156.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Разгерметизация контура охлаждения предпускового жидкостного подогревателя (ПЖД). Зафиксирована активная утечка антифриза.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025399"
     },
     {
       "asset": "LV095",
