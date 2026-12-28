@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T16:47:50+00:00",
+  "generated": "2026-12-28T17:02:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -6939,6 +6939,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026210"
     },
     {
+      "asset": "TK148",
+      "defect": "DD-00019629",
+      "raised": "2026-12-29",
+      "system": "TK148.DRS.FUE.FIL Fuel Filters / Топливные фильтры",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "мокрит топливный фильр, свист приводного ремня.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026212"
+    },
+    {
       "asset": "LV017",
       "defect": "DD-00019626",
       "raised": "2026-12-29",
@@ -6965,19 +6978,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LD006",
-      "defect": "DD-00019627",
-      "raised": "2026-12-29",
-      "system": "Bucket / Ковш",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Оторвало адаптер ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026211"
-    },
-    {
       "asset": "DZ004",
       "defect": "DD-00019622",
       "raised": "2026-12-29",
@@ -6991,6 +6991,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026207"
     },
     {
+      "asset": "LD006",
+      "defect": "DD-00019627",
+      "raised": "2026-12-29",
+      "system": "Bucket / Ковш",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Оторвало адаптер ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026211"
+    },
+    {
       "asset": "EX012",
       "defect": "DD-00019624",
       "raised": "2026-12-29",
@@ -7002,6 +7015,32 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026209"
+    },
+    {
+      "asset": "TK110",
+      "defect": "DD-00019596",
+      "raised": "2026-12-28",
+      "system": "TK110.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД охлаждения тормозов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026179"
+    },
+    {
+      "asset": "EX016",
+      "defect": "DD-00019630",
+      "raised": "2026-12-28",
+      "system": "EX016.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Стопор пальца ковша срезало",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026213"
     },
     {
       "asset": "DZ008",
@@ -7238,19 +7277,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026204"
     },
     {
-      "asset": "TK110",
-      "defect": "DD-00019596",
-      "raised": "2026-12-28",
-      "system": "TK110.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД охлаждения тормозов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026179"
-    },
-    {
       "asset": "TK117",
       "defect": "DD-00019586",
       "raised": "2026-12-28",
@@ -7439,7 +7465,7 @@ window.CM_WO_DATA = {
       "system": "LD001.OC.HE (Heating / Отопление)",
       "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
       "descr": "Замена доп.отопителя салона",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
@@ -43729,19 +43755,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK015",
-      "defect": "DD-00016715",
-      "raised": "2026-11-11",
-      "system": "TK015.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Восстановление",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "GE025",
       "defect": "DD-00016694",
       "raised": "2026-11-11",
@@ -43752,6 +43765,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
+      "wo": null
+    },
+    {
+      "asset": "TK015",
+      "defect": "DD-00016715",
+      "raised": "2026-11-11",
+      "system": "TK015.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Восстановление",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
