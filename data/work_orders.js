@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T09:07:42+00:00",
+  "generated": "2026-12-28T09:23:14+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7056,19 +7056,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CR003",
-      "defect": "DD-00019604",
-      "raised": "2026-12-28",
-      "system": "CR003.CH.CRS (Crusher Unit / Дробильный узел)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена неподвижной дробящей плиты",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
       "asset": "GE012",
       "defect": "DD-00019611",
       "raised": "2026-12-28",
@@ -7158,6 +7145,32 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026188"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00019604",
+      "raised": "2026-12-28",
+      "system": "CR003.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена неподвижной дробящей плиты",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026189"
+    },
+    {
+      "asset": "SN001",
+      "defect": "DD-00019615",
+      "raised": "2026-12-28",
+      "system": "SN001.SCN.MED (Screen Media / Сита)",
+      "defectType": "7.08 Screen media wear / Износ сит / панелей грохота",
+      "descr": "износ сит",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-026200"
     },
     {
       "asset": "TK166",
@@ -38153,19 +38166,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK075",
-      "defect": "DD-00017156",
-      "raised": "2026-11-19",
-      "system": "TK075.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Воздуховод на ТКР-подсос воздуха",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025312"
-    },
-    {
-      "asset": "TK075",
       "defect": "DD-00017154",
       "raised": "2026-11-19",
       "system": "TK075.CH.STR (Superstructure / Надстройка)",
@@ -38176,6 +38176,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025311"
+    },
+    {
+      "asset": "TK075",
+      "defect": "DD-00017156",
+      "raised": "2026-11-19",
+      "system": "TK075.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Воздуховод на ТКР-подсос воздуха",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025312"
     },
     {
       "asset": "DZ009",
