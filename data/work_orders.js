@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-28T10:13:03+00:00",
+  "generated": "2026-12-28T10:27:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 819,
@@ -7053,6 +7053,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Temir Marochko",
       "regBy": "Марочко Темир",
+      "wo": null
+    },
+    {
+      "asset": "TK108",
+      "defect": "DD-00019616",
+      "raised": "2026-12-28",
+      "system": "TK108.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка выхлопных газов",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": null
+    },
+    {
+      "asset": "DR011",
+      "defect": "DD-00019617",
+      "raised": "2026-12-28",
+      "system": "DR011.PS.CV (Control Valves / Клапаны управления)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ шламоотводящей трубки продувочного клапана.",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -17131,19 +17157,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CN020",
-      "defect": "EB-00000114",
-      "raised": "2026-12-17",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Andrey Taran",
-      "wo": null
-    },
-    {
       "asset": "TK032",
       "defect": "DD-00018812",
       "raised": "2026-12-17",
@@ -17154,6 +17167,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "CN020",
+      "defect": "EB-00000114",
+      "raised": "2026-12-17",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Andrey Taran",
       "wo": null
     },
     {
