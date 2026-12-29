@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T02:48:38+00:00",
+  "generated": "2026-12-29T03:17:59+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7134,6 +7134,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026218"
     },
     {
+      "asset": "LD006",
+      "defect": "DD-00019655",
+      "raised": "2026-12-29",
+      "system": "Bucket / Ковш",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы адаптера коронки ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026233"
+    },
+    {
       "asset": "DZ004",
       "defect": "DD-00019622",
       "raised": "2026-12-29",
@@ -11659,11 +11672,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CD001",
-      "defect": "DD-00019298",
+      "defect": "DD-00019299",
       "raised": "2026-12-23",
-      "system": "CD001.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется регулировка подшипника сочленения полурам",
+      "system": "CD001.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется устранение утечки масла с вальца",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -11672,11 +11685,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CD001",
-      "defect": "DD-00019299",
+      "defect": "DD-00019298",
       "raised": "2026-12-23",
-      "system": "CD001.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется устранение утечки масла с вальца",
+      "system": "CD001.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется регулировка подшипника сочленения полурам",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -19029,6 +19042,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024994"
     },
     {
+      "asset": "CD008",
+      "defect": "DD-00018680",
+      "raised": "2026-12-15",
+      "system": "CD008.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
+      "descr": "Замена генератора зарядки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-024960"
+    },
+    {
       "asset": "TK118",
       "defect": "DD-00018660",
       "raised": "2026-12-15",
@@ -19586,19 +19612,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025678"
-    },
-    {
-      "asset": "CD008",
-      "defect": "DD-00018680",
-      "raised": "2026-12-15",
-      "system": "CD008.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.15 Alternator / charging fault / Неисправность генератора / зарядки",
-      "descr": "Замена генератора зарядки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-024960"
     },
     {
       "asset": "DZ007",
