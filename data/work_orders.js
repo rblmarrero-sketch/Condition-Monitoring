@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T04:43:02+00:00",
+  "generated": "2026-12-29T05:12:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7043,6 +7043,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026224"
     },
     {
+      "asset": "DR008",
+      "defect": "DD-00019649",
+      "raised": "2026-12-29",
+      "system": "DR008.PS.CO (Air Compressor / Воздушный компрессор)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отказ запуска компрессора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026227"
+    },
+    {
+      "asset": "TK106",
+      "defect": "DD-00019653",
+      "raised": "2026-12-29",
+      "system": "TK106.ELS.ALT (Alternator / Генератор)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ ремней генератора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026232"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00019657",
       "raised": "2026-12-29",
@@ -7079,19 +7105,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "TK106",
-      "defect": "DD-00019653",
-      "raised": "2026-12-29",
-      "system": "TK106.ELS.ALT (Alternator / Генератор)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ ремней генератора",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7171,6 +7184,19 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
+    },
+    {
+      "asset": "CD002",
+      "defect": "DD-00019650",
+      "raised": "2026-12-29",
+      "system": "CD002.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Отогрев и запуск в условиях низких температур",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026228"
     },
     {
       "asset": "CN002",
@@ -7316,19 +7342,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026209"
     },
     {
-      "asset": "CD002",
-      "defect": "DD-00019650",
-      "raised": "2026-12-29",
-      "system": "CD002.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Отогрев и запуск в условиях низких температур",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026228"
-    },
-    {
       "asset": "TK111",
       "defect": "DD-00019647",
       "raised": "2026-12-29",
@@ -7340,19 +7353,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026225"
-    },
-    {
-      "asset": "DR008",
-      "defect": "DD-00019649",
-      "raised": "2026-12-29",
-      "system": "DR008.PS.CO (Air Compressor / Воздушный компрессор)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Отказ запуска компрессора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026227"
     },
     {
       "asset": "LD003",
