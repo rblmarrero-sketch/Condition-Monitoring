@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T01:42:48+00:00",
+  "generated": "2026-12-29T02:14:33+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7017,6 +7017,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026221"
     },
     {
+      "asset": "H09",
+      "defect": "EB-00000117",
+      "raised": "2026-12-29",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tatarkin",
+      "regBy": "Sergey Burik",
+      "wo": null
+    },
+    {
       "asset": "TK010",
       "defect": "DD-00019639",
       "raised": "2026-12-29",
@@ -7105,19 +7118,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "H09",
-      "defect": "EB-00000117",
-      "raised": "2026-12-29",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tatarkin",
-      "regBy": "Sergey Burik",
       "wo": null
     },
     {
@@ -17625,19 +17625,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CN020",
-      "defect": "EB-00000114",
-      "raised": "2026-12-17",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Andrey Taran",
-      "wo": null
-    },
-    {
       "asset": "TK032",
       "defect": "DD-00018812",
       "raised": "2026-12-17",
@@ -17648,6 +17635,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "CN020",
+      "defect": "EB-00000114",
+      "raised": "2026-12-17",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Andrey Taran",
       "wo": null
     },
     {
@@ -54467,6 +54467,19 @@ window.CM_WO_DATA = {
       "wo": "WO-021129"
     },
     {
+      "asset": "LD004",
+      "defect": "DD-00015256",
+      "raised": "2026-10-20",
+      "system": "LD004.DRS.ENG.STC Starting & Charging System / Система пуска и зарядки",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Не ссправен педпусковой подогреватель двигателя",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": null
+    },
+    {
       "asset": "TK007",
       "defect": "DD-00015230",
       "raised": "2026-10-20",
@@ -54490,19 +54503,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "LD004",
-      "defect": "DD-00015256",
-      "raised": "2026-10-20",
-      "system": "LD004.DRS.ENG.STC Starting & Charging System / Система пуска и зарядки",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Не ссправен педпусковой подогреватель двигателя",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
       "wo": null
     },
     {
