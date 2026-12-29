@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T16:43:17+00:00",
+  "generated": "2026-12-29T16:58:28+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -11242,6 +11242,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV041",
+      "defect": "DD-00019365",
+      "raised": "2026-12-24",
+      "system": "LV041.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Стук задней подвески",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "LV166",
       "defect": "DD-00019380",
       "raised": "2026-12-24",
@@ -11346,6 +11359,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025968"
     },
     {
+      "asset": "LV041",
+      "defect": "DD-00019369",
+      "raised": "2026-12-24",
+      "system": "LV041.BS (Braking System / Тормозная система)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Диагностика/ремонт стояночного тормоза (предположительно клинит трос)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025962"
+    },
+    {
       "asset": "GE030",
       "defect": "DD-00019371",
       "raised": "2026-12-24",
@@ -11386,19 +11412,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV041",
-      "defect": "DD-00019369",
-      "raised": "2026-12-24",
-      "system": "LV041.BS (Braking System / Тормозная система)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Диагностика/ремонт стояночного тормоза (предположительно клинит трос)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025962"
-    },
-    {
-      "asset": "LV041",
       "defect": "DD-00019358",
       "raised": "2026-12-24",
       "system": "LV041.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
@@ -11422,19 +11435,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025957"
-    },
-    {
-      "asset": "LV041",
-      "defect": "DD-00019365",
-      "raised": "2026-12-24",
-      "system": "LV041.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Стук задней подвески",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025961"
     },
     {
       "asset": "EX001",
