@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T13:42:41+00:00",
+  "generated": "2026-12-29T13:57:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -6926,6 +6926,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ022",
+      "defect": "DD-00019678",
+      "raised": "2026-12-30",
+      "system": "DZ022.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "лопнула трубка охлаждения гидравлики",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": null
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00019623",
       "raised": "2026-12-29",
@@ -7171,6 +7184,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026244"
+    },
+    {
+      "asset": "DZ004",
+      "defect": "DD-00019622",
+      "raised": "2026-12-29",
+      "system": "DZ004.ELS.TC (Transmission Control / Управление трансмиссией)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Ошибки управления трансмиссией",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026207"
     },
     {
       "asset": "TK153",
@@ -7431,19 +7457,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026242"
-    },
-    {
-      "asset": "DZ004",
-      "defect": "DD-00019622",
-      "raised": "2026-12-29",
-      "system": "DZ004.ELS.TC (Transmission Control / Управление трансмиссией)",
-      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
-      "descr": "Ошибки управления трансмиссией",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026207"
     },
     {
       "asset": "EX003",
