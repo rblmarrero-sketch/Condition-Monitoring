@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T03:47:39+00:00",
+  "generated": "2026-12-29T03:52:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7030,6 +7030,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "HX040",
+      "defect": "DD-00019659",
+      "raised": "2026-12-29",
+      "system": "HX040.ELS (Electrical System / Электросистема)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Шкаф управления, отказ пуска",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "TK031",
       "defect": "DD-00019645",
       "raised": "2026-12-29",
@@ -7132,6 +7145,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026218"
+    },
+    {
+      "asset": "HX042",
+      "defect": "DD-00019656",
+      "raised": "2026-12-29",
+      "system": "HX042.ELS (Electrical System / Электросистема)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Шкаф управления, отказ пуска",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026234"
     },
     {
       "asset": "LD006",
@@ -7797,6 +7823,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026156"
     },
     {
+      "asset": "GE057",
+      "defect": "DD-00019658",
+      "raised": "2026-12-27",
+      "system": "GE057 ED400",
+      "defectType": "4.05 Earth/isolation fault / Нарушение заземления\\изоляции",
+      "descr": "Ошибка индикации состояния защит \"Отказ УЗИП\"",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tatarkin",
+      "regBy": "Татаркин Сергей Юрьевич",
+      "wo": "WO-026235"
+    },
+    {
       "asset": "DZ009",
       "defect": "DD-00019522",
       "raised": "2026-12-27",
@@ -8236,6 +8275,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
+      "asset": "GE057",
+      "defect": "DD-00019654",
+      "raised": "2026-12-27",
+      "system": "GE057 ED400",
+      "defectType": "4.05 Earth/isolation fault / Нарушение заземления\\изоляции",
+      "descr": "Ошибка индикации состояния защит \"Отказ УЗИП\"",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tatarkin",
+      "regBy": "Татаркин Сергей Юрьевич",
       "wo": null
     },
     {
@@ -11672,11 +11724,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CD001",
-      "defect": "DD-00019299",
+      "defect": "DD-00019298",
       "raised": "2026-12-23",
-      "system": "CD001.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Требуется устранение утечки масла с вальца",
+      "system": "CD001.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется регулировка подшипника сочленения полурам",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -11685,11 +11737,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "CD001",
-      "defect": "DD-00019298",
+      "defect": "DD-00019299",
       "raised": "2026-12-23",
-      "system": "CD001.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется регулировка подшипника сочленения полурам",
+      "system": "CD001.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Требуется устранение утечки масла с вальца",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
