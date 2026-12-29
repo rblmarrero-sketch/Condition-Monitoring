@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T23:18:21+00:00",
+  "generated": "2026-12-29T23:33:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -6965,6 +6965,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026263"
     },
     {
+      "asset": "EX002",
+      "defect": "DD-00019704",
+      "raised": "2026-12-30",
+      "system": "EX002.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварка ограждений боковой площадки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026272"
+    },
+    {
       "asset": "EX009",
       "defect": "DD-00019680",
       "raised": "2026-12-30",
@@ -7002,6 +7015,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026254"
+    },
+    {
+      "asset": "TK169",
+      "defect": "DD-00019705",
+      "raised": "2026-12-30",
+      "system": "TK169.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварка ступени подножки",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
     },
     {
       "asset": "TK047",
@@ -7836,6 +7862,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026246"
     },
     {
+      "asset": "HX042",
+      "defect": "DD-00019662",
+      "raised": "2026-12-29",
+      "system": "HX042.ELS.MW (Machine Wiring / Электропроводка машины)",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Отсутствие возбуждения генератора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Burik",
+      "regBy": "Бурик Сергей Николаевич",
+      "wo": "WO-026238"
+    },
+    {
       "asset": "BS007",
       "defect": "DD-00019652",
       "raised": "2026-12-29",
@@ -7886,19 +7925,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026225"
-    },
-    {
-      "asset": "HX042",
-      "defect": "DD-00019662",
-      "raised": "2026-12-29",
-      "system": "HX042 С-175/DG TEPLOROD",
-      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
-      "descr": "Отсутствие возбуждения генератора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Burik",
-      "regBy": "Бурик Сергей Николаевич",
-      "wo": "WO-026238"
     },
     {
       "asset": "LD003",
@@ -8421,19 +8447,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026156"
     },
     {
-      "asset": "GE057",
-      "defect": "DD-00019658",
-      "raised": "2026-12-27",
-      "system": "GE057 ED400",
-      "defectType": "4.05 Earth/isolation fault / Нарушение заземления\\изоляции",
-      "descr": "Ошибка индикации состояния защит \"Отказ УЗИП\"",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tatarkin",
-      "regBy": "Татаркин Сергей Юрьевич",
-      "wo": "WO-026235"
-    },
-    {
       "asset": "DZ009",
       "defect": "DD-00019522",
       "raised": "2026-12-27",
@@ -8873,6 +8886,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
+      "asset": "GE057",
+      "defect": "DD-00019658",
+      "raised": "2026-12-27",
+      "system": "GE057 ED400",
+      "defectType": "4.05 Earth/isolation fault / Нарушение заземления\\изоляции",
+      "descr": "Ошибка индикации состояния защит \"Отказ УЗИП\"",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tatarkin",
+      "regBy": "Татаркин Сергей Юрьевич",
       "wo": null
     },
     {
