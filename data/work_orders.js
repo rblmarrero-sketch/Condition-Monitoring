@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T21:43:25+00:00",
+  "generated": "2026-12-29T21:58:22+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7043,19 +7043,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ010",
-      "defect": "DD-00019701",
-      "raised": "2026-12-30",
-      "system": "DZ010.BS.BPC (Brake Packs / Тормозные пакеты)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "При прогреве резко снижается эфективность тормозных механизмов поворота",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": null
-    },
-    {
       "asset": "EX003",
       "defect": "DD-00019677",
       "raised": "2026-12-30",
@@ -7095,6 +7082,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX019.CH.BUC",
+      "defect": "EB-00000118",
+      "raised": "2026-12-30",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Pavel Lefrank",
+      "wo": "WO-026269"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00019683",
       "raised": "2026-12-30",
@@ -7106,6 +7106,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026251"
+    },
+    {
+      "asset": "DZ010",
+      "defect": "DD-00019701",
+      "raised": "2026-12-30",
+      "system": "DZ010.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "При прогреве резко снижается эфективность тормозных механизмов поворота",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-026267"
     },
     {
       "asset": "LD005",
@@ -7184,6 +7197,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026253"
+    },
+    {
+      "asset": "TK021",
+      "defect": "DD-00019702",
+      "raised": "2026-12-30",
+      "system": "TK021.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт автомномного отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026270"
     },
     {
       "asset": "DZ008",
@@ -7472,19 +7498,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026249"
     },
     {
-      "asset": "TK153",
-      "defect": "DD-00019672",
-      "raised": "2026-12-29",
-      "system": "TK153.DRS.COO.RAD Radiator / Радиатор",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь радиатора охлаждения ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": null
-    },
-    {
       "asset": "CN013",
       "defect": "DD-00019657",
       "raised": "2026-12-29",
@@ -7678,6 +7691,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026218"
+    },
+    {
+      "asset": "TK153",
+      "defect": "DD-00019672",
+      "raised": "2026-12-29",
+      "system": "TK153.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь радиатора охлаждения ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026268"
     },
     {
       "asset": "TK023",
@@ -8840,7 +8866,7 @@ window.CM_WO_DATA = {
       "asset": "GE057",
       "defect": "DD-00019654",
       "raised": "2026-12-27",
-      "system": "GE057 ED400",
+      "system": "GE057.AU.CS (Control System / Система управления)",
       "defectType": "4.05 Earth/isolation fault / Нарушение заземления\\изоляции",
       "descr": "Ошибка индикации состояния защит \"Отказ УЗИП\"",
       "status": "Registered",
@@ -9019,19 +9045,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026134"
     },
     {
-      "asset": "BS006",
-      "defect": "DD-00019555",
-      "raised": "2026-12-27",
-      "system": "BS006.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026132"
-    },
-    {
       "asset": "TK060",
       "defect": "DD-00019585",
       "raised": "2026-12-27",
@@ -9147,6 +9160,19 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-026110"
+    },
+    {
+      "asset": "BS006",
+      "defect": "DD-00019555",
+      "raised": "2026-12-27",
+      "system": "BS006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026132"
     },
     {
       "asset": "TK154",
@@ -17365,6 +17391,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025377"
     },
     {
+      "asset": "GR008",
+      "defect": "DD-00018880",
+      "raised": "2026-12-18",
+      "system": "GR008.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Потеря мощности ДВС /Диагностика топливной системы",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025357"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00018884",
       "raised": "2026-12-18",
@@ -17532,19 +17571,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025955"
-    },
-    {
-      "asset": "GR008",
-      "defect": "DD-00018880",
-      "raised": "2026-12-18",
-      "system": "GR008.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Потеря мощности ДВС /Диагностика топливной системы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025357"
     },
     {
       "asset": "HX048",
@@ -20225,6 +20251,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025678"
     },
     {
+      "asset": "TK088",
+      "defect": "DD-00018641",
+      "raised": "2026-12-14",
+      "system": "TK088.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка антифриза.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "DZ007",
       "defect": "DD-00018597",
       "raised": "2026-12-14",
@@ -20794,19 +20833,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
-      "wo": null
-    },
-    {
-      "asset": "TK088",
-      "defect": "DD-00018641",
-      "raised": "2026-12-14",
-      "system": "TK088.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка антифриза.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -44691,19 +44717,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GE025",
-      "defect": "DD-00016694",
-      "raised": "2026-11-11",
-      "system": "GENERATOR, CATERPILLAR C18, GE025 ENGINE OldNumber (GN025)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "определение места утечки масла с ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
       "asset": "TK015",
       "defect": "DD-00016715",
       "raised": "2026-11-11",
@@ -44714,6 +44727,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "GE025",
+      "defect": "DD-00016694",
+      "raised": "2026-11-11",
+      "system": "GENERATOR, CATERPILLAR C18, GE025 ENGINE OldNumber (GN025)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "определение места утечки масла с ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
       "wo": null
     },
     {
