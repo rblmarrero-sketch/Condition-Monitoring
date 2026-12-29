@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T09:12:46+00:00",
+  "generated": "2026-12-29T09:27:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7222,6 +7222,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00019663",
+      "raised": "2026-12-29",
+      "system": "DZ021.CH.BL (Blade / Отвал)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "износ ножей отвала",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
       "wo": null
     },
     {
@@ -20381,6 +20394,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025672"
     },
     {
+      "asset": "DZ002",
+      "defect": "DD-00018628",
+      "raised": "2026-12-14",
+      "system": "DZ002.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Требуется перенести отопитель",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025593"
+    },
+    {
       "asset": "CN014",
       "defect": "DD-00018615",
       "raised": "2026-12-14",
@@ -20405,19 +20431,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-024899"
-    },
-    {
-      "asset": "DZ002",
-      "defect": "DD-00018628",
-      "raised": "2026-12-14",
-      "system": "DZ002.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Требуется перенести отопитель",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025593"
     },
     {
       "asset": "EX010",
