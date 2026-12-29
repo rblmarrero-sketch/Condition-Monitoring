@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T19:13:43+00:00",
+  "generated": "2026-12-29T19:28:34+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -23111,6 +23111,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024660"
     },
     {
+      "asset": "TK023",
+      "defect": "DD-00018402",
+      "raised": "2026-12-11",
+      "system": "TK023.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Шпильки колес замена. Колодки тормозные замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024624"
+    },
+    {
       "asset": "EX012",
       "defect": "DD-00018393",
       "raised": "2026-12-11",
@@ -23486,19 +23499,6 @@ window.CM_WO_DATA = {
       "by": "Rickie Marrero",
       "regBy": "Rickie Marrero",
       "wo": "WO-024643"
-    },
-    {
-      "asset": "TK023",
-      "defect": "DD-00018402",
-      "raised": "2026-12-11",
-      "system": "TK023.BS.BPC (Brake Packs / Тормозные пакеты)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Шпильки колес замена. Колодки тормозные замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024624"
     },
     {
       "asset": "LV049",
