@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T12:17:49+00:00",
+  "generated": "2026-12-29T12:32:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7342,19 +7342,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "SN001",
-      "defect": "DD-00019674",
-      "raised": "2026-12-29",
-      "system": "SN001.HS.MP (Hydraulic Pumps / Гидронасосы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "выдавило сальник на насосе",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": null
-    },
-    {
       "asset": "CD002",
       "defect": "DD-00019650",
       "raised": "2026-12-29",
@@ -7457,6 +7444,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tatarkin",
       "regBy": "Sergey Burik",
       "wo": "WO-026230"
+    },
+    {
+      "asset": "SN001",
+      "defect": "DD-00019674",
+      "raised": "2026-12-29",
+      "system": "SN001.HS.MP (Hydraulic Pumps / Гидронасосы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "выдавило сальник на насосе",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-026245"
     },
     {
       "asset": "DZ021",
