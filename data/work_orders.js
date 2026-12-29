@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T10:48:28+00:00",
+  "generated": "2026-12-29T10:57:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7095,6 +7095,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026241"
     },
     {
+      "asset": "TK168",
+      "defect": "DD-00019671",
+      "raised": "2026-12-29",
+      "system": "TK168.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Крепление крыла сварочные работы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026243"
+    },
+    {
       "asset": "LD006",
       "defect": "DD-00019655",
       "raised": "2026-12-29",
@@ -7589,6 +7602,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026202"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00019604",
+      "raised": "2026-12-28",
+      "system": "CR003.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена неподвижной дробящей плиты",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026189"
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00019590",
       "raised": "2026-12-28",
@@ -7847,19 +7873,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026191"
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00019604",
-      "raised": "2026-12-28",
-      "system": "CR003.CH.CRS (Crusher Unit / Дробильный узел)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена неподвижной дробящей плиты",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-026189"
     },
     {
       "asset": "EX005",
@@ -11100,19 +11113,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV041",
-      "defect": "DD-00019365",
-      "raised": "2026-12-24",
-      "system": "LV041.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Стук задней подвески",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025961"
-    },
-    {
-      "asset": "LV041",
       "defect": "DD-00019358",
       "raised": "2026-12-24",
       "system": "LV041.BS.HOS (Hoses and Piping / Шланги и трубопроводы)",
@@ -11136,6 +11136,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025957"
+    },
+    {
+      "asset": "LV041",
+      "defect": "DD-00019365",
+      "raised": "2026-12-24",
+      "system": "LV041.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Стук задней подвески",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025961"
     },
     {
       "asset": "EX001",
@@ -15376,6 +15389,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026028"
     },
     {
+      "asset": "TK115",
+      "defect": "DD-00019034",
+      "raised": "2026-12-20",
+      "system": "TK115.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь ОЖ с нижнего патрубка радиатора",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025680"
+    },
+    {
       "asset": "DZ006",
       "defect": "DD-00019008",
       "raised": "2026-12-20",
@@ -15569,19 +15595,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025529"
-    },
-    {
-      "asset": "TK115",
-      "defect": "DD-00019034",
-      "raised": "2026-12-20",
-      "system": "TK115.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь ОЖ с нижнего патрубка радиатора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025680"
     },
     {
       "asset": "TK156",
@@ -16975,19 +16988,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025377"
     },
     {
-      "asset": "LD014",
-      "defect": "DD-00018894",
-      "raised": "2026-12-18",
-      "system": "LD014.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "CN013",
       "defect": "DD-00018884",
       "raised": "2026-12-18",
@@ -17007,6 +17007,19 @@ window.CM_WO_DATA = {
       "system": "LD014.ELS.PH (Preheater / Предпусковой подогреватель)",
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Не работает подогрев",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LD014",
+      "defect": "DD-00018894",
+      "raised": "2026-12-18",
+      "system": "LD014.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
