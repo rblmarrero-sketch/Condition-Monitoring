@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T20:43:40+00:00",
+  "generated": "2026-12-29T20:58:25+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7106,6 +7106,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026258"
+    },
+    {
+      "asset": "EX012",
+      "defect": "DD-00019698",
+      "raised": "2026-12-30",
+      "system": "EX012.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Предельный износ защит и футеровочных пластин",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-026265"
     },
     {
       "asset": "TK016",
@@ -114860,9 +114873,9 @@ window.CM_WO_DATA = {
       "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-10",
-      "planStartDt": "2027-01-10T00:00:00",
-      "planEnd": "2027-01-10",
+      "planStart": "2027-01-12",
+      "planStartDt": "2027-01-12T00:00:00",
+      "planEnd": "2027-01-12",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
