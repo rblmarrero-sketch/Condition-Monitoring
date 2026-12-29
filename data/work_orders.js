@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T17:18:26+00:00",
+  "generated": "2026-12-29T17:33:28+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -6939,6 +6939,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026259"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00019694",
+      "raised": "2026-12-30",
+      "system": "EX010.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки с ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026261"
+    },
+    {
       "asset": "EX009",
       "defect": "DD-00019680",
       "raised": "2026-12-30",
@@ -9721,19 +9734,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV041",
-      "defect": "DD-00019480",
-      "raised": "2026-12-26",
-      "system": "LV041.DRS.ENG (Engine / Двигатель)",
-      "defectType": "5.02 Contamination / Contamination",
-      "descr": "Требуется удаление DPF",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-026080"
-    },
-    {
       "asset": "HX003",
       "defect": "DD-00019469",
       "raised": "2026-12-26",
@@ -9745,6 +9745,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026069"
+    },
+    {
+      "asset": "LV041",
+      "defect": "DD-00019480",
+      "raised": "2026-12-26",
+      "system": "LV041.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.02 Contamination / Contamination",
+      "descr": "Требуется удаление DPF",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-026080"
     },
     {
       "asset": "TK084",
@@ -11242,19 +11255,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV041",
-      "defect": "DD-00019365",
-      "raised": "2026-12-24",
-      "system": "LV041.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Стук задней подвески",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "LV166",
       "defect": "DD-00019380",
       "raised": "2026-12-24",
@@ -11331,6 +11331,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025989"
+    },
+    {
+      "asset": "LV041",
+      "defect": "DD-00019365",
+      "raised": "2026-12-24",
+      "system": "LV041.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Стук задней подвески",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025961"
     },
     {
       "asset": "TK004",
