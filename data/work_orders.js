@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T01:13:13+00:00",
+  "generated": "2026-12-29T01:28:20+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -49995,6 +49995,32 @@ window.CM_WO_DATA = {
       "wo": "WO-021703"
     },
     {
+      "asset": "DZ021",
+      "defect": "DD-00016173",
+      "raised": "2026-11-02",
+      "system": "DZ021.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Затерло гайки крепления ножей отвала",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Gvozdev",
+      "regBy": "Гвоздев Алексей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00016174",
+      "raised": "2026-11-02",
+      "system": "DZ021.CH.BL (Blade / Отвал)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Износ ножей отвала",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": null
+    },
+    {
       "asset": "EX005",
       "defect": "DD-00016215",
       "raised": "2026-11-02",
@@ -50655,32 +50681,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ021",
-      "defect": "DD-00016173",
-      "raised": "2026-11-02",
-      "system": "DZ021.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Затерло гайки крепления ножей отвала",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Gvozdev",
-      "regBy": "Гвоздев Алексей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "DZ021",
-      "defect": "DD-00016174",
-      "raised": "2026-11-02",
-      "system": "DZ021.CH.BL (Blade / Отвал)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Износ ножей отвала",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
       "wo": null
     },
     {
@@ -53947,6 +53947,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ021",
+      "defect": "DD-00015526",
+      "raised": "2026-10-24",
+      "system": "DZ021.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Заменить коронку",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": null
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00015563",
       "raised": "2026-10-24",
@@ -54074,19 +54087,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ021",
-      "defect": "DD-00015526",
-      "raised": "2026-10-24",
-      "system": "DZ021.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Заменить коронку",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
       "wo": null
     },
     {
@@ -55052,6 +55052,19 @@ window.CM_WO_DATA = {
       "wo": "WO-020324"
     },
     {
+      "asset": "DZ021",
+      "defect": "DD-00014886",
+      "raised": "2026-10-16",
+      "system": "DZ021.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Потеря мощности ДВС",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": null
+    },
+    {
       "asset": "LV076",
       "defect": "DD-00014915",
       "raised": "2026-10-16",
@@ -55179,19 +55192,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ021",
-      "defect": "DD-00014886",
-      "raised": "2026-10-16",
-      "system": "DZ021.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Потеря мощности ДВС",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
       "wo": null
     },
     {
@@ -55585,19 +55585,6 @@ window.CM_WO_DATA = {
       "wo": "WO-019697"
     },
     {
-      "asset": "TK164",
-      "defect": "DD-00014594",
-      "raised": "2026-10-12",
-      "system": "TK164.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с передней ступици",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "DZ021",
       "defect": "DD-00014588",
       "raised": "2026-10-12",
@@ -55608,6 +55595,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "TK164",
+      "defect": "DD-00014594",
+      "raised": "2026-10-12",
+      "system": "TK164.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с передней ступици",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
