@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T15:07:46+00:00",
+  "generated": "2026-12-29T15:22:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -6913,6 +6913,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "TK123",
+      "defect": "DD-00019688",
+      "raised": "2026-12-30",
+      "system": "TK123.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026255"
+    },
+    {
       "asset": "EX009",
       "defect": "DD-00019680",
       "raised": "2026-12-30",
@@ -7080,6 +7093,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026212"
+    },
+    {
+      "asset": "TK084",
+      "defect": "DD-00019689",
+      "raised": "2026-12-29",
+      "system": "TK084.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Пневмосистема. Утечка воздуха (при снятия ручного тормоза). Опускание кузова неисправность (гидравлическое масло недостаточно прогрел операт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026256"
     },
     {
       "asset": "EX006",
@@ -7296,7 +7322,7 @@ window.CM_WO_DATA = {
       "system": "DZ004.ELS.TC (Transmission Control / Управление трансмиссией)",
       "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
       "descr": "Ошибки управления трансмиссией",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
@@ -7589,19 +7615,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026247"
     },
     {
-      "asset": "H09",
-      "defect": "EB-00000117",
-      "raised": "2026-12-29",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tatarkin",
-      "regBy": "Sergey Burik",
-      "wo": "WO-026230"
-    },
-    {
       "asset": "SN001",
       "defect": "DD-00019674",
       "raised": "2026-12-29",
@@ -7613,6 +7626,19 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-026245"
+    },
+    {
+      "asset": "H09",
+      "defect": "EB-00000117",
+      "raised": "2026-12-29",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tatarkin",
+      "regBy": "Sergey Burik",
+      "wo": "WO-026230"
     },
     {
       "asset": "DZ021",
