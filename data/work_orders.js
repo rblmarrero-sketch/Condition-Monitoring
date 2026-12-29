@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T05:43:32+00:00",
+  "generated": "2026-12-29T06:03:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -3276,7 +3276,7 @@ window.CM_WO_DATA = {
       "raised": "2026-10-15",
       "detected": "2026-10-15",
       "planStart": "2026-12-29",
-      "closed": null,
+      "closed": "2026-12-29",
       "asset": "DZ009",
       "defect": "DD-00014840",
       "requestNo": "DD-00014840",
@@ -3287,7 +3287,7 @@ window.CM_WO_DATA = {
       "cause": "Износ уплотнения",
       "causeFrom": "wo",
       "descr": "Течь гидроцилиндра рыхлителя.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Zhomart",
       "byFull": "Zhomart Khasenov",
       "regBy": "Хасенов Жомарт",
@@ -36163,6 +36163,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023104"
     },
     {
+      "asset": "TK112",
+      "defect": "DD-00017339",
+      "raised": "2026-11-23",
+      "system": "TK112.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Люфт заднего хвостовика среднего моста",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-023131"
+    },
+    {
       "asset": "GR013",
       "defect": "DD-00017343",
       "raised": "2026-11-23",
@@ -36187,19 +36200,6 @@ window.CM_WO_DATA = {
       "by": "Vladimir Ladik",
       "regBy": "Ладик Владимир Владимирович",
       "wo": null
-    },
-    {
-      "asset": "TK112",
-      "defect": "DD-00017339",
-      "raised": "2026-11-23",
-      "system": "TK112.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Люфт заднего хвостовика среднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-023131"
     },
     {
       "asset": "DZ018",
@@ -38581,6 +38581,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023431"
     },
     {
+      "asset": "DZ009",
+      "defect": "DD-00017146",
+      "raised": "2026-11-19",
+      "system": "DZ009.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка охлаждающей жидкости",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Dmitriy Stepanenko",
+      "regBy": "Степаненко Дмитрий Викторович",
+      "wo": "WO-024775"
+    },
+    {
       "asset": "CD005",
       "defect": "DD-00017137",
       "raised": "2026-11-19",
@@ -38800,19 +38813,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025311"
-    },
-    {
-      "asset": "DZ009",
-      "defect": "DD-00017146",
-      "raised": "2026-11-19",
-      "system": "DZ009.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка охлаждающей жидкости",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Dmitriy Stepanenko",
-      "regBy": "Степаненко Дмитрий Викторович",
-      "wo": "WO-024775"
     },
     {
       "asset": "CR005",
@@ -56987,19 +56987,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": null
-    },
-    {
-      "asset": "TK126",
-      "defect": "DD-00013940",
-      "raised": "2026-10-03",
-      "system": "TK126.DRS (Drive System / Система передачи)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт карданного вала промежуточного соединения (шлицы и крестовина)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-020879"
     },
     {
       "asset": "TK126",
@@ -101843,15 +101830,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-29",
       "planStartDt": "2026-12-29T00:00:00",
       "planEnd": "2026-12-29",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-29",
+      "actualStartDt": "2026-12-29T00:00:00",
+      "actualEnd": "2026-12-29"
     },
     {
       "equip": "DZ009",
@@ -194533,15 +194520,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-27",
       "planStartDt": "2026-12-27T00:00:00",
       "planEnd": "2026-12-27",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-28",
+      "actualStartDt": "2026-12-28T19:00:00",
+      "actualEnd": "2026-12-29"
     },
     {
       "equip": "TK126",

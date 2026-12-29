@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T05:43:32+00:00",
+  "generated": "2026-12-29T06:03:08+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -825,16 +825,6 @@
       }
     ],
     "TK126": [
-      {
-        "wo": "WO-024725",
-        "hours": 1000,
-        "types": [
-          "INSP",
-          "MP"
-        ],
-        "plan": "2026-12-27",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-025858",
         "hours": 250,
@@ -2900,12 +2890,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-29",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-29"
     },
     {
       "wo": "WO-024756",
@@ -3386,12 +3376,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-27",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-29"
     },
     {
       "wo": "WO-024758",
@@ -10028,12 +10018,12 @@
       "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "hours": null,
       "plan": "2026-12-29",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "DD-00014840",
       "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "cause": "Износ уплотнения",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-29"
     },
     {
       "wo": "WO-019109",
@@ -36458,20 +36448,20 @@
       "x": "Ремонт бортового редуктора"
     },
     {
-      "d": "DD-00017343",
-      "u": "GR013",
-      "s": "GR013.DRS.FD (Final Drives / Конечные передачи)",
-      "p": "P4",
-      "r": "2026-11-23",
-      "x": "Утечка масла с бортовых редукторов"
-    },
-    {
       "d": "DD-00017339",
       "u": "TK112",
       "s": "TK112.DRS.AXL (Axles / Мосты)",
       "p": "P4",
       "r": "2026-11-23",
       "x": "Люфт заднего хвостовика среднего моста"
+    },
+    {
+      "d": "DD-00017343",
+      "u": "GR013",
+      "s": "GR013.DRS.FD (Final Drives / Конечные передачи)",
+      "p": "P4",
+      "r": "2026-11-23",
+      "x": "Утечка масла с бортовых редукторов"
     },
     {
       "d": "DD-00017311",
@@ -36874,6 +36864,14 @@
       "x": "Выхлопные газы тянет в кабину"
     },
     {
+      "d": "DD-00017146",
+      "u": "DZ009",
+      "s": "DZ009.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2026-11-19",
+      "x": "Утечка охлаждающей жидкости"
+    },
+    {
       "d": "DD-00017137",
       "u": "CD005",
       "s": "CD005.DRS.AXL (Axles / Мосты)",
@@ -37008,14 +37006,6 @@
       "p": "P4",
       "r": "2026-11-19",
       "x": "LINCOLN происходит выдавливание смазки (слева в районе кабины)"
-    },
-    {
-      "d": "DD-00017146",
-      "u": "DZ009",
-      "s": "DZ009.DRS.ENG (Engine / Двигатель)",
-      "p": "P4",
-      "r": "2026-11-19",
-      "x": "Утечка охлаждающей жидкости"
     },
     {
       "d": "DD-00017069",
