@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T21:13:35+00:00",
+  "generated": "2026-12-29T21:28:39+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7043,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ010",
+      "defect": "DD-00019701",
+      "raised": "2026-12-30",
+      "system": "DZ010.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "При прогреве резко снижается эфективность тормозных механизмов поворота",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00019677",
       "raised": "2026-12-30",
@@ -7053,6 +7066,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV045",
+      "defect": "DD-00019699",
+      "raised": "2026-12-30",
+      "system": "LV045.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Излом переднего амортизатора.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -7093,6 +7119,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026260"
+    },
+    {
+      "asset": "DZ010",
+      "defect": "DD-00019700",
+      "raised": "2026-12-30",
+      "system": "DZ010.DRS.COO.FAN (Cooling Fan & Drive / Вентилятор и привод вентилятора)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Вентилятор в летнем положении, ДВС не прогревается",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-026266"
     },
     {
       "asset": "EX015",
@@ -7392,19 +7431,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026229"
-    },
-    {
-      "asset": "HX042",
-      "defect": "DD-00019662",
-      "raised": "2026-12-29",
-      "system": "HX042 С-175/DG TEPLOROD",
-      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
-      "descr": "Отсутствие возбуждения генератора",
-      "status": "Completed",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Burik",
-      "regBy": "Бурик Сергей Николаевич",
-      "wo": "WO-026238"
     },
     {
       "asset": "TK033",
@@ -7821,6 +7847,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026225"
+    },
+    {
+      "asset": "HX042",
+      "defect": "DD-00019662",
+      "raised": "2026-12-29",
+      "system": "HX042 С-175/DG TEPLOROD",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Отсутствие возбуждения генератора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Burik",
+      "regBy": "Бурик Сергей Николаевич",
+      "wo": "WO-026238"
     },
     {
       "asset": "LD003",
@@ -16741,6 +16780,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025963"
     },
     {
+      "asset": "DZ018",
+      "defect": "DD-00018971",
+      "raised": "2026-12-19",
+      "system": "DZ018.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отсутсвует запуск ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025423"
+    },
+    {
       "asset": "DZ005",
       "defect": "DD-00018938",
       "raised": "2026-12-19",
@@ -16752,19 +16804,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025430"
-    },
-    {
-      "asset": "DZ018",
-      "defect": "DD-00018971",
-      "raised": "2026-12-19",
-      "system": "DZ018.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Отсутсвует запуск ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025423"
     },
     {
       "asset": "LV095",
@@ -16986,19 +17025,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025382"
-    },
-    {
-      "asset": "GR008",
-      "defect": "DD-00018880",
-      "raised": "2026-12-18",
-      "system": "GR008.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Потеря мощности ДВС /Диагностика топливной системы",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025357"
     },
     {
       "asset": "EX023",
@@ -17506,6 +17532,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025955"
+    },
+    {
+      "asset": "GR008",
+      "defect": "DD-00018880",
+      "raised": "2026-12-18",
+      "system": "GR008.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Потеря мощности ДВС /Диагностика топливной системы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025357"
     },
     {
       "asset": "HX048",
@@ -29325,19 +29364,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
-      "wo": null
-    },
-    {
       "asset": "FL001",
       "defect": "DD-00017968",
       "raised": "2026-12-03",
@@ -29361,6 +29387,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -104932,25 +104971,6 @@ window.CM_WO_DATA = {
     {
       "equip": "DZ018",
       "cls": "DOZ",
-      "woNumber": "WO-025236",
-      "maintType": "250 Hours service Planned",
-      "hours": 250,
-      "cmLabel": "250h service",
-      "cmTypes": null,
-      "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
-      "planStart": "2026-12-21",
-      "planStartDt": "2026-12-21T00:00:00",
-      "planEnd": "2026-12-21",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
-    },
-    {
-      "equip": "DZ018",
-      "cls": "DOZ",
       "woNumber": "WO-025732",
       "maintType": "500 Hours service Planned",
       "hours": 500,
@@ -104963,6 +104983,25 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-03",
       "planStartDt": "2027-01-03T00:00:00",
       "planEnd": "2027-01-03",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ018",
+      "cls": "DOZ",
+      "woNumber": "WO-025236",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-07",
+      "planStartDt": "2027-01-07T00:00:00",
+      "planEnd": "2027-01-07",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
