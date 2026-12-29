@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T14:47:40+00:00",
+  "generated": "2026-12-29T15:07:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -6913,6 +6913,84 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "EX009",
+      "defect": "DD-00019680",
+      "raised": "2026-12-30",
+      "system": "EX009.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с гидро линии",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026250"
+    },
+    {
+      "asset": "TK119",
+      "defect": "DD-00019685",
+      "raised": "2026-12-30",
+      "system": "TK119.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Заглох .Нет Запуска ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026252"
+    },
+    {
+      "asset": "TK092",
+      "defect": "DD-00019687",
+      "raised": "2026-12-30",
+      "system": "TK092.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "ДВС доливка масел",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026254"
+    },
+    {
+      "asset": "TK047",
+      "defect": "DD-00019682",
+      "raised": "2026-12-30",
+      "system": "TK047.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "TK032",
+      "defect": "DD-00019681",
+      "raised": "2026-12-30",
+      "system": "TK032.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "CD001",
+      "defect": "DD-00019684",
+      "raised": "2026-12-30",
+      "system": "CD001.HS.PD (Hydraulic Motors / Гидромоторы)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Не работает вибро режим",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00019677",
       "raised": "2026-12-30",
@@ -6937,6 +7015,32 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00019683",
+      "raised": "2026-12-30",
+      "system": "EX010.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ковш №27 Угловй адаптер, межзубьевая защита замена (сварочные работы)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026251"
+    },
+    {
+      "asset": "LD003",
+      "defect": "DD-00019686",
+      "raised": "2026-12-30",
+      "system": "LD003.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт фена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026253"
     },
     {
       "asset": "DZ008",
@@ -7199,6 +7303,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026207"
     },
     {
+      "asset": "EX002",
+      "defect": "DD-00019679",
+      "raised": "2026-12-29",
+      "system": "EX002.HS.MP (Hydraulic Pumps / Гидронасосы)",
+      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
+      "descr": "Осмотр гидронасосов. Забегание гусеничной ленты после ремонта переключателя хода",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026249"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019672",
       "raised": "2026-12-29",
@@ -7339,19 +7456,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX002",
-      "defect": "DD-00019679",
-      "raised": "2026-12-29",
-      "system": "EX002.HS.MP (Hydraulic Pumps / Гидронасосы)",
-      "defectType": "4.04 Faulty power/voltage / Неверные показатели тока",
-      "descr": "Осмотр гидронасосов. Забегание гусеничной ленты после ремонта переключателя хода",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
