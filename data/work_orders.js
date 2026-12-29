@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T10:12:43+00:00",
+  "generated": "2026-12-29T10:29:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7056,6 +7056,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026227"
     },
     {
+      "asset": "TK159",
+      "defect": "DD-00019664",
+      "raised": "2026-12-29",
+      "system": "TK159.DRS.COO.TOC Transmission Oil Cooler / Маслоохладитель трансмиссии",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "течь масла (двс,интеркулер,вентилятор в масле)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026240"
+    },
+    {
       "asset": "TK106",
       "defect": "DD-00019653",
       "raised": "2026-12-29",
@@ -7067,6 +7080,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026232"
+    },
+    {
+      "asset": "TK106",
+      "defect": "DD-00019667",
+      "raised": "2026-12-29",
+      "system": "TK106.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Ошибка L03",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026241"
     },
     {
       "asset": "LD006",
@@ -7108,19 +7134,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026238"
     },
     {
-      "asset": "TK159",
-      "defect": "DD-00019664",
-      "raised": "2026-12-29",
-      "system": "TK159.DRS.COO.TOC Transmission Oil Cooler / Маслоохладитель трансмиссии",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "течь масла (двс,интеркулер,вентилятор в масле)",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": null
-    },
-    {
       "asset": "CN013",
       "defect": "DD-00019657",
       "raised": "2026-12-29",
@@ -7137,9 +7150,9 @@ window.CM_WO_DATA = {
       "asset": "TK010",
       "defect": "DD-00019639",
       "raised": "2026-12-29",
-      "system": "TK010.DRS.ENG (Engine / Двигатель)",
+      "system": "TK010.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка ОЖ",
+      "descr": "Течь масла с бортовой",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -7157,6 +7170,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "TK002",
+      "defect": "DD-00019670",
+      "raised": "2026-12-29",
+      "system": "TK002.BS.COM (Air Compressor / Воздушный компрессор)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла на соеденении компрессора с насосом ГУР",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
@@ -7186,12 +7212,38 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BS001",
+      "defect": "DD-00019668",
+      "raised": "2026-12-29",
+      "system": "BS001.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха в раме (средний-задний мост)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "BS008",
       "defect": "DD-00019665",
       "raised": "2026-12-29",
       "system": "BS008.OC.HE (Heating / Отопление)",
       "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "descr": "Посторонний шум фена",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "BS010",
+      "defect": "DD-00019666",
+      "raised": "2026-12-29",
+      "system": "BS010.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха с энергоаккомулятора",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -7314,6 +7366,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026234"
+    },
+    {
+      "asset": "LD004",
+      "defect": "DD-00019669",
+      "raised": "2026-12-29",
+      "system": "LD004.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь 3 РВД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026242"
     },
     {
       "asset": "DZ004",
@@ -7784,19 +7849,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026191"
     },
     {
-      "asset": "EX005",
-      "defect": "DD-00019603",
-      "raised": "2026-12-28",
-      "system": "EX005.CH.TRK (Tracks / Гусеницы)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы стопора пальца гусеничной ленты",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026188"
-    },
-    {
       "asset": "CR003",
       "defect": "DD-00019604",
       "raised": "2026-12-28",
@@ -7808,6 +7860,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026189"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00019603",
+      "raised": "2026-12-28",
+      "system": "EX005.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы стопора пальца гусеничной ленты",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026188"
     },
     {
       "asset": "SN001",
