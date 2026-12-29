@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T09:42:50+00:00",
+  "generated": "2026-12-29T09:57:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7108,6 +7108,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026238"
     },
     {
+      "asset": "TK159",
+      "defect": "DD-00019664",
+      "raised": "2026-12-29",
+      "system": "TK159.DRS.COO.TOC Transmission Oil Cooler / Маслоохладитель трансмиссии",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "течь масла (двс,интеркулер,вентилятор в масле)",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": null
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00019657",
       "raised": "2026-12-29",
@@ -7173,6 +7186,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BS008",
+      "defect": "DD-00019665",
+      "raised": "2026-12-29",
+      "system": "BS008.OC.HE (Heating / Отопление)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Посторонний шум фена",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
       "asset": "CD005",
       "defect": "DD-00019646",
       "raised": "2026-12-29",
@@ -7222,19 +7248,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ021",
-      "defect": "DD-00019663",
-      "raised": "2026-12-29",
-      "system": "DZ021.CH.BL (Blade / Отвал)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "износ ножей отвала",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
       "wo": null
     },
     {
@@ -7327,6 +7340,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tatarkin",
       "regBy": "Sergey Burik",
       "wo": "WO-026230"
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00019663",
+      "raised": "2026-12-29",
+      "system": "DZ021.CH.BL (Blade / Отвал)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "износ ножей отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026239"
     },
     {
       "asset": "BS007",
@@ -16884,6 +16910,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025377"
     },
     {
+      "asset": "LD014",
+      "defect": "DD-00018894",
+      "raised": "2026-12-18",
+      "system": "LD014.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00018884",
       "raised": "2026-12-18",
@@ -16903,19 +16942,6 @@ window.CM_WO_DATA = {
       "system": "LD014.ELS.PH (Preheater / Предпусковой подогреватель)",
       "defectType": "3.01 Control failure / Ошибка управления",
       "descr": "Не работает подогрев",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LD014",
-      "defect": "DD-00018894",
-      "raised": "2026-12-18",
-      "system": "LD014.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла.",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
