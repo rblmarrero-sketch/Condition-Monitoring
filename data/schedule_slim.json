@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T06:17:54+00:00",
+  "generated": "2026-12-29T06:38:01+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -167,18 +167,6 @@
           "INSP"
         ],
         "plan": "2027-01-03",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "EX012": [
-      {
-        "wo": "WO-024730",
-        "hours": 1000,
-        "types": [
-          "FC",
-          "INSP"
-        ],
-        "plan": "2026-12-26",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -2530,12 +2518,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-31",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-29"
     },
     {
       "wo": "WO-025814",
@@ -3412,12 +3400,12 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2026-12-26",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-28"
     },
     {
       "wo": "WO-024720",
@@ -9298,12 +9286,12 @@
       "type": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "hours": null,
       "plan": "2026-12-19",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "DD-00017389",
       "defType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "cause": "Недостаток смазки",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-28"
     },
     {
       "wo": "WO-022798",
@@ -11160,6 +11148,22 @@
       "x": "Износ ремней генератора"
     },
     {
+      "d": "DD-00019655",
+      "u": "LD006",
+      "s": "Bucket / Ковш",
+      "p": "P2",
+      "r": "2026-12-29",
+      "x": "Сварочные работы адаптера коронки ковша"
+    },
+    {
+      "d": "DD-00019651",
+      "u": "EX023",
+      "s": "EX023.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-29",
+      "x": "Сварочные работы ковша"
+    },
+    {
       "d": "DD-00019650",
       "u": "CD002",
       "s": "CD002.DRS.ENG (Engine / Двигатель)",
@@ -11200,14 +11204,6 @@
       "x": "Шкаф управления, отказ пуска"
     },
     {
-      "d": "DD-00019655",
-      "u": "LD006",
-      "s": "Bucket / Ковш",
-      "p": "P2",
-      "r": "2026-12-29",
-      "x": "Сварочные работы адаптера коронки ковша"
-    },
-    {
       "d": "DD-00019622",
       "u": "DZ004",
       "s": "DZ004.ELS.TC (Transmission Control / Управление трансмиссией)",
@@ -11230,14 +11226,6 @@
       "p": "P2",
       "r": "2026-12-29",
       "x": "Оторвало адаптер ковша"
-    },
-    {
-      "d": "DD-00019651",
-      "u": "EX023",
-      "s": "EX023.CH.BUC (Bucket / Ковш)",
-      "p": "P2",
-      "r": "2026-12-29",
-      "x": "Сварочные работы ковша"
     },
     {
       "d": "DD-00019624",
@@ -30318,6 +30306,14 @@
       "p": "P4",
       "r": "2026-12-29",
       "x": "Ослабление натежения гусеничных лент"
+    },
+    {
+      "d": "DD-00019662",
+      "u": "HX042",
+      "s": "HX042 С-175/DG TEPLOROD",
+      "p": "P4",
+      "r": "2026-12-29",
+      "x": "Отсутствие возбуждения генератора"
     },
     {
       "d": "DD-00019657",

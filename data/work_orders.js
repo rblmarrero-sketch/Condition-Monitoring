@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T06:17:54+00:00",
+  "generated": "2026-12-29T06:38:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -1300,7 +1300,7 @@ window.CM_WO_DATA = {
       "raised": "2026-11-24",
       "detected": "2026-11-24",
       "planStart": "2026-12-19",
-      "closed": null,
+      "closed": "2026-12-28",
       "asset": "EX009",
       "defect": "DD-00017389",
       "requestNo": "DD-00017389",
@@ -1311,7 +1311,7 @@ window.CM_WO_DATA = {
       "cause": "Недостаток смазки",
       "causeFrom": "wo",
       "descr": "Заклинивание среднего поддерживающего катка с левой стороны.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
@@ -7069,6 +7069,45 @@ window.CM_WO_DATA = {
       "wo": "WO-026232"
     },
     {
+      "asset": "LD006",
+      "defect": "DD-00019655",
+      "raised": "2026-12-29",
+      "system": "Bucket / Ковш",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы адаптера коронки ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026233"
+    },
+    {
+      "asset": "EX023",
+      "defect": "DD-00019651",
+      "raised": "2026-12-29",
+      "system": "EX023.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026229"
+    },
+    {
+      "asset": "HX042",
+      "defect": "DD-00019662",
+      "raised": "2026-12-29",
+      "system": "HX042 С-175/DG TEPLOROD",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Отсутствие возбуждения генератора",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Burik",
+      "regBy": "Бурик Сергей Николаевич",
+      "wo": "WO-026238"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00019657",
       "raised": "2026-12-29",
@@ -7251,19 +7290,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026234"
     },
     {
-      "asset": "LD006",
-      "defect": "DD-00019655",
-      "raised": "2026-12-29",
-      "system": "Bucket / Ковш",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы адаптера коронки ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026233"
-    },
-    {
       "asset": "DZ004",
       "defect": "DD-00019622",
       "raised": "2026-12-29",
@@ -7314,19 +7340,6 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026211"
-    },
-    {
-      "asset": "EX023",
-      "defect": "DD-00019651",
-      "raised": "2026-12-29",
-      "system": "EX023.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026229"
     },
     {
       "asset": "EX012",
@@ -111201,15 +111214,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-31",
       "planStartDt": "2026-12-31T00:00:00",
       "planEnd": "2026-12-31",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-28",
+      "actualStartDt": "2026-12-28T19:00:00",
+      "actualEnd": "2026-12-29"
     },
     {
       "equip": "EX010",
@@ -114370,15 +114383,15 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-26",
       "planStartDt": "2026-12-26T00:00:00",
       "planEnd": "2026-12-26",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-28",
+      "actualStartDt": "2026-12-28T11:00:00",
+      "actualEnd": "2026-12-28"
     },
     {
       "equip": "EX012",
