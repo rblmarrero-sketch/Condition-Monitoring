@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T11:17:46+00:00",
+  "generated": "2026-12-29T11:32:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7145,6 +7145,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Burik",
       "regBy": "Бурик Сергей Николаевич",
       "wo": "WO-026238"
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00019673",
+      "raised": "2026-12-29",
+      "system": "TK033.DRS.FUE.FIL Fuel Filters / Топливные фильтры",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива с топливного фильтра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026244"
+    },
+    {
+      "asset": "TK153",
+      "defect": "DD-00019672",
+      "raised": "2026-12-29",
+      "system": "TK153.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь радиатора охлаждения ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": null
     },
     {
       "asset": "CN013",
