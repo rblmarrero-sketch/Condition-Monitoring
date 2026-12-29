@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T03:17:59+00:00",
+  "generated": "2026-12-29T03:23:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7553,7 +7553,7 @@ window.CM_WO_DATA = {
       "asset": "HX042",
       "defect": "DD-00019613",
       "raised": "2026-12-28",
-      "system": "HX042 С-175/DG TEPLOROD",
+      "system": "HX042.ELS (Electrical System / Электросистема)",
       "defectType": "4.02 Open circuit / Разрыв цепи",
       "descr": "отказ реле контроля напряжения и фаз",
       "status": "Registered",
@@ -25113,6 +25113,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024359"
     },
     {
+      "asset": "EX009",
+      "defect": "DD-00018210",
+      "raised": "2026-12-08",
+      "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла в районе поворотного редуктора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024319"
+    },
+    {
       "asset": "CR006",
       "defect": "DD-00018228",
       "raised": "2026-12-08",
@@ -25384,19 +25397,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-024410"
-    },
-    {
-      "asset": "EX009",
-      "defect": "DD-00018210",
-      "raised": "2026-12-08",
-      "system": "EX009.DRS.SW (Swing Drive / Привод поворота)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла в районе поворотного редуктора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024319"
     },
     {
       "asset": "TK110",
