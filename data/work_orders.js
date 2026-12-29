@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T13:02:48+00:00",
+  "generated": "2026-12-29T13:22:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -6913,6 +6913,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "EX003",
+      "defect": "DD-00019677",
+      "raised": "2026-12-30",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ковш №24 (трещины адаптеров, утеря коронок, излом межзубьевых защит 3-х шт., износ боковых защит)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
       "asset": "DZ008",
       "defect": "DD-00019623",
       "raised": "2026-12-29",
@@ -7431,6 +7444,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026207"
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00019676",
+      "raised": "2026-12-29",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена ковша №1 после ремонта, установлен ковш №24 (трещины адаптеров, утеря коронок, излом межзубьевых защит 3-х шт., износ боковых защит)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026247"
     },
     {
       "asset": "H09",
