@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T20:13:31+00:00",
+  "generated": "2026-12-29T20:28:33+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -13400,6 +13400,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025547"
     },
     {
+      "asset": "TK157",
+      "defect": "DD-00019058",
+      "raised": "2026-12-21",
+      "system": "TK157.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена рулевого ГЦ",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025931"
+    },
+    {
       "asset": "EX018",
       "defect": "DD-00019118",
       "raised": "2026-12-21",
@@ -14880,19 +14893,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025930"
-    },
-    {
-      "asset": "TK157",
-      "defect": "DD-00019058",
-      "raised": "2026-12-21",
-      "system": "TK157.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена рулевого ГЦ",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025931"
     },
     {
       "asset": "CN020",
@@ -22604,19 +22604,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025301"
     },
     {
-      "asset": "GR003",
-      "defect": "DD-00018484",
-      "raised": "2026-12-12",
-      "system": "GR003.CH.BL (Blade / Отвал)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт среднего отвала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024889"
-    },
-    {
       "asset": "EX025",
       "defect": "DD-00018487",
       "raised": "2026-12-12",
@@ -22628,6 +22615,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024887"
+    },
+    {
+      "asset": "GR003",
+      "defect": "DD-00018484",
+      "raised": "2026-12-12",
+      "system": "GR003.CH.BL (Blade / Отвал)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт среднего отвала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024889"
     },
     {
       "asset": "EX012",
@@ -23111,19 +23111,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024660"
     },
     {
-      "asset": "TK023",
-      "defect": "DD-00018402",
-      "raised": "2026-12-11",
-      "system": "TK023.BS.BPC (Brake Packs / Тормозные пакеты)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Шпильки колес замена. Колодки тормозные замена",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024624"
-    },
-    {
       "asset": "EX012",
       "defect": "DD-00018393",
       "raised": "2026-12-11",
@@ -23499,6 +23486,19 @@ window.CM_WO_DATA = {
       "by": "Rickie Marrero",
       "regBy": "Rickie Marrero",
       "wo": "WO-024643"
+    },
+    {
+      "asset": "TK023",
+      "defect": "DD-00018402",
+      "raised": "2026-12-11",
+      "system": "TK023.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Шпильки колес замена. Колодки тормозные замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024624"
     },
     {
       "asset": "LV049",
