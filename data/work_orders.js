@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-29T15:37:43+00:00",
+  "generated": "2026-12-29T15:58:21+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -6926,6 +6926,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026255"
     },
     {
+      "asset": "EX001",
+      "defect": "DD-00019692",
+      "raised": "2026-12-30",
+      "system": "EX001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД стреловой утечка, замена (низкие температуры)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026259"
+    },
+    {
       "asset": "EX009",
       "defect": "DD-00019680",
       "raised": "2026-12-30",
@@ -7043,6 +7056,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026251"
     },
     {
+      "asset": "EX015",
+      "defect": "DD-00019691",
+      "raised": "2026-12-30",
+      "system": "EX015.HS.DL.HBU Bucket Cylinder Hoses / РВД цилиндров ковша",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка ковшевого РВД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026258"
+    },
+    {
       "asset": "LD003",
       "defect": "DD-00019686",
       "raised": "2026-12-30",
@@ -7106,6 +7132,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026256"
+    },
+    {
+      "asset": "TK035",
+      "defect": "DD-00019690",
+      "raised": "2026-12-29",
+      "system": "TK035.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Подъем кузова электротехнические работы. Проблесковый маячек ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026257"
     },
     {
       "asset": "EX006",
@@ -8824,19 +8863,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026159"
     },
     {
-      "asset": "LV060",
-      "defect": "DD-00019575",
-      "raised": "2026-12-27",
-      "system": "LV060.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт передних стоек амортизаторов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026160"
-    },
-    {
       "asset": "GR008",
       "defect": "DD-00019558",
       "raised": "2026-12-27",
@@ -8848,6 +8874,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026135"
+    },
+    {
+      "asset": "LV060",
+      "defect": "DD-00019575",
+      "raised": "2026-12-27",
+      "system": "LV060.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт передних стоек амортизаторов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026160"
     },
     {
       "asset": "CR003",
@@ -12373,6 +12412,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025626"
     },
     {
+      "asset": "TK035",
+      "defect": "DD-00019422",
+      "raised": "2026-12-22",
+      "system": "TK035.OC.HE (Heating / Отопление)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отопитель воздушный ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026027"
+    },
+    {
       "asset": "LV049",
       "defect": "DD-00019256",
       "raised": "2026-12-22",
@@ -13138,19 +13190,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-025948"
-    },
-    {
-      "asset": "TK035",
-      "defect": "DD-00019422",
-      "raised": "2026-12-22",
-      "system": "TK035.OC.HE (Heating / Отопление)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Отопитель воздушный ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026027"
     },
     {
       "asset": "LV001",
