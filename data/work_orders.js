@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T09:18:25+00:00",
+  "generated": "2026-12-30T09:33:27+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7238,19 +7238,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CR005",
-      "defect": "DD-00019719",
-      "raised": "2026-12-30",
-      "system": "CR005.CONV (Conveyors / Конвейеры)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена ленты главного конвейера",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
       "asset": "DZ003",
       "defect": "DD-00019733",
       "raised": "2026-12-30",
@@ -7340,6 +7327,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "DZ008",
+      "defect": "DD-00019735",
+      "raised": "2026-12-30",
+      "system": "DZ008.ELS.RPS (Radio Power System / Система питания радиосвязи)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Замена преобразователя напряжения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026354"
     },
     {
       "asset": "HX043",
@@ -7457,6 +7457,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026285"
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00019719",
+      "raised": "2026-12-30",
+      "system": "CR005.CONV (Conveyors / Конвейеры)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена ленты главного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026287"
     },
     {
       "asset": "BS014",
@@ -10280,6 +10293,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV021",
+      "defect": "DD-00019542",
+      "raised": "2026-12-26",
+      "system": "LV021.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Передняя стойка замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026120"
+    },
+    {
       "asset": "HX003",
       "defect": "DD-00019469",
       "raised": "2026-12-26",
@@ -10317,19 +10343,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026114"
-    },
-    {
-      "asset": "LV021",
-      "defect": "DD-00019542",
-      "raised": "2026-12-26",
-      "system": "LV021.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Передняя стойка замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026120"
     },
     {
       "asset": "BS011",
@@ -28446,7 +28459,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-05",
       "system": "LV070.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Износ втулок рессор",
+      "descr": "Люфт шаровых опор",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
