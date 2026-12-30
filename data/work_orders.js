@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T21:42:48+00:00",
+  "generated": "2026-12-30T21:58:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7004,6 +7004,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026368"
     },
     {
+      "asset": "WE011",
+      "defect": "DD-00019767",
+      "raised": "2026-12-31",
+      "system": "SHOP TOOL, WELDING MACHINE DENYO DCW-480ESW, WE011 ELECTRICAL SYSTEM",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Обрыв цепи регулировки сварочного тока поста №1",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Burik",
+      "regBy": "Бурик Сергей Николаевич",
+      "wo": "WO-026378"
+    },
+    {
       "asset": "LV092",
       "defect": "DD-00019766",
       "raised": "2026-12-31",
@@ -7027,6 +7040,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK166",
+      "defect": "DD-00019768",
+      "raised": "2026-12-31",
+      "system": "TK166.BS (Braking System / Тормозная система)",
+      "defectType": "5.02 Contamination / Contamination",
+      "descr": "Чистка тормозных колодок и барабанов",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
@@ -8460,19 +8486,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD005",
-      "defect": "DD-00019646",
-      "raised": "2026-12-29",
-      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "BS001",
       "defect": "DD-00019668",
       "raised": "2026-12-29",
@@ -8509,6 +8522,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "CD005",
+      "defect": "DD-00019646",
+      "raised": "2026-12-29",
+      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -19094,6 +19120,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025976"
     },
     {
+      "asset": "TK034",
+      "defect": "DD-00018863",
+      "raised": "2026-12-17",
+      "system": "TK034.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Стояночный тормоз неисправен, утечка воздуха (низкая температура). Сцепление отсутствует. Главный цилиндр сцепления утечка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025344"
+    },
+    {
       "asset": "GE109",
       "defect": "DD-00018807",
       "raised": "2026-12-17",
@@ -19339,19 +19378,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025356"
-    },
-    {
-      "asset": "TK034",
-      "defect": "DD-00018863",
-      "raised": "2026-12-17",
-      "system": "TK034.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Стояночный тормоз неисправен, утечка воздуха (низкая температура). Сцепление отсутствует. Главный цилиндр сцепления утечка",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025344"
     },
     {
       "asset": "TK031",
@@ -30209,6 +30235,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "CN008",
       "defect": "DD-00017929",
       "raised": "2026-12-03",
@@ -30258,19 +30297,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
