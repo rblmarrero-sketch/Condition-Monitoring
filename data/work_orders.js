@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T16:07:44+00:00",
+  "generated": "2026-12-30T16:22:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -6926,6 +6926,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026176"
     },
     {
+      "asset": "EX009",
+      "defect": "DD-00019752",
+      "raised": "2026-12-31",
+      "system": "EX009.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена пальца коронки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026369"
+    },
+    {
       "asset": "EX011",
       "defect": "DD-00019748",
       "raised": "2026-12-31",
@@ -6976,6 +6989,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "LV108",
+      "defect": "DD-00019753",
+      "raised": "2026-12-31",
+      "system": "LV108.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла в районе кожуха сцепления. ТРК утечка масла. ГУР посторонний шум",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026370"
     },
     {
       "asset": "TK123",
@@ -11333,6 +11359,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025946"
     },
     {
+      "asset": "TK007",
+      "defect": "DD-00019403",
+      "raised": "2026-12-24",
+      "system": "TK007.ELS.WH (Wiring Harness / Жгут проводов)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Обрыв перекидки АБС на прицеп",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-026014"
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00019329",
       "raised": "2026-12-24",
@@ -12280,19 +12319,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025949"
-    },
-    {
-      "asset": "TK007",
-      "defect": "DD-00019403",
-      "raised": "2026-12-24",
-      "system": "TK007.ELS.WH (Wiring Harness / Жгут проводов)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Обрыв перекидки АБС на прицеп",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-026014"
     },
     {
       "asset": "DR009",
@@ -28680,7 +28706,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-05",
       "system": "LV070.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Износ втулок рессор",
+      "descr": "Люфт шаровых опор",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
