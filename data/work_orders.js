@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T12:37:46+00:00",
+  "generated": "2026-12-30T12:52:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -6952,6 +6952,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026253"
     },
     {
+      "asset": "EX004",
+      "defect": "DD-00019744",
+      "raised": "2026-12-30",
+      "system": "EX004.ELS (Electrical System / Электросистема)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Стеклоочиститель. Ремонт электрооборудования",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026362"
+    },
+    {
       "asset": "DR008",
       "defect": "DD-00019736",
       "raised": "2026-12-30",
@@ -7407,6 +7420,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00019743",
+      "raised": "2026-12-30",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ковш №1 Режущая кромка трещины сварочные работы (трудноразбираемый забой). Коронка излом",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026361"
+    },
+    {
       "asset": "SN001",
       "defect": "DD-00019737",
       "raised": "2026-12-30",
@@ -7511,6 +7537,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026290"
     },
     {
+      "asset": "CR005",
+      "defect": "DD-00019719",
+      "raised": "2026-12-30",
+      "system": "CR005.CONV (Conveyors / Конвейеры)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена ленты главного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026287"
+    },
+    {
       "asset": "TK075",
       "defect": "DD-00019718",
       "raised": "2026-12-30",
@@ -7535,19 +7574,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026285"
-    },
-    {
-      "asset": "CR005",
-      "defect": "DD-00019719",
-      "raised": "2026-12-30",
-      "system": "CR005.CONV (Conveyors / Конвейеры)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена ленты главного конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-026287"
     },
     {
       "asset": "BS014",
@@ -28550,7 +28576,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-05",
       "system": "LV070.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Износ втулок рессор",
+      "descr": "Люфт шаровых опор",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -29897,6 +29923,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "CN008",
       "defect": "DD-00017929",
       "raised": "2026-12-03",
@@ -29946,19 +29985,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
