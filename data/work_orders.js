@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T00:43:43+00:00",
+  "generated": "2026-12-30T00:58:25+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -18587,6 +18587,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025161"
     },
     {
+      "asset": "SN001",
+      "defect": "DD-00018748",
+      "raised": "2026-12-16",
+      "system": "SN001.CH.SCN (Screen / Грохот)",
+      "defectType": "7.08 Screen media wear / Износ сит / панелей грохота",
+      "descr": "Износ натяжителей верхнего ряда сит",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025118"
+    },
+    {
       "asset": "TK099",
       "defect": "DD-00018716",
       "raised": "2026-12-16",
@@ -19521,19 +19534,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025127"
-    },
-    {
-      "asset": "SN001",
-      "defect": "DD-00018748",
-      "raised": "2026-12-16",
-      "system": "SN001.CH.SCN (Screen / Грохот)",
-      "defectType": "7.08 Screen media wear / Износ сит / панелей грохота",
-      "descr": "Износ натяжителей верхнего ряда сит",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025118"
     },
     {
       "asset": "BS018",
