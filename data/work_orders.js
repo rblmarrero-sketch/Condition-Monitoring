@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T09:47:50+00:00",
+  "generated": "2026-12-30T10:07:39+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -6952,6 +6952,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026253"
     },
     {
+      "asset": "DR008",
+      "defect": "DD-00019736",
+      "raised": "2026-12-30",
+      "system": "DR008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Низкий уровень масла ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026355"
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00019692",
       "raised": "2026-12-30",
@@ -6963,6 +6976,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026259"
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00019703",
+      "raised": "2026-12-30",
+      "system": "EX010.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает отопитель салона",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026271"
     },
     {
       "asset": "EX010",
@@ -7563,19 +7589,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026267"
     },
     {
-      "asset": "EX010",
-      "defect": "DD-00019703",
-      "raised": "2026-12-30",
-      "system": "EX010.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не работает отопитель салона",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026271"
-    },
-    {
       "asset": "DZ010",
       "defect": "DD-00019700",
       "raised": "2026-12-30",
@@ -8135,6 +8148,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00019676",
+      "raised": "2026-12-29",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена ковша №1 после ремонта, установлен ковш №24 (трещины адаптеров, утеря коронок, излом межзубьевых защит 3-х шт., износ боковых защит)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026247"
+    },
+    {
       "asset": "CD002",
       "defect": "DD-00019650",
       "raised": "2026-12-29",
@@ -8224,19 +8250,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026274"
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00019676",
-      "raised": "2026-12-29",
-      "system": "EX003.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена ковша №1 после ремонта, установлен ковш №24 (трещины адаптеров, утеря коронок, излом межзубьевых защит 3-х шт., износ боковых защит)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026247"
     },
     {
       "asset": "SN001",
@@ -8642,6 +8655,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK108",
+      "defect": "DD-00019616",
+      "raised": "2026-12-28",
+      "system": "TK108.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка выхлопных газов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026203"
+    },
+    {
       "asset": "GE012",
       "defect": "DD-00019611",
       "raised": "2026-12-28",
@@ -8783,19 +8809,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026175"
-    },
-    {
-      "asset": "TK108",
-      "defect": "DD-00019616",
-      "raised": "2026-12-28",
-      "system": "TK108.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка выхлопных газов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026203"
     },
     {
       "asset": "LV159",
@@ -56586,6 +56599,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV013",
+      "defect": "DD-00014117",
+      "raised": "2026-10-05",
+      "system": "LV013.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Требуется замена ремня привода генератора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "LV014",
       "defect": "DD-00014114",
       "raised": "2026-10-05",
@@ -56742,6 +56768,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV013",
+      "defect": "DD-00014116",
+      "raised": "2026-10-05",
+      "system": "LV013.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется замена правой рулевой тяги",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025314"
+    },
+    {
       "asset": "TK162",
       "defect": "DD-00014083",
       "raised": "2026-10-05",
@@ -56766,32 +56805,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": "WO-025515"
-    },
-    {
-      "asset": "LV013",
-      "defect": "DD-00014117",
-      "raised": "2026-10-05",
-      "system": "LV013.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
-      "descr": "Требуется замена ремня привода генератора",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025315"
-    },
-    {
-      "asset": "LV013",
-      "defect": "DD-00014116",
-      "raised": "2026-10-05",
-      "system": "LV013.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Требуется замена правой рулевой тяги",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025314"
     },
     {
       "asset": "TK075",
