@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T11:37:56+00:00",
+  "generated": "2026-12-30T11:52:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7108,6 +7108,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026250"
     },
     {
+      "asset": "DZ008",
+      "defect": "DD-00019735",
+      "raised": "2026-12-30",
+      "system": "DZ008.ELS.RPS (Radio Power System / Система питания радиосвязи)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Замена преобразователя напряжения",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026354"
+    },
+    {
       "asset": "DZ006",
       "defect": "DD-00019720",
       "raised": "2026-12-30",
@@ -7158,6 +7171,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026254"
+    },
+    {
+      "asset": "TK110",
+      "defect": "DD-00019740",
+      "raised": "2026-12-30",
+      "system": "TK110.DRS.FUE.FIL Fuel Filters / Топливные фильтры",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь топливного фильтра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026359"
     },
     {
       "asset": "DZ020",
@@ -7316,6 +7342,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "GR008",
+      "defect": "DD-00019741",
+      "raised": "2026-12-30",
+      "system": "GR008.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечки по всем 4 бортовым редукторам",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "GR003",
       "defect": "DD-00019706",
       "raised": "2026-12-30",
@@ -7392,19 +7431,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026357"
-    },
-    {
-      "asset": "DZ008",
-      "defect": "DD-00019735",
-      "raised": "2026-12-30",
-      "system": "DZ008.ELS.RPS (Radio Power System / Система питания радиосвязи)",
-      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
-      "descr": "Замена преобразователя напряжения",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026354"
     },
     {
       "asset": "HX043",
@@ -28511,7 +28537,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-05",
       "system": "LV070.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт шаровых опор",
+      "descr": "Износ втулок рессор",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
