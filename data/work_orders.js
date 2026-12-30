@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T21:02:58+00:00",
+  "generated": "2026-12-30T21:23:02+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7004,6 +7004,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026368"
     },
     {
+      "asset": "LV092",
+      "defect": "DD-00019766",
+      "raised": "2026-12-31",
+      "system": "LV092.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Система Webasto перемерзла. Не может запуститься, индикаторы моргают. В салоне холодно, не может прогреться.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
       "asset": "EX022",
       "defect": "DD-00019751",
       "raised": "2026-12-31",
@@ -7014,6 +7027,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "BS001",
+      "defect": "DD-00019765",
+      "raised": "2026-12-31",
+      "system": "BS001.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не запускается воздушный отопитель (фен) в кунге",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "BS010",
+      "defect": "DD-00019764",
+      "raised": "2026-12-31",
+      "system": "BS010.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "ПЖД не запускается",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
       "wo": null
     },
     {
@@ -7036,6 +7075,19 @@ window.CM_WO_DATA = {
       "system": "LV024.OC (Operator Cab / Кабина оператора)",
       "defectType": "5.03 Impact/collision / Удар/столкновение",
       "descr": "Оформление дефектной ведомости, ремонт после ДТП",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "LV113",
+      "defect": "DD-00019762",
+      "raised": "2026-12-31",
+      "system": "LV113.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь антифриза с нижнего патрубка к ДВС",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -7249,6 +7301,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026361"
+    },
+    {
+      "asset": "TK016",
+      "defect": "DD-00019697",
+      "raised": "2026-12-30",
+      "system": "TK016.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Отопитель воздушный неисправен",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026264"
     },
     {
       "asset": "EX010",
@@ -7940,19 +8005,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026265"
     },
     {
-      "asset": "TK016",
-      "defect": "DD-00019697",
-      "raised": "2026-12-30",
-      "system": "TK016.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Отопитель воздушный неисправен",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026264"
-    },
-    {
       "asset": "TK135.CH.TK",
       "defect": "EB-00000119",
       "raised": "2026-12-30",
@@ -8359,9 +8411,9 @@ window.CM_WO_DATA = {
       "asset": "TK010",
       "defect": "DD-00019639",
       "raised": "2026-12-29",
-      "system": "TK010.CH.UC (Undercarriage / Ходовая часть)",
+      "system": "TK010.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла с бортовой",
+      "descr": "Утечка ОЖ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -12230,6 +12282,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV041",
+      "defect": "DD-00019365",
+      "raised": "2026-12-24",
+      "system": "LV041.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Стук задней подвески",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025961"
+    },
+    {
       "asset": "TK033",
       "defect": "DD-00019387",
       "raised": "2026-12-24",
@@ -12293,19 +12358,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025989"
-    },
-    {
-      "asset": "LV041",
-      "defect": "DD-00019365",
-      "raised": "2026-12-24",
-      "system": "LV041.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Стук задней подвески",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025961"
     },
     {
       "asset": "TK004",
