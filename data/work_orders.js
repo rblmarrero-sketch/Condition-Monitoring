@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T17:02:49+00:00",
+  "generated": "2026-12-30T17:22:39+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -6939,6 +6939,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026369"
     },
     {
+      "asset": "TK108",
+      "defect": "DD-00019754",
+      "raised": "2026-12-31",
+      "system": "TK108.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка выхлопных газов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026371"
+    },
+    {
       "asset": "EX011",
       "defect": "DD-00019748",
       "raised": "2026-12-31",
@@ -6984,6 +6997,19 @@ window.CM_WO_DATA = {
       "system": "EX022.ELS (Electrical System / Электросистема)",
       "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
       "descr": "Не корректно работет блокиратор гидравлики",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "DZ001",
+      "defect": "DD-00019755",
+      "raised": "2026-12-31",
+      "system": "DZ001.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь ГЦ перекоса отвала",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
@@ -7132,6 +7158,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026261"
+    },
+    {
+      "asset": "LD005",
+      "defect": "DD-00019693",
+      "raised": "2026-12-30",
+      "system": "LD005.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Трещина рулевого цилиндра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026260"
     },
     {
       "asset": "TK169",
@@ -7327,6 +7366,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026359"
+    },
+    {
+      "asset": "TK119",
+      "defect": "DD-00019722",
+      "raised": "2026-12-30",
+      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Ошибка E03, низкое давление топлива",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026290"
     },
     {
       "asset": "DZ020",
@@ -7550,19 +7602,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK119",
-      "defect": "DD-00019722",
-      "raised": "2026-12-30",
-      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Ошибка E03, низкое давление топлива",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026290"
-    },
-    {
       "asset": "TK033",
       "defect": "DD-00019746",
       "raised": "2026-12-30",
@@ -7782,19 +7821,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": "WO-026267"
-    },
-    {
-      "asset": "LD005",
-      "defect": "DD-00019693",
-      "raised": "2026-12-30",
-      "system": "LD005.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Трещина рулевого цилиндра",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026260"
     },
     {
       "asset": "DZ010",
@@ -8304,19 +8330,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD005",
-      "defect": "DD-00019646",
-      "raised": "2026-12-29",
-      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "BS001",
       "defect": "DD-00019668",
       "raised": "2026-12-29",
@@ -8327,6 +8340,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "CD005",
+      "defect": "DD-00019646",
+      "raised": "2026-12-29",
+      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -8655,6 +8681,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026198"
     },
     {
+      "asset": "TK075",
+      "defect": "DD-00019601",
+      "raised": "2026-12-28",
+      "system": "TK075.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена мотора отопителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026185"
+    },
+    {
       "asset": "EX005",
       "defect": "DD-00019635",
       "raised": "2026-12-28",
@@ -8679,6 +8718,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026203"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00019606",
+      "raised": "2026-12-28",
+      "system": "EX008.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена проблескового маячка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026191"
     },
     {
       "asset": "EX003",
@@ -8967,19 +9019,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026215"
     },
     {
-      "asset": "EX008",
-      "defect": "DD-00019606",
-      "raised": "2026-12-28",
-      "system": "EX008.ELS.AS (Alarm System / Система сигнализации)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Замена проблескового маячка",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026191"
-    },
-    {
       "asset": "EX005",
       "defect": "DD-00019603",
       "raised": "2026-12-28",
@@ -9056,19 +9095,6 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026199"
-    },
-    {
-      "asset": "TK075",
-      "defect": "DD-00019601",
-      "raised": "2026-12-28",
-      "system": "TK075.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Замена мотора отопителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026185"
     },
     {
       "asset": "LD001",
