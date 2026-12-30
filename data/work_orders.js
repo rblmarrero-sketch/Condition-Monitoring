@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T14:12:39+00:00",
+  "generated": "2026-12-30T14:27:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -6913,6 +6913,32 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "EX011",
+      "defect": "DD-00019748",
+      "raised": "2026-12-31",
+      "system": "EX011.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Замена пальца коронки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026366"
+    },
+    {
+      "asset": "EX023",
+      "defect": "DD-00019749",
+      "raised": "2026-12-31",
+      "system": "EX023.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает  отопитель",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026367"
+    },
+    {
       "asset": "TK123",
       "defect": "DD-00019688",
       "raised": "2026-12-30",
@@ -7017,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026271"
     },
     {
+      "asset": "TK006",
+      "defect": "DD-00019747",
+      "raised": "2026-12-30",
+      "system": "TK006.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Пневмосистема. Утечка воздуха пневмолинии трала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026365"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00019694",
       "raised": "2026-12-30",
@@ -7054,6 +7093,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026263"
+    },
+    {
+      "asset": "GR014",
+      "defect": "DD-00019738",
+      "raised": "2026-12-30",
+      "system": "GR014.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка по топливному фильтру",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026357"
     },
     {
       "asset": "EX012",
@@ -7483,19 +7535,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026356"
-    },
-    {
-      "asset": "GR014",
-      "defect": "DD-00019738",
-      "raised": "2026-12-30",
-      "system": "GR014.DRS.FUE.FIL (Fuel Filters / Топливные фильтры)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка по топливному фильтру",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026357"
     },
     {
       "asset": "HX043",
