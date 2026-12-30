@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T10:37:42+00:00",
+  "generated": "2026-12-30T10:52:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7524,19 +7524,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026270"
     },
     {
-      "asset": "TK135.CH.TK",
-      "defect": "EB-00000119",
-      "raised": "2026-12-30",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksandr Kuznetsov",
-      "regBy": "Aleksandr Kuznetsov",
-      "wo": "WO-026352"
-    },
-    {
       "asset": "EX019.CH.BUC",
       "defect": "EB-00000118",
       "raised": "2026-12-30",
@@ -7563,19 +7550,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026251"
     },
     {
-      "asset": "LD005",
-      "defect": "DD-00019693",
-      "raised": "2026-12-30",
-      "system": "LD005.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Трещина рулевого цилиндра",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026260"
-    },
-    {
       "asset": "DZ010",
       "defect": "DD-00019701",
       "raised": "2026-12-30",
@@ -7587,6 +7561,19 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": "WO-026267"
+    },
+    {
+      "asset": "LD005",
+      "defect": "DD-00019693",
+      "raised": "2026-12-30",
+      "system": "LD005.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Трещина рулевого цилиндра",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026260"
     },
     {
       "asset": "DZ010",
@@ -7652,6 +7639,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026264"
+    },
+    {
+      "asset": "TK135.CH.TK",
+      "defect": "EB-00000119",
+      "raised": "2026-12-30",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Kuznetsov",
+      "regBy": "Aleksandr Kuznetsov",
+      "wo": "WO-026352"
     },
     {
       "asset": "TK113",
@@ -8148,6 +8148,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "SN001",
+      "defect": "DD-00019674",
+      "raised": "2026-12-29",
+      "system": "SN001.HS.MP (Hydraulic Pumps / Гидронасосы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "выдавило сальник на насосе",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-026245"
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00019676",
       "raised": "2026-12-29",
@@ -8250,19 +8263,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026274"
-    },
-    {
-      "asset": "SN001",
-      "defect": "DD-00019674",
-      "raised": "2026-12-29",
-      "system": "SN001.HS.MP (Hydraulic Pumps / Гидронасосы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "выдавило сальник на насосе",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-026245"
     },
     {
       "asset": "H09",
@@ -8445,6 +8445,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026217"
+    },
+    {
+      "asset": "TK108",
+      "defect": "DD-00019616",
+      "raised": "2026-12-28",
+      "system": "TK108.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка выхлопных газов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026203"
     },
     {
       "asset": "EX003",
@@ -8653,19 +8666,6 @@ window.CM_WO_DATA = {
       "by": "Temir Marochko",
       "regBy": "Марочко Темир",
       "wo": null
-    },
-    {
-      "asset": "TK108",
-      "defect": "DD-00019616",
-      "raised": "2026-12-28",
-      "system": "TK108.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка выхлопных газов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026203"
     },
     {
       "asset": "GE012",
