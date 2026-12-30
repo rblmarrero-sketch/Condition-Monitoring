@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T01:13:24+00:00",
+  "generated": "2026-12-30T01:33:38+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7628,19 +7628,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LD001",
-      "defect": "DD-00019631",
-      "raised": "2026-12-29",
-      "system": "LD001.OC.HE (Heating / Отопление)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Не дует из некоторых воздуховодов отопителя салона",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
       "asset": "LD004",
       "defect": "DD-00019640",
       "raised": "2026-12-29",
@@ -7834,6 +7821,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026242"
+    },
+    {
+      "asset": "LD001",
+      "defect": "DD-00019631",
+      "raised": "2026-12-29",
+      "system": "LD001.OC.HE (Heating / Отопление)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Не дует из некоторых воздуховодов отопителя салона",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026274"
     },
     {
       "asset": "EX003",
@@ -11736,6 +11736,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025848"
     },
     {
+      "asset": "SN002",
+      "defect": "DD-00019311",
+      "raised": "2026-12-23",
+      "system": "SN002.CONV.PUL (Pulleys / Барабаны)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Изготовление и замена вала приводного барабана главного конвейера",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025760"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00019262",
       "raised": "2026-12-23",
@@ -12438,19 +12451,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025743"
     },
     {
-      "asset": "SN002",
-      "defect": "DD-00019311",
-      "raised": "2026-12-23",
-      "system": "SN002.CONV.PUL (Pulleys / Барабаны)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Изготовление и замена вала приводного барабана главного конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-025760"
-    },
-    {
       "asset": "SN003",
       "defect": "DD-00019287",
       "raised": "2026-12-23",
@@ -12475,6 +12475,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-025720"
+    },
+    {
+      "asset": "TK143",
+      "defect": "DD-00019304",
+      "raised": "2026-12-23",
+      "system": "TK143.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с сальника КПП",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025744"
     },
     {
       "asset": "EX025",
@@ -12527,19 +12540,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025761"
-    },
-    {
-      "asset": "TK143",
-      "defect": "DD-00019304",
-      "raised": "2026-12-23",
-      "system": "TK143.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с сальника КПП",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025744"
     },
     {
       "asset": "SN003",
@@ -22825,6 +22825,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024787"
     },
     {
+      "asset": "TK143",
+      "defect": "DD-00018400",
+      "raised": "2026-12-11",
+      "system": "TK143.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка охлаждающей жидкости с радиатора охлаждения ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00018412",
       "raised": "2026-12-11",
@@ -23563,19 +23576,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "TK143",
-      "defect": "DD-00018400",
-      "raised": "2026-12-11",
-      "system": "TK143.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка охлаждающей жидкости с радиатора охлаждения ДВС",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -25074,19 +25074,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK104",
-      "defect": "DD-00018274",
-      "raised": "2026-12-09",
-      "system": "TK104.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла соединительную муфту бочка охлаждения тормозов",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "TK113",
       "defect": "DD-00018286",
       "raised": "2026-12-09",
@@ -25215,6 +25202,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-024436"
+    },
+    {
+      "asset": "TK104",
+      "defect": "DD-00018274",
+      "raised": "2026-12-09",
+      "system": "TK104.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла соединительную муфту бочка охлаждения тормозов",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026278"
     },
     {
       "asset": "EX025",
@@ -46433,19 +46433,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024459"
     },
     {
-      "asset": "TK104",
-      "defect": "DD-00016553",
-      "raised": "2026-11-09",
-      "system": "TK104.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Не исправен датчик уровня топлива",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": null
-    },
-    {
       "asset": "TK113",
       "defect": "DD-00016568",
       "raised": "2026-11-09",
@@ -46496,6 +46483,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
+    },
+    {
+      "asset": "TK104",
+      "defect": "DD-00016553",
+      "raised": "2026-11-09",
+      "system": "TK104.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Не исправен датчик уровня топлива",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026277"
     },
     {
       "asset": "TK107",
