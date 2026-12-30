@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T13:07:50+00:00",
+  "generated": "2026-12-30T13:27:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -6978,6 +6978,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026355"
     },
     {
+      "asset": "EX016",
+      "defect": "DD-00019745",
+      "raised": "2026-12-30",
+      "system": "EX016.CH.BUC (Bucket / Ковш)",
+      "defectType": "5.01 Blockage/plugged / Заблокировано",
+      "descr": "Ковш замена со скального на планировочный (по заявке технологии)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026363"
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00019692",
       "raised": "2026-12-30",
@@ -7420,6 +7433,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LD004",
+      "defect": "DD-00019713",
+      "raised": "2026-12-30",
+      "system": "Bucket / Ковш",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы адаптера коронки ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026283"
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00019743",
       "raised": "2026-12-30",
@@ -7665,19 +7691,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": "WO-026266"
-    },
-    {
-      "asset": "LD004",
-      "defect": "DD-00019713",
-      "raised": "2026-12-30",
-      "system": "Bucket / Ковш",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы адаптера коронки ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026283"
     },
     {
       "asset": "EX015",
@@ -28576,7 +28589,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-05",
       "system": "LV070.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт шаровых опор",
+      "descr": "Износ втулок рессор",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -29923,19 +29936,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
-      "wo": null
-    },
-    {
       "asset": "CN008",
       "defect": "DD-00017929",
       "raised": "2026-12-03",
@@ -29985,6 +29985,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
