@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T13:42:44+00:00",
+  "generated": "2026-12-30T13:57:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7433,6 +7433,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK033",
+      "defect": "DD-00019746",
+      "raised": "2026-12-30",
+      "system": "TK033.ELS.BAT (Batteries / Аккумуляторные батареи)",
+      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
+      "descr": "ДВС самопроизвольно глохнет. Электропроводка замыкание. АКБ замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026364"
+    },
+    {
       "asset": "LD004",
       "defect": "DD-00019713",
       "raised": "2026-12-30",
@@ -8161,6 +8174,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CD005",
+      "defect": "DD-00019646",
+      "raised": "2026-12-29",
+      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "BS001",
       "defect": "DD-00019668",
       "raised": "2026-12-29",
@@ -8197,19 +8223,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "CD005",
-      "defect": "DD-00019646",
-      "raised": "2026-12-29",
-      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
