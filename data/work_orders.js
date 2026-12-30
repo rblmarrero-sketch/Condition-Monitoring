@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T03:38:39+00:00",
+  "generated": "2026-12-30T03:59:07+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7121,6 +7121,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BS002",
+      "defect": "DD-00019714",
+      "raised": "2026-12-30",
+      "system": "BS002.OC.HE (Heating / Отопление)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Не работает фен в кунге",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "CD001",
       "defect": "DD-00019684",
       "raised": "2026-12-30",
@@ -7184,6 +7197,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "TK021",
+      "defect": "DD-00019702",
+      "raised": "2026-12-30",
+      "system": "TK021.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт автомномного отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026270"
     },
     {
       "asset": "EX019.CH.BUC",
@@ -7314,19 +7340,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026264"
-    },
-    {
-      "asset": "TK021",
-      "defect": "DD-00019702",
-      "raised": "2026-12-30",
-      "system": "TK021.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Ремонт автомномного отопителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026270"
     },
     {
       "asset": "LD003",
@@ -11372,6 +11385,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025895"
     },
     {
+      "asset": "GE030",
+      "defect": "DD-00019371",
+      "raised": "2026-12-24",
+      "system": "GE030.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отогрев, запуск, дефектовка",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025967"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -11643,19 +11669,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025962"
-    },
-    {
-      "asset": "GE030",
-      "defect": "DD-00019371",
-      "raised": "2026-12-24",
-      "system": "GE030.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Отогрев, запуск, дефектовка",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025967"
     },
     {
       "asset": "LV063",
@@ -22825,19 +22838,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025301"
     },
     {
-      "asset": "EX025",
-      "defect": "DD-00018487",
-      "raised": "2026-12-12",
-      "system": "EX025.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Трещина в гусеничном траке",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024887"
-    },
-    {
       "asset": "GR003",
       "defect": "DD-00018484",
       "raised": "2026-12-12",
@@ -22849,6 +22849,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024889"
+    },
+    {
+      "asset": "EX025",
+      "defect": "DD-00018487",
+      "raised": "2026-12-12",
+      "system": "EX025.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Трещина в гусеничном траке",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024887"
     },
     {
       "asset": "EX012",
@@ -24502,19 +24515,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024593"
     },
     {
-      "asset": "CN020",
-      "defect": "DD-00018315",
-      "raised": "2026-12-09",
-      "system": "CN020.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "3.03 Out of adjustment / Неверная настройка",
-      "descr": "EKT inspection",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilshat Sabitov",
-      "regBy": "Сабитов Ильшат Рашидович",
-      "wo": "WO-024544"
-    },
-    {
       "asset": "CN023",
       "defect": "DD-00018314",
       "raised": "2026-12-09",
@@ -25072,6 +25072,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-024792"
+    },
+    {
+      "asset": "CN020",
+      "defect": "DD-00018315",
+      "raised": "2026-12-09",
+      "system": "CN020.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "3.03 Out of adjustment / Неверная настройка",
+      "descr": "EKT inspection",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilshat Sabitov",
+      "regBy": "Сабитов Ильшат Рашидович",
+      "wo": "WO-024544"
     },
     {
       "asset": "EX021",
@@ -56532,19 +56545,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025270"
-    },
-    {
-      "asset": "LV062",
-      "defect": "DD-00014104",
-      "raised": "2026-10-05",
-      "system": "LV062.BS (Braking System / Тормозная система)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена задних тросов ручного тормоза (вытянуты)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025316"
     },
     {
       "asset": "TK161",
