@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T15:47:44+00:00",
+  "generated": "2026-12-30T16:01:34+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -6913,6 +6913,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "DZ002",
+      "defect": "DD-00019592",
+      "raised": "2026-12-31",
+      "system": "DZ002.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с КПП",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026176"
+    },
+    {
       "asset": "EX011",
       "defect": "DD-00019748",
       "raised": "2026-12-31",
@@ -6950,6 +6963,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026368"
+    },
+    {
+      "asset": "EX022",
+      "defect": "DD-00019751",
+      "raised": "2026-12-31",
+      "system": "EX022.ELS (Electrical System / Электросистема)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Не корректно работет блокиратор гидравлики",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
     },
     {
       "asset": "TK123",
@@ -8835,19 +8861,6 @@ window.CM_WO_DATA = {
       "by": "Temir Marochko",
       "regBy": "Марочко Темир",
       "wo": null
-    },
-    {
-      "asset": "DZ002",
-      "defect": "DD-00019592",
-      "raised": "2026-12-28",
-      "system": "DZ002.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла с КПП",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026176"
     },
     {
       "asset": "GE012",
@@ -35930,6 +35943,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "TK019",
+      "defect": "DD-00017472",
+      "raised": "2026-11-25",
+      "system": "TK019.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Неисправность освещения поворотников и повторителей, заднего хода, ходовые огни справа не горят",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025266"
+    },
+    {
+      "asset": "TK019",
       "defect": "DD-00017467",
       "raised": "2026-11-25",
       "system": "TK019.CH.SU (Suspension / Подвеска)",
@@ -35966,19 +35992,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025260"
-    },
-    {
-      "asset": "TK019",
-      "defect": "DD-00017472",
-      "raised": "2026-11-25",
-      "system": "TK019.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Неисправность освещения поворотников и повторителей, заднего хода, ходовые огни справа не горят",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025266"
     },
     {
       "asset": "TK019",
