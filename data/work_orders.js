@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T20:17:55+00:00",
+  "generated": "2026-12-30T20:33:02+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7030,6 +7030,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV064",
+      "defect": "DD-00019757",
+      "raised": "2026-12-31",
+      "system": "LV064.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена крестовин карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026373"
+    },
+    {
       "asset": "LV108",
       "defect": "DD-00019753",
       "raised": "2026-12-31",
@@ -7054,6 +7067,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026255"
+    },
+    {
+      "asset": "CD008",
+      "defect": "DD-00019731",
+      "raised": "2026-12-30",
+      "system": "CD008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД гидросистемы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026320"
     },
     {
       "asset": "HX049",
@@ -7678,19 +7704,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026351"
-    },
-    {
-      "asset": "CD008",
-      "defect": "DD-00019731",
-      "raised": "2026-12-30",
-      "system": "CD008.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД гидросистемы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026320"
     },
     {
       "asset": "TK036",
@@ -9136,19 +9149,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026235"
     },
     {
-      "asset": "LV060",
-      "defect": "DD-00019575",
-      "raised": "2026-12-27",
-      "system": "LV060.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт передних стоек амортизаторов",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026160"
-    },
-    {
       "asset": "EX011",
       "defect": "DD-00019563",
       "raised": "2026-12-27",
@@ -9563,6 +9563,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026107"
+    },
+    {
+      "asset": "LV060",
+      "defect": "DD-00019575",
+      "raised": "2026-12-27",
+      "system": "LV060.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт передних стоек амортизаторов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026160"
     },
     {
       "asset": "LV090",
@@ -11411,19 +11424,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026014"
     },
     {
-      "asset": "CD006",
-      "defect": "DD-00019331",
-      "raised": "2026-12-24",
-      "system": "CD006.ELS.AS (Alarm System / Система сигнализации)",
-      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
-      "descr": "Сигнализация. Звуковой сигнал неисправен. Нужна замена кнопки",
-      "status": "Completed",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025848"
-    },
-    {
       "asset": "EX024",
       "defect": "DD-00019329",
       "raised": "2026-12-24",
@@ -12007,6 +12007,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025967"
+    },
+    {
+      "asset": "CD006",
+      "defect": "DD-00019331",
+      "raised": "2026-12-24",
+      "system": "CD006.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Сигнализация. Звуковой сигнал неисправен. Нужна замена кнопки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025848"
     },
     {
       "asset": "TK157",
@@ -28745,7 +28758,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-05",
       "system": "LV070.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт шаровых опор",
+      "descr": "Износ втулок рессор",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
