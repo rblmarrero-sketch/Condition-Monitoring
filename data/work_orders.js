@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T20:47:45+00:00",
+  "generated": "2026-12-30T21:02:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7030,6 +7030,58 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV024",
+      "defect": "DD-00019758",
+      "raised": "2026-12-31",
+      "system": "LV024.OC (Operator Cab / Кабина оператора)",
+      "defectType": "5.03 Impact/collision / Удар/столкновение",
+      "descr": "Оформление дефектной ведомости, ремонт после ДТП",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "LV113",
+      "defect": "DD-00019761",
+      "raised": "2026-12-31",
+      "system": "LV113.OC.DO (Doors / Двери)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Монтаж ручки двери",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "GE030",
+      "defect": "DD-00019760",
+      "raised": "2026-12-31",
+      "system": "GE030.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отказ запуска, нестабильная работа ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Dobrikov",
+      "regBy": "Добриков Алексей Владимирович",
+      "wo": "WO-026374"
+    },
+    {
+      "asset": "TK085",
+      "defect": "DD-00019759",
+      "raised": "2026-12-31",
+      "system": "TK085.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Диагностика затрудненного включения передач КПП, поиск неисправноси / устранение",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026375"
+    },
+    {
       "asset": "LV064",
       "defect": "DD-00019757",
       "raised": "2026-12-31",
@@ -8356,19 +8408,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "BS001",
-      "defect": "DD-00019668",
-      "raised": "2026-12-29",
-      "system": "BS001.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка воздуха в раме (средний-задний мост)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
       "asset": "CD005",
       "defect": "DD-00019646",
       "raised": "2026-12-29",
@@ -8379,6 +8418,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "BS001",
+      "defect": "DD-00019668",
+      "raised": "2026-12-29",
+      "system": "BS001.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха в раме (средний-задний мост)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
       "wo": null
     },
     {
