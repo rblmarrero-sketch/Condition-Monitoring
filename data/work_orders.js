@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T06:14:18+00:00",
+  "generated": "2026-12-30T06:23:07+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7251,6 +7251,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV033",
+      "defect": "DD-00019729",
+      "raised": "2026-12-30",
+      "system": "LV033.DRS.ENG (Engine / Двигатель)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Потеря мощности.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "LV045",
       "defect": "DD-00019699",
       "raised": "2026-12-30",
@@ -7277,6 +7290,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CD008",
+      "defect": "DD-00019731",
+      "raised": "2026-12-30",
+      "system": "CD008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД гидросистемы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026320"
+    },
+    {
       "asset": "TK036",
       "defect": "DD-00019727",
       "raised": "2026-12-30",
@@ -7301,6 +7327,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026292"
+    },
+    {
+      "asset": "CN002",
+      "defect": "DD-00019730",
+      "raised": "2026-12-30",
+      "system": "CN002.AU.CS (Control System / Система управления)",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": "Ремонт разъема кабеля датчика длинны стрелы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026319"
     },
     {
       "asset": "FL001",
@@ -45744,6 +45783,19 @@ window.CM_WO_DATA = {
       "wo": "WO-022603"
     },
     {
+      "asset": "LV068",
+      "defect": "DD-00016643",
+      "raised": "2026-11-10",
+      "system": "LV068.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Проверка\\ремонт жгутов проводки. Проверка\\ремонт лампы прожектора.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024460"
+    },
+    {
       "asset": "GR013",
       "defect": "DD-00016651",
       "raised": "2026-11-10",
@@ -45859,19 +45911,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "LV068",
-      "defect": "DD-00016643",
-      "raised": "2026-11-10",
-      "system": "LV068.ELS.AS (Alarm System / Система сигнализации)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Проверка\\ремонт жгутов проводки. Проверка\\ремонт лампы прожектора.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024460"
     },
     {
       "asset": "DZ014",
