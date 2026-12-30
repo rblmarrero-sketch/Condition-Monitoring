@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T23:03:03+00:00",
+  "generated": "2026-12-30T23:22:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -702,7 +702,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-06",
       "detected": "2026-12-06",
       "planStart": "2026-12-27",
-      "closed": null,
+      "closed": "2026-12-28",
       "asset": "EX011",
       "defect": "DD-00018126",
       "requestNo": "DD-00018126",
@@ -713,7 +713,7 @@ window.CM_WO_DATA = {
       "cause": "Крепеж ослаблен",
       "causeFrom": "wo",
       "descr": "Ослаблен  крепеж напорной линии.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
@@ -7043,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK153",
+      "defect": "DD-00019776",
+      "raised": "2026-12-31",
+      "system": "TK153.HS.CYL (Cylinders / Гидроцилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка с двух рулевых гидроцилиндров",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX022",
       "defect": "DD-00019751",
       "raised": "2026-12-31",
@@ -7680,6 +7693,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026319"
     },
     {
+      "asset": "BS014",
+      "defect": "DD-00019715",
+      "raised": "2026-12-30",
+      "system": "BS014.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена пальца передней рессоры",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026284"
+    },
+    {
       "asset": "DZ020",
       "defect": "DD-00019707",
       "raised": "2026-12-30",
@@ -8003,19 +8029,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026285"
-    },
-    {
-      "asset": "BS014",
-      "defect": "DD-00019715",
-      "raised": "2026-12-30",
-      "system": "BS014.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Замена пальца передней рессоры",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026284"
     },
     {
       "asset": "TK021",
@@ -9929,6 +9942,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BS006",
+      "defect": "DD-00019555",
+      "raised": "2026-12-27",
+      "system": "BS006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026132"
+    },
+    {
       "asset": "LV003",
       "defect": "DD-00019547",
       "raised": "2026-12-27",
@@ -10096,19 +10122,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-026110"
-    },
-    {
-      "asset": "BS006",
-      "defect": "DD-00019555",
-      "raised": "2026-12-27",
-      "system": "BS006.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026132"
     },
     {
       "asset": "TK154",
@@ -194536,15 +194549,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-29",
       "planStartDt": "2026-12-29T09:00:00",
       "planEnd": "2026-12-29",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-29",
+      "actualStartDt": "2026-12-29T08:30:00",
+      "actualEnd": "2026-12-29"
     },
     {
       "equip": "TK125",
