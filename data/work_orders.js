@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T23:37:52+00:00",
+  "generated": "2026-12-30T23:52:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -675,8 +675,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-12-06",
       "detected": "2026-12-06",
-      "planStart": "2026-12-27",
-      "closed": null,
+      "planStart": "2026-12-28",
+      "closed": "2026-12-28",
       "asset": "EX011",
       "defect": "DD-00018131",
       "requestNo": "DD-00018131",
@@ -687,7 +687,7 @@ window.CM_WO_DATA = {
       "cause": "Отсутствует крепеж",
       "causeFrom": "wo",
       "descr": "Во многих местах жгуты электропроводки не закреплены в штатных клипсах.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
@@ -7017,6 +7017,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026378"
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00019777",
+      "raised": "2026-12-31",
+      "system": "DZ019.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена проблескового маячка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026401"
+    },
+    {
+      "asset": "DZ003",
+      "defect": "DD-00019778",
+      "raised": "2026-12-31",
+      "system": "DZ003.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "замена лампочки передней и задней фары",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026402"
+    },
+    {
       "asset": "LV092",
       "defect": "DD-00019766",
       "raised": "2026-12-31",
@@ -7134,17 +7160,30 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ016",
+      "defect": "DD-00019779",
+      "raised": "2026-12-31",
+      "system": "DZ016.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Не работает проблесковый маячок",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026403"
+    },
+    {
       "asset": "LV045",
       "defect": "DD-00019772",
       "raised": "2026-12-31",
       "system": "LV045.OC (Operator Cab / Кабина оператора)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Требуется сварка бортов багажного отсека",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
-      "wo": null
+      "wo": "WO-026399"
     },
     {
       "asset": "LV045",
@@ -7153,11 +7192,11 @@ window.CM_WO_DATA = {
       "system": "LV045.OC.DO (Doors / Двери)",
       "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "descr": "Не работает замок багажника",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
-      "wo": null
+      "wo": "WO-026398"
     },
     {
       "asset": "LV113",
@@ -7166,11 +7205,11 @@ window.CM_WO_DATA = {
       "system": "LV113.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Течь антифриза с нижнего патрубка к ДВС",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
-      "wo": null
+      "wo": "WO-026394"
     },
     {
       "asset": "LV113",
@@ -7179,11 +7218,11 @@ window.CM_WO_DATA = {
       "system": "LV113.OC.DO (Doors / Двери)",
       "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
       "descr": "Монтаж ручки двери",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
-      "wo": null
+      "wo": "WO-026393"
     },
     {
       "asset": "LV024",
@@ -7366,6 +7405,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026363"
+    },
+    {
+      "asset": "EX019.CH.BUC",
+      "defect": "EB-00000118",
+      "raised": "2026-12-30",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Pavel Lefrank",
+      "wo": "WO-026269"
     },
     {
       "asset": "EX001",
@@ -7888,19 +7940,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV045",
-      "defect": "DD-00019699",
-      "raised": "2026-12-30",
-      "system": "LV045.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Излом переднего амортизатора.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "DZ022",
       "defect": "DD-00019678",
       "raised": "2026-12-30",
@@ -7912,6 +7951,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "LV045",
+      "defect": "DD-00019699",
+      "raised": "2026-12-30",
+      "system": "LV045.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Излом переднего амортизатора.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-026397"
     },
     {
       "asset": "EX003",
@@ -8042,19 +8094,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026270"
-    },
-    {
-      "asset": "EX019.CH.BUC",
-      "defect": "EB-00000118",
-      "raised": "2026-12-30",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Pavel Lefrank",
-      "wo": "WO-026269"
     },
     {
       "asset": "EX010",
@@ -8590,19 +8629,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "BS008",
-      "defect": "DD-00019665",
-      "raised": "2026-12-29",
-      "system": "BS008.OC.HE (Heating / Отопление)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Посторонний шум фена",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
       "asset": "BS010",
       "defect": "DD-00019666",
       "raised": "2026-12-29",
@@ -8666,6 +8692,19 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
+    },
+    {
+      "asset": "BS008",
+      "defect": "DD-00019665",
+      "raised": "2026-12-29",
+      "system": "BS008.OC.HE (Heating / Отопление)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Посторонний шум фена",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": "WO-026400"
     },
     {
       "asset": "SN001",
@@ -9799,6 +9838,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026160"
     },
     {
+      "asset": "BS006",
+      "defect": "DD-00019555",
+      "raised": "2026-12-27",
+      "system": "BS006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026132"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -9940,19 +9992,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
-    },
-    {
-      "asset": "BS006",
-      "defect": "DD-00019555",
-      "raised": "2026-12-27",
-      "system": "BS006.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026132"
     },
     {
       "asset": "LV003",
@@ -16871,32 +16910,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX019",
-      "defect": "DD-00019001",
-      "raised": "2026-12-20",
-      "system": "EX019.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
-      "descr": "Джостик не отжимает эксковатор",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "EX019",
-      "defect": "DD-00019026",
-      "raised": "2026-12-20",
-      "system": "EX019.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "3.06 Sensor failure / Отказ датчика",
-      "descr": "Требуется замена датчика температуры ОЖ на ПЖД",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "LV003",
       "defect": "DD-00019046",
       "raised": "2026-12-20",
@@ -16921,6 +16934,32 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00019026",
+      "raised": "2026-12-20",
+      "system": "EX019.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "Требуется замена датчика температуры ОЖ на ПЖД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026396"
+    },
+    {
+      "asset": "EX019",
+      "defect": "DD-00019001",
+      "raised": "2026-12-20",
+      "system": "EX019.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "Джостик не отжимает эксковатор",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": "WO-026395"
     },
     {
       "asset": "GR012",
@@ -19133,19 +19172,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025361"
     },
     {
-      "asset": "BS017",
-      "defect": "DD-00018843",
-      "raised": "2026-12-17",
-      "system": "BS017.CH.CY (Canopy / Навес)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Скрип, стук, вибрация крыла",
-      "status": "In progress",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-025326"
-    },
-    {
       "asset": "TK027",
       "defect": "DD-00018861",
       "raised": "2026-12-17",
@@ -19222,6 +19248,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025344"
+    },
+    {
+      "asset": "BS017",
+      "defect": "DD-00018843",
+      "raised": "2026-12-17",
+      "system": "BS017.CH.CY (Canopy / Навес)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Скрип, стук, вибрация крыла",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-025326"
     },
     {
       "asset": "GE109",
@@ -21772,6 +21811,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025146"
     },
     {
+      "asset": "DZ002",
+      "defect": "DD-00018628",
+      "raised": "2026-12-14",
+      "system": "DZ002.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Требуется перенести отопитель",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025593"
+    },
+    {
       "asset": "DR007",
       "defect": "DD-00018626",
       "raised": "2026-12-14",
@@ -21887,19 +21939,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025672"
-    },
-    {
-      "asset": "DZ002",
-      "defect": "DD-00018628",
-      "raised": "2026-12-14",
-      "system": "DZ002.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Требуется перенести отопитель",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025593"
     },
     {
       "asset": "LV030",
@@ -25087,6 +25126,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025126"
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00018377",
+      "raised": "2026-12-10",
+      "system": "EX011.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла из под заливной горловины ДВС",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024794"
+    },
+    {
       "asset": "GE080",
       "defect": "DD-00018419",
       "raised": "2026-12-10",
@@ -25241,19 +25293,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
-    },
-    {
-      "asset": "EX011",
-      "defect": "DD-00018377",
-      "raised": "2026-12-10",
-      "system": "EX011.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла из под заливной горловины ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024794"
     },
     {
       "asset": "EX020",
@@ -28168,6 +28207,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024462"
     },
     {
+      "asset": "TK115",
+      "defect": "DD-00018102",
+      "raised": "2026-12-06",
+      "system": "TK115.OC (Operator Cab / Кабина оператора)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ подушек кабины",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024953"
+    },
+    {
       "asset": "TK003",
       "defect": "DD-00018094",
       "raised": "2026-12-06",
@@ -28322,19 +28374,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-025309"
-    },
-    {
-      "asset": "TK115",
-      "defect": "DD-00018102",
-      "raised": "2026-12-06",
-      "system": "TK115.OC (Operator Cab / Кабина оператора)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ подушек кабины",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024953"
     },
     {
       "asset": "LV058",
@@ -95937,15 +95976,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-28",
       "planStartDt": "2026-12-28T00:00:00",
       "planEnd": "2026-12-28",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-28",
+      "actualStartDt": "2026-12-28T16:05:00",
+      "actualEnd": "2026-12-28"
     },
     {
       "equip": "DZ003",
