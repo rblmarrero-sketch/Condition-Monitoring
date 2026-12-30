@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T04:47:19+00:00",
+  "generated": "2026-12-30T04:58:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -6978,6 +6978,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026263"
     },
     {
+      "asset": "EX012",
+      "defect": "DD-00019721",
+      "raised": "2026-12-30",
+      "system": "EX012.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена 2х ковшевых РВД/Долив гидравлической жидкости",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026289"
+    },
+    {
       "asset": "EX009",
       "defect": "DD-00019711",
       "raised": "2026-12-30",
@@ -7223,6 +7236,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "TK119",
+      "defect": "DD-00019722",
+      "raised": "2026-12-30",
+      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Ошибка E03, низкое давление топлива",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026290"
     },
     {
       "asset": "DZ006",
@@ -10150,6 +10176,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026099"
     },
     {
+      "asset": "TK042",
+      "defect": "DD-00019438",
+      "raised": "2026-12-25",
+      "system": "TK042.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Заклинил дифиренциал.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-026045"
+    },
+    {
       "asset": "TK127",
       "defect": "DD-00019408",
       "raised": "2026-12-25",
@@ -10826,19 +10865,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK042",
-      "defect": "DD-00019438",
-      "raised": "2026-12-25",
-      "system": "TK042.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Заклинил дифиренциал.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-026045"
-    },
-    {
       "asset": "CR002",
       "defect": "DD-00019425",
       "raised": "2026-12-25",
@@ -10902,6 +10928,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "0"
+    },
+    {
+      "asset": "LV092",
+      "defect": "DD-00019348",
+      "raised": "2026-12-24",
+      "system": "LV092.DRS.ENG (Engine / Двигатель)",
+      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
+      "descr": "На приборной панели появилось сообщение \"Отказ DPF, пожалуйста, обратитесь в сервис\"",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025946"
     },
     {
       "asset": "EX024",
@@ -11292,6 +11331,19 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025900"
+    },
+    {
+      "asset": "TK035",
+      "defect": "DD-00019344",
+      "raised": "2026-12-24",
+      "system": "TK035.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Деформация борта кузова",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025936"
     },
     {
       "asset": "TK150",
@@ -11827,19 +11879,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025942"
     },
     {
-      "asset": "LV092",
-      "defect": "DD-00019348",
-      "raised": "2026-12-24",
-      "system": "LV092.DRS.ENG (Engine / Двигатель)",
-      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
-      "descr": "На приборной панели появилось сообщение \"Отказ DPF, пожалуйста, обратитесь в сервис\"",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025946"
-    },
-    {
       "asset": "LV067",
       "defect": "DD-00019349",
       "raised": "2026-12-24",
@@ -11851,19 +11890,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-025949"
-    },
-    {
-      "asset": "TK035",
-      "defect": "DD-00019344",
-      "raised": "2026-12-24",
-      "system": "TK035.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Деформация борта кузова",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025936"
     },
     {
       "asset": "TK007",
@@ -37307,6 +37333,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK040",
+      "defect": "DD-00017315",
+      "raised": "2026-11-22",
+      "system": "TK040.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Неисправность ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Kiselev",
+      "regBy": "Киселев Алексей Александрович",
+      "wo": "WO-025257"
+    },
+    {
       "asset": "TK041",
       "defect": "DD-00017316",
       "raised": "2026-11-22",
@@ -37331,19 +37370,6 @@ window.CM_WO_DATA = {
       "by": "Dmitriy Stepanenko",
       "regBy": "Степаненко Дмитрий Викторович",
       "wo": "WO-025551"
-    },
-    {
-      "asset": "TK040",
-      "defect": "DD-00017315",
-      "raised": "2026-11-22",
-      "system": "TK040.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Неисправность ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Kiselev",
-      "regBy": "Киселев Алексей Александрович",
-      "wo": "WO-025257"
     },
     {
       "asset": "TK147",
@@ -40102,6 +40128,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024448"
     },
     {
+      "asset": "TK035",
+      "defect": "DD-00017101",
+      "raised": "2026-11-18",
+      "system": "TK035.OC.HE (Heating / Отопление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена радиатора отопителя",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025935"
+    },
+    {
       "asset": "TK155",
       "defect": "DD-00017107",
       "raised": "2026-11-18",
@@ -40295,19 +40334,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "TK035",
-      "defect": "DD-00017101",
-      "raised": "2026-11-18",
-      "system": "TK035.OC.HE (Heating / Отопление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена радиатора отопителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025935"
     },
     {
       "asset": "CR008",
