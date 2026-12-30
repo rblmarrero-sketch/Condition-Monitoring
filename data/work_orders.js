@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T16:43:16+00:00",
+  "generated": "2026-12-30T17:02:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7550,6 +7550,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK119",
+      "defect": "DD-00019722",
+      "raised": "2026-12-30",
+      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Ошибка E03, низкое давление топлива",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026290"
+    },
+    {
       "asset": "TK033",
       "defect": "DD-00019746",
       "raised": "2026-12-30",
@@ -7665,19 +7678,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026318"
-    },
-    {
-      "asset": "TK119",
-      "defect": "DD-00019722",
-      "raised": "2026-12-30",
-      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Ошибка E03, низкое давление топлива",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026290"
     },
     {
       "asset": "CR005",
@@ -8096,6 +8096,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026240"
     },
     {
+      "asset": "CN002",
+      "defect": "DD-00019636",
+      "raised": "2026-12-29",
+      "system": "CN002.CH.WC (Winch / Лебедка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Тросовая заделка сварочные работы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026218"
+    },
+    {
       "asset": "TK106",
       "defect": "DD-00019653",
       "raised": "2026-12-29",
@@ -8211,6 +8224,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Burik",
       "regBy": "Бурик Сергей Николаевич",
       "wo": "WO-026238"
+    },
+    {
+      "asset": "TK111",
+      "defect": "DD-00019647",
+      "raised": "2026-12-29",
+      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Ошибка E03, низкое давление топлива",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026225"
     },
     {
       "asset": "CN013",
@@ -8408,19 +8434,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026228"
     },
     {
-      "asset": "CN002",
-      "defect": "DD-00019636",
-      "raised": "2026-12-29",
-      "system": "CN002.CH.WC (Winch / Лебедка)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Тросовая заделка сварочные работы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026218"
-    },
-    {
       "asset": "TK153",
       "defect": "DD-00019672",
       "raised": "2026-12-29",
@@ -8562,19 +8575,6 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026209"
-    },
-    {
-      "asset": "TK111",
-      "defect": "DD-00019647",
-      "raised": "2026-12-29",
-      "system": "TK111.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Ошибка E03, низкое давление топлива",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026225"
     },
     {
       "asset": "LV032",
@@ -122423,15 +122423,15 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "PCNF",
+      "cmmsStatus": "In progress",
+      "open": false,
       "planStart": "2026-12-29",
       "planStartDt": "2026-12-29T00:00:00",
       "planEnd": "2026-12-29",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-29",
+      "actualStartDt": "2026-12-29T00:00:00",
+      "actualEnd": "2026-12-29"
     },
     {
       "equip": "GE012",
