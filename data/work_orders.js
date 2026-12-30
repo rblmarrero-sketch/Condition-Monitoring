@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T10:07:39+00:00",
+  "generated": "2026-12-30T10:22:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7043,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026289"
     },
     {
+      "asset": "EX021",
+      "defect": "DD-00019725",
+      "raised": "2026-12-30",
+      "system": "EX021.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД ковшевого ГЦ/Замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026292"
+    },
+    {
       "asset": "EX009",
       "defect": "DD-00019711",
       "raised": "2026-12-30",
@@ -7405,19 +7418,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026312"
-    },
-    {
-      "asset": "EX021",
-      "defect": "DD-00019725",
-      "raised": "2026-12-30",
-      "system": "EX021.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД ковшевого ГЦ/Замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026292"
     },
     {
       "asset": "CN002",
@@ -13790,6 +13790,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX020",
+      "defect": "DD-00019594",
+      "raised": "2026-12-22",
+      "system": "EX020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "ДВС 6HK1 № 913492 (39147 м/ч) замена на новый ДВС 6HK1 № 969689 (0 м/ч). РПН утечка масла в ДВС. Демонтаж РПН, ДВС. Сальник РПН замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026178"
+    },
+    {
       "asset": "LV001",
       "defect": "DD-00019248",
       "raised": "2026-12-22",
@@ -13814,19 +13827,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025953"
-    },
-    {
-      "asset": "EX020",
-      "defect": "DD-00019594",
-      "raised": "2026-12-22",
-      "system": "EX020.DRS.ENG (Engine / Двигатель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "ДВС 6HK1 № 913492 (39147 м/ч) замена на новый ДВС 6HK1 № 969689 (0 м/ч). РПН утечка масла в ДВС. Демонтаж РПН, ДВС. Сальник РПН замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026178"
     },
     {
       "asset": "TK160",
@@ -39795,7 +39795,7 @@ window.CM_WO_DATA = {
       "raised": "2026-11-19",
       "system": "TK040.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Замена ДВС на оборотный",
+      "descr": "ДВС (оборотный) ISL400 50 сер.№86065432 после КР1 замена. Демонтирован ДВС ISL400 50 сер.№______ (посторонний шум, износ ЦПГ)",
       "status": "Elimination scheduled",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -45224,19 +45224,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK097",
-      "defect": "DD-00016704",
-      "raised": "2026-11-11",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK097 TIE ROD ENDS OldNumber (UT097)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфты и стуки в передних рулевых тягах, наконечниках",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025941"
-    },
-    {
       "asset": "TK037",
       "defect": "DD-00016700",
       "raised": "2026-11-11",
@@ -45261,6 +45248,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025287"
+    },
+    {
+      "asset": "TK097",
+      "defect": "DD-00016704",
+      "raised": "2026-11-11",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK097 TIE ROD ENDS OldNumber (UT097)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфты и стуки в передних рулевых тягах, наконечниках",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025941"
     },
     {
       "asset": "TK061",
@@ -56599,19 +56599,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV013",
-      "defect": "DD-00014117",
-      "raised": "2026-10-05",
-      "system": "LV013.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
-      "descr": "Требуется замена ремня привода генератора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "LV014",
       "defect": "DD-00014114",
       "raised": "2026-10-05",
@@ -56766,6 +56753,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": null
+    },
+    {
+      "asset": "LV013",
+      "defect": "DD-00014117",
+      "raised": "2026-10-05",
+      "system": "LV013.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Требуется замена ремня привода генератора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025315"
     },
     {
       "asset": "LV013",
