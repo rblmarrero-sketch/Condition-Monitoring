@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T18:12:49+00:00",
+  "generated": "2026-12-30T18:27:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7160,6 +7160,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026365"
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00019743",
+      "raised": "2026-12-30",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ковш №1 Режущая кромка трещины сварочные работы (трудноразбираемый забой). Коронка излом",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026361"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00019694",
       "raised": "2026-12-30",
@@ -7184,6 +7197,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026260"
+    },
+    {
+      "asset": "LD004",
+      "defect": "DD-00019713",
+      "raised": "2026-12-30",
+      "system": "Bucket / Ковш",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы адаптера коронки ковша",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026283"
     },
     {
       "asset": "TK169",
@@ -7626,32 +7652,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026364"
-    },
-    {
-      "asset": "LD004",
-      "defect": "DD-00019713",
-      "raised": "2026-12-30",
-      "system": "Bucket / Ковш",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварочные работы адаптера коронки ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026283"
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00019743",
-      "raised": "2026-12-30",
-      "system": "EX003.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ковш №1 Режущая кромка трещины сварочные работы (трудноразбираемый забой). Коронка излом",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026361"
     },
     {
       "asset": "SN001",
@@ -11411,6 +11411,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026014"
     },
     {
+      "asset": "CD006",
+      "defect": "DD-00019331",
+      "raised": "2026-12-24",
+      "system": "CD006.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
+      "descr": "Сигнализация. Звуковой сигнал неисправен. Нужна замена кнопки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025848"
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00019329",
       "raised": "2026-12-24",
@@ -12371,19 +12384,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025855"
-    },
-    {
-      "asset": "CD006",
-      "defect": "DD-00019331",
-      "raised": "2026-12-24",
-      "system": "CD006.ELS.AS (Alarm System / Система сигнализации)",
-      "defectType": "4.06 Loose connection / high resistance / Плохой контакт / высокое сопротивление",
-      "descr": "Сигнализация. Звуковой сигнал неисправен. Нужна замена кнопки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025848"
     },
     {
       "asset": "SN002",
