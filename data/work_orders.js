@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T07:03:25+00:00",
+  "generated": "2026-12-30T07:23:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -6939,6 +6939,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026291"
     },
     {
+      "asset": "LD003",
+      "defect": "DD-00019686",
+      "raised": "2026-12-30",
+      "system": "LD003.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт фена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026253"
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00019692",
       "raised": "2026-12-30",
@@ -7563,19 +7576,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026264"
     },
     {
-      "asset": "LD003",
-      "defect": "DD-00019686",
-      "raised": "2026-12-30",
-      "system": "LD003.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Ремонт фена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026253"
-    },
-    {
       "asset": "TK113",
       "defect": "DD-00019709",
       "raised": "2026-12-30",
@@ -7639,6 +7639,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026256"
+    },
+    {
+      "asset": "LD004",
+      "defect": "DD-00019669",
+      "raised": "2026-12-29",
+      "system": "LD004.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь 3 РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026242"
     },
     {
       "asset": "TK035",
@@ -8133,19 +8146,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026234"
-    },
-    {
-      "asset": "LD004",
-      "defect": "DD-00019669",
-      "raised": "2026-12-29",
-      "system": "LD004.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь 3 РВД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026242"
     },
     {
       "asset": "LD001",
@@ -85023,6 +85023,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-24"
     },
     {
+      "equip": "CD010",
+      "cls": "GEN",
+      "woNumber": "WO-026337",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-07",
+      "planStartDt": "2027-01-07T00:00:00",
+      "planEnd": "2027-01-07",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "CN001",
       "cls": "CRN",
       "woNumber": "GD-006770",
@@ -86313,6 +86332,27 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-12"
     },
     {
+      "equip": "CN010",
+      "cls": "CRN",
+      "woNumber": "WO-026346",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "General Inspection",
+      "cmTypes": [
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-08",
+      "planStartDt": "2027-01-08T00:00:00",
+      "planEnd": "2027-01-08",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "CN011",
       "cls": "CRN",
       "woNumber": "GD-013126",
@@ -87435,6 +87475,27 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-24",
       "actualStartDt": "2026-12-24T01:00:00",
       "actualEnd": "2026-12-24"
+    },
+    {
+      "equip": "CN018",
+      "cls": "CRN",
+      "woNumber": "WO-026338",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "General Inspection",
+      "cmTypes": [
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-07",
+      "planStartDt": "2027-01-07T00:00:00",
+      "planEnd": "2027-01-07",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "CN019",
@@ -105935,6 +105996,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-17"
     },
     {
+      "equip": "EX001",
+      "cls": "EXC",
+      "woNumber": "WO-026336",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-07",
+      "planStartDt": "2027-01-07T00:00:00",
+      "planEnd": "2027-01-07",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "EX002",
       "cls": "EXC",
       "woNumber": null,
@@ -107253,6 +107333,28 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-20",
       "actualStartDt": "2026-12-20T19:00:00",
       "actualEnd": "2026-12-20"
+    },
+    {
+      "equip": "EX003",
+      "cls": "EXC",
+      "woNumber": "WO-026344",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection",
+      "cmTypes": [
+        "FC",
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-08",
+      "planStartDt": "2027-01-08T00:00:00",
+      "planEnd": "2027-01-08",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "EX004",
@@ -125421,6 +125523,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "GE031",
+      "cls": "GEN",
+      "woNumber": "WO-026341",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "1000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-07",
+      "planStartDt": "2027-01-07T00:00:00",
+      "planEnd": "2027-01-07",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GE032",
       "cls": "GEN",
       "woNumber": null,
@@ -131710,6 +131831,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-25"
     },
     {
+      "equip": "GE099",
+      "cls": "GEN",
+      "woNumber": "WO-026348",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-09",
+      "planStartDt": "2027-01-09T00:00:00",
+      "planEnd": "2027-01-09",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GE100",
       "cls": "GEN",
       "woNumber": null,
@@ -132164,6 +132304,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-26",
       "actualStartDt": "2026-12-26T15:00:00",
       "actualEnd": "2026-12-27"
+    },
+    {
+      "equip": "GE100",
+      "cls": "GEN",
+      "woNumber": "WO-026334",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-06",
+      "planStartDt": "2027-01-06T00:00:00",
+      "planEnd": "2027-01-06",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "GE101",
@@ -148264,6 +148423,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-11-23"
     },
     {
+      "equip": "LS007",
+      "cls": "GEN",
+      "woNumber": "WO-026342",
+      "maintType": "2000 Hours service Planned",
+      "hours": 2000,
+      "cmLabel": "2000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-07",
+      "planStartDt": "2027-01-07T00:00:00",
+      "planEnd": "2027-01-07",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "LS008",
       "cls": "GEN",
       "woNumber": "GD-018133",
@@ -156114,6 +156292,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-11-29",
       "actualStartDt": "2026-11-29T07:00:00",
       "actualEnd": "2026-11-29"
+    },
+    {
+      "equip": "TK007",
+      "cls": "GEN",
+      "woNumber": "WO-026339",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "1000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-07",
+      "planStartDt": "2027-01-07T00:00:00",
+      "planEnd": "2027-01-07",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK027",
@@ -165459,12 +165656,10 @@ window.CM_WO_DATA = {
       "equip": "TK092",
       "cls": "HT",
       "woNumber": null,
-      "maintType": "1000 Hours service Planned",
-      "hours": 1000,
-      "cmLabel": "Filter Cut / General Inspection / Magnetic Plug",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "Magnetic Plug",
       "cmTypes": [
-        "FC",
-        "INSP",
         "MP"
       ],
       "priority": "P3 Planned (PM)",
@@ -165482,10 +165677,12 @@ window.CM_WO_DATA = {
       "equip": "TK092",
       "cls": "HT",
       "woNumber": null,
-      "maintType": "500 Hours service Planned",
-      "hours": 500,
-      "cmLabel": "Magnetic Plug",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection / Magnetic Plug",
       "cmTypes": [
+        "FC",
+        "INSP",
         "MP"
       ],
       "priority": "P3 Planned (PM)",
@@ -165854,6 +166051,27 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-01",
       "actualStartDt": "2026-12-01T11:00:00",
       "actualEnd": "2026-12-01"
+    },
+    {
+      "equip": "TK092",
+      "cls": "HT",
+      "woNumber": "WO-026332",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-06",
+      "planStartDt": "2027-01-06T00:00:00",
+      "planEnd": "2027-01-06",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK101",
@@ -205612,6 +205830,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-14"
     },
     {
+      "equip": "TK165",
+      "cls": "GEN",
+      "woNumber": "WO-026340",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "1000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-07",
+      "planStartDt": "2027-01-07T00:00:00",
+      "planEnd": "2027-01-07",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK166",
       "cls": "GEN",
       "woNumber": null,
@@ -205800,6 +206037,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-18",
       "actualStartDt": "2026-12-18T01:00:00",
       "actualEnd": "2026-12-18"
+    },
+    {
+      "equip": "TK166",
+      "cls": "GEN",
+      "woNumber": "WO-026350",
+      "maintType": "4000 Hours service Planned",
+      "hours": 4000,
+      "cmLabel": "4000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-10",
+      "planStartDt": "2027-01-10T00:00:00",
+      "planEnd": "2027-01-10",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK167",
@@ -206579,6 +206835,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-16",
       "actualStartDt": "2026-12-16T19:00:00",
       "actualEnd": "2026-12-17"
+    },
+    {
+      "equip": "TK168",
+      "cls": "GEN",
+      "woNumber": "WO-026345",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-08",
+      "planStartDt": "2027-01-08T00:00:00",
+      "planEnd": "2027-01-08",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "WE001",
