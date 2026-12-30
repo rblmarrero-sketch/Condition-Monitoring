@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T17:37:49+00:00",
+  "generated": "2026-12-30T17:57:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -6965,6 +6965,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026366"
     },
     {
+      "asset": "TK099",
+      "defect": "DD-00019756",
+      "raised": "2026-12-31",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK099 HEATING OldNumber (UT099)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Отопитель салона ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026372"
+    },
+    {
       "asset": "EX023",
       "defect": "DD-00019749",
       "raised": "2026-12-31",
@@ -8759,6 +8772,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026202"
     },
     {
+      "asset": "TK166",
+      "defect": "DD-00019599",
+      "raised": "2026-12-28",
+      "system": "TK166.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Диагностика и ремонт тормозной системы среднего моста",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026183"
+    },
+    {
       "asset": "CR003",
       "defect": "DD-00019604",
       "raised": "2026-12-28",
@@ -8770,6 +8796,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026189"
+    },
+    {
+      "asset": "GE099",
+      "defect": "DD-00019608",
+      "raised": "2026-12-28",
+      "system": "GE099.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отказ пуска ДВС, диагностика и ремонт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026194"
     },
     {
       "asset": "DZ008",
@@ -8954,19 +8993,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026197"
     },
     {
-      "asset": "GE099",
-      "defect": "DD-00019608",
-      "raised": "2026-12-28",
-      "system": "GE099.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Отказ пуска ДВС, диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026194"
-    },
-    {
       "asset": "CD005",
       "defect": "DD-00019598",
       "raised": "2026-12-28",
@@ -9043,19 +9069,6 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-026200"
-    },
-    {
-      "asset": "TK166",
-      "defect": "DD-00019599",
-      "raised": "2026-12-28",
-      "system": "TK166.BS (Braking System / Тормозная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Диагностика и ремонт тормозной системы среднего моста",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026183"
     },
     {
       "asset": "GE031",
