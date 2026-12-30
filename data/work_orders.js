@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T04:13:36+00:00",
+  "generated": "2026-12-30T04:38:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7122,6 +7122,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "BS002",
+      "defect": "DD-00019717",
+      "raised": "2026-12-30",
+      "system": "BS002.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт ходовой.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "BS002",
       "defect": "DD-00019714",
       "raised": "2026-12-30",
       "system": "BS002.OC.HE (Heating / Отопление)",
@@ -7144,6 +7157,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00019719",
+      "raised": "2026-12-30",
+      "system": "CR005.CONV (Conveyors / Конвейеры)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена ленты главного конвейера",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
       "wo": null
     },
     {
@@ -7197,6 +7223,58 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "DZ006",
+      "defect": "DD-00019720",
+      "raised": "2026-12-30",
+      "system": "DZ006.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварчные работы ступени на брусе отвала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026288"
+    },
+    {
+      "asset": "TK075",
+      "defect": "DD-00019718",
+      "raised": "2026-12-30",
+      "system": "TK075.ELS (Electrical System / Электросистема)",
+      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
+      "descr": "Замена стеклоподъемника",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026286"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00019716",
+      "raised": "2026-12-30",
+      "system": "CR003 J50V2 MCCLOSKEY",
+      "defectType": "7.06 Jaw crusher die / toggle breakage / Поломка щеки / распорной плиты щековой дробилки",
+      "descr": "Изготовление/замена распорной плиты",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026285"
+    },
+    {
+      "asset": "BS014",
+      "defect": "DD-00019715",
+      "raised": "2026-12-30",
+      "system": "BS014.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена пальца передней рессоры",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026284"
     },
     {
       "asset": "TK021",
@@ -10748,6 +10826,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK042",
+      "defect": "DD-00019438",
+      "raised": "2026-12-25",
+      "system": "TK042.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Заклинил дифиренциал.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-026045"
+    },
+    {
       "asset": "CR002",
       "defect": "DD-00019425",
       "raised": "2026-12-25",
@@ -10785,19 +10876,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-026044"
-    },
-    {
-      "asset": "TK042",
-      "defect": "DD-00019438",
-      "raised": "2026-12-25",
-      "system": "TK042.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Заклинил дифиренциал.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-026045"
     },
     {
       "asset": "TK112",
@@ -12711,6 +12789,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025626"
     },
     {
+      "asset": "DZ007",
+      "defect": "DD-00019227",
+      "raised": "2026-12-22",
+      "system": "DZ007.OC.FS (Fire Suppression / Система пожаротушения)",
+      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
+      "descr": "Ремонт зуммера СПТ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025651"
+    },
+    {
       "asset": "TK035",
       "defect": "DD-00019422",
       "raised": "2026-12-22",
@@ -13462,19 +13553,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Кажыбеков Бекжан",
-      "wo": null
-    },
-    {
-      "asset": "DZ007",
-      "defect": "DD-00019227",
-      "raised": "2026-12-22",
-      "system": "DZ007.OC.FS (Fire Suppression / Система пожаротушения)",
-      "defectType": "3.13 Warning light / alarm active / Сигнальная лампа / аварийная сигнализация активна",
-      "descr": "Ремонт зуммера СПТ",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -39283,6 +39361,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023431"
     },
     {
+      "asset": "TK075",
+      "defect": "DD-00017156",
+      "raised": "2026-11-19",
+      "system": "TK075.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Воздуховод на ТКР-подсос воздуха",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025312"
+    },
+    {
       "asset": "DZ009",
       "defect": "DD-00017146",
       "raised": "2026-11-19",
@@ -39489,19 +39580,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025965"
-    },
-    {
-      "asset": "TK075",
-      "defect": "DD-00017156",
-      "raised": "2026-11-19",
-      "system": "TK075.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Воздуховод на ТКР-подсос воздуха",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025312"
     },
     {
       "asset": "TK075",
@@ -44184,6 +44262,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025100"
     },
     {
+      "asset": "BS006",
+      "defect": "DD-00016754",
+      "raised": "2026-11-12",
+      "system": "BS006.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Монтажные работы: фены в кунге-переоборудовать забор воздуха из салона (при заборе с улицы, выхлопные газы попадают в салон, т.к. заборник р",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024469"
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00016773",
       "raised": "2026-11-12",
@@ -44286,19 +44377,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025958"
-    },
-    {
-      "asset": "BS006",
-      "defect": "DD-00016754",
-      "raised": "2026-11-12",
-      "system": "BS006.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Монтажные работы: фены в кунге-переоборудовать забор воздуха из салона (при заборе с улицы, выхлопные газы попадают в салон, т.к. заборник р",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024469"
     },
     {
       "asset": "TK110",
