@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T22:42:48+00:00",
+  "generated": "2026-12-30T23:03:03+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7030,6 +7030,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK153",
+      "defect": "DD-00019775",
+      "raised": "2026-12-31",
+      "system": "TK153.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "2.06 Abrasive wear / Абразивный износ",
+      "descr": "Требуется замена тормозных колодок",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX022",
       "defect": "DD-00019751",
       "raised": "2026-12-31",
@@ -7654,6 +7667,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026290"
     },
     {
+      "asset": "CN002",
+      "defect": "DD-00019730",
+      "raised": "2026-12-30",
+      "system": "CN002.AU.CS (Control System / Система управления)",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": "Ремонт разъема кабеля датчика длинны стрелы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026319"
+    },
+    {
       "asset": "DZ020",
       "defect": "DD-00019707",
       "raised": "2026-12-30",
@@ -7927,19 +7953,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026312"
     },
     {
-      "asset": "CN002",
-      "defect": "DD-00019730",
-      "raised": "2026-12-30",
-      "system": "CN002.AU.CS (Control System / Система управления)",
-      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
-      "descr": "Ремонт разъема кабеля датчика длинны стрелы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026319"
-    },
-    {
       "asset": "FL001",
       "defect": "DD-00019728",
       "raised": "2026-12-30",
@@ -7998,7 +8011,7 @@ window.CM_WO_DATA = {
       "system": "BS014.CH.SU (Suspension / Подвеска)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Замена пальца передней рессоры",
-      "status": "Elimination scheduled",
+      "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -8502,9 +8515,9 @@ window.CM_WO_DATA = {
       "asset": "TK010",
       "defect": "DD-00019639",
       "raised": "2026-12-29",
-      "system": "TK010.DRS.ENG (Engine / Двигатель)",
+      "system": "TK010.CH.UC (Undercarriage / Ходовая часть)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка ОЖ",
+      "descr": "Течь масла с бортовой",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -10735,19 +10748,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX006",
-      "defect": "DD-00019508",
-      "raised": "2026-12-26",
-      "system": "EX006.CH.TRK (Tracks / Гусеницы)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Наплавка грунтозацепов",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "GE095",
       "defect": "DD-00019500",
       "raised": "2026-12-26",
@@ -10772,6 +10772,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "EX006",
+      "defect": "DD-00019508",
+      "raised": "2026-12-26",
+      "system": "EX006.CH.TRK (Tracks / Гусеницы)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Наплавка грунтозацепов",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026387"
     },
     {
       "asset": "LV021",
@@ -23631,19 +23644,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025301"
     },
     {
-      "asset": "GR003",
-      "defect": "DD-00018484",
-      "raised": "2026-12-12",
-      "system": "GR003.CH.BL (Blade / Отвал)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт среднего отвала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024889"
-    },
-    {
       "asset": "EX025",
       "defect": "DD-00018487",
       "raised": "2026-12-12",
@@ -23655,6 +23655,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024887"
+    },
+    {
+      "asset": "GR003",
+      "defect": "DD-00018484",
+      "raised": "2026-12-12",
+      "system": "GR003.CH.BL (Blade / Отвал)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт среднего отвала",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024889"
     },
     {
       "asset": "EX012",
@@ -143442,15 +143455,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-26",
       "planStartDt": "2026-12-26T00:00:00",
       "planEnd": "2026-12-26",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-27",
+      "actualStartDt": "2026-12-27T08:00:00",
+      "actualEnd": "2026-12-27"
     },
     {
       "equip": "LD004",
@@ -172417,14 +172430,14 @@ window.CM_WO_DATA = {
       ],
       "priority": "P3 Planned (PM)",
       "woStatus": "CNF",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-10",
       "planStartDt": "2026-12-10T00:00:00",
       "planEnd": "2026-12-10",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-10",
+      "actualStartDt": "2026-12-10T00:00:00",
+      "actualEnd": "2026-12-10"
     },
     {
       "equip": "TK106",
