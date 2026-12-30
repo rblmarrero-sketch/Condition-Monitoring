@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T18:42:42+00:00",
+  "generated": "2026-12-30T18:57:42+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -9136,6 +9136,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026235"
     },
     {
+      "asset": "LV060",
+      "defect": "DD-00019575",
+      "raised": "2026-12-27",
+      "system": "LV060.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт передних стоек амортизаторов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026160"
+    },
+    {
       "asset": "EX011",
       "defect": "DD-00019563",
       "raised": "2026-12-27",
@@ -9732,19 +9745,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026135"
-    },
-    {
-      "asset": "LV060",
-      "defect": "DD-00019575",
-      "raised": "2026-12-27",
-      "system": "LV060.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт передних стоек амортизаторов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026160"
     },
     {
       "asset": "CR003",
