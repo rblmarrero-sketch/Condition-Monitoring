@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T08:14:30+00:00",
+  "generated": "2026-12-30T08:23:11+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7251,6 +7251,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ003",
+      "defect": "DD-00019733",
+      "raised": "2026-12-30",
+      "system": "DZ003.OC.SE (Seat / Сиденье)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Требуется замена водительского сиденья",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00019677",
       "raised": "2026-12-30",
@@ -7261,6 +7274,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "GR012",
+      "defect": "DD-00019732",
+      "raised": "2026-12-30",
+      "system": "GR012.DRS.SW (Swing Drive / Привод поворота)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Регулировка поворотного круга, замена прокладок",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
@@ -7314,6 +7340,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "HX043",
+      "defect": "DD-00019734",
+      "raised": "2026-12-30",
+      "system": "HX043.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Повреждение датчика пламени",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026351"
     },
     {
       "asset": "CD008",
