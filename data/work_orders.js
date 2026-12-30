@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T02:18:25+00:00",
+  "generated": "2026-12-30T02:33:31+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7069,6 +7069,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00019710",
+      "raised": "2026-12-30",
+      "system": "EX011.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Нарушение герметичности сальника ДВС со стороны РПН",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00019708",
+      "raised": "2026-12-30",
+      "system": "EX011.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Отказ лампы (перегорание) в фонаре противовеса.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "CD001",
       "defect": "DD-00019684",
       "raised": "2026-12-30",
@@ -7275,6 +7301,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026270"
+    },
+    {
+      "asset": "TK113",
+      "defect": "DD-00019709",
+      "raised": "2026-12-30",
+      "system": "TK113.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Предельный износ футеровки",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-026280"
     },
     {
       "asset": "DZ008",
@@ -7641,6 +7680,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CD005",
+      "defect": "DD-00019646",
+      "raised": "2026-12-29",
+      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "LD004",
       "defect": "DD-00019640",
       "raised": "2026-12-29",
@@ -7690,19 +7742,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "CD005",
-      "defect": "DD-00019646",
-      "raised": "2026-12-29",
-      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -23267,6 +23306,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024660"
     },
     {
+      "asset": "TK023",
+      "defect": "DD-00018402",
+      "raised": "2026-12-11",
+      "system": "TK023.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Шпильки колес замена. Колодки тормозные замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-024624"
+    },
+    {
       "asset": "EX012",
       "defect": "DD-00018393",
       "raised": "2026-12-11",
@@ -23629,19 +23681,6 @@ window.CM_WO_DATA = {
       "by": "Rickie Marrero",
       "regBy": "Rickie Marrero",
       "wo": "WO-024643"
-    },
-    {
-      "asset": "TK023",
-      "defect": "DD-00018402",
-      "raised": "2026-12-11",
-      "system": "TK023.BS.BPC (Brake Packs / Тормозные пакеты)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Шпильки колес замена. Колодки тормозные замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-024624"
     },
     {
       "asset": "LV049",
@@ -44093,19 +44132,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025100"
     },
     {
-      "asset": "BS006",
-      "defect": "DD-00016754",
-      "raised": "2026-11-12",
-      "system": "BS006.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Монтажные работы: фены в кунге-переоборудовать забор воздуха из салона (при заборе с улицы, выхлопные газы попадают в салон, т.к. заборник р",
-      "status": "Completed",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024469"
-    },
-    {
       "asset": "DZ019",
       "defect": "DD-00016773",
       "raised": "2026-11-12",
@@ -44208,6 +44234,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025958"
+    },
+    {
+      "asset": "BS006",
+      "defect": "DD-00016754",
+      "raised": "2026-11-12",
+      "system": "BS006.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Монтажные работы: фены в кунге-переоборудовать забор воздуха из салона (при заборе с улицы, выхлопные газы попадают в салон, т.к. заборник р",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024469"
     },
     {
       "asset": "TK110",
@@ -46433,19 +46472,6 @@ window.CM_WO_DATA = {
       "wo": "WO-024459"
     },
     {
-      "asset": "TK113",
-      "defect": "DD-00016568",
-      "raised": "2026-11-09",
-      "system": "TK113.CH.BED (Bed / Кузов)",
-      "defectType": "6.03 Structural crack / Трещина конструкции",
-      "descr": "Требуется футеровка кузова",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Roman Besedovskiy",
-      "regBy": "Беседовский Роман Иванович",
-      "wo": null
-    },
-    {
       "asset": "EX002",
       "defect": "DD-00016592",
       "raised": "2026-11-09",
@@ -46496,6 +46522,19 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-026277"
+    },
+    {
+      "asset": "TK113",
+      "defect": "DD-00016568",
+      "raised": "2026-11-09",
+      "system": "TK113.CH.BED (Bed / Кузов)",
+      "defectType": "6.03 Structural crack / Трещина конструкции",
+      "descr": "Требуется футеровка кузова",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Besedovskiy",
+      "regBy": "Беседовский Роман Иванович",
+      "wo": "WO-026279"
     },
     {
       "asset": "TK107",
