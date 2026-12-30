@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T05:13:33+00:00",
+  "generated": "2026-12-30T05:29:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -6926,6 +6926,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026255"
     },
     {
+      "asset": "HX049",
+      "defect": "DD-00019723",
+      "raised": "2026-12-30",
+      "system": "HX049.AU.CS (Control System / Система управления)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Отсутствие запуска",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Burik",
+      "regBy": "Бурик Сергей Николаевич",
+      "wo": "WO-026291"
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00019692",
       "raised": "2026-12-30",
@@ -7173,6 +7186,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CD003",
+      "defect": "DD-00019724",
+      "raised": "2026-12-30",
+      "system": "CD003.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Отогрев запуск ДВС.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "CR005",
       "defect": "DD-00019719",
       "raised": "2026-12-30",
@@ -7236,6 +7262,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "EX021",
+      "defect": "DD-00019725",
+      "raised": "2026-12-30",
+      "system": "EX021.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД ковшевого ГЦ/Замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026292"
     },
     {
       "asset": "TK119",
@@ -7777,7 +7816,7 @@ window.CM_WO_DATA = {
       "system": "HX042.ELS.MW (Machine Wiring / Электропроводка машины)",
       "defectType": "4.03 No power/voltage / Нет напряжения в сети",
       "descr": "Отсутствие возбуждения генератора",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Burik",
       "regBy": "Бурик Сергей Николаевич",
@@ -20784,6 +20823,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024920"
     },
     {
+      "asset": "CN014",
+      "defect": "DD-00018615",
+      "raised": "2026-12-14",
+      "system": "CN014.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Посторонний шум в КПП",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025256"
+    },
+    {
       "asset": "GE009",
       "defect": "DD-00018622",
       "raised": "2026-12-14",
@@ -21185,19 +21237,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025593"
-    },
-    {
-      "asset": "CN014",
-      "defect": "DD-00018615",
-      "raised": "2026-12-14",
-      "system": "CN014.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Посторонний шум в КПП",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-025256"
     },
     {
       "asset": "LV030",
@@ -25152,6 +25191,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024433"
     },
     {
+      "asset": "CN002",
+      "defect": "DD-00018307",
+      "raised": "2026-12-09",
+      "system": "CN002.AU.CS (Control System / Система управления)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "требуется замена анемометра (прибор безопасности)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-024436"
+    },
+    {
       "asset": "TK113",
       "defect": "DD-00018287",
       "raised": "2026-12-09",
@@ -25384,19 +25436,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025952"
-    },
-    {
-      "asset": "CN002",
-      "defect": "DD-00018307",
-      "raised": "2026-12-09",
-      "system": "CN002.AU.CS (Control System / Система управления)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "требуется замена анемометра (прибор безопасности)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-024436"
     },
     {
       "asset": "TK104",
@@ -37307,6 +37346,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023068"
     },
     {
+      "asset": "TK040",
+      "defect": "DD-00017315",
+      "raised": "2026-11-22",
+      "system": "TK040.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Неисправность ДВС",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Kiselev",
+      "regBy": "Киселев Алексей Александрович",
+      "wo": "WO-025257"
+    },
+    {
       "asset": "CN010",
       "defect": "DD-00017298",
       "raised": "2026-11-22",
@@ -37331,19 +37383,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Kiselev",
       "regBy": "Киселев Алексей Александрович",
       "wo": null
-    },
-    {
-      "asset": "TK040",
-      "defect": "DD-00017315",
-      "raised": "2026-11-22",
-      "system": "TK040.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Неисправность ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Kiselev",
-      "regBy": "Киселев Алексей Александрович",
-      "wo": "WO-025257"
     },
     {
       "asset": "TK041",
@@ -37905,6 +37944,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023434"
     },
     {
+      "asset": "LV027",
+      "defect": "DD-00017245",
+      "raised": "2026-11-21",
+      "system": "LV027.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "ДВС не держит температуру, замена термостата",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025283"
+    },
+    {
       "asset": "TK027",
       "defect": "DD-00017263",
       "raised": "2026-11-21",
@@ -38072,19 +38124,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "LV027",
-      "defect": "DD-00017245",
-      "raised": "2026-11-21",
-      "system": "LV027.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "ДВС не держит температуру, замена термостата",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025283"
     },
     {
       "asset": "TK169",
