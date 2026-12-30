@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T01:48:33+00:00",
+  "generated": "2026-12-30T02:03:35+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -6952,6 +6952,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026261"
     },
     {
+      "asset": "TK169",
+      "defect": "DD-00019705",
+      "raised": "2026-12-30",
+      "system": "TK169.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварка ступени подножки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026273"
+    },
+    {
       "asset": "EX003",
       "defect": "DD-00019696",
       "raised": "2026-12-30",
@@ -7053,19 +7066,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00019703",
-      "raised": "2026-12-30",
-      "system": "EX010.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не работает отопитель салона",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7186,6 +7186,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026260"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00019703",
+      "raised": "2026-12-30",
+      "system": "EX010.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не работает отопитель салона",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026271"
+    },
+    {
       "asset": "DZ010",
       "defect": "DD-00019700",
       "raised": "2026-12-30",
@@ -7210,19 +7223,6 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026258"
-    },
-    {
-      "asset": "TK169",
-      "defect": "DD-00019705",
-      "raised": "2026-12-30",
-      "system": "TK169.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Сварка ступени подножки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026273"
     },
     {
       "asset": "EX012",
@@ -7405,6 +7405,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026221"
+    },
+    {
+      "asset": "LD003",
+      "defect": "DD-00019648",
+      "raised": "2026-12-29",
+      "system": "LD003.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД подъема ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026226"
     },
     {
       "asset": "DZ005",
@@ -7953,19 +7966,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026225"
     },
     {
-      "asset": "LD003",
-      "defect": "DD-00019648",
-      "raised": "2026-12-29",
-      "system": "LD003.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД подъема ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026226"
-    },
-    {
       "asset": "LV032",
       "defect": "DD-00019642",
       "raised": "2026-12-29",
@@ -8473,6 +8473,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026156"
     },
     {
+      "asset": "GE057",
+      "defect": "DD-00019658",
+      "raised": "2026-12-27",
+      "system": "GE057.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "4.05 Earth/isolation fault / Нарушение заземления\\изоляции",
+      "descr": "Ошибка индикации состояния защит \"Отказ УЗИП\"",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tatarkin",
+      "regBy": "Татаркин Сергей Юрьевич",
+      "wo": "WO-026235"
+    },
+    {
       "asset": "DZ009",
       "defect": "DD-00019522",
       "raised": "2026-12-27",
@@ -8916,22 +8929,9 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "GE057",
-      "defect": "DD-00019658",
-      "raised": "2026-12-27",
-      "system": "GE057 ED400",
-      "defectType": "4.05 Earth/isolation fault / Нарушение заземления\\изоляции",
-      "descr": "Ошибка индикации состояния защит \"Отказ УЗИП\"",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tatarkin",
-      "regBy": "Татаркин Сергей Юрьевич",
-      "wo": null
-    },
-    {
-      "asset": "GE057",
       "defect": "DD-00019654",
       "raised": "2026-12-27",
-      "system": "GE057.AU.CS (Control System / Система управления)",
+      "system": "GE057.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
       "defectType": "4.05 Earth/isolation fault / Нарушение заземления\\изоляции",
       "descr": "Ошибка индикации состояния защит \"Отказ УЗИП\"",
       "status": "Registered",
