@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T07:38:22+00:00",
+  "generated": "2026-12-30T08:14:30+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -7472,19 +7472,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026251"
     },
     {
-      "asset": "DZ010",
-      "defect": "DD-00019701",
-      "raised": "2026-12-30",
-      "system": "DZ010.BS.BPC (Brake Packs / Тормозные пакеты)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "При прогреве резко снижается эфективность тормозных механизмов поворота",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-026267"
-    },
-    {
       "asset": "LD005",
       "defect": "DD-00019693",
       "raised": "2026-12-30",
@@ -7496,6 +7483,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026260"
+    },
+    {
+      "asset": "DZ010",
+      "defect": "DD-00019701",
+      "raised": "2026-12-30",
+      "system": "DZ010.BS.BPC (Brake Packs / Тормозные пакеты)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "При прогреве резко снижается эфективность тормозных механизмов поворота",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-026267"
     },
     {
       "asset": "EX010",
