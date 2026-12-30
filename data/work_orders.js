@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T03:03:29+00:00",
+  "generated": "2026-12-30T03:23:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 820,
@@ -6984,11 +6984,24 @@ window.CM_WO_DATA = {
       "system": "EX009.HS.DL (Hydraulic Lines / Гидролинии)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Утечка пилотного РВД",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026281"
+    },
+    {
+      "asset": "TK125",
+      "defect": "DD-00019712",
+      "raised": "2026-12-30",
+      "system": "TK125.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "долив масла в бортовые",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026282"
     },
     {
       "asset": "EX002",
@@ -7251,6 +7264,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026266"
     },
     {
+      "asset": "LD004",
+      "defect": "DD-00019713",
+      "raised": "2026-12-30",
+      "system": "Bucket / Ковш",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Сварочные работы адаптера коронки ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026283"
+    },
+    {
       "asset": "EX015",
       "defect": "DD-00019691",
       "raised": "2026-12-30",
@@ -7290,19 +7316,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026264"
     },
     {
-      "asset": "LD003",
-      "defect": "DD-00019686",
-      "raised": "2026-12-30",
-      "system": "LD003.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Ремонт фена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026253"
-    },
-    {
       "asset": "TK021",
       "defect": "DD-00019702",
       "raised": "2026-12-30",
@@ -7314,6 +7327,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026270"
+    },
+    {
+      "asset": "LD003",
+      "defect": "DD-00019686",
+      "raised": "2026-12-30",
+      "system": "LD003.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт фена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026253"
     },
     {
       "asset": "TK113",
@@ -7693,19 +7719,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD005",
-      "defect": "DD-00019646",
-      "raised": "2026-12-29",
-      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "LD004",
       "defect": "DD-00019640",
       "raised": "2026-12-29",
@@ -7755,6 +7768,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
+      "wo": null
+    },
+    {
+      "asset": "CD005",
+      "defect": "DD-00019646",
+      "raised": "2026-12-29",
+      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -8538,6 +8564,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026235"
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00019563",
+      "raised": "2026-12-27",
+      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена/Изготовление РВД ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026149"
+    },
+    {
       "asset": "DZ009",
       "defect": "DD-00019522",
       "raised": "2026-12-27",
@@ -8990,19 +9029,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tatarkin",
       "regBy": "Татаркин Сергей Юрьевич",
-      "wo": null
-    },
-    {
-      "asset": "EX011",
-      "defect": "DD-00019563",
-      "raised": "2026-12-27",
-      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена/Изготовление РВД ковша",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
