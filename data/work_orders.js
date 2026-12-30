@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-30T22:12:41+00:00",
+  "generated": "2026-12-30T22:28:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7056,6 +7056,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LD003",
+      "defect": "DD-00019774",
+      "raised": "2026-12-31",
+      "system": "Bucket / Ковш",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ коронок",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": null
+    },
+    {
       "asset": "BS001",
       "defect": "DD-00019765",
       "raised": "2026-12-31",
@@ -7095,12 +7108,25 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV024",
-      "defect": "DD-00019758",
+      "asset": "LV045",
+      "defect": "DD-00019772",
       "raised": "2026-12-31",
-      "system": "LV024.OC (Operator Cab / Кабина оператора)",
-      "defectType": "5.03 Impact/collision / Удар/столкновение",
-      "descr": "Оформление дефектной ведомости, ремонт после ДТП",
+      "system": "LV045.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется сварка бортов багажного отсека",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": null
+    },
+    {
+      "asset": "LV045",
+      "defect": "DD-00019770",
+      "raised": "2026-12-31",
+      "system": "LV045.OC.DO (Doors / Двери)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Не работает замок багажника",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
@@ -7132,6 +7158,45 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": null
+    },
+    {
+      "asset": "LV024",
+      "defect": "DD-00019758",
+      "raised": "2026-12-31",
+      "system": "LV024.OC (Operator Cab / Кабина оператора)",
+      "defectType": "5.03 Impact/collision / Удар/столкновение",
+      "descr": "Оформление дефектной ведомости, ремонт после ДТП",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-026384"
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00019773",
+      "raised": "2026-12-31",
+      "system": "CR005.ELS (Electrical System / Электросистема)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Слабый контакт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Burik",
+      "regBy": "Бурик Сергей Николаевич",
+      "wo": "WO-026382"
+    },
+    {
+      "asset": "PU010",
+      "defect": "DD-00019769",
+      "raised": "2026-12-31",
+      "system": "PU010.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Замена топливных форсунок",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026379"
     },
     {
       "asset": "GE030",
@@ -7719,19 +7784,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX003",
-      "defect": "DD-00019677",
-      "raised": "2026-12-30",
-      "system": "EX003.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ковш №24 (трещины адаптеров, утеря коронок, излом межзубьевых защит 3-х шт., износ боковых защит)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
       "asset": "GR012",
       "defect": "DD-00019732",
       "raised": "2026-12-30",
@@ -7808,6 +7860,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00019677",
+      "raised": "2026-12-30",
+      "system": "EX003.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ковш №24 (трещины адаптеров, утеря коронок, излом межзубьевых защит 3-х шт., износ боковых защит)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026386"
     },
     {
       "asset": "TK033",
@@ -9825,19 +9890,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV003",
-      "defect": "DD-00019547",
-      "raised": "2026-12-27",
-      "system": "LV003.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Нет зарядки.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "LV058",
       "defect": "DD-00019576",
       "raised": "2026-12-27",
@@ -9862,6 +9914,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "LV003",
+      "defect": "DD-00019547",
+      "raised": "2026-12-27",
+      "system": "LV003.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет зарядки.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-026385"
     },
     {
       "asset": "LV090",
@@ -11437,19 +11502,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV071",
-      "defect": "DD-00019446",
-      "raised": "2026-12-25",
-      "system": "LV071.OC.AC (Air Conditioning / Кондиционирование)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Излом заслонки воздухозабора.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "CO015",
       "defect": "DD-00019419",
       "raised": "2026-12-25",
@@ -11461,6 +11513,19 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
+    },
+    {
+      "asset": "LV071",
+      "defect": "DD-00019446",
+      "raised": "2026-12-25",
+      "system": "LV071.OC.AC (Air Conditioning / Кондиционирование)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Излом заслонки воздухозабора.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-026383"
     },
     {
       "asset": "CR002",
@@ -18289,19 +18354,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LD014",
-      "defect": "DD-00018895",
-      "raised": "2026-12-18",
-      "system": "LD014.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Не работает подогрев",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LD014",
       "defect": "DD-00018894",
       "raised": "2026-12-18",
       "system": "LD014.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -18416,6 +18468,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": null
+    },
+    {
+      "asset": "LD014",
+      "defect": "DD-00018895",
+      "raised": "2026-12-18",
+      "system": "LD014.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Не работает подогрев",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-026380"
     },
     {
       "asset": "EX002",
@@ -30235,19 +30300,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
-      "wo": null
-    },
-    {
       "asset": "CN008",
       "defect": "DD-00017929",
       "raised": "2026-12-03",
@@ -30297,6 +30349,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -172352,14 +172417,14 @@ window.CM_WO_DATA = {
       ],
       "priority": "P3 Planned (PM)",
       "woStatus": "CNF",
-      "cmmsStatus": "Completed",
-      "open": false,
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
       "planStart": "2026-12-10",
       "planStartDt": "2026-12-10T00:00:00",
       "planEnd": "2026-12-10",
-      "actualStart": "2026-12-10",
-      "actualStartDt": "2026-12-10T00:00:00",
-      "actualEnd": "2026-12-10"
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "TK106",
