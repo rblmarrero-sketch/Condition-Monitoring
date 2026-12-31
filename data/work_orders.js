@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T15:37:48+00:00",
+  "generated": "2026-12-31T15:52:41+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -6939,6 +6939,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026455"
     },
     {
+      "asset": "EX024",
+      "defect": "DD-00000006",
+      "raised": "2027-01-01",
+      "system": "EX024.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронок ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026457"
+    },
+    {
+      "asset": "DZ008",
+      "defect": "DD-00000007",
+      "raised": "2027-01-01",
+      "system": "DZ008.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026458"
+    },
+    {
       "asset": "TK123",
       "defect": "DD-00000005",
       "raised": "2027-01-01",
@@ -7288,6 +7314,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026454"
+    },
+    {
+      "asset": "CD003",
+      "defect": "DD-00019830",
+      "raised": "2026-12-31",
+      "system": "CD003.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Отогрев. Проверка тех жидкостей. Запуск в работу",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026456"
     },
     {
       "asset": "TK153",
@@ -8660,7 +8699,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-30",
       "system": "TK088.DRS.COO (Cooling System / Система охлаждения)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Система охлаждения. ДВС ошибка. Возможно прорыв газов через ГБЦ в систему охлаждения",
+      "descr": "Система охлаждения. ДВС ошибка. Очистка пробки расширительно бака. Установка шестерни ГРМ",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Ilya Borzunov",
@@ -24294,19 +24333,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV071",
-      "defect": "DD-00018549",
-      "raised": "2026-12-12",
-      "system": "LV071.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "ГРМ шум цепи",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
       "asset": "LV002",
       "defect": "DD-00018465",
       "raised": "2026-12-12",
@@ -24356,6 +24382,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV071",
+      "defect": "DD-00018549",
+      "raised": "2026-12-12",
+      "system": "LV071.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "ГРМ шум цепи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -57289,11 +57328,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00014008",
+      "defect": "DD-00014009",
       "raised": "2026-10-04",
-      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
+      "system": "EX009.DRS.PD (Pump Drive / Привод насоса)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Самопоизвольное опускание стрелы",
+      "descr": "Самопроизвольное увеличение уровня масла в РПН",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
@@ -57302,11 +57341,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00014009",
+      "defect": "DD-00014008",
       "raised": "2026-10-04",
-      "system": "EX009.DRS.PD (Pump Drive / Привод насоса)",
+      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Самопроизвольное увеличение уровня масла в РПН",
+      "descr": "Самопоизвольное опускание стрелы",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
