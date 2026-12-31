@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T18:12:44+00:00",
+  "generated": "2026-12-31T19:03:58+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7732,6 +7732,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK038",
+      "defect": "DD-00019834",
+      "raised": "2026-12-31",
+      "system": "TK038.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Демультипликатор КПП неисправен, посторонний шум, не включаются скорости. КОМ посторонний шум",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026468"
+    },
+    {
       "asset": "CD006",
       "defect": "DD-00019825",
       "raised": "2026-12-31",
@@ -10774,6 +10787,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026124"
     },
     {
+      "asset": "TK099",
+      "defect": "DD-00019548",
+      "raised": "2026-12-27",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK099 WATER PUMP OldNumber (UT099)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Замена СВН",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026125"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -10980,19 +11006,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-026127"
-    },
-    {
-      "asset": "TK099",
-      "defect": "DD-00019548",
-      "raised": "2026-12-27",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK099 WATER PUMP OldNumber (UT099)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Замена СВН",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026125"
     },
     {
       "asset": "LV055",
@@ -11528,6 +11541,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026120"
     },
     {
+      "asset": "BS011",
+      "defect": "DD-00019515",
+      "raised": "2026-12-26",
+      "system": "BS011.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Не выключается муфта вентилятора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-026099"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -11747,19 +11773,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026114"
-    },
-    {
-      "asset": "BS011",
-      "defect": "DD-00019515",
-      "raised": "2026-12-26",
-      "system": "BS011.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Не выключается муфта вентилятора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-026099"
     },
     {
       "asset": "TK042",
@@ -13153,6 +13166,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026007"
     },
     {
+      "asset": "LV108",
+      "defect": "DD-00019401",
+      "raised": "2026-12-24",
+      "system": "LV108.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "ДВС плохо \"тянет\"",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sychev Anton",
+      "regBy": "Сычев Антон Александрович",
+      "wo": "WO-026012"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -13333,19 +13359,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025979"
-    },
-    {
-      "asset": "LV108",
-      "defect": "DD-00019401",
-      "raised": "2026-12-24",
-      "system": "LV108.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "ДВС плохо \"тянет\"",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sychev Anton",
-      "regBy": "Сычев Антон Александрович",
-      "wo": "WO-026012"
     },
     {
       "asset": "CN012",
@@ -16403,6 +16416,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025567"
     },
     {
+      "asset": "PU010",
+      "defect": "DD-00019106",
+      "raised": "2026-12-21",
+      "system": "PU010.CH.WP (Water Pump / Водяной насос)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Диагностика отсутствия вакуума на всасе насоса",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025523"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00019066",
       "raised": "2026-12-21",
@@ -16856,19 +16882,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025541"
-    },
-    {
-      "asset": "PU010",
-      "defect": "DD-00019106",
-      "raised": "2026-12-21",
-      "system": "PU010.CH.WP (Water Pump / Водяной насос)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Диагностика отсутствия вакуума на всасе насоса",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025523"
     },
     {
       "asset": "GR001",
@@ -27794,9 +27807,9 @@ window.CM_WO_DATA = {
       "asset": "TK019",
       "defect": "DD-00018206",
       "raised": "2026-12-08",
-      "system": "TK019.CH.STR (Superstructure / Надстройка)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Диагностика КМУ",
+      "system": "TK019.AU.CS (Control System / Система управления)",
+      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
+      "descr": "Погнута поперечная рулевая тяга",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
