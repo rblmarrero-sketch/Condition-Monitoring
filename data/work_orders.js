@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T21:46:32+00:00",
+  "generated": "2026-12-31T22:03:14+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7056,6 +7056,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026469"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00000019",
+      "raised": "2027-01-01",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД в районе поворотного коллектора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026480"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00000018",
       "raised": "2027-01-01",
@@ -7576,6 +7589,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026373"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00019824",
+      "raised": "2026-12-31",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ковш №7 Проушины ковша трещины сварочные работы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026446"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019775",
       "raised": "2026-12-31",
@@ -7860,19 +7886,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026448"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00019824",
-      "raised": "2026-12-31",
-      "system": "EX005.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ковш №7 Проушины ковша трещины сварочные работы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026446"
     },
     {
       "asset": "TK019",
@@ -8687,7 +8700,7 @@ window.CM_WO_DATA = {
       "system": null,
       "defectType": null,
       "descr": null,
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Aleksandr Kuznetsov",
       "regBy": "Aleksandr Kuznetsov",
@@ -10865,6 +10878,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026125"
     },
     {
+      "asset": "LV055",
+      "defect": "DD-00019584",
+      "raised": "2026-12-27",
+      "system": "LV055.SS.SP (Steering Pump / Насос рулевого управления)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "ГУР утечка масла. Замена насоса ГУР",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026167"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -11071,19 +11097,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-026127"
-    },
-    {
-      "asset": "LV055",
-      "defect": "DD-00019584",
-      "raised": "2026-12-27",
-      "system": "LV055.SS.SP (Steering Pump / Насос рулевого управления)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "ГУР утечка масла. Замена насоса ГУР",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026167"
     },
     {
       "asset": "HX038",
@@ -204934,6 +204947,28 @@ window.CM_WO_DATA = {
       ],
       "priority": "P3 Planned (PM)",
       "woStatus": null,
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": null,
+      "planStartDt": null,
+      "planEnd": null,
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK159",
+      "cls": "HT",
+      "woNumber": null,
+      "maintType": "1500 Hours service Planned",
+      "hours": 1500,
+      "cmLabel": "Lubrication / Magnetic Plug",
+      "cmTypes": [
+        "LUBE",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": null,
       "cmmsStatus": "Registered",
       "open": true,
       "planStart": null,
@@ -205025,28 +205060,6 @@ window.CM_WO_DATA = {
       "cmTypes": [
         "FC",
         "INSP",
-        "LUBE",
-        "MP"
-      ],
-      "priority": "P3 Planned (PM)",
-      "woStatus": null,
-      "cmmsStatus": "Registered",
-      "open": true,
-      "planStart": null,
-      "planStartDt": null,
-      "planEnd": null,
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
-    },
-    {
-      "equip": "TK159",
-      "cls": "HT",
-      "woNumber": null,
-      "maintType": "1500 Hours service Planned",
-      "hours": 1500,
-      "cmLabel": "Lubrication / Magnetic Plug",
-      "cmTypes": [
         "LUBE",
         "MP"
       ],
@@ -205391,6 +205404,49 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "TK159",
+      "cls": "HT",
+      "woNumber": "WO-026477",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-11",
+      "planStartDt": "2027-01-11T00:00:00",
+      "planEnd": "2027-01-11",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK159",
+      "cls": "HT",
+      "woNumber": "WO-026478",
+      "maintType": "1500 Hours service Planned",
+      "hours": 1500,
+      "cmLabel": "Lubrication / Magnetic Plug",
+      "cmTypes": [
+        "LUBE",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-24",
+      "planStartDt": "2027-01-24T00:00:00",
+      "planEnd": "2027-01-24",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "TK160",
       "cls": "HT",
       "woNumber": "WO-010069",
@@ -205502,6 +205558,28 @@ window.CM_WO_DATA = {
       "equip": "TK161",
       "cls": "HT",
       "woNumber": null,
+      "maintType": "1500 Hours service Planned",
+      "hours": 1500,
+      "cmLabel": "Lubrication / Magnetic Plug",
+      "cmTypes": [
+        "LUBE",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": null,
+      "cmmsStatus": "Registered",
+      "open": true,
+      "planStart": null,
+      "planStartDt": null,
+      "planEnd": null,
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK161",
+      "cls": "HT",
+      "woNumber": null,
       "maintType": "500 Hours service Planned",
       "hours": 500,
       "cmLabel": "Lubrication / Magnetic Plug",
@@ -205603,28 +205681,6 @@ window.CM_WO_DATA = {
         "LUBE",
         "MP",
         "TB"
-      ],
-      "priority": "P3 Planned (PM)",
-      "woStatus": null,
-      "cmmsStatus": "Registered",
-      "open": true,
-      "planStart": null,
-      "planStartDt": null,
-      "planEnd": null,
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
-    },
-    {
-      "equip": "TK161",
-      "cls": "HT",
-      "woNumber": null,
-      "maintType": "1500 Hours service Planned",
-      "hours": 1500,
-      "cmLabel": "Lubrication / Magnetic Plug",
-      "cmTypes": [
-        "LUBE",
-        "MP"
       ],
       "priority": "P3 Planned (PM)",
       "woStatus": null,
@@ -205962,6 +206018,28 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-06",
       "planStartDt": "2027-01-06T00:00:00",
       "planEnd": "2027-01-06",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK161",
+      "cls": "HT",
+      "woNumber": "WO-026479",
+      "maintType": "1500 Hours service Planned",
+      "hours": 1500,
+      "cmLabel": "Lubrication / Magnetic Plug",
+      "cmTypes": [
+        "LUBE",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-21",
+      "planStartDt": "2027-01-21T00:00:00",
+      "planEnd": "2027-01-21",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

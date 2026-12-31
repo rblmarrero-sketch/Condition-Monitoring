@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T21:46:32+00:00",
+  "generated": "2026-12-31T22:03:14+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -1006,6 +1006,25 @@
         ],
         "plan": "2026-12-31",
         "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-026477",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2027-01-11",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-026478",
+        "hours": 1500,
+        "types": [
+          "LUBE",
+          "MP"
+        ],
+        "plan": "2027-01-24",
+        "priority": "P3 Planned (PM)"
       }
     ],
     "TK161": [
@@ -1016,6 +1035,16 @@
           "MP"
         ],
         "plan": "2027-01-06",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-026479",
+        "hours": 1500,
+        "types": [
+          "LUBE",
+          "MP"
+        ],
+        "plan": "2027-01-21",
         "priority": "P3 Planned (PM)"
       }
     ]
@@ -1094,6 +1123,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026478",
+      "equip": "TK159",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Lubrication / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-24",
+      "type": "1500 Hours service Planned",
+      "hours": 1500,
+      "plan": "2027-01-24",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-026475",
       "equip": "TK154",
       "cls": "HT",
@@ -1104,6 +1151,24 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2027-01-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026479",
+      "equip": "TK161",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Lubrication / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-21",
+      "type": "1500 Hours service Planned",
+      "hours": 1500,
+      "plan": "2027-01-21",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1320,6 +1385,24 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2027-01-12",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026477",
+      "equip": "TK159",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-11",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-11",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -11318,6 +11401,14 @@
       "x": "Запрет запуска по температуре топлива"
     },
     {
+      "d": "DD-00000019",
+      "u": "EX010",
+      "s": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P2",
+      "r": "2027-01-01",
+      "x": "Течь РВД в районе поворотного коллектора"
+    },
+    {
       "d": "DD-00000001",
       "u": "GR008",
       "s": "GR008.OC.HE (Heating / Отопление)",
@@ -11590,6 +11681,14 @@
       "x": "Замена крестовин карданного вала"
     },
     {
+      "d": "DD-00019824",
+      "u": "EX005",
+      "s": "EX005.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2026-12-31",
+      "x": "Ковш №7 Проушины ковша трещины сварочные работы"
+    },
+    {
       "d": "DD-00019834",
       "u": "TK038",
       "s": "TK038.DRS.TRA (Transmission / Трансмиссия)",
@@ -11604,14 +11703,6 @@
       "p": "P2",
       "r": "2026-12-31",
       "x": "Вентилятор системы охлаждения излом. Замена"
-    },
-    {
-      "d": "DD-00019824",
-      "u": "EX005",
-      "s": "EX005.CH.BUC (Bucket / Ковш)",
-      "p": "P2",
-      "r": "2026-12-31",
-      "x": "Ковш №7 Проушины ковша трещины сварочные работы"
     },
     {
       "d": "DD-00019826",
@@ -13030,6 +13121,14 @@
       "x": "Замена СВН"
     },
     {
+      "d": "DD-00019584",
+      "u": "LV055",
+      "s": "LV055.SS.SP (Steering Pump / Насос рулевого управления)",
+      "p": "P2",
+      "r": "2026-12-27",
+      "x": "ГУР утечка масла. Замена насоса ГУР"
+    },
+    {
       "d": "DD-00019561",
       "u": "TK146",
       "s": "TK146.DRS.COO.TOC Transmission Oil Cooler / Маслоохладитель трансмиссии",
@@ -13076,14 +13175,6 @@
       "p": "P2",
       "r": "2026-12-27",
       "x": "нет зарядки"
-    },
-    {
-      "d": "DD-00019584",
-      "u": "LV055",
-      "s": "LV055.SS.SP (Steering Pump / Насос рулевого управления)",
-      "p": "P2",
-      "r": "2026-12-27",
-      "x": "ГУР утечка масла. Замена насоса ГУР"
     },
     {
       "d": "DD-00019527",
