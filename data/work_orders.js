@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T00:12:44+00:00",
+  "generated": "2026-12-31T00:27:59+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7043,6 +7043,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026402"
     },
     {
+      "asset": "DZ016",
+      "defect": "DD-00019779",
+      "raised": "2026-12-31",
+      "system": "DZ016.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Не работает проблесковый маячок",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026403"
+    },
+    {
+      "asset": "DZ002",
+      "defect": "DD-00019780",
+      "raised": "2026-12-31",
+      "system": "DZ002.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Долив масла в КПП",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026404"
+    },
+    {
       "asset": "LV092",
       "defect": "DD-00019766",
       "raised": "2026-12-31",
@@ -7092,6 +7118,32 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "DZ019",
+      "defect": "DD-00019781",
+      "raised": "2026-12-31",
+      "system": "DZ019.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "3.02 No (faulty) signal/ indication/alarm / Отсутвие сигнала, индикации",
+      "descr": "Диагностика эл.системы /Неработате сигнал заднего хода",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DZ019",
+      "defect": "DD-00019782",
+      "raised": "2026-12-31",
+      "system": "DZ019.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Диагностика доп.отопителя кабины(работает не в полную мощность)",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7158,19 +7210,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
-    },
-    {
-      "asset": "DZ016",
-      "defect": "DD-00019779",
-      "raised": "2026-12-31",
-      "system": "DZ016.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Не работает проблесковый маячок",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026403"
     },
     {
       "asset": "LV045",
@@ -28311,6 +28350,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK115",
+      "defect": "DD-00018099",
+      "raised": "2026-12-06",
+      "system": "TK115.OC.GL (Glass / Стекла)",
+      "defectType": "4.22 Wiper/washer circuit fault / Неисправность стеклоочистителя/омывателя",
+      "descr": "не работает стеклопоъемник",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024952"
+    },
+    {
       "asset": "EX010",
       "defect": "DD-00018104",
       "raised": "2026-12-06",
@@ -28387,19 +28439,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": "WO-024461"
-    },
-    {
-      "asset": "TK115",
-      "defect": "DD-00018099",
-      "raised": "2026-12-06",
-      "system": "TK115.OC.GL (Glass / Стекла)",
-      "defectType": "4.22 Wiper/washer circuit fault / Неисправность стеклоочистителя/омывателя",
-      "descr": "не работает стеклопоъемник",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024952"
     },
     {
       "asset": "CN020",
@@ -181786,15 +181825,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-29",
       "planStartDt": "2026-12-29T00:00:00",
       "planEnd": "2026-12-29",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-29",
+      "actualStartDt": "2026-12-29T14:00:00",
+      "actualEnd": "2026-12-29"
     },
     {
       "equip": "TK115",
