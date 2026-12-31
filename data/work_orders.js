@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T17:42:52+00:00",
+  "generated": "2026-12-31T17:57:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7030,6 +7030,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026465"
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00000013",
+      "raised": "2027-01-01",
+      "system": "EX011.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Откручен болт лобовины ДВС, утечка РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026467"
+    },
+    {
       "asset": "TK123",
       "defect": "DD-00000005",
       "raised": "2027-01-01",
@@ -7444,6 +7457,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026443"
+    },
+    {
+      "asset": "TK110",
+      "defect": "DD-00019791",
+      "raised": "2026-12-31",
+      "system": "TK110.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь двух РВД охлаждения тормозов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026413"
     },
     {
       "asset": "TK153",
@@ -7912,19 +7938,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-026421"
-    },
-    {
-      "asset": "TK110",
-      "defect": "DD-00019791",
-      "raised": "2026-12-31",
-      "system": "TK110.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь двух РВД охлаждения тормозов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026413"
     },
     {
       "asset": "BS009",
@@ -11502,6 +11515,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026085"
     },
     {
+      "asset": "LV021",
+      "defect": "DD-00019542",
+      "raised": "2026-12-26",
+      "system": "LV021.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Передняя стойка замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026120"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -11682,19 +11708,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026387"
-    },
-    {
-      "asset": "LV021",
-      "defect": "DD-00019542",
-      "raised": "2026-12-26",
-      "system": "LV021.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Передняя стойка замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026120"
     },
     {
       "asset": "HX003",
@@ -16377,6 +16390,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025698"
     },
     {
+      "asset": "CN020",
+      "defect": "DD-00019141",
+      "raised": "2026-12-21",
+      "system": "CN020.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Замена масла гидросистемы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025567"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00019066",
       "raised": "2026-12-21",
@@ -16817,19 +16843,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025930"
-    },
-    {
-      "asset": "CN020",
-      "defect": "DD-00019141",
-      "raised": "2026-12-21",
-      "system": "CN020.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Замена масла гидросистемы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025567"
     },
     {
       "asset": "EX019",
