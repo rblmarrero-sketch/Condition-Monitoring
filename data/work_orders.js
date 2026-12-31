@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T13:42:44+00:00",
+  "generated": "2026-12-31T14:23:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -6913,6 +6913,32 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "GR008",
+      "defect": "DD-00000001",
+      "raised": "2027-01-01",
+      "system": "GR008.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена отопителя кабины",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026450"
+    },
+    {
+      "asset": "EX013",
+      "defect": "DD-00000002",
+      "raised": "2027-01-01",
+      "system": "EX013.ELS (Electrical System / Электросистема)",
+      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
+      "descr": "Не держат заряд АКБ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026451"
+    },
+    {
       "asset": "DZ002",
       "defect": "DD-00019592",
       "raised": "2026-12-31",
@@ -8367,6 +8393,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026312"
+    },
+    {
+      "asset": "CN012",
+      "defect": "DD-00019828",
+      "raised": "2026-12-30",
+      "system": "CN012.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Воздушный отопитель кабины крана неисправен",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026452"
     },
     {
       "asset": "DZ020",
@@ -10462,6 +10501,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026132"
     },
     {
+      "asset": "TC001",
+      "defect": "DD-00019545",
+      "raised": "2026-12-27",
+      "system": "TC001.DRS (Drive System / Система передачи)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива замена фильтра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-026123"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -10720,19 +10772,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-026124"
-    },
-    {
-      "asset": "TC001",
-      "defect": "DD-00019545",
-      "raised": "2026-12-27",
-      "system": "TC001.DRS (Drive System / Система передачи)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка топлива замена фильтра",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-026123"
     },
     {
       "asset": "TK099",
@@ -27547,9 +27586,9 @@ window.CM_WO_DATA = {
       "asset": "TK019",
       "defect": "DD-00018206",
       "raised": "2026-12-08",
-      "system": "TK019.AU.CS (Control System / Система управления)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Погнута поперечная рулевая тяга",
+      "system": "TK019.CH.STR (Superstructure / Надстройка)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Диагностика КМУ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
