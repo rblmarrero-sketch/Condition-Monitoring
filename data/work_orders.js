@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T08:35:33+00:00",
+  "generated": "2026-12-31T09:23:34+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7420,6 +7420,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK106",
+      "defect": "DD-00019820",
+      "raised": "2026-12-31",
+      "system": "TK106.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Ошибка L03",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026443"
+    },
+    {
+      "asset": "DZ002",
+      "defect": "DD-00019819",
+      "raised": "2026-12-31",
+      "system": "DZ002.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена фонарей",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026441"
+    },
+    {
       "asset": "DZ005",
       "defect": "DD-00019817",
       "raised": "2026-12-31",
@@ -7444,19 +7470,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026439"
-    },
-    {
-      "asset": "DZ002",
-      "defect": "DD-00019819",
-      "raised": "2026-12-31",
-      "system": "DZ002.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Замена фонарей",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026441"
     },
     {
       "asset": "CR005",
@@ -8551,19 +8564,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026318"
     },
     {
-      "asset": "CR005",
-      "defect": "DD-00019719",
-      "raised": "2026-12-30",
-      "system": "CR005.CONV (Conveyors / Конвейеры)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена ленты главного конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-026287"
-    },
-    {
       "asset": "TK075",
       "defect": "DD-00019718",
       "raised": "2026-12-30",
@@ -8575,6 +8575,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026286"
+    },
+    {
+      "asset": "CR005",
+      "defect": "DD-00019719",
+      "raised": "2026-12-30",
+      "system": "CR005.CONV (Conveyors / Конвейеры)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена ленты главного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026287"
     },
     {
       "asset": "CR003",
