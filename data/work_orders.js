@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T10:08:01+00:00",
+  "generated": "2026-12-31T10:22:44+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7199,6 +7199,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026445"
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00019823",
+      "raised": "2026-12-31",
+      "system": "CR004.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "утечка масла из под фильтров",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-026447"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019775",
       "raised": "2026-12-31",
@@ -7433,19 +7446,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CR004",
-      "defect": "DD-00019823",
-      "raised": "2026-12-31",
-      "system": "CR004.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "утечка масла из под фильтров",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": null
-    },
-    {
       "asset": "DZ001",
       "defect": "DD-00019755",
       "raised": "2026-12-31",
@@ -7457,6 +7457,32 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "CD006",
+      "defect": "DD-00019825",
+      "raised": "2026-12-31",
+      "system": "CD006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Вентилятор системы охлаждения излом. Замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026448"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00019824",
+      "raised": "2026-12-31",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ковш №7 Проушины ковша трещины сварочные работы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026446"
     },
     {
       "asset": "TK106",
