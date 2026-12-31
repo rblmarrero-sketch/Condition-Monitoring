@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T16:37:51+00:00",
+  "generated": "2026-12-31T16:52:40+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -6978,6 +6978,45 @@ window.CM_WO_DATA = {
       "wo": "WO-026460"
     },
     {
+      "asset": "TK157",
+      "defect": "DD-00000009",
+      "raised": "2027-01-01",
+      "system": "TK157.BS.TV (Treadle Valve / Педальный тормозной клапан)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Замена педального клапана",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026462"
+    },
+    {
+      "asset": "TK115",
+      "defect": "DD-00000010",
+      "raised": "2027-01-01",
+      "system": "TK115.DRS.COO.RAD Radiator / Радиатор",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Доливка Антифриза",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026464"
+    },
+    {
+      "asset": "EX007",
+      "defect": "DD-00000012",
+      "raised": "2027-01-01",
+      "system": "EX007.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД гидроцилиндра ковша утечка, замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026466"
+    },
+    {
       "asset": "TK123",
       "defect": "DD-00000005",
       "raised": "2027-01-01",
@@ -6989,6 +7028,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "TK125",
+      "defect": "DD-00000011",
+      "raised": "2027-01-01",
+      "system": "TK125.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Стружка в передней правой бортовой",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026465"
     },
     {
       "asset": "GR008",
@@ -7355,6 +7407,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026459"
     },
     {
+      "asset": "DZ002",
+      "defect": "DD-00019819",
+      "raised": "2026-12-31",
+      "system": "DZ002.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена фонарей",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026441"
+    },
+    {
+      "asset": "EX006",
+      "defect": "DD-00019833",
+      "raised": "2026-12-31",
+      "system": "EX006.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД утечка замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026463"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019775",
       "raised": "2026-12-31",
@@ -7665,19 +7743,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026449"
-    },
-    {
-      "asset": "DZ002",
-      "defect": "DD-00019819",
-      "raised": "2026-12-31",
-      "system": "DZ002.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Замена фонарей",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026441"
     },
     {
       "asset": "DZ005",
@@ -10020,6 +10085,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026172"
     },
     {
+      "asset": "GE031",
+      "defect": "DD-00019591",
+      "raised": "2026-12-28",
+      "system": "GE031.DRS.ENG (Engine / Двигатель)",
+      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
+      "descr": "Отогрев. Запуск. ДВС замена масла",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026175"
+    },
+    {
       "asset": "DR007",
       "defect": "DD-00019620",
       "raised": "2026-12-28",
@@ -10135,19 +10213,6 @@ window.CM_WO_DATA = {
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-026200"
-    },
-    {
-      "asset": "GE031",
-      "defect": "DD-00019591",
-      "raised": "2026-12-28",
-      "system": "GE031.DRS.ENG (Engine / Двигатель)",
-      "defectType": "5.14 Extreme temperature (cold/heat) / Экстремальная температура (холод/жара)",
-      "descr": "Отогрев. Запуск. ДВС замена масла",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026175"
     },
     {
       "asset": "TK161",
