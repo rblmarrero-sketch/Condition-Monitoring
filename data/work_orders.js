@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T11:12:54+00:00",
+  "generated": "2026-12-31T11:28:11+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7244,6 +7244,19 @@ window.CM_WO_DATA = {
       "system": "EX022.ELS (Electrical System / Электросистема)",
       "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
       "descr": "Не корректно работет блокиратор гидравлики",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "EX022",
+      "defect": "DD-00019827",
+      "raised": "2026-12-31",
+      "system": "EX022.ELS.AS (Alarm System / Система сигнализации)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Установить дублирующий фонарь, на подачу звукового сигнала",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
