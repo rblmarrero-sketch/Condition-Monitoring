@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T23:37:52+00:00",
+  "generated": "2026-12-31T23:52:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7082,17 +7082,30 @@ window.CM_WO_DATA = {
       "wo": "WO-026489"
     },
     {
-      "asset": "DZ019",
-      "defect": "DD-00000034",
+      "asset": "GR009",
+      "defect": "DD-00000023",
       "raised": "2027-01-01",
-      "system": "DZ019.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ коронки рыхлителя",
-      "status": "Elimination scheduled",
+      "system": "GR009.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "нужна доливка масла гидравлики(низкий уровень)     ¶нужна доливка масла в КПП(низкий уровень)     ¶нужна доливка масла в мост(низкий уровень",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
+      "wo": "WO-026484"
+    },
+    {
+      "asset": "GR001",
+      "defect": "DD-00000031",
+      "raised": "2027-01-01",
+      "system": "GR001.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Некорректная работа фена (дует холодным воздухом)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026492"
     },
     {
       "asset": "DZ018",
@@ -7186,19 +7199,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GR009",
-      "defect": "DD-00000023",
-      "raised": "2027-01-01",
-      "system": "GR009.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
-      "descr": "нужна доливка масла гидравлики(низкий уровень)     ¶нужна доливка масла в КПП(низкий уровень)     ¶нужна доливка масла в мост(низкий уровень",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "GR003",
       "defect": "DD-00000016",
       "raised": "2027-01-01",
@@ -7225,17 +7225,17 @@ window.CM_WO_DATA = {
       "wo": "WO-026494"
     },
     {
-      "asset": "GR001",
-      "defect": "DD-00000031",
+      "asset": "DZ019",
+      "defect": "DD-00000034",
       "raised": "2027-01-01",
-      "system": "GR001.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Некорректная работа фена (дует холодным воздухом)",
+      "system": "DZ019.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ коронки рыхлителя",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026492"
+      "wo": "WO-026495"
     },
     {
       "asset": "EX001",
@@ -39842,6 +39842,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025271"
     },
     {
+      "asset": "TK169",
+      "defect": "DD-00017268",
+      "raised": "2026-11-21",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK169 ENGINE",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Подсос воздуха (трубопровод от интеркулера к ТКР)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025282"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017278",
       "raised": "2026-11-21",
@@ -39983,19 +39996,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "TK169",
-      "defect": "DD-00017268",
-      "raised": "2026-11-21",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK169 ENGINE",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Подсос воздуха (трубопровод от интеркулера к ТКР)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025282"
     },
     {
       "asset": "TK169",
@@ -201944,6 +201944,30 @@ window.CM_WO_DATA = {
       "equip": "TK151",
       "cls": "HT",
       "woNumber": null,
+      "maintType": "3000 Hours service Planned",
+      "hours": 3000,
+      "cmLabel": "Filter Cut / General Inspection / Lubrication / Magnetic Plug",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "LUBE",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": null,
+      "cmmsStatus": "Registered",
+      "open": true,
+      "planStart": null,
+      "planStartDt": null,
+      "planEnd": null,
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK151",
+      "cls": "HT",
+      "woNumber": null,
       "maintType": "250 Hours service Planned",
       "hours": 250,
       "cmLabel": "Magnetic Plug",
@@ -202014,30 +202038,6 @@ window.CM_WO_DATA = {
       "woNumber": null,
       "maintType": "1000 Hours service Planned",
       "hours": 1000,
-      "cmLabel": "Filter Cut / General Inspection / Lubrication / Magnetic Plug",
-      "cmTypes": [
-        "FC",
-        "INSP",
-        "LUBE",
-        "MP"
-      ],
-      "priority": "P3 Planned (PM)",
-      "woStatus": null,
-      "cmmsStatus": "Registered",
-      "open": true,
-      "planStart": null,
-      "planStartDt": null,
-      "planEnd": null,
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
-    },
-    {
-      "equip": "TK151",
-      "cls": "HT",
-      "woNumber": null,
-      "maintType": "3000 Hours service Planned",
-      "hours": 3000,
       "cmLabel": "Filter Cut / General Inspection / Lubrication / Magnetic Plug",
       "cmTypes": [
         "FC",
@@ -202404,6 +202404,30 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-14",
       "planStartDt": "2027-01-14T00:00:00",
       "planEnd": "2027-01-14",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK151",
+      "cls": "HT",
+      "woNumber": "WO-026497",
+      "maintType": "3000 Hours service Planned",
+      "hours": 3000,
+      "cmLabel": "Filter Cut / General Inspection / Lubrication / Magnetic Plug",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "LUBE",
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-24",
+      "planStartDt": "2027-01-24T00:00:00",
+      "planEnd": "2027-01-24",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -203384,6 +203408,27 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-10",
       "planStartDt": "2027-01-10T05:00:00",
       "planEnd": "2027-01-10",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "TK153",
+      "cls": "HT",
+      "woNumber": "WO-026496",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "Magnetic Plug",
+      "cmTypes": [
+        "MP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-21",
+      "planStartDt": "2027-01-21T09:00:00",
+      "planEnd": "2027-01-21",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
