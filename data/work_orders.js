@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T05:07:44+00:00",
+  "generated": "2026-12-31T05:23:09+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7160,6 +7160,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026438"
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00019800",
+      "raised": "2026-12-31",
+      "system": "DZ001.AU.GPS (GPS System / GPS-система)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "нужна замена датчика 3D системы отвала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026434"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019775",
       "raised": "2026-12-31",
@@ -7251,14 +7264,105 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ001",
-      "defect": "DD-00019800",
+      "asset": "FL005",
+      "defect": "DD-00019810",
       "raised": "2026-12-31",
-      "system": "DZ001.AU.GPS (GPS System / GPS-система)",
-      "defectType": "3.06 Sensor failure / Отказ датчика",
-      "descr": "нужна замена датчика 3D системы отвала",
+      "system": "FL005.SS (Steering System / Рулевая система)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена рулевых тяг",
       "status": "Registered",
-      "priority": "P2 Urgent",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "FL005",
+      "defect": "DD-00019811",
+      "raised": "2026-12-31",
+      "system": "FL005.CH.MT (Mast / Мачта)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Устранение люфта соединения стрела -рама, замена скользящих пластин",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "FL005",
+      "defect": "DD-00019809",
+      "raised": "2026-12-31",
+      "system": "FL005.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Ремонт шкворней переднего и заднего моста",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "FL005",
+      "defect": "DD-00019808",
+      "raised": "2026-12-31",
+      "system": "FL005.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Диагностика ошибок КПП",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "FL005",
+      "defect": "DD-00019812",
+      "raised": "2026-12-31",
+      "system": "FL005.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Замена фар рабочего освещения",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "FL005",
+      "defect": "DD-00019806",
+      "raised": "2026-12-31",
+      "system": "FL005.OC.SE (Seat / Сиденье)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт / замена сиденья оператора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00019807",
+      "raised": "2026-12-31",
+      "system": "EX011.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется замена гусеничного трака",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00019805",
+      "raised": "2026-12-31",
+      "system": "EX011.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Требуется ремонт ПЖД/Нет запуска",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -7277,19 +7381,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ017",
-      "defect": "DD-00019804",
-      "raised": "2026-12-31",
-      "system": "DZ017.HS.CV (Control Valves / Гидрораспределители)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Повреждение и заклинивание золотников распределителя гидросистемы",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Evgeniy Frolin",
-      "regBy": "Фролин Евгений Владимирович",
-      "wo": "WO-026437"
-    },
-    {
       "asset": "CR005",
       "defect": "DD-00019802",
       "raised": "2026-12-31",
@@ -7301,6 +7392,19 @@ window.CM_WO_DATA = {
       "by": "Rinat Musaferov",
       "regBy": "Мусаферов Ринат Искакович",
       "wo": "WO-026436"
+    },
+    {
+      "asset": "DZ017",
+      "defect": "DD-00019804",
+      "raised": "2026-12-31",
+      "system": "DZ017.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Повреждение и заклинивание золотников распределителя гидросистемы",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Evgeniy Frolin",
+      "regBy": "Фролин Евгений Владимирович",
+      "wo": "WO-026437"
     },
     {
       "asset": "TK154",
@@ -18093,6 +18197,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV095",
+      "defect": "DD-00018923",
+      "raised": "2026-12-19",
+      "system": "LV095.ELS.RPS (Radio Power System / Система питания радиосвязи)",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Рация монтаж, подключение",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025392"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00018968",
       "raised": "2026-12-19",
@@ -18143,19 +18260,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-025430"
-    },
-    {
-      "asset": "LV095",
-      "defect": "DD-00018923",
-      "raised": "2026-12-19",
-      "system": "LV095.ELS.RPS (Radio Power System / Система питания радиосвязи)",
-      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
-      "descr": "Рация монтаж, подключение",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025392"
     },
     {
       "asset": "DZ001",
@@ -18717,19 +18821,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025357"
     },
     {
-      "asset": "CN013",
-      "defect": "DD-00018884",
-      "raised": "2026-12-18",
-      "system": "CN013.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "утечка воздуха с колеса",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": null
-    },
-    {
       "asset": "LD014",
       "defect": "DD-00018894",
       "raised": "2026-12-18",
@@ -18740,6 +18831,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "CN013",
+      "defect": "DD-00018884",
+      "raised": "2026-12-18",
+      "system": "CN013.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "утечка воздуха с колеса",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
       "wo": null
     },
     {
@@ -23904,19 +24008,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV071",
-      "defect": "DD-00018549",
-      "raised": "2026-12-12",
-      "system": "LV071.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "ГРМ шум цепи",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
       "asset": "LV002",
       "defect": "DD-00018465",
       "raised": "2026-12-12",
@@ -23966,6 +24057,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV071",
+      "defect": "DD-00018549",
+      "raised": "2026-12-12",
+      "system": "LV071.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "ГРМ шум цепи",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
       "wo": null
     },
     {
@@ -30664,19 +30768,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
-      "wo": null
-    },
-    {
       "asset": "DZ019",
       "defect": "DD-00017952",
       "raised": "2026-12-03",
@@ -30739,6 +30830,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -31535,6 +31639,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023889"
     },
     {
+      "asset": "BS013",
+      "defect": "DD-00017872",
+      "raised": "2026-12-02",
+      "system": "BS013.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Лом колесных шпилек.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-024474"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00017867",
       "raised": "2026-12-02",
@@ -31650,19 +31767,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-023873"
-    },
-    {
-      "asset": "BS013",
-      "defect": "DD-00017872",
-      "raised": "2026-12-02",
-      "system": "BS013.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Лом колесных шпилек.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-024474"
     },
     {
       "asset": "LV078",
@@ -87277,7 +87381,7 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-04",
@@ -87937,9 +88041,9 @@ window.CM_WO_DATA = {
       "woStatus": "CRTD",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
-      "planStart": "2027-01-04",
-      "planStartDt": "2027-01-04T00:00:00",
-      "planEnd": "2027-01-04",
+      "planStart": "2027-01-09",
+      "planStartDt": "2027-01-09T00:00:00",
+      "planEnd": "2027-01-09",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
