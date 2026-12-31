@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T21:13:00+00:00",
+  "generated": "2026-12-31T21:42:51+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -859,6 +859,17 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "TK150": [
+      {
+        "wo": "WO-026470",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2027-01-12",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "TK151": [
       {
         "wo": "WO-024968",
@@ -868,6 +879,15 @@
           "MP"
         ],
         "plan": "2027-01-04",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-026471",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2027-01-14",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -880,6 +900,15 @@
           "MP"
         ],
         "plan": "2027-01-07",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-026472",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2027-01-18",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -913,6 +942,16 @@
         ],
         "plan": "2027-01-09",
         "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-026475",
+        "hours": 500,
+        "types": [
+          "LUBE",
+          "MP"
+        ],
+        "plan": "2027-01-23",
+        "priority": "P3 Planned (PM)"
       }
     ],
     "TK156": [
@@ -942,6 +981,15 @@
           "TB"
         ],
         "plan": "2027-01-05",
+        "priority": "P3 Planned (PM)"
+      },
+      {
+        "wo": "WO-026476",
+        "hours": 250,
+        "types": [
+          "MP"
+        ],
+        "plan": "2027-01-15",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1046,6 +1094,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026475",
+      "equip": "TK154",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Lubrication / Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-23",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2027-01-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-017397",
       "equip": "CN005",
       "cls": "CRN",
@@ -1056,6 +1122,24 @@
       "type": "1000 Hours service Planned",
       "hours": 1000,
       "plan": "2027-01-19",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026472",
+      "equip": "TK152",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-18",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-18",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1118,6 +1202,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026476",
+      "equip": "TK157",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-15",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-15",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-025688",
       "equip": "TK148",
       "cls": "HT",
@@ -1127,6 +1229,24 @@
       "raised": "2027-01-14",
       "type": "1500 Hours service Planned",
       "hours": 1500,
+      "plan": "2027-01-14",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026471",
+      "equip": "TK151",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-14",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2027-01-14",
       "status": "Elimination scheduled",
       "request": "",
@@ -1181,6 +1301,24 @@
       "raised": "2027-01-12",
       "type": "2000 Hours service Planned",
       "hours": 2000,
+      "plan": "2027-01-12",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026470",
+      "equip": "TK150",
+      "cls": "HT",
+      "comp": "",
+      "desc": "Magnetic Plug",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-12",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2027-01-12",
       "status": "Elimination scheduled",
       "request": "",
@@ -11868,6 +12006,14 @@
       "x": "Воздушный отопитель кабины крана неисправен"
     },
     {
+      "d": "EB-00000119",
+      "u": "TK135.CH.TK",
+      "s": null,
+      "p": "P2",
+      "r": "2026-12-30",
+      "x": null
+    },
+    {
       "d": "DD-00019678",
       "u": "DZ022",
       "s": "DZ022.HS.DL (Hydraulic Lines / Гидролинии)",
@@ -11962,14 +12108,6 @@
       "p": "P2",
       "r": "2026-12-30",
       "x": "Утечка ковшевого РВД"
-    },
-    {
-      "d": "EB-00000119",
-      "u": "TK135.CH.TK",
-      "s": null,
-      "p": "P2",
-      "r": "2026-12-30",
-      "x": null
     },
     {
       "d": "DD-00019623",
@@ -30580,6 +30718,14 @@
       "x": "Течь масла ГУР, течь масла ДВС, ремонт сиденья оператора, замка капота"
     },
     {
+      "d": "DD-00000018",
+      "u": "DZ018",
+      "s": "DZ018 SD90-C5 SHANTUI",
+      "p": "P4",
+      "r": "2027-01-01",
+      "x": "Утечка топлива в выхлопную систему"
+    },
+    {
       "d": "DD-00000005",
       "u": "TK123",
       "s": "TK123.DRS.AXL (Axles / Мосты)",
@@ -30594,6 +30740,22 @@
       "p": "P4",
       "r": "2027-01-01",
       "x": "Течь антифриза из под ГБЦ"
+    },
+    {
+      "d": "DD-00000016",
+      "u": "GR003",
+      "s": "GR003.CH.BL (Blade / Отвал)",
+      "p": "P4",
+      "r": "2027-01-01",
+      "x": "Разрушение (износ) посадочного места втулки направляющей отвала грейдера. Требую"
+    },
+    {
+      "d": "DD-00000017",
+      "u": "GE033",
+      "s": "GE033.DRS.ENG (Engine / Двигатель)",
+      "p": "P4",
+      "r": "2027-01-01",
+      "x": "Требуется отогреть и подготовить к эксплуатации. Генератор рабочий"
     },
     {
       "d": "DD-00019787",
@@ -38876,20 +39038,20 @@
       "x": "Требуется регулировка подушек кузова и регулировка фиксаторов кузова"
     },
     {
-      "d": "DD-00016694",
-      "u": "GE025",
-      "s": "GENERATOR, CATERPILLAR C18, GE025 ENGINE OldNumber (GN025)",
-      "p": "P4",
-      "r": "2026-11-11",
-      "x": "определение места утечки масла с ДВС"
-    },
-    {
       "d": "DD-00016715",
       "u": "TK015",
       "s": "TK015.CH (Structure & Chassis / Рама и конструкция)",
       "p": "P4",
       "r": "2026-11-11",
       "x": "Восстановление"
+    },
+    {
+      "d": "DD-00016694",
+      "u": "GE025",
+      "s": "GENERATOR, CATERPILLAR C18, GE025 ENGINE OldNumber (GN025)",
+      "p": "P4",
+      "r": "2026-11-11",
+      "x": "определение места утечки масла с ДВС"
     },
     {
       "d": "DD-00016705",
