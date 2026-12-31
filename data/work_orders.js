@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T20:42:55+00:00",
+  "generated": "2026-12-31T20:57:51+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7043,6 +7043,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026467"
     },
     {
+      "asset": "HX051",
+      "defect": "DD-00000014",
+      "raised": "2027-01-01",
+      "system": "HX051.ELS.ECU (Electronic Control Unit (ECU) / Электронный блок управления (ЭБУ)",
+      "defectType": "4.07 Breaker trip / overload / Срабатывание защиты / перегрузка",
+      "descr": "Запрет запуска по температуре топлива",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tatarkin",
+      "regBy": "Татаркин Сергей Юрьевич",
+      "wo": "WO-026469"
+    },
+    {
       "asset": "TK123",
       "defect": "DD-00000005",
       "raised": "2027-01-01",
@@ -7053,6 +7066,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "DZ014",
+      "defect": "DD-00000015",
+      "raised": "2027-01-01",
+      "system": "DZ014.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь антифриза из под ГБЦ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7485,6 +7511,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026413"
     },
     {
+      "asset": "TK085",
+      "defect": "DD-00019759",
+      "raised": "2026-12-31",
+      "system": "TK085.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Диагностика затрудненного включения передач КПП, поиск неисправноси / устранение",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026375"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019775",
       "raised": "2026-12-31",
@@ -7742,6 +7781,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "LV064",
+      "defect": "DD-00019757",
+      "raised": "2026-12-31",
+      "system": "LV064.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена крестовин карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -8107,32 +8159,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Dobrikov",
       "regBy": "Добриков Алексей Владимирович",
       "wo": "WO-026374"
-    },
-    {
-      "asset": "TK085",
-      "defect": "DD-00019759",
-      "raised": "2026-12-31",
-      "system": "TK085.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Диагностика затрудненного включения передач КПП, поиск неисправноси / устранение",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026375"
-    },
-    {
-      "asset": "LV064",
-      "defect": "DD-00019757",
-      "raised": "2026-12-31",
-      "system": "LV064.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена крестовин карданного вала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026373"
     },
     {
       "asset": "LV108",
@@ -21161,6 +21187,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025116"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00018750",
+      "raised": "2026-12-16",
+      "system": "CR002.CRS.DRV (Crusher Drive / Привод дробилки)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Дефектовка привода эксцентрика подвижного конуса",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025115"
+    },
+    {
       "asset": "FL003",
       "defect": "DD-00018759",
       "raised": "2026-12-16",
@@ -21211,19 +21250,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00018750",
-      "raised": "2026-12-16",
-      "system": "CR002.CRS.DRV (Crusher Drive / Привод дробилки)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Дефектовка привода эксцентрика подвижного конуса",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025115"
     },
     {
       "asset": "BS020",
@@ -53206,6 +53232,19 @@ window.CM_WO_DATA = {
       "wo": "WO-021472"
     },
     {
+      "asset": "BS007",
+      "defect": "DD-00016189",
+      "raised": "2026-11-02",
+      "system": "BS007.OC.DO (Doors / Двери)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Не работает клавиша стеклоподъемника со стороны водителя",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025278"
+    },
+    {
       "asset": "TK001",
       "defect": "DD-00016191",
       "raised": "2026-11-02",
@@ -53256,19 +53295,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "BS007",
-      "defect": "DD-00016189",
-      "raised": "2026-11-02",
-      "system": "BS007.OC.DO (Doors / Двери)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Не работает клавиша стеклоподъемника со стороны водителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025278"
     },
     {
       "asset": "TK162",
