@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T01:17:48+00:00",
+  "generated": "2026-12-31T01:32:55+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -99,19 +99,6 @@
           "UC"
         ],
         "plan": "2027-01-04",
-        "priority": "P3 Planned (PM)"
-      }
-    ],
-    "DZ002": [
-      {
-        "wo": "WO-024771",
-        "hours": 2000,
-        "types": [
-          "FC",
-          "INSP",
-          "UC"
-        ],
-        "plan": "2026-12-30",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -622,15 +609,6 @@
       }
     ],
     "TK107": [
-      {
-        "wo": "WO-024705",
-        "hours": 250,
-        "types": [
-          "MP"
-        ],
-        "plan": "2026-12-25",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-025871",
         "hours": 500,
@@ -3238,12 +3216,12 @@
       "type": "2000 Hours service Planned",
       "hours": 2000,
       "plan": "2026-12-30",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-30"
     },
     {
       "wo": "WO-025810",
@@ -4246,12 +4224,12 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2026-12-25",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-29"
     },
     {
       "wo": "WO-024734",
@@ -11262,6 +11240,22 @@
       "p": "P2",
       "r": "2026-12-31",
       "x": "Долив масла в КПП"
+    },
+    {
+      "d": "DD-00019786",
+      "u": "LD003",
+      "s": "LD003.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "p": "P2",
+      "r": "2026-12-31",
+      "x": "Замена ламп в габаритах"
+    },
+    {
+      "d": "DD-00019785",
+      "u": "FL004",
+      "s": "FL004.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "p": "P2",
+      "r": "2026-12-31",
+      "x": "Оплавлавление стекла"
     },
     {
       "d": "DD-00019774",

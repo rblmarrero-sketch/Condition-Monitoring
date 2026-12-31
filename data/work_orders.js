@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T01:17:48+00:00",
+  "generated": "2026-12-31T01:32:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7069,6 +7069,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026404"
     },
     {
+      "asset": "LD003",
+      "defect": "DD-00019786",
+      "raised": "2026-12-31",
+      "system": "LD003.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена ламп в габаритах",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026407"
+    },
+    {
       "asset": "LV092",
       "defect": "DD-00019766",
       "raised": "2026-12-31",
@@ -7223,6 +7236,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "FL004",
+      "defect": "DD-00019785",
+      "raised": "2026-12-31",
+      "system": "FL004.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Оплавлавление стекла",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026406"
     },
     {
       "asset": "LD003",
@@ -94096,15 +94122,15 @@ window.CM_WO_DATA = {
         "UC"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-30",
       "planStartDt": "2026-12-30T00:00:00",
       "planEnd": "2026-12-30",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-29",
+      "actualStartDt": "2026-12-29T21:00:00",
+      "actualEnd": "2026-12-30"
     },
     {
       "equip": "DZ003",
@@ -172872,15 +172898,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-25",
       "planStartDt": "2026-12-25T00:00:00",
       "planEnd": "2026-12-25",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-29",
+      "actualStartDt": "2026-12-29T08:30:00",
+      "actualEnd": "2026-12-29"
     },
     {
       "equip": "TK107",
