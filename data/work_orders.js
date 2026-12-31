@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T16:52:40+00:00",
+  "generated": "2026-12-31T17:22:30+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7017,6 +7017,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026466"
     },
     {
+      "asset": "TK125",
+      "defect": "DD-00000011",
+      "raised": "2027-01-01",
+      "system": "TK125.DRS.FD (Final Drives / Конечные передачи)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Стружка в передней правой бортовой",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026465"
+    },
+    {
       "asset": "TK123",
       "defect": "DD-00000005",
       "raised": "2027-01-01",
@@ -7028,19 +7041,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
-    },
-    {
-      "asset": "TK125",
-      "defect": "DD-00000011",
-      "raised": "2027-01-01",
-      "system": "TK125.DRS.FD (Final Drives / Конечные передачи)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Стружка в передней правой бортовой",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026465"
     },
     {
       "asset": "GR008",
@@ -7433,6 +7433,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026463"
     },
     {
+      "asset": "TK106",
+      "defect": "DD-00019820",
+      "raised": "2026-12-31",
+      "system": "TK106.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Ошибка L03",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026443"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019775",
       "raised": "2026-12-31",
@@ -7691,19 +7704,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
-    },
-    {
-      "asset": "TK106",
-      "defect": "DD-00019820",
-      "raised": "2026-12-31",
-      "system": "TK106.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Ошибка L03",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026443"
     },
     {
       "asset": "CD006",
@@ -10710,6 +10710,58 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV090",
+      "defect": "DD-00019574",
+      "raised": "2026-12-27",
+      "system": "LV090.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Осмотр после ДТП",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026159"
+    },
+    {
+      "asset": "CD006",
+      "defect": "DD-00019553",
+      "raised": "2026-12-27",
+      "system": "CD006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
+      "descr": "Отгрев / запуск ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026130"
+    },
+    {
+      "asset": "HX054",
+      "defect": "DD-00019554",
+      "raised": "2026-12-27",
+      "system": "HX054.DRS (Drive System / Система передачи)",
+      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
+      "descr": "Замена ремня привода вентилятора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026131"
+    },
+    {
+      "asset": "LD012",
+      "defect": "DD-00019546",
+      "raised": "2026-12-27",
+      "system": "LD012.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "утечка топрлива замена фильтра",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Viktor Nizhebovskiy",
+      "regBy": "Нижебовский Виктор Петрович",
+      "wo": "WO-026124"
+    },
+    {
+      "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
       "system": "LV090.CH (Structure & Chassis / Рама и конструкция)",
@@ -10865,19 +10917,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026385"
     },
     {
-      "asset": "LV090",
-      "defect": "DD-00019574",
-      "raised": "2026-12-27",
-      "system": "LV090.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Осмотр после ДТП",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026159"
-    },
-    {
       "asset": "GR008",
       "defect": "DD-00019558",
       "raised": "2026-12-27",
@@ -10917,19 +10956,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026168"
     },
     {
-      "asset": "HX054",
-      "defect": "DD-00019554",
-      "raised": "2026-12-27",
-      "system": "HX054.DRS (Drive System / Система передачи)",
-      "defectType": "1.27 Belt drive issue (slip/break) / Проблема ременного привода (проскальзывание/обрыв)",
-      "descr": "Замена ремня привода вентилятора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026131"
-    },
-    {
       "asset": "CD010",
       "defect": "DD-00019550",
       "raised": "2026-12-27",
@@ -10941,32 +10967,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-026127"
-    },
-    {
-      "asset": "CD006",
-      "defect": "DD-00019553",
-      "raised": "2026-12-27",
-      "system": "CD006.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.24 Low temperature / freezing / Низкая температура / замерзание",
-      "descr": "Отгрев / запуск ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026130"
-    },
-    {
-      "asset": "LD012",
-      "defect": "DD-00019546",
-      "raised": "2026-12-27",
-      "system": "LD012.DRS.FS (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "утечка топрлива замена фильтра",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Viktor Nizhebovskiy",
-      "regBy": "Нижебовский Виктор Петрович",
-      "wo": "WO-026124"
     },
     {
       "asset": "TK099",
