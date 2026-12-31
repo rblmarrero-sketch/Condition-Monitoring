@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T20:13:28+00:00",
+  "generated": "2026-12-31T20:28:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7459,6 +7459,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026443"
     },
     {
+      "asset": "CD010",
+      "defect": "DD-00019788",
+      "raised": "2026-12-31",
+      "system": "CD010.OC.HE (Heating / Отопление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена радиатора отопителя кабины",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026409"
+    },
+    {
       "asset": "TK110",
       "defect": "DD-00019791",
       "raised": "2026-12-31",
@@ -8003,19 +8016,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026410"
-    },
-    {
-      "asset": "CD010",
-      "defect": "DD-00019788",
-      "raised": "2026-12-31",
-      "system": "CD010.OC.HE (Heating / Отопление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена радиатора отопителя кабины",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026409"
     },
     {
       "asset": "LD003",
