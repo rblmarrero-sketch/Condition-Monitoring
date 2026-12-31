@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T19:22:58+00:00",
+  "generated": "2026-12-31T19:38:02+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7836,19 +7836,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026437"
     },
     {
-      "asset": "TK154",
-      "defect": "DD-00019801",
-      "raised": "2026-12-31",
-      "system": "TK154.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Регулировка тепловых зазоров клапанов ГРМ при 3000 Hours service Planned",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026435"
-    },
-    {
       "asset": "FL002",
       "defect": "DD-00019799",
       "raised": "2026-12-31",
@@ -7860,6 +7847,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026433"
+    },
+    {
+      "asset": "TK154",
+      "defect": "DD-00019801",
+      "raised": "2026-12-31",
+      "system": "TK154.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Регулировка тепловых зазоров клапанов ГРМ при 3000 Hours service Planned",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026435"
     },
     {
       "asset": "LV059",
