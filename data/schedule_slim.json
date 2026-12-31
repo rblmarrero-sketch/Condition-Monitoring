@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T12:12:48+00:00",
+  "generated": "2026-12-31T12:27:51+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -2261,6 +2261,24 @@
       "raised": "2027-01-04",
       "type": "1000 Hours service Planned",
       "hours": 1000,
+      "plan": "2027-01-04",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-024754",
+      "equip": "DZ005",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-04",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2027-01-04",
       "status": "Elimination scheduled",
       "request": "",
