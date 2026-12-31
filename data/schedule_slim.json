@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T01:32:55+00:00",
+  "generated": "2026-12-31T01:52:54+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -790,17 +790,6 @@
       }
     ],
     "TK122": [
-      {
-        "wo": "WO-024712",
-        "hours": 8000,
-        "types": [
-          "INSP",
-          "MP",
-          "TB"
-        ],
-        "plan": "2026-12-27",
-        "priority": "P3 Planned (PM)"
-      },
       {
         "wo": "WO-025891",
         "hours": 250,
@@ -3252,12 +3241,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-30",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-30"
     },
     {
       "wo": "WO-025811",
@@ -3396,12 +3385,12 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2026-12-29",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-29"
     },
     {
       "wo": "WO-025805",
@@ -3846,12 +3835,12 @@
       "type": "8000 Hours service Planned",
       "hours": 8000,
       "plan": "2026-12-27",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "request": "",
       "defType": "",
       "cause": "",
-      "pmStatus": "open",
-      "completed": ""
+      "pmStatus": "complete",
+      "completed": "2026-12-28"
     },
     {
       "wo": "WO-024725",
@@ -11248,6 +11237,14 @@
       "p": "P2",
       "r": "2026-12-31",
       "x": "Замена ламп в габаритах"
+    },
+    {
+      "d": "DD-00019788",
+      "u": "CD010",
+      "s": "CD010.OC.HE (Heating / Отопление)",
+      "p": "P2",
+      "r": "2026-12-31",
+      "x": "Замена радиатора отопителя кабины"
     },
     {
       "d": "DD-00019785",
@@ -30384,6 +30381,14 @@
       "p": "P4",
       "r": "2026-12-31",
       "x": "Течь ГЦ перекоса отвала"
+    },
+    {
+      "d": "DD-00019787",
+      "u": "EX010",
+      "s": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "p": "P4",
+      "r": "2026-12-31",
+      "x": "Замена РВД гидрораспределителя управления"
     },
     {
       "d": "DD-00019772",
