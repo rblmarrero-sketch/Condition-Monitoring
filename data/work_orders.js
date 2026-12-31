@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T08:01:59+00:00",
+  "generated": "2026-12-31T08:32:30+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7446,6 +7446,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026439"
     },
     {
+      "asset": "DZ002",
+      "defect": "DD-00019819",
+      "raised": "2026-12-31",
+      "system": "DZ002.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена фонарей",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026441"
+    },
+    {
       "asset": "CR005",
       "defect": "DD-00019802",
       "raised": "2026-12-31",
@@ -8445,6 +8458,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
+    },
+    {
+      "asset": "TK088",
+      "defect": "DD-00019818",
+      "raised": "2026-12-30",
+      "system": "TK088.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Система охлаждения. ДВС ошибка. Возможно прорыв газов через ГБЦ в систему охлаждения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026442"
     },
     {
       "asset": "LV045",
