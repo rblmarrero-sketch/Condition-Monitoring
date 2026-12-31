@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T05:37:59+00:00",
+  "generated": "2026-12-31T05:53:06+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7264,6 +7264,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BS016",
+      "defect": "DD-00019815",
+      "raised": "2026-12-31",
+      "system": "BS016.OC.HE (Heating / Отопление)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Неиправн фен, моргает лампа зарядки.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "FL005",
+      "defect": "DD-00019814",
+      "raised": "2026-12-31",
+      "system": "FL005.ELS (Electrical System / Электросистема)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт клавиш управления манипулятором",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "FL005",
       "defect": "DD-00019810",
       "raised": "2026-12-31",
@@ -7322,6 +7348,19 @@ window.CM_WO_DATA = {
       "system": "FL005.ELS.LIG (Head Lighting System / Система головного освещения)",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Замена фар рабочего освещения",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "FL005",
+      "defect": "DD-00019813",
+      "raised": "2026-12-31",
+      "system": "FL005.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Установка автономного отопителя",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
@@ -8473,19 +8512,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026287"
     },
     {
-      "asset": "CR003",
-      "defect": "DD-00019716",
-      "raised": "2026-12-30",
-      "system": "CR003 J50V2 MCCLOSKEY",
-      "defectType": "7.06 Jaw crusher die / toggle breakage / Поломка щеки / распорной плиты щековой дробилки",
-      "descr": "Изготовление/замена распорной плиты",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-026285"
-    },
-    {
       "asset": "TK075",
       "defect": "DD-00019718",
       "raised": "2026-12-30",
@@ -8497,6 +8523,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026286"
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00019716",
+      "raised": "2026-12-30",
+      "system": "CR003.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "7.06 Jaw crusher die / toggle breakage / Поломка щеки / распорной плиты щековой дробилки",
+      "descr": "Изготовление/замена распорной плиты",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026285"
     },
     {
       "asset": "TK021",
@@ -9656,6 +9695,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026180"
     },
     {
+      "asset": "LV159",
+      "defect": "DD-00019589",
+      "raised": "2026-12-28",
+      "system": "LV159.ELS.RPS (Radio Power System / Система питания радиосвязи)",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Рация установка",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026172"
+    },
+    {
       "asset": "DR007",
       "defect": "DD-00019620",
       "raised": "2026-12-28",
@@ -9771,19 +9823,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026175"
-    },
-    {
-      "asset": "LV159",
-      "defect": "DD-00019589",
-      "raised": "2026-12-28",
-      "system": "LV159.ELS.RPS (Radio Power System / Система питания радиосвязи)",
-      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
-      "descr": "Рация установка",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026172"
     },
     {
       "asset": "TK161",
@@ -18080,6 +18119,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025679"
     },
     {
+      "asset": "LV095",
+      "defect": "DD-00018923",
+      "raised": "2026-12-19",
+      "system": "LV095.ELS.RPS (Radio Power System / Система питания радиосвязи)",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Рация монтаж, подключение",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025392"
+    },
+    {
       "asset": "TK168",
       "defect": "DD-00018929",
       "raised": "2026-12-19",
@@ -18195,19 +18247,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
-    },
-    {
-      "asset": "LV095",
-      "defect": "DD-00018923",
-      "raised": "2026-12-19",
-      "system": "LV095.ELS.RPS (Radio Power System / Система питания радиосвязи)",
-      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
-      "descr": "Рация монтаж, подключение",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025392"
     },
     {
       "asset": "CN013",
@@ -18821,19 +18860,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025357"
     },
     {
-      "asset": "LD014",
-      "defect": "DD-00018894",
-      "raised": "2026-12-18",
-      "system": "LD014.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "CN013",
       "defect": "DD-00018884",
       "raised": "2026-12-18",
@@ -18844,6 +18870,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
+      "wo": null
+    },
+    {
+      "asset": "LD014",
+      "defect": "DD-00018894",
+      "raised": "2026-12-18",
+      "system": "LD014.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -21578,6 +21617,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV068",
+      "defect": "DD-00018869",
+      "raised": "2026-12-15",
+      "system": "LV068.CH.SU (Suspension / Подвеска)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Втулки стабилизатора износ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV068",
       "defect": "DD-00018870",
       "raised": "2026-12-15",
       "system": "LV068.CH.SU (Suspension / Подвеска)",
@@ -21596,19 +21648,6 @@ window.CM_WO_DATA = {
       "system": "LV068.CH.SU (Suspension / Подвеска)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Рессорные втулки передние и задние износ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV068",
-      "defect": "DD-00018869",
-      "raised": "2026-12-15",
-      "system": "LV068.CH.SU (Suspension / Подвеска)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Втулки стабилизатора износ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -30807,6 +30846,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "FL001",
       "defect": "DD-00017968",
       "raised": "2026-12-03",
@@ -30830,19 +30882,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -52803,6 +52842,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "BS007",
+      "defect": "DD-00016189",
+      "raised": "2026-11-02",
+      "system": "BS007.OC.DO (Doors / Двери)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Не работает клавиша стеклоподъемника со стороны водителя",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025278"
+    },
+    {
       "asset": "TK162",
       "defect": "DD-00016156",
       "raised": "2026-11-02",
@@ -52905,19 +52957,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025937"
-    },
-    {
-      "asset": "BS007",
-      "defect": "DD-00016189",
-      "raised": "2026-11-02",
-      "system": "BS007.OC.DO (Doors / Двери)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Не работает клавиша стеклоподъемника со стороны водителя",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025278"
     },
     {
       "asset": "DZ010",
@@ -88038,7 +88077,7 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-09",
