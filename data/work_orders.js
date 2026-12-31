@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T02:36:52+00:00",
+  "generated": "2026-12-31T02:52:43+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7095,19 +7095,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026382"
     },
     {
-      "asset": "LV092",
-      "defect": "DD-00019766",
-      "raised": "2026-12-31",
-      "system": "LV092.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "Система Webasto перемерзла. Не может запуститься, индикаторы моргают. В салоне холодно, не может прогреться.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "TK153",
       "defect": "DD-00019775",
       "raised": "2026-12-31",
@@ -7212,32 +7199,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "BS001",
-      "defect": "DD-00019765",
-      "raised": "2026-12-31",
-      "system": "BS001.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Не запускается воздушный отопитель (фен) в кунге",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "BS010",
-      "defect": "DD-00019764",
-      "raised": "2026-12-31",
-      "system": "BS010.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "ПЖД не запускается",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
       "asset": "DZ001",
       "defect": "DD-00019755",
       "raised": "2026-12-31",
@@ -7249,6 +7210,32 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "BS001",
+      "defect": "DD-00019765",
+      "raised": "2026-12-31",
+      "system": "BS001.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Не запускается воздушный отопитель (фен) в кунге",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-026420"
+    },
+    {
+      "asset": "LV092",
+      "defect": "DD-00019766",
+      "raised": "2026-12-31",
+      "system": "LV092.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Система Webasto перемерзла. Не может запуститься, индикаторы моргают. В салоне холодно, не может прогреться.",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-026421"
     },
     {
       "asset": "TK110",
@@ -7275,6 +7262,19 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-026414"
+    },
+    {
+      "asset": "BS010",
+      "defect": "DD-00019764",
+      "raised": "2026-12-31",
+      "system": "BS010.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "ПЖД не запускается",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-026418"
     },
     {
       "asset": "EX008",
@@ -8785,32 +8785,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "BS001",
-      "defect": "DD-00019668",
-      "raised": "2026-12-29",
-      "system": "BS001.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка воздуха в раме (средний-задний мост)",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "BS010",
-      "defect": "DD-00019666",
-      "raised": "2026-12-29",
-      "system": "BS010.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка воздуха с энергоаккомулятора",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
       "asset": "CD005",
       "defect": "DD-00019646",
       "raised": "2026-12-29",
@@ -8861,6 +8835,32 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
+    },
+    {
+      "asset": "BS001",
+      "defect": "DD-00019668",
+      "raised": "2026-12-29",
+      "system": "BS001.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха в раме (средний-задний мост)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": "WO-026419"
+    },
+    {
+      "asset": "BS010",
+      "defect": "DD-00019666",
+      "raised": "2026-12-29",
+      "system": "BS010.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха с энергоаккомулятора",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": "WO-026417"
     },
     {
       "asset": "BS008",
@@ -10085,19 +10085,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD004",
-      "defect": "DD-00019539",
-      "raised": "2026-12-27",
-      "system": "CD004.DRS.PD (Pump Drive / Привод насоса)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Греются подшипники вибратора вальца",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
       "asset": "DZ011",
       "defect": "DD-00019534",
       "raised": "2026-12-27",
@@ -10161,6 +10148,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "CD004",
+      "defect": "DD-00019539",
+      "raised": "2026-12-27",
+      "system": "CD004.DRS.PD (Pump Drive / Привод насоса)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Греются подшипники вибратора вальца",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": "WO-026416"
     },
     {
       "asset": "LV003",
@@ -25387,19 +25387,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX003",
-      "defect": "DD-00018403",
-      "raised": "2026-12-10",
-      "system": "EX003.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Шланг системы охлаждения трещины",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003",
       "defect": "DD-00018405",
       "raised": "2026-12-10",
       "system": "EX003.CH.BUC (Bucket / Ковш)",
@@ -25462,6 +25449,19 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00018403",
+      "raised": "2026-12-10",
+      "system": "EX003.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Шланг системы охлаждения трещины",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026415"
     },
     {
       "asset": "EX020",
@@ -31483,6 +31483,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CR008",
+      "defect": "DD-00017863",
+      "raised": "2026-12-02",
+      "system": "CR008.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Демонтаж двигателя для дефектовки",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aybar Tazhiev",
+      "regBy": "Тажиев Айбар",
+      "wo": "WO-023872"
+    },
+    {
       "asset": "CR007",
       "defect": "DD-00017864",
       "raised": "2026-12-02",
@@ -31507,19 +31520,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-024474"
-    },
-    {
-      "asset": "CR008",
-      "defect": "DD-00017863",
-      "raised": "2026-12-02",
-      "system": "CR008.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Демонтаж двигателя для дефектовки",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aybar Tazhiev",
-      "regBy": "Тажиев Айбар",
-      "wo": "WO-023872"
     },
     {
       "asset": "LV078",
@@ -96473,15 +96473,15 @@ window.CM_WO_DATA = {
         "UC"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-26",
       "planStartDt": "2026-12-26T00:00:00",
       "planEnd": "2026-12-26",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-30",
+      "actualStartDt": "2026-12-30T23:00:00",
+      "actualEnd": "2026-12-31"
     },
     {
       "equip": "DZ004",
@@ -136728,15 +136728,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-29",
       "planStartDt": "2026-12-29T00:00:00",
       "planEnd": "2026-12-29",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-30",
+      "actualStartDt": "2026-12-30T19:00:00",
+      "actualEnd": "2026-12-31"
     },
     {
       "equip": "GR009",
