@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T22:03:14+00:00",
+  "generated": "2026-12-31T22:22:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7119,6 +7119,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "CD003",
+      "defect": "DD-00000021",
+      "raised": "2027-01-01",
+      "system": "CD003.SS (Steering System / Рулевая система)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Диагностика и ремонт отказа рулевого управления",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026482"
+    },
+    {
+      "asset": "LD002",
+      "defect": "DD-00000020",
+      "raised": "2027-01-01",
+      "system": "Undercarriage / Ходовая часть",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Изготовление брызговиков",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026481"
     },
     {
       "asset": "GE033",
