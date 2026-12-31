@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T02:07:49+00:00",
+  "generated": "2026-12-31T02:22:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7082,6 +7082,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026407"
     },
     {
+      "asset": "CR005",
+      "defect": "DD-00019773",
+      "raised": "2026-12-31",
+      "system": "CR005.ELS (Electrical System / Электросистема)",
+      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
+      "descr": "Слабый контакт",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Burik",
+      "regBy": "Бурик Сергей Николаевич",
+      "wo": "WO-026382"
+    },
+    {
       "asset": "LV092",
       "defect": "DD-00019766",
       "raised": "2026-12-31",
@@ -7238,6 +7251,58 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK110",
+      "defect": "DD-00019791",
+      "raised": "2026-12-31",
+      "system": "TK110.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь двух РВД охлаждения тормозов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026413"
+    },
+    {
+      "asset": "BS009",
+      "defect": "DD-00019792",
+      "raised": "2026-12-31",
+      "system": "BS009.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
+      "descr": "не работает генератор",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026414"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00019790",
+      "raised": "2026-12-31",
+      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД г/ц ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026411"
+    },
+    {
+      "asset": "GE065",
+      "defect": "DD-00019789",
+      "raised": "2026-12-31",
+      "system": "GE065.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Замена ТНВД",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026410"
+    },
+    {
       "asset": "CD010",
       "defect": "DD-00019788",
       "raised": "2026-12-31",
@@ -7353,19 +7418,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-026384"
-    },
-    {
-      "asset": "CR005",
-      "defect": "DD-00019773",
-      "raised": "2026-12-31",
-      "system": "CR005.ELS (Electrical System / Электросистема)",
-      "defectType": "4.20 Auxiliary electrical circuit fault / Неисправность вспомогательных электроцепей",
-      "descr": "Слабый контакт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Burik",
-      "regBy": "Бурик Сергей Николаевич",
-      "wo": "WO-026382"
     },
     {
       "asset": "PU010",
@@ -19471,19 +19523,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX003",
-      "defect": "DD-00018811",
-      "raised": "2026-12-17",
-      "system": "EX003.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Требуется замена хомутов крепления воздушных патрубков",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
       "asset": "LV026",
       "defect": "DD-00018809",
       "raised": "2026-12-17",
@@ -19547,6 +19586,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": null
+    },
+    {
+      "asset": "EX003",
+      "defect": "DD-00018811",
+      "raised": "2026-12-17",
+      "system": "EX003.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется замена хомутов крепления воздушных патрубков",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026412"
     },
     {
       "asset": "DZ007",
@@ -30482,6 +30534,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "CN008",
       "defect": "DD-00017929",
       "raised": "2026-12-03",
@@ -30531,19 +30596,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
