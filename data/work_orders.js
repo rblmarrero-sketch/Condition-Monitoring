@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2026-12-31T00:48:16+00:00",
+  "generated": "2026-12-31T01:02:46+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7122,6 +7122,32 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ019",
+      "defect": "DD-00019784",
+      "raised": "2026-12-31",
+      "system": "DZ019.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется инспекция износа втулок кареток обеих тележек (телег) ходовой части.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DZ019",
+      "defect": "DD-00019783",
+      "raised": "2026-12-31",
+      "system": "DZ019.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Износ или разрушение уплотнений левого натяжного цилиндра /Осмотр",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DZ019",
       "defect": "DD-00019781",
       "raised": "2026-12-31",
       "system": "DZ019.ELS.LIG (Head Lighting System / Система головного освещения)",
@@ -7157,19 +7183,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
-      "wo": null
-    },
-    {
-      "asset": "LD003",
-      "defect": "DD-00019774",
-      "raised": "2026-12-31",
-      "system": "Bucket / Ковш",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ коронок",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
       "wo": null
     },
     {
@@ -7210,6 +7223,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
+    },
+    {
+      "asset": "LD003",
+      "defect": "DD-00019774",
+      "raised": "2026-12-31",
+      "system": "Bucket / Ковш",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ коронок",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026405"
     },
     {
       "asset": "LV045",
@@ -22708,6 +22734,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024884"
     },
     {
+      "asset": "TK122",
+      "defect": "DD-00018575",
+      "raised": "2026-12-13",
+      "system": "TK122.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД за кабиной",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024883"
+    },
+    {
       "asset": "CN009",
       "defect": "DD-00018541",
       "raised": "2026-12-13",
@@ -22875,19 +22914,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024839"
-    },
-    {
-      "asset": "TK122",
-      "defect": "DD-00018575",
-      "raised": "2026-12-13",
-      "system": "TK122.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь РВД за кабиной",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024883"
     },
     {
       "asset": "TK118",
@@ -28259,6 +28285,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024953"
     },
     {
+      "asset": "TK115",
+      "defect": "DD-00018099",
+      "raised": "2026-12-06",
+      "system": "TK115.OC.GL (Glass / Стекла)",
+      "defectType": "4.22 Wiper/washer circuit fault / Неисправность стеклоочистителя/омывателя",
+      "descr": "не работает стеклопоъемник",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024952"
+    },
+    {
       "asset": "TK003",
       "defect": "DD-00018094",
       "raised": "2026-12-06",
@@ -28348,19 +28387,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
-    },
-    {
-      "asset": "TK115",
-      "defect": "DD-00018099",
-      "raised": "2026-12-06",
-      "system": "TK115.OC.GL (Glass / Стекла)",
-      "defectType": "4.22 Wiper/washer circuit fault / Неисправность стеклоочистителя/омывателя",
-      "descr": "не работает стеклопоъемник",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024952"
     },
     {
       "asset": "EX010",
@@ -175344,15 +175370,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-29",
       "planStartDt": "2026-12-29T18:00:00",
       "planEnd": "2026-12-29",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-29",
+      "actualStartDt": "2026-12-29T10:50:00",
+      "actualEnd": "2026-12-29"
     },
     {
       "equip": "TK109",
