@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T07:37:56+00:00",
+  "generated": "2027-01-01T07:52:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -8206,7 +8206,7 @@ window.CM_WO_DATA = {
       "system": "TK106.DRS.ENG (Engine / Двигатель)",
       "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
       "descr": "Ошибка L03",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
@@ -8551,6 +8551,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026439"
     },
     {
+      "asset": "TK154",
+      "defect": "DD-00019801",
+      "raised": "2026-12-31",
+      "system": "TK154.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Регулировка тепловых зазоров клапанов ГРМ при 3000 Hours service Planned",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026435"
+    },
+    {
       "asset": "CR005",
       "defect": "DD-00019802",
       "raised": "2026-12-31",
@@ -8588,19 +8601,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026433"
-    },
-    {
-      "asset": "TK154",
-      "defect": "DD-00019801",
-      "raised": "2026-12-31",
-      "system": "TK154.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Регулировка тепловых зазоров клапанов ГРМ при 3000 Hours service Planned",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026435"
     },
     {
       "asset": "LV095",
