@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T04:33:21+00:00",
+  "generated": "2027-01-01T04:52:59+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -4289,8 +4289,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-02",
       "detected": "2026-10-02",
-      "planStart": "2027-02-02",
-      "closed": null,
+      "planStart": "2026-12-24",
+      "closed": "2026-12-24",
       "asset": "CN018",
       "defect": "DD-00013877",
       "requestNo": "DD-00013877",
@@ -4301,7 +4301,7 @@ window.CM_WO_DATA = {
       "cause": "Отсутствует крепеж",
       "causeFrom": "wo",
       "descr": "Отсутствие крепежных элементов окантовочного профиля сервисной площадки.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
@@ -7342,6 +7342,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LD002",
+      "defect": "DD-00000020",
+      "raised": "2027-01-01",
+      "system": "Undercarriage / Ходовая часть",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Изготовление брызговиков",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026481"
+    },
+    {
+      "asset": "TK119",
+      "defect": "DD-00000049",
+      "raised": "2027-01-01",
+      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026514"
+    },
+    {
       "asset": "LV069",
       "defect": "DD-00000046",
       "raised": "2027-01-01",
@@ -7483,19 +7509,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026482"
-    },
-    {
-      "asset": "LD002",
-      "defect": "DD-00000020",
-      "raised": "2027-01-01",
-      "system": "Undercarriage / Ходовая часть",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Изготовление брызговиков",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026481"
     },
     {
       "asset": "GE033",
@@ -22488,6 +22501,19 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV068",
+      "defect": "DD-00018869",
+      "raised": "2026-12-15",
+      "system": "LV068.CH.SU (Suspension / Подвеска)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Втулки стабилизатора износ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV068",
       "defect": "DD-00018870",
       "raised": "2026-12-15",
       "system": "LV068.CH.SU (Suspension / Подвеска)",
@@ -22506,19 +22532,6 @@ window.CM_WO_DATA = {
       "system": "LV068.CH.SU (Suspension / Подвеска)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Рессорные втулки передние и задние износ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV068",
-      "defect": "DD-00018869",
-      "raised": "2026-12-15",
-      "system": "LV068.CH.SU (Suspension / Подвеска)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Втулки стабилизатора износ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -30344,7 +30357,7 @@ window.CM_WO_DATA = {
       "raised": "2026-12-05",
       "system": "LV070.CH.SU (Suspension / Подвеска)",
       "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт шаровых опор",
+      "descr": "Износ втулок рессор",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -54881,19 +54894,6 @@ window.CM_WO_DATA = {
       "by": "Roman Besedovskiy",
       "regBy": "Беседовский Роман Иванович",
       "wo": "WO-020561"
-    },
-    {
-      "asset": "CN019",
-      "defect": "DD-00015392",
-      "raised": "2026-10-22",
-      "system": "CN019.CH (Structure & Chassis / Рама и конструкция)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Дефектовка и ремонт шасси крана",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-020550"
     },
     {
       "asset": "TK148",
@@ -93485,6 +93485,25 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-04",
       "planStartDt": "2027-01-04T00:00:00",
       "planEnd": "2027-01-04",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ001",
+      "cls": "DOZ",
+      "woNumber": "WO-026513",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-17",
+      "planStartDt": "2027-01-17T00:00:00",
+      "planEnd": "2027-01-17",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
