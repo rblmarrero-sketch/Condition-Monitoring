@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T05:08:18+00:00",
+  "generated": "2027-01-01T05:23:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 687,
+  "duplicateRowsCollapsed": 688,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -4263,8 +4263,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-02",
       "detected": "2026-10-02",
-      "planStart": "2027-02-01",
-      "closed": null,
+      "planStart": "2026-12-24",
+      "closed": "2026-12-24",
       "asset": "CN018",
       "defect": "DD-00013878",
       "requestNo": "DD-00013878",
@@ -4275,7 +4275,7 @@ window.CM_WO_DATA = {
       "cause": "Износ уплотнения",
       "causeFrom": "wo",
       "descr": "Потеря герметичности бачка гидроусилителя руля (ГУР).",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
@@ -4393,8 +4393,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-02",
       "detected": "2026-10-02",
-      "planStart": "2026-12-20",
-      "closed": null,
+      "planStart": "2026-12-24",
+      "closed": "2026-12-24",
       "asset": "CN018",
       "defect": "DD-00013869",
       "requestNo": "DD-00013869",
@@ -4405,7 +4405,7 @@ window.CM_WO_DATA = {
       "cause": "Крепеж ослаблен",
       "causeFrom": "wo",
       "descr": "Неисправность предохранительного замка (язычка) крюка.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
@@ -4419,8 +4419,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-02",
       "detected": "2026-10-02",
-      "planStart": "2027-02-01",
-      "closed": null,
+      "planStart": "2026-12-24",
+      "closed": "2026-12-24",
       "asset": "CN018",
       "defect": "DD-00013867",
       "requestNo": "DD-00013867",
@@ -4431,7 +4431,7 @@ window.CM_WO_DATA = {
       "cause": "Крепеж ослаблен",
       "causeFrom": "wo",
       "descr": "Установка самодельных защёлок/стопоров на крюковой подвеске.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
@@ -7199,6 +7199,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026512"
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00000034",
+      "raised": "2027-01-01",
+      "system": "DZ019.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ коронки рыхлителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026495"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00000018",
       "raised": "2027-01-01",
@@ -7277,6 +7290,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CR007",
+      "defect": "DD-00000052",
+      "raised": "2027-01-01",
+      "system": "CR007.DRS.AIR (Air Intake System / Система впуска воздуха)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Монтаж магистрали системы впуска",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": null
+    },
+    {
       "asset": "DZ014",
       "defect": "DD-00000015",
       "raised": "2027-01-01",
@@ -7342,6 +7368,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX020",
+      "defect": "DD-00000053",
+      "raised": "2027-01-01",
+      "system": "EX020.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ремонт головного освещения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026517"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00000050",
+      "raised": "2027-01-01",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена коронок ковша",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026515"
+    },
+    {
       "asset": "LD002",
       "defect": "DD-00000020",
       "raised": "2027-01-01",
@@ -7355,19 +7407,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026481"
     },
     {
-      "asset": "TK119",
-      "defect": "DD-00000049",
-      "raised": "2027-01-01",
-      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Потеря мощности ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026514"
-    },
-    {
       "asset": "LV069",
       "defect": "DD-00000046",
       "raised": "2027-01-01",
@@ -7379,6 +7418,32 @@ window.CM_WO_DATA = {
       "by": "Aleksey Dobrikov",
       "regBy": "Добриков Алексей Владимирович",
       "wo": "WO-026504"
+    },
+    {
+      "asset": "BS006",
+      "defect": "DD-00000051",
+      "raised": "2027-01-01",
+      "system": "BS006.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт автономного отопителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026516"
+    },
+    {
+      "asset": "TK119",
+      "defect": "DD-00000049",
+      "raised": "2027-01-01",
+      "system": "TK119.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026514"
     },
     {
       "asset": "TK121",
@@ -7444,19 +7509,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026494"
-    },
-    {
-      "asset": "DZ019",
-      "defect": "DD-00000034",
-      "raised": "2027-01-01",
-      "system": "DZ019.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ коронки рыхлителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026495"
     },
     {
       "asset": "EX005",
