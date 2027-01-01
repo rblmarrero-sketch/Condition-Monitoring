@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T18:37:48+00:00",
+  "generated": "2027-01-01T18:52:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7732,6 +7732,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK121",
+      "defect": "DD-00000043",
+      "raised": "2027-01-01",
+      "system": "TK121.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Разрушение крестовины карданного вала",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026505"
+    },
+    {
       "asset": "TK004",
       "defect": "DD-00000065",
       "raised": "2027-01-01",
@@ -7886,19 +7899,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026514"
-    },
-    {
-      "asset": "TK121",
-      "defect": "DD-00000043",
-      "raised": "2027-01-01",
-      "system": "TK121.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Разрушение крестовины карданного вала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-026505"
     },
     {
       "asset": "LV056",
