@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T13:22:28+00:00",
+  "generated": "2027-01-01T15:43:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 694,
+  "duplicateRowsCollapsed": 697,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6919,11 +6919,63 @@ window.CM_WO_DATA = {
       "system": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
       "defectType": "6.05 Loose/missing structural fasteners / Ослабленные/отсутствующие крепежи конструкции",
       "descr": "сломан фиксирующий палец главного конвейера",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Oleg Dymbrylov",
       "regBy": "Дымбрылов Олег Дамдинович",
       "wo": "WO-026534"
+    },
+    {
+      "asset": "DZ002",
+      "defect": "DD-00000076",
+      "raised": "2027-01-02",
+      "system": "DZ002.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена фары",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026536"
+    },
+    {
+      "asset": "DZ021",
+      "defect": "DD-00000075",
+      "raised": "2027-01-02",
+      "system": "DZ021.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечек гидролиний",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026537"
+    },
+    {
+      "asset": "TK085",
+      "defect": "DD-00000078",
+      "raised": "2027-01-02",
+      "system": "TK085.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Освещение замена лампочки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026538"
+    },
+    {
+      "asset": "TK150",
+      "defect": "DD-00000077",
+      "raised": "2027-01-02",
+      "system": "TK150.BS.TV (Treadle Valve / Педальный тормозной клапан)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Замена пидального клапана",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": null
     },
     {
       "asset": "DZ004",
@@ -7342,6 +7394,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026532"
     },
     {
+      "asset": "CD003",
+      "defect": "DD-00000021",
+      "raised": "2027-01-01",
+      "system": "CD003.SS (Steering System / Рулевая система)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Диагностика и ремонт отказа рулевого управления",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026482"
+    },
+    {
+      "asset": "TK027",
+      "defect": "DD-00000074",
+      "raised": "2027-01-01",
+      "system": "TK027.DRS.FUE.FIL Fuel Filters / Топливные фильтры",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива с фильтра (уплотнение)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026535"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00000018",
       "raised": "2027-01-01",
@@ -7548,19 +7626,6 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026527"
-    },
-    {
-      "asset": "CD003",
-      "defect": "DD-00000021",
-      "raised": "2027-01-01",
-      "system": "CD003.SS (Steering System / Рулевая система)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Диагностика и ремонт отказа рулевого управления",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026482"
     },
     {
       "asset": "BS006",
@@ -10280,6 +10345,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026246"
     },
     {
+      "asset": "SN001",
+      "defect": "DD-00019674",
+      "raised": "2026-12-29",
+      "system": "SN001.HS.MP (Hydraulic Pumps / Гидронасосы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "выдавило сальник на насосе",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-026245"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00019657",
       "raised": "2026-12-29",
@@ -10434,19 +10512,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": "WO-026400"
-    },
-    {
-      "asset": "SN001",
-      "defect": "DD-00019674",
-      "raised": "2026-12-29",
-      "system": "SN001.HS.MP (Hydraulic Pumps / Гидронасосы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "выдавило сальник на насосе",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-026245"
     },
     {
       "asset": "TK153",
@@ -10917,6 +10982,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026175"
     },
     {
+      "asset": "SN001",
+      "defect": "DD-00019615",
+      "raised": "2026-12-28",
+      "system": "SN001.SCN.MED (Screen Media / Сита)",
+      "defectType": "7.08 Screen media wear / Износ сит / панелей грохота",
+      "descr": "износ сит",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-026200"
+    },
+    {
       "asset": "DR007",
       "defect": "DD-00019620",
       "raised": "2026-12-28",
@@ -11019,19 +11097,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026188"
-    },
-    {
-      "asset": "SN001",
-      "defect": "DD-00019615",
-      "raised": "2026-12-28",
-      "system": "SN001.SCN.MED (Screen Media / Сита)",
-      "defectType": "7.08 Screen media wear / Износ сит / панелей грохота",
-      "descr": "износ сит",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-026200"
     },
     {
       "asset": "TK161",
@@ -13075,6 +13140,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026039"
     },
     {
+      "asset": "EX025",
+      "defect": "DD-00019439",
+      "raised": "2026-12-25",
+      "system": "EX025.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "обледенение топливных магистралей. Нарушена проходимость топливного контура, снижена подача топлива. Следствие — потеря мощности ДВС.",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026041"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -13085,19 +13163,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
-      "wo": null
-    },
-    {
-      "asset": "EX025",
-      "defect": "DD-00019439",
-      "raised": "2026-12-25",
-      "system": "EX025.DRS.FS (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "обледенение топливных магистралей. Нарушена проходимость топливного контура, снижена подача топлива. Следствие — потеря мощности ДВС.",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -32055,6 +32120,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "FL001",
       "defect": "DD-00017968",
       "raised": "2026-12-03",
@@ -32078,19 +32156,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
