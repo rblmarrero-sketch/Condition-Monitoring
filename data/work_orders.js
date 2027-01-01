@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T22:47:51+00:00",
+  "generated": "2027-01-01T23:02:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7043,6 +7043,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026546"
     },
     {
+      "asset": "LD004",
+      "defect": "DD-00000094",
+      "raised": "2027-01-02",
+      "system": "LD004.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Низкий уровень О/Ж",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026554"
+    },
+    {
+      "asset": "GE020",
+      "defect": "DD-00000095",
+      "raised": "2027-01-02",
+      "system": "GE020.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Увеличенный расход масла ДВС, следы запотевания лобовины ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Dobrikov",
+      "regBy": "Добриков Алексей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "TK018",
       "defect": "DD-00000093",
       "raised": "2027-01-02",
@@ -7056,16 +7082,29 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GR009",
-      "defect": "DD-00000089",
+      "asset": "DZ005",
+      "defect": "DD-00000098",
       "raised": "2027-01-02",
-      "system": "GR009.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь со шланга подачи топлива",
+      "system": "DZ005.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Поломка крепление пальца стойки рыхлителя/Замена -Изготовление РВД бруса отвала",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "EX009",
+      "defect": "DD-00000097",
+      "raised": "2027-01-02",
+      "system": "EX009.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Смазка рабочего оборудования",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
       "wo": null
     },
     {
@@ -7082,6 +7121,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026552"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00000096",
+      "raised": "2027-01-02",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь ковшевого РВД      ¶Требуется долив антифриза, низкий уровень      ¶Требуется смазка узлов",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026555"
+    },
+    {
       "asset": "LV015",
       "defect": "DD-00000091",
       "raised": "2027-01-02",
@@ -7093,6 +7145,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-026551"
+    },
+    {
+      "asset": "GR009",
+      "defect": "DD-00000089",
+      "raised": "2027-01-02",
+      "system": "GR009.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь со шланга подачи топлива",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026549"
     },
     {
       "asset": "HX048",
@@ -25477,6 +25542,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024881"
     },
     {
+      "asset": "GR003",
+      "defect": "DD-00018484",
+      "raised": "2026-12-12",
+      "system": "GR003.CH.BL (Blade / Отвал)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт среднего отвала",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024889"
+    },
+    {
       "asset": "TK149",
       "defect": "DD-00018498",
       "raised": "2026-12-12",
@@ -25657,19 +25735,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024887"
-    },
-    {
-      "asset": "GR003",
-      "defect": "DD-00018484",
-      "raised": "2026-12-12",
-      "system": "GR003.CH.BL (Blade / Отвал)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт среднего отвала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024889"
     },
     {
       "asset": "EX012",
@@ -31587,6 +31652,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024978"
     },
     {
+      "asset": "DZ014",
+      "defect": "DD-00017993",
+      "raised": "2026-12-04",
+      "system": "DZ014.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка антифриза по блоку ДВС",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024782"
+    },
+    {
       "asset": "DZ020",
       "defect": "DD-00018000",
       "raised": "2026-12-04",
@@ -31715,19 +31793,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024903"
-    },
-    {
-      "asset": "DZ014",
-      "defect": "DD-00017993",
-      "raised": "2026-12-04",
-      "system": "DZ014.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка антифриза по блоку ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024782"
     },
     {
       "asset": "EX003",
@@ -32341,6 +32406,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "FL001",
       "defect": "DD-00017968",
       "raised": "2026-12-03",
@@ -32364,19 +32442,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -56831,19 +56896,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-025977"
-    },
-    {
-      "asset": "BS006",
-      "defect": "DD-00014559",
-      "raised": "2026-10-11",
-      "system": "BS006.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт в шлицевой части карданного вала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": "WO-024471"
     },
     {
       "asset": "EX006",
@@ -139963,15 +140015,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2027-01-01",
       "planStartDt": "2027-01-01T00:00:00",
       "planEnd": "2027-01-01",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2027-01-01",
+      "actualStartDt": "2027-01-01T00:00:00",
+      "actualEnd": "2027-01-01"
     },
     {
       "equip": "GR013",
@@ -193056,15 +193108,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2027-01-01",
       "planStartDt": "2027-01-01T00:00:00",
       "planEnd": "2027-01-01",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-31",
+      "actualStartDt": "2026-12-31T20:00:00",
+      "actualEnd": "2027-01-01"
     },
     {
       "equip": "TK123",
@@ -206307,14 +206359,14 @@ window.CM_WO_DATA = {
       ],
       "priority": "P3 Planned (PM)",
       "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-31",
       "planStartDt": "2026-12-31T00:00:00",
       "planEnd": "2027-01-01",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-31",
+      "actualStartDt": "2026-12-31T01:45:00",
+      "actualEnd": "2027-01-01"
     },
     {
       "equip": "TK159",
