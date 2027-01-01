@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T04:18:01+00:00",
+  "generated": "2027-01-01T04:33:21+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 683,
+  "duplicateRowsCollapsed": 687,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -4237,8 +4237,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-02",
       "detected": "2026-10-02",
-      "planStart": "2027-02-01",
-      "closed": null,
+      "planStart": "2026-12-24",
+      "closed": "2026-12-24",
       "asset": "CN018",
       "defect": "DD-00013879",
       "requestNo": "DD-00013879",
@@ -4249,7 +4249,7 @@ window.CM_WO_DATA = {
       "cause": "Крепеж ослаблен",
       "causeFrom": "wo",
       "descr": "Ослабление болтового крепления кронштейна впускного патрубка турбокомпрессора.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
@@ -4341,8 +4341,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-10-02",
       "detected": "2026-10-02",
-      "planStart": "2027-02-01",
-      "closed": null,
+      "planStart": "2026-12-24",
+      "closed": "2026-12-24",
       "asset": "CN018",
       "defect": "DD-00013874",
       "requestNo": "DD-00013874",
@@ -4353,7 +4353,7 @@ window.CM_WO_DATA = {
       "cause": "Износ уплотнения",
       "causeFrom": "wo",
       "descr": "Утечка гидравлической жидкости по резьбовому/фланцевому соединению адаптера РВД на гидроцилиндре стрелы.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Irek",
       "byFull": "Irek Rayanov",
       "regBy": "Раянов Ирек Ямильевич",
@@ -7134,6 +7134,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026500"
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00000039",
+      "raised": "2027-01-01",
+      "system": "DZ001.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена лампы в фонаре рыхлителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026501"
+    },
+    {
       "asset": "CR005",
       "defect": "DD-00000044",
       "raised": "2027-01-01",
@@ -7158,6 +7171,32 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026493"
+    },
+    {
+      "asset": "EX022",
+      "defect": "DD-00000045",
+      "raised": "2027-01-01",
+      "system": "EX022.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Смазка рабочего оборудования экскаватора (шарнирные соединения стрелы, рукояти, ковша, пальцы и втулки)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026503"
+    },
+    {
+      "asset": "EX011",
+      "defect": "DD-00000048",
+      "raised": "2027-01-01",
+      "system": "EX011.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Смазка техники",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026512"
     },
     {
       "asset": "DZ018",
@@ -7340,32 +7379,6 @@ window.CM_WO_DATA = {
       "by": "Artem Katanaev",
       "regBy": "Катанаев Артем Сергеевич",
       "wo": "WO-026498"
-    },
-    {
-      "asset": "EX022",
-      "defect": "DD-00000045",
-      "raised": "2027-01-01",
-      "system": "EX022.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "Смазка рабочего оборудования экскаватора (шарнирные соединения стрелы, рукояти, ковша, пальцы и втулки)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026503"
-    },
-    {
-      "asset": "DZ001",
-      "defect": "DD-00000039",
-      "raised": "2027-01-01",
-      "system": "DZ001.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Замена лампы в фонаре рыхлителя",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026501"
     },
     {
       "asset": "DZ011",
@@ -7888,19 +7901,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026463"
     },
     {
-      "asset": "TK106",
-      "defect": "DD-00019820",
-      "raised": "2026-12-31",
-      "system": "TK106.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Ошибка L03",
-      "status": "In progress",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026443"
-    },
-    {
       "asset": "CD010",
       "defect": "DD-00019788",
       "raised": "2026-12-31",
@@ -8029,6 +8029,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Dobrikov",
       "regBy": "Добриков Алексей Владимирович",
       "wo": "WO-026431"
+    },
+    {
+      "asset": "TK106",
+      "defect": "DD-00019820",
+      "raised": "2026-12-31",
+      "system": "TK106.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Ошибка L03",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026443"
     },
     {
       "asset": "TK153",
@@ -55947,45 +55960,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": null
-    },
-    {
-      "asset": "LV050",
-      "defect": "DD-00014701",
-      "raised": "2026-10-14",
-      "system": "LV050.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка топлива",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-025253"
-    },
-    {
-      "asset": "LV050",
-      "defect": "DD-00014699",
-      "raised": "2026-10-14",
-      "system": "LV050.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Зазор в шаровых пальцах.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-025251"
-    },
-    {
-      "asset": "LV050",
-      "defect": "DD-00014700",
-      "raised": "2026-10-14",
-      "system": "LV050.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Зазор в шарнирах рулевого управления.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-025252"
     },
     {
       "asset": "LV026",
@@ -165431,7 +165405,7 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-04",
