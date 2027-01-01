@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T05:43:25+00:00",
+  "generated": "2027-01-01T06:03:04+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7290,19 +7290,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CR007",
-      "defect": "DD-00000052",
-      "raised": "2027-01-01",
-      "system": "CR007.DRS.AIR (Air Intake System / Система впуска воздуха)",
-      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
-      "descr": "Монтаж магистрали системы впуска",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
       "asset": "DZ014",
       "defect": "DD-00000015",
       "raised": "2027-01-01",
@@ -7366,6 +7353,58 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "TK033",
+      "defect": "DD-00000056",
+      "raised": "2027-01-01",
+      "system": "TK033.DRS.FUE.FIL Fuel Filters / Топливные фильтры",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Устранение утечки ДТ (уплотнение ФОТ)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026521"
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00000052",
+      "raised": "2027-01-01",
+      "system": "CR007.DRS.AIR (Air Intake System / Система впуска воздуха)",
+      "defectType": "5.04 Harsh environment (dust/mud/ice) / Тяжёлые условия (пыль/грязь/лед)",
+      "descr": "Монтаж магистрали системы впуска",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026518"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00000054",
+      "raised": "2027-01-01",
+      "system": "EX008.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ремонт головного освещения",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026520"
+    },
+    {
+      "asset": "LV058",
+      "defect": "DD-00000055",
+      "raised": "2027-01-01",
+      "system": "LV058.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт стойки амортизатора",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026519"
     },
     {
       "asset": "EX020",
@@ -13699,6 +13738,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026012"
     },
     {
+      "asset": "CN012",
+      "defect": "DD-00019376",
+      "raised": "2026-12-24",
+      "system": "CN012.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена рулевых наконечников",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025990"
+    },
+    {
       "asset": "TK157",
       "defect": "DD-00019362",
       "raised": "2026-12-24",
@@ -13879,19 +13931,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-025979"
-    },
-    {
-      "asset": "CN012",
-      "defect": "DD-00019376",
-      "raised": "2026-12-24",
-      "system": "CN012.SS.RE (Tie Rod Ends / Наконечники рулевых тяг)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена рулевых наконечников",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025990"
     },
     {
       "asset": "TK040",
@@ -22553,19 +22592,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV068",
-      "defect": "DD-00018869",
-      "raised": "2026-12-15",
-      "system": "LV068.CH.SU (Suspension / Подвеска)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Втулки стабилизатора износ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV068",
       "defect": "DD-00018870",
       "raised": "2026-12-15",
       "system": "LV068.CH.SU (Suspension / Подвеска)",
@@ -22584,6 +22610,19 @@ window.CM_WO_DATA = {
       "system": "LV068.CH.SU (Suspension / Подвеска)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Рессорные втулки передние и задние износ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV068",
+      "defect": "DD-00018869",
+      "raised": "2026-12-15",
+      "system": "LV068.CH.SU (Suspension / Подвеска)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Втулки стабилизатора износ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -33342,6 +33381,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023749"
     },
     {
+      "asset": "EX004",
+      "defect": "DD-00017799",
+      "raised": "2026-12-01",
+      "system": "EX004.OC.SE (Seat / Сиденье)",
+      "defectType": "6.03 Structural crack / Трещина конструкции",
+      "descr": "Не работает регулеровка сидения",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": "WO-024450"
+    },
+    {
       "asset": "TK091",
       "defect": "DD-00017806",
       "raised": "2026-12-01",
@@ -33509,19 +33561,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": "WO-025299"
-    },
-    {
-      "asset": "EX004",
-      "defect": "DD-00017799",
-      "raised": "2026-12-01",
-      "system": "EX004.OC.SE (Seat / Сиденье)",
-      "defectType": "6.03 Structural crack / Трещина конструкции",
-      "descr": "Не работает регулеровка сидения",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": "WO-024450"
     },
     {
       "asset": "EX009",
@@ -54077,19 +54116,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LV016",
-      "defect": "DD-00015937",
-      "raised": "2026-10-30",
-      "system": "LV016.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "DPF заполнен. Высветилось сообщение «Проверьте двигатель, мощность снижена",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025292"
-    },
-    {
       "asset": "TK162",
       "defect": "DD-00015939",
       "raised": "2026-10-30",
@@ -54114,19 +54140,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025296"
-    },
-    {
-      "asset": "LV016",
-      "defect": "DD-00015935",
-      "raised": "2026-10-30",
-      "system": "LV016.ELS.WH (Wiring Harness / Жгут проводов)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Периодически возникают трудности с запуском ДВС. Проверить состояние АКБ, надёжность контактов на клеммах.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025291"
     },
     {
       "asset": "EX006",
@@ -85473,7 +85486,7 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-07",
@@ -86784,7 +86797,7 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-08",
@@ -87929,7 +87942,7 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-07",
@@ -106648,7 +106661,7 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-07",
@@ -108635,7 +108648,7 @@ window.CM_WO_DATA = {
         "UC"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-05",
@@ -118086,7 +118099,7 @@ window.CM_WO_DATA = {
         "INSP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-06",
@@ -157243,7 +157256,7 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-07",
@@ -167004,7 +167017,7 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-06",
