@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T20:47:42+00:00",
+  "generated": "2027-01-01T21:03:01+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7043,6 +7043,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026546"
     },
     {
+      "asset": "GR009",
+      "defect": "DD-00000089",
+      "raised": "2027-01-02",
+      "system": "GR009.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь со шланга подачи топлива",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "HX048",
+      "defect": "DD-00000087",
+      "raised": "2027-01-02",
+      "system": "HX048.DRS (Drive System / Система передачи)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "каптит горелка",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026548"
+    },
+    {
       "asset": "HX049",
       "defect": "DD-00000086",
       "raised": "2027-01-02",
@@ -7602,6 +7628,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026494"
     },
     {
+      "asset": "LV008",
+      "defect": "DD-00000060",
+      "raised": "2027-01-01",
+      "system": "LV008.OC.HE (Heating / Отопление)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "не работает печка",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026523"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00000050",
+      "raised": "2027-01-01",
+      "system": "EX005.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена коронок ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026515"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00000018",
       "raised": "2027-01-01",
@@ -7612,6 +7664,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Vladimir Melnikov",
       "regBy": "Мельников Владимир Викторович",
+      "wo": null
+    },
+    {
+      "asset": "TK036",
+      "defect": "DD-00000088",
+      "raised": "2027-01-01",
+      "system": "TK036.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Посторонний шум в ДВС, заглох.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -7823,19 +7888,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026516"
     },
     {
-      "asset": "LV008",
-      "defect": "DD-00000060",
-      "raised": "2027-01-01",
-      "system": "LV008.OC.HE (Heating / Отопление)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "не работает печка",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-026523"
-    },
-    {
       "asset": "TK023",
       "defect": "DD-00000057",
       "raised": "2027-01-01",
@@ -7912,19 +7964,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026517"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00000050",
-      "raised": "2027-01-01",
-      "system": "EX005.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена коронок ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026515"
     },
     {
       "asset": "LD002",
@@ -9643,6 +9682,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026285"
     },
     {
+      "asset": "TK075",
+      "defect": "DD-00019718",
+      "raised": "2026-12-30",
+      "system": "TK075.ELS (Electrical System / Электросистема)",
+      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
+      "descr": "Замена стеклоподъемника",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026286"
+    },
+    {
       "asset": "DZ020",
       "defect": "DD-00019707",
       "raised": "2026-12-30",
@@ -9914,19 +9966,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026351"
-    },
-    {
-      "asset": "TK075",
-      "defect": "DD-00019718",
-      "raised": "2026-12-30",
-      "system": "TK075.ELS (Electrical System / Электросистема)",
-      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
-      "descr": "Замена стеклоподъемника",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026286"
     },
     {
       "asset": "CR005",
@@ -10475,6 +10514,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026245"
     },
     {
+      "asset": "HX040",
+      "defect": "DD-00019659",
+      "raised": "2026-12-29",
+      "system": "HX040.ELS (Electrical System / Электросистема)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Шкаф управления, отказ пуска",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026236"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00019657",
       "raised": "2026-12-29",
@@ -10642,19 +10694,6 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026268"
-    },
-    {
-      "asset": "HX040",
-      "defect": "DD-00019659",
-      "raised": "2026-12-29",
-      "system": "HX040.ELS (Electrical System / Электросистема)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Шкаф управления, отказ пуска",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026236"
     },
     {
       "asset": "LD001",
@@ -20251,6 +20290,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025357"
     },
     {
+      "asset": "TK085",
+      "defect": "DD-00018883",
+      "raised": "2026-12-18",
+      "system": "TK085.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Диагностика и ремонт отказа сцепления",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-025360"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00018884",
       "raised": "2026-12-18",
@@ -20418,19 +20470,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025955"
-    },
-    {
-      "asset": "TK085",
-      "defect": "DD-00018883",
-      "raised": "2026-12-18",
-      "system": "TK085.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Диагностика и ремонт отказа сцепления",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-025360"
     },
     {
       "asset": "HX048",
@@ -24541,6 +24580,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024883"
     },
     {
+      "asset": "TK118",
+      "defect": "DD-00018589",
+      "raised": "2026-12-13",
+      "system": "TK118.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Устарнить люфт на правом рулевом ГЦ",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024954"
+    },
+    {
       "asset": "CN009",
       "defect": "DD-00018541",
       "raised": "2026-12-13",
@@ -24708,19 +24760,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-024839"
-    },
-    {
-      "asset": "TK118",
-      "defect": "DD-00018589",
-      "raised": "2026-12-13",
-      "system": "TK118.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Устарнить люфт на правом рулевом ГЦ",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024954"
     },
     {
       "asset": "LV014",
@@ -32211,6 +32250,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00017952",
       "raised": "2026-12-03",
@@ -32273,19 +32325,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -38932,6 +38971,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025307"
     },
     {
+      "asset": "EX015",
+      "defect": "DD-00017373",
+      "raised": "2026-11-24",
+      "system": "EX015.CH.BUC (Bucket / Ковш)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется футеровка ковша",
+      "status": "In progress",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024429"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017412",
       "raised": "2026-11-24",
@@ -39060,19 +39112,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025306"
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00017373",
-      "raised": "2026-11-24",
-      "system": "EX015.CH.BUC (Bucket / Ковш)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется футеровка ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024429"
     },
     {
       "asset": "DZ020",
