@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T06:03:04+00:00",
+  "generated": "2027-01-01T06:37:38+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 688,
+  "duplicateRowsCollapsed": 691,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -7329,6 +7329,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LV013",
+      "defect": "DD-00000058",
+      "raised": "2027-01-01",
+      "system": "LV013.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Требуется замена передних стоек амортизатора",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
       "asset": "LV155",
       "defect": "DD-00000040",
       "raised": "2027-01-01",
@@ -7353,6 +7366,32 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "EX013",
+      "defect": "DD-00000002",
+      "raised": "2027-01-01",
+      "system": "EX013.ELS (Electrical System / Электросистема)",
+      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
+      "descr": "Не держат заряд АКБ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026451"
+    },
+    {
+      "asset": "TK023",
+      "defect": "DD-00000057",
+      "raised": "2027-01-01",
+      "system": "TK023.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт кабины, замена болтов траверсы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026522"
     },
     {
       "asset": "TK033",
@@ -7626,19 +7665,6 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026450"
-    },
-    {
-      "asset": "EX013",
-      "defect": "DD-00000002",
-      "raised": "2027-01-01",
-      "system": "EX013.ELS (Electrical System / Электросистема)",
-      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
-      "descr": "Не держат заряд АКБ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-026451"
     },
     {
       "asset": "DZ002",
@@ -8421,19 +8447,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026468"
     },
     {
-      "asset": "CD006",
-      "defect": "DD-00019825",
-      "raised": "2026-12-31",
-      "system": "CD006.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Вентилятор системы охлаждения излом. Замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026448"
-    },
-    {
       "asset": "TK019",
       "defect": "DD-00019826",
       "raised": "2026-12-31",
@@ -8445,6 +8458,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-026449"
+    },
+    {
+      "asset": "CD006",
+      "defect": "DD-00019825",
+      "raised": "2026-12-31",
+      "system": "CD006.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Вентилятор системы охлаждения излом. Замена",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026448"
     },
     {
       "asset": "DZ005",
@@ -17001,6 +17027,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026358"
     },
     {
+      "asset": "EX005",
+      "defect": "DD-00019171",
+      "raised": "2026-12-21",
+      "system": "EX005.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Люфт опорных катков.",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-025992"
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00019066",
       "raised": "2026-12-21",
@@ -17493,19 +17532,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025595"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00019171",
-      "raised": "2026-12-21",
-      "system": "EX005.CH.UC (Undercarriage / Ходовая часть)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Люфт опорных катков.",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-025992"
     },
     {
       "asset": "DZ001",
@@ -170609,15 +170635,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-30",
       "planStartDt": "2026-12-30T00:00:00",
       "planEnd": "2026-12-30",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-30",
+      "actualStartDt": "2026-12-30T11:00:00",
+      "actualEnd": "2026-12-30"
     },
     {
       "equip": "TK104",
@@ -186457,15 +186483,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-31",
       "planStartDt": "2026-12-31T09:00:00",
       "planEnd": "2026-12-31",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-31",
+      "actualStartDt": "2026-12-31T09:00:00",
+      "actualEnd": "2026-12-31"
     },
     {
       "equip": "TK119",
@@ -203585,15 +203611,15 @@ window.CM_WO_DATA = {
         "MP"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-28",
       "planStartDt": "2026-12-28T00:00:00",
       "planEnd": "2026-12-28",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-29",
+      "actualStartDt": "2026-12-29T21:30:00",
+      "actualEnd": "2026-12-30"
     },
     {
       "equip": "TK153",
@@ -207188,7 +207214,7 @@ window.CM_WO_DATA = {
       "cmLabel": "1000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-07",
