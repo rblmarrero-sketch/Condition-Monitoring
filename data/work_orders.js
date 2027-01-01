@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T01:37:57+00:00",
+  "generated": "2027-01-01T01:52:56+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7160,19 +7160,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ011",
-      "defect": "DD-00000026",
-      "raised": "2027-01-01",
-      "system": "DZ011.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
-      "descr": "Замена масла в ДВС после ремонтатопливной сист.",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "DZ014",
       "defect": "DD-00000015",
       "raised": "2027-01-01",
@@ -7225,6 +7212,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "GR016",
+      "defect": "DD-00000037",
+      "raised": "2027-01-01",
+      "system": "GR016.CH.UC (Undercarriage / Ходовая часть)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "нужна доливка масла гидравлики(низкий уровень)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026499"
+    },
+    {
+      "asset": "DZ011",
+      "defect": "DD-00000026",
+      "raised": "2027-01-01",
+      "system": "DZ011.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Замена масла в ДВС после ремонтатопливной сист.",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026487"
+    },
+    {
       "asset": "LV056",
       "defect": "DD-00000036",
       "raised": "2027-01-01",
@@ -7236,6 +7249,32 @@ window.CM_WO_DATA = {
       "by": "Artem Katanaev",
       "regBy": "Катанаев Артем Сергеевич",
       "wo": "WO-026498"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00000025",
+      "raised": "2027-01-01",
+      "system": "EX005.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Диагностика и ремонт ЦСС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026486"
+    },
+    {
+      "asset": "EX001",
+      "defect": "DD-00000030",
+      "raised": "2027-01-01",
+      "system": "EX001.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД г/ц рукояти",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026491"
     },
     {
       "asset": "EX022",
@@ -7264,19 +7303,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026495"
     },
     {
-      "asset": "EX001",
-      "defect": "DD-00000030",
-      "raised": "2027-01-01",
-      "system": "EX001.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД г/ц рукояти",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026491"
-    },
-    {
       "asset": "LD002",
       "defect": "DD-00000029",
       "raised": "2027-01-01",
@@ -7301,19 +7327,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026488"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00000025",
-      "raised": "2027-01-01",
-      "system": "EX005.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Диагностика и ремонт ЦСС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026486"
     },
     {
       "asset": "CD003",
@@ -11853,6 +11866,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026099"
     },
     {
+      "asset": "TK084",
+      "defect": "DD-00019531",
+      "raised": "2026-12-26",
+      "system": "TK084.SS.SP (Steering Pump / Насос рулевого управления)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "ГУР утечка масла. Генератор замена",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026114"
+    },
+    {
       "asset": "TK152",
       "defect": "DD-00019491",
       "raised": "2026-12-26",
@@ -12059,19 +12085,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-026080"
-    },
-    {
-      "asset": "TK084",
-      "defect": "DD-00019531",
-      "raised": "2026-12-26",
-      "system": "TK084.SS.SP (Steering Pump / Насос рулевого управления)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "ГУР утечка масла. Генератор замена",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026114"
     },
     {
       "asset": "TK042",
@@ -19705,19 +19718,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LD014",
-      "defect": "DD-00018895",
-      "raised": "2026-12-18",
-      "system": "LD014.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Не работает подогрев",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": "WO-026380"
-    },
-    {
       "asset": "EX002",
       "defect": "DD-00018933",
       "raised": "2026-12-18",
@@ -19729,6 +19729,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-025980"
+    },
+    {
+      "asset": "LD014",
+      "defect": "DD-00018895",
+      "raised": "2026-12-18",
+      "system": "LD014.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Не работает подогрев",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": "WO-026380"
     },
     {
       "asset": "CN009",
@@ -22332,19 +22345,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LV068",
-      "defect": "DD-00018869",
-      "raised": "2026-12-15",
-      "system": "LV068.CH.SU (Suspension / Подвеска)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Втулки стабилизатора износ",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "LV068",
       "defect": "DD-00018870",
       "raised": "2026-12-15",
       "system": "LV068.CH.SU (Suspension / Подвеска)",
@@ -22363,6 +22363,19 @@ window.CM_WO_DATA = {
       "system": "LV068.CH.SU (Suspension / Подвеска)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Рессорные втулки передние и задние износ",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LV068",
+      "defect": "DD-00018869",
+      "raised": "2026-12-15",
+      "system": "LV068.CH.SU (Suspension / Подвеска)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Втулки стабилизатора износ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
@@ -31626,6 +31639,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003",
+      "defect": "DD-00017960",
+      "raised": "2026-12-03",
+      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "РВД по стреле запотевание",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
       "asset": "EX001",
       "defect": "DD-00017966",
       "raised": "2026-12-03",
@@ -31684,19 +31710,6 @@ window.CM_WO_DATA = {
       "system": "EX003.HS.CV (Control Valves / Гидрораспределители)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
       "descr": "Гидрораспределитель утечка масла сбоку из под уплотнения фланца",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003",
-      "defect": "DD-00017960",
-      "raised": "2026-12-03",
-      "system": "EX003.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "РВД по стреле запотевание",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
