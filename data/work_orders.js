@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T21:37:42+00:00",
+  "generated": "2027-01-01T21:52:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7056,6 +7056,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK023",
+      "defect": "DD-00000092",
+      "raised": "2027-01-02",
+      "system": "TK023.ELS (Electrical System / Электросистема)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не запускается ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026552"
+    },
+    {
+      "asset": "LV015",
+      "defect": "DD-00000091",
+      "raised": "2027-01-02",
+      "system": "LV015 HILUX 2.5 TOYOTA",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Стук подвесного подшипника, требуется замена",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-026551"
+    },
+    {
       "asset": "HX048",
       "defect": "DD-00000087",
       "raised": "2027-01-02",
@@ -9363,7 +9389,7 @@ window.CM_WO_DATA = {
       "system": "Bucket / Ковш",
       "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
       "descr": "Сварочные работы адаптера коронки ковша",
-      "status": "In progress",
+      "status": "Completed",
       "priority": "P2 Urgent",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
@@ -24619,6 +24645,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024839"
     },
     {
+      "asset": "CD010",
+      "defect": "DD-00018602",
+      "raised": "2026-12-13",
+      "system": "CD010.CH.STR (Superstructure / Надстройка)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Очиститель (скребок) необходим ремонт или замена обоих скребков",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-025258"
+    },
+    {
       "asset": "CN009",
       "defect": "DD-00018541",
       "raised": "2026-12-13",
@@ -24747,19 +24786,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024835"
-    },
-    {
-      "asset": "CD010",
-      "defect": "DD-00018602",
-      "raised": "2026-12-13",
-      "system": "CD010.CH.STR (Superstructure / Надстройка)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Очиститель (скребок) необходим ремонт или замена обоих скребков",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-025258"
     },
     {
       "asset": "GR012",
