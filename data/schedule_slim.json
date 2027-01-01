@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T23:52:49+00:00",
+  "generated": "2027-01-01T00:07:49+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -8776,24 +8776,6 @@
       "completed": "2026-12-04"
     },
     {
-      "wo": "WO-023331",
-      "equip": "EX007",
-      "cls": "EXC",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-03",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-03",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
       "wo": "WO-023213",
       "equip": "EX021",
       "cls": "EXC",
@@ -9082,24 +9064,6 @@
       "completed": "2026-12-02"
     },
     {
-      "wo": "WO-023327",
-      "equip": "TK092",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-02",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
-      "plan": "2026-12-02",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
       "wo": "WO-021938",
       "equip": "TK111",
       "cls": "AT",
@@ -9208,96 +9172,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023384",
-      "equip": "BL006",
-      "cls": "GEN",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-01",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-01",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
-      "wo": "WO-023340",
-      "equip": "CD007",
-      "cls": "GEN",
-      "comp": "",
-      "desc": "250h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-01",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-01",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
-      "wo": "WO-023031",
-      "equip": "DZ021",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-01",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-01",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
-      "wo": "WO-023033",
-      "equip": "DZ022",
-      "cls": "DOZ",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-01",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-01",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
-      "wo": "WO-021952",
-      "equip": "TK121",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-01",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-12-01",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
       "wo": "WO-021961",
       "equip": "TK127",
       "cls": "AT",
@@ -9314,42 +9188,6 @@
       "cause": "",
       "pmStatus": "complete",
       "completed": "2026-12-02"
-    },
-    {
-      "wo": "WO-021963",
-      "equip": "TK143",
-      "cls": "AT",
-      "comp": "",
-      "desc": "General Inspection / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-01",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
-      "plan": "2026-12-01",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
-      "wo": "WO-023265",
-      "equip": "TK156",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Lubrication / Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-12-01",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-12-01",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
     },
     {
       "wo": "WO-023335",
@@ -9388,96 +9226,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023200",
-      "equip": "EX023",
-      "cls": "EXC",
-      "comp": "",
-      "desc": "Filter Cut / General Inspection",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-30",
-      "type": "2000 Hours service Planned",
-      "hours": 2000,
-      "plan": "2026-11-30",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
-      "wo": "WO-022819",
-      "equip": "FL002",
-      "cls": "GEN",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-30",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-11-30",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
-      "wo": "WO-023330",
-      "equip": "GE097",
-      "cls": "GEN",
-      "comp": "",
-      "desc": "500h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-30",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-11-30",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
-      "wo": "WO-022152",
-      "equip": "TK159",
-      "cls": "HT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-30",
-      "type": "250 Hours service Planned",
-      "hours": 250,
-      "plan": "2026-11-30",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
-      "wo": "WO-023325",
-      "equip": "WE011",
-      "cls": "GEN",
-      "comp": "",
-      "desc": "1000h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-30",
-      "type": "1000 Hours service Planned",
-      "hours": 1000,
-      "plan": "2026-11-30",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
       "wo": "WO-025286",
       "equip": "EX007",
       "cls": "",
@@ -9494,42 +9242,6 @@
       "cause": "Износ уплотнения",
       "pmStatus": "open",
       "completed": ""
-    },
-    {
-      "wo": "WO-022121",
-      "equip": "LD007",
-      "cls": "LDR",
-      "comp": "",
-      "desc": "8000h service",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-28",
-      "type": "8000 Hours service Planned",
-      "hours": 8000,
-      "plan": "2026-11-28",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
-      "wo": "WO-021937",
-      "equip": "TK110",
-      "cls": "AT",
-      "comp": "",
-      "desc": "Magnetic Plug",
-      "priority": "P3 Planned (PM)",
-      "raised": "2026-11-28",
-      "type": "500 Hours service Planned",
-      "hours": 500,
-      "plan": "2026-11-28",
-      "status": "Completed",
-      "request": "",
-      "defType": "",
-      "cause": "",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
     },
     {
       "wo": "WO-023633",
@@ -9730,42 +9442,6 @@
       "completed": ""
     },
     {
-      "wo": "WO-023139",
-      "equip": "TK121",
-      "cls": "",
-      "comp": "TK121.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "desc": "Трещина и отсутствие куска защитного стекла бокового дополнительного фонаря",
-      "priority": "P4 Planned (Repair)",
-      "raised": "2026-11-16",
-      "type": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "hours": null,
-      "plan": "2026-12-01",
-      "status": "Completed",
-      "request": "DD-00016985",
-      "defType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "cause": "Поврежден шланга/линии",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
-      "wo": "WO-022712",
-      "equip": "TK121",
-      "cls": "",
-      "comp": "TK121.BS (Braking System / Тормозная система)",
-      "desc": "Течь РВД охлаждения тормозов.",
-      "priority": "P4 Planned (Repair)",
-      "raised": "2026-11-16",
-      "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "hours": null,
-      "plan": "2026-12-01",
-      "status": "Completed",
-      "request": "DD-00016984",
-      "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "cause": "Поврежден шланга/линии",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
-    },
-    {
       "wo": "WO-022641",
       "equip": "EX021",
       "cls": "",
@@ -9800,24 +9476,6 @@
       "cause": "Задиры/царапины",
       "pmStatus": "complete",
       "completed": "2026-12-05"
-    },
-    {
-      "wo": "WO-022734",
-      "equip": "TK159",
-      "cls": "",
-      "comp": "TK159.CH (Structure & Chassis / Рама и конструкция)",
-      "desc": "Ослабление креплении КПП",
-      "priority": "P4 Planned (Repair)",
-      "raised": "2026-11-13",
-      "type": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "hours": null,
-      "plan": "2026-12-01",
-      "status": "Completed",
-      "request": "DD-00016820",
-      "defType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "cause": "Крепеж ослаблен",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
     },
     {
       "wo": "WO-022735",
@@ -10070,24 +9728,6 @@
       "cause": "Фитинг/штуцер ослаб",
       "pmStatus": "complete",
       "completed": "2026-12-15"
-    },
-    {
-      "wo": "WO-022703",
-      "equip": "TK110",
-      "cls": "",
-      "comp": "TK110.ELS.ALT (Alternator / Генератор)",
-      "desc": "Износ и поперечные трещины на ремне генератора.",
-      "priority": "P4 Planned (Repair)",
-      "raised": "2026-10-30",
-      "type": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "hours": null,
-      "plan": "2026-12-01",
-      "status": "Completed",
-      "request": "DD-00015979",
-      "defType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "cause": "Усталостная трещина",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
     },
     {
       "wo": "WO-022223",
@@ -10448,24 +10088,6 @@
       "cause": "Поврежден прокладки",
       "pmStatus": "open",
       "completed": ""
-    },
-    {
-      "wo": "WO-022725",
-      "equip": "TK143",
-      "cls": "",
-      "comp": "TK143.DRS.ENG (Engine / Двигатель)",
-      "desc": "Разгерметизация выпускного тракта на стыке турбокомпрессора и выхлопной трубы.",
-      "priority": "P4 Planned (Repair)",
-      "raised": "2026-10-03",
-      "type": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "hours": null,
-      "plan": "2026-12-01",
-      "status": "Completed",
-      "request": "DD-00013970",
-      "defType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "cause": "Поврежден прокладки",
-      "pmStatus": "complete",
-      "completed": "2026-12-01"
     },
     {
       "wo": "WO-020782",
@@ -30722,270 +30344,6 @@
       "x": "сгорели обмотки силового генератора"
     },
     {
-      "d": "DD-00016112",
-      "u": "LV038",
-      "s": "LV038.DRS.ENG (Engine / Двигатель)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Ошибка :Требуется замена топливного фильтра"
-    },
-    {
-      "d": "DD-00016074",
-      "u": "TK153",
-      "s": "TK153.DRS.ENG (Engine / Двигатель)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Износ подшипника"
-    },
-    {
-      "d": "DD-00016075",
-      "u": "DR008",
-      "s": "DR008.HS (Hydraulic System / Гидравлическая система)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Излом штуцера Г/Ц"
-    },
-    {
-      "d": "DD-00016076",
-      "u": "GR003",
-      "s": "GR003.DRS.ENG (Engine / Двигатель)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Низкий уровень масла"
-    },
-    {
-      "d": "DD-00016077",
-      "u": "EX022",
-      "s": "EX022.CH.BUC (Bucket / Ковш)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Отсутствует ЦСС нв ковш"
-    },
-    {
-      "d": "DD-00016083",
-      "u": "TK107",
-      "s": "TK107.DRS.TRA (Transmission / Трансмиссия)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Утечка масла с фильтра КПП"
-    },
-    {
-      "d": "DD-00016093",
-      "u": "DZ004",
-      "s": "DZ004.CH.BL (Blade / Отвал)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Ослабление болтов крепления отвала"
-    },
-    {
-      "d": "DD-00016095",
-      "u": "TK115",
-      "s": "TK115.DRS.FUE (Fuel System / Топливная система)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Неисправность топливной системы"
-    },
-    {
-      "d": "DD-00016096",
-      "u": "TK153",
-      "s": "TK153.BS (Braking System / Тормозная система)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Течь масла трансмиссии"
-    },
-    {
-      "d": "DD-00016097",
-      "u": "EX024",
-      "s": "EX024.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Утечка гидравлического РВД"
-    },
-    {
-      "d": "DD-00016092",
-      "u": "TK107",
-      "s": "TK107.DRS.TRA (Transmission / Трансмиссия)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Утечка масла трансмиссии в районе бачка тормозного"
-    },
-    {
-      "d": "DD-00016104",
-      "u": "DZ005",
-      "s": "DZ005.OC.HE (Heating / Отопление)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Утечка антифриза с помпы ПЖД"
-    },
-    {
-      "d": "DD-00016086",
-      "u": "GR009",
-      "s": "GR009.OC.HE (Heating / Отопление)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Не работает автономный отопитель"
-    },
-    {
-      "d": "DD-00016129",
-      "u": "SN002",
-      "s": "SN002.DRS.ENG (Engine / Двигатель)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "доливка масла ДВС"
-    },
-    {
-      "d": "DD-00016082",
-      "u": "CD001",
-      "s": "CD001.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Долив масла в гидробак, травит воздух"
-    },
-    {
-      "d": "DD-00016072",
-      "u": "HX054",
-      "s": "HX054.OC.CO (Console / Консоль)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Замена комплекта воздуховодов"
-    },
-    {
-      "d": "DD-00016080",
-      "u": "TK034",
-      "s": "TK034.CH.BY (Dump Body / Самосвальный кузов)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Отказ в работе механизма подъема кузова"
-    },
-    {
-      "d": "DD-00016120",
-      "u": "EX015",
-      "s": "EX015.ELS.HD (Head Lamps & Tail Lights / Передние фары и задние фонари)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Замена фар"
-    },
-    {
-      "d": "DD-00016149",
-      "u": "TK168",
-      "s": "TK168.CH (Structure & Chassis / Рама и конструкция)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Трещины на крепление цистерны."
-    },
-    {
-      "d": "DD-00016116",
-      "u": "EX006",
-      "s": "EX006.CH.BUC (Bucket / Ковш)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Отсутствует коронка ковша"
-    },
-    {
-      "d": "DD-00016087",
-      "u": "HX048",
-      "s": "HX048.DRS (Drive System / Система передачи)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Подготовка к зимнему периоду работы"
-    },
-    {
-      "d": "DD-00016105",
-      "u": "TK036",
-      "s": "TK036.HS.TIP.VAL Control Valve (Tipping) / Гидрораспределитель подъема кузова",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Плохо подымается кузов (замена клапана электромагнитного)"
-    },
-    {
-      "d": "DD-00016098",
-      "u": "CN002",
-      "s": "CN002.ELS.AS (Alarm System / Система сигнализации)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Не работает кнопка аварийной остановки"
-    },
-    {
-      "d": "DD-00016131",
-      "u": "TK039",
-      "s": "TK039.AU.CS (Control System / Система управления)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Периодически срабатывает ошибка по ДВС"
-    },
-    {
-      "d": "DD-00016109",
-      "u": "EX019",
-      "s": "EX019.DRS.ENG (Engine / Двигатель)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Потетя мощности"
-    },
-    {
-      "d": "DD-00016128",
-      "u": "GE025",
-      "s": "GENERATOR, CATERPILLAR C18, GE025 ENGINE OldNumber (GN025)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Долив до уровня техжидкостей"
-    },
-    {
-      "d": "DD-00016122",
-      "u": "LV101",
-      "s": "EMERGENCY EQUIPMENT, AMBULANCE TREKOL 287591, LV101 TRANSMISSION OldNumber (ET001)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Люфт крестовин караданного вала, посторонний шум РКПП"
-    },
-    {
-      "d": "DD-00016130",
-      "u": "EX002",
-      "s": "EX002.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Замена уплотнительного кольца гидробака"
-    },
-    {
-      "d": "DD-00016099",
-      "u": "EX007",
-      "s": "EX007.CH.BUC (Bucket / Ковш)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "протерло нижнею часть ковша"
-    },
-    {
-      "d": "DD-00016121",
-      "u": "HX048",
-      "s": "HX048.CH.STR (Superstructure / Надстройка)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Замена масла ДВС, комплекита воздуховодов"
-    },
-    {
-      "d": "DD-00016126",
-      "u": "HX042",
-      "s": "HX042.DRS.EM (Electric Motor / Электродвигатель)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Подготовка к эксплуатации, замена масла ДВС, масляного фильтра, проверка работос"
-    },
-    {
-      "d": "DD-00016091",
-      "u": "TK157",
-      "s": "TK157.DRS.AXL.FAX Front Axle Group / Передний мост",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Течь масла с правого супорта"
-    },
-    {
-      "d": "DD-00016127",
-      "u": "TK092",
-      "s": "TK092.SS.SG (Steering Gearbox / Рулевой механизм)",
-      "p": "P2",
-      "r": "2026-11-01",
-      "x": "Течь масла ГУР, течь масла ДВС, ремонт сиденья оператора, замка капота"
-    },
-    {
       "d": "DD-00000018",
       "u": "DZ018",
       "s": "DZ018 SD90-C5 SHANTUI",
@@ -40888,166 +40246,6 @@
       "p": "P4",
       "r": "2026-11-02",
       "x": "Утечка топлива (район ТНВД)"
-    },
-    {
-      "d": "DD-00016100",
-      "u": "DZ010",
-      "s": "DZ010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Замена РВД"
-    },
-    {
-      "d": "DD-00016101",
-      "u": "DZ011",
-      "s": "DZ011.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Замена РВД"
-    },
-    {
-      "d": "DD-00016103",
-      "u": "DZ012",
-      "s": "DZ012.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Замена РВД"
-    },
-    {
-      "d": "DD-00016106",
-      "u": "DZ013",
-      "s": "DZ013.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Замена РВД"
-    },
-    {
-      "d": "DD-00016108",
-      "u": "DZ014",
-      "s": "DZ014.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Замена РВД"
-    },
-    {
-      "d": "DD-00016110",
-      "u": "DZ016",
-      "s": "DZ016.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Замена РВД"
-    },
-    {
-      "d": "DD-00016111",
-      "u": "DZ017",
-      "s": "DZ017.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Замена РВД"
-    },
-    {
-      "d": "DD-00016113",
-      "u": "DZ018",
-      "s": "DZ018.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Замена РВД"
-    },
-    {
-      "d": "DD-00016114",
-      "u": "DZ019",
-      "s": "DZ019.HS.DL (Hydraulic Lines / Гидролинии)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Замена РВД"
-    },
-    {
-      "d": "DD-00016094",
-      "u": "LV120",
-      "s": "LV120.ELS.AS (Alarm System / Система сигнализации)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Доукомплектовка а/м знаком аварийной остановки"
-    },
-    {
-      "d": "DD-00016085",
-      "u": "TK002",
-      "s": "TK002.DRS.ENG (Engine / Двигатель)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Течь масла с клапанной крышки. Замена компрессора"
-    },
-    {
-      "d": "DD-00016118",
-      "u": "EX002",
-      "s": "EX002.CH.BUC (Bucket / Ковш)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "замена коронок"
-    },
-    {
-      "d": "DD-00016102",
-      "u": "DZ001",
-      "s": "DZ001.CH.TRK (Tracks / Гусеницы)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Требуется шиповка гусенечной ленты"
-    },
-    {
-      "d": "DD-00016125",
-      "u": "LD001",
-      "s": "LD001.CH (Structure & Chassis / Рама и конструкция)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Разбиты пальцы на центральной втулке"
-    },
-    {
-      "d": "DD-00016124",
-      "u": "LD001",
-      "s": "LD001.CH.SU (Suspension / Подвеска)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Требуется закачка азота"
-    },
-    {
-      "d": "DD-00016119",
-      "u": "EX023",
-      "s": "EX023.CH.BUC (Bucket / Ковш)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Износ ковша"
-    },
-    {
-      "d": "DD-00016132",
-      "u": "TK107",
-      "s": "TK107.DRS.FD (Final Drives / Конечные передачи)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Утечка с конечной передачи (передняя с права)"
-    },
-    {
-      "d": "DD-00016090",
-      "u": "TK158",
-      "s": "TK158.DRS.TRA (Transmission / Трансмиссия)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Ошибка КПП, поиск неисправности"
-    },
-    {
-      "d": "DD-00016117",
-      "u": "LV077",
-      "s": "LV077.CH.SU (Suspension / Подвеска)",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "замена втулок стабилизатора, cтоек стабилизатора в сборе лев\\прав"
-    },
-    {
-      "d": "DD-00016123",
-      "u": "LD001",
-      "s": "Boom / Стрела",
-      "p": "P4",
-      "r": "2026-11-01",
-      "x": "Не работает датчик подъема стрелы"
     }
   ],
   "ncrList": []
