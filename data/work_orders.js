@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T16:12:41+00:00",
+  "generated": "2027-01-01T16:27:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 697,
+  "duplicateRowsCollapsed": 698,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -7004,6 +7004,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026541"
     },
     {
+      "asset": "DZ022",
+      "defect": "DD-00000083",
+      "raised": "2027-01-02",
+      "system": "DZ022.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.20 Slow response / sluggish operation / Медленная реакция / вялая работа",
+      "descr": "Ошибка АКПП",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026544"
+    },
+    {
       "asset": "BS003",
       "defect": "DD-00000081",
       "raised": "2027-01-02",
@@ -7470,6 +7483,19 @@ window.CM_WO_DATA = {
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
       "wo": "WO-026543"
+    },
+    {
+      "asset": "GR008",
+      "defect": "DD-00000001",
+      "raised": "2027-01-01",
+      "system": "GR008.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Замена отопителя кабины",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026450"
     },
     {
       "asset": "DZ018",
@@ -7951,19 +7977,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-026474"
-    },
-    {
-      "asset": "GR008",
-      "defect": "DD-00000001",
-      "raised": "2027-01-01",
-      "system": "GR008.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Замена отопителя кабины",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026450"
     },
     {
       "asset": "DZ002",
@@ -8486,6 +8499,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026524"
     },
     {
+      "asset": "TK038",
+      "defect": "DD-00019834",
+      "raised": "2026-12-31",
+      "system": "TK038.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Демультипликатор КПП неисправен, посторонний шум, не включаются скорости. КОМ посторонний шум",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026468"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019775",
       "raised": "2026-12-31",
@@ -8744,19 +8770,6 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": null
-    },
-    {
-      "asset": "TK038",
-      "defect": "DD-00019834",
-      "raised": "2026-12-31",
-      "system": "TK038.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
-      "descr": "Демультипликатор КПП неисправен, посторонний шум, не включаются скорости. КОМ посторонний шум",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026468"
     },
     {
       "asset": "TK019",
@@ -32133,19 +32146,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "DZ019",
-      "defect": "DD-00017952",
-      "raised": "2026-12-03",
-      "system": "DZ019.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка по входному валу КПП",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
       "asset": "EX003.CH",
       "defect": "EB-00000111",
       "raised": "2026-12-03",
@@ -32156,6 +32156,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
+      "asset": "DZ019",
+      "defect": "DD-00017952",
+      "raised": "2026-12-03",
+      "system": "DZ019.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка по входному валу КПП",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
       "wo": null
     },
     {
