@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T08:11:52+00:00",
+  "generated": "2027-01-01T08:27:53+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -9305,6 +9305,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026318"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00019716",
+      "raised": "2026-12-30",
+      "system": "CR003.CH.CRS (Crusher Unit / Дробильный узел)",
+      "defectType": "7.06 Jaw crusher die / toggle breakage / Поломка щеки / распорной плиты щековой дробилки",
+      "descr": "Изготовление/замена распорной плиты",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026285"
+    },
+    {
       "asset": "DZ020",
       "defect": "DD-00019707",
       "raised": "2026-12-30",
@@ -9602,19 +9615,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026287"
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00019716",
-      "raised": "2026-12-30",
-      "system": "CR003.CH.CRS (Crusher Unit / Дробильный узел)",
-      "defectType": "7.06 Jaw crusher die / toggle breakage / Поломка щеки / распорной плиты щековой дробилки",
-      "descr": "Изготовление/замена распорной плиты",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-026285"
     },
     {
       "asset": "EX010",
@@ -18484,19 +18484,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "GR012",
-      "defect": "DD-00019053",
-      "raised": "2026-12-20",
-      "system": "GR012.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Левая средняя бортовая - утечка",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025530"
-    },
-    {
-      "asset": "GR012",
       "defect": "DD-00019051",
       "raised": "2026-12-20",
       "system": "GR012.DRS.AXL (Axles / Мосты)",
@@ -18533,6 +18520,19 @@ window.CM_WO_DATA = {
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
       "wo": "WO-025529"
+    },
+    {
+      "asset": "GR012",
+      "defect": "DD-00019053",
+      "raised": "2026-12-20",
+      "system": "GR012.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Левая средняя бортовая - утечка",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025530"
     },
     {
       "asset": "TK156",
