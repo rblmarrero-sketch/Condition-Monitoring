@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T22:12:42+00:00",
+  "generated": "2027-01-01T22:27:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7041,6 +7041,19 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": "WO-026546"
+    },
+    {
+      "asset": "TK018",
+      "defect": "DD-00000093",
+      "raised": "2027-01-02",
+      "system": "TK018.OC.HE (Heating / Отопление)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Не исправен автономный отопитель кабины",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": null
     },
     {
       "asset": "GR009",
@@ -23761,6 +23774,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025593"
     },
     {
+      "asset": "LD002",
+      "defect": "DD-00018609",
+      "raised": "2026-12-14",
+      "system": "LD002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Мокрит РВД ГЦ ковша",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-025672"
+    },
+    {
       "asset": "DR007",
       "defect": "DD-00018626",
       "raised": "2026-12-14",
@@ -23863,19 +23889,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025972"
-    },
-    {
-      "asset": "LD002",
-      "defect": "DD-00018609",
-      "raised": "2026-12-14",
-      "system": "LD002.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Мокрит РВД ГЦ ковша",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-025672"
     },
     {
       "asset": "LV030",
@@ -52777,6 +52790,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024441"
     },
     {
+      "asset": "CD010",
+      "defect": "DD-00016295",
+      "raised": "2026-11-04",
+      "system": "CD010.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "утепление моторного отсека (Радиатора и капота),",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025259"
+    },
+    {
       "asset": "SR001",
       "defect": "DD-00016298",
       "raised": "2026-11-04",
@@ -52840,19 +52866,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "CD010",
-      "defect": "DD-00016295",
-      "raised": "2026-11-04",
-      "system": "CD010.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "утепление моторного отсека (Радиатора и капота),",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025259"
     },
     {
       "asset": "TK114",
@@ -57744,11 +57757,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00014008",
+      "defect": "DD-00014009",
       "raised": "2026-10-04",
-      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
+      "system": "EX009.DRS.PD (Pump Drive / Привод насоса)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Самопоизвольное опускание стрелы",
+      "descr": "Самопроизвольное увеличение уровня масла в РПН",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
@@ -57757,11 +57770,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00014009",
+      "defect": "DD-00014008",
       "raised": "2026-10-04",
-      "system": "EX009.DRS.PD (Pump Drive / Привод насоса)",
+      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Самопроизвольное увеличение уровня масла в РПН",
+      "descr": "Самопоизвольное опускание стрелы",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
@@ -142766,15 +142779,15 @@ window.CM_WO_DATA = {
       "cmLabel": "4000h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2027-01-01",
       "planStartDt": "2027-01-01T00:00:00",
       "planEnd": "2027-01-01",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-31",
+      "actualStartDt": "2026-12-31T21:30:00",
+      "actualEnd": "2027-01-01"
     },
     {
       "equip": "LD003",
