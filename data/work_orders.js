@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T23:37:56+00:00",
+  "generated": "2027-01-01T23:52:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 700,
+  "duplicateRowsCollapsed": 701,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -7836,6 +7836,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026517"
     },
     {
+      "asset": "EX008",
+      "defect": "DD-00000054",
+      "raised": "2027-01-01",
+      "system": "EX008.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ремонт головного освещения",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026520"
+    },
+    {
       "asset": "TK023",
       "defect": "DD-00000057",
       "raised": "2027-01-01",
@@ -8081,19 +8094,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026518"
-    },
-    {
-      "asset": "EX008",
-      "defect": "DD-00000054",
-      "raised": "2027-01-01",
-      "system": "EX008.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Ремонт головного освещения",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026520"
     },
     {
       "asset": "LV058",
@@ -8770,6 +8770,19 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-026414"
+    },
+    {
+      "asset": "PU009",
+      "defect": "DD-00019763",
+      "raised": "2026-12-31",
+      "system": "PU009.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026376"
     },
     {
       "asset": "TK153",
@@ -61903,19 +61916,6 @@ window.CM_WO_DATA = {
       "wo": "WO-013469"
     },
     {
-      "asset": "CN015",
-      "defect": "DD-00009538",
-      "raised": "2026-07-24",
-      "system": "CN015.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Master  Clutch cylinder / Slave cylinder",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Temir Marochko",
-      "regBy": "Марочко Темир",
-      "wo": "WO-013456"
-    },
-    {
       "asset": "CN017",
       "defect": "DD-00009546",
       "raised": "2026-07-24",
@@ -95270,6 +95270,44 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-30"
     },
     {
+      "equip": "DZ002",
+      "cls": "DOZ",
+      "woNumber": "WO-026561",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-11",
+      "planStartDt": "2027-01-11T00:00:00",
+      "planEnd": "2027-01-11",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ002",
+      "cls": "DOZ",
+      "woNumber": "WO-026560",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-23",
+      "planStartDt": "2027-01-23T00:00:00",
+      "planEnd": "2027-01-23",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ003",
       "cls": "DOZ",
       "woNumber": null,
@@ -96451,6 +96489,29 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ003",
+      "cls": "DOZ",
+      "woNumber": "WO-026563",
+      "maintType": "2000 Hours service Planned",
+      "hours": 2000,
+      "cmLabel": "Filter Cut / General Inspection / Undercarriage",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "UC"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-21",
+      "planStartDt": "2027-01-21T00:00:00",
+      "planEnd": "2027-01-21",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ004",
       "cls": "DOZ",
       "woNumber": null,
@@ -97598,6 +97659,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ004",
+      "cls": "DOZ",
+      "woNumber": "WO-026564",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-17",
+      "planStartDt": "2027-01-17T00:00:00",
+      "planEnd": "2027-01-17",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ005",
       "cls": "DOZ",
       "woNumber": null,
@@ -98721,6 +98801,48 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-04",
       "planStartDt": "2027-01-04T00:00:00",
       "planEnd": "2027-01-04",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ005",
+      "cls": "DOZ",
+      "woNumber": "WO-026566",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-13",
+      "planStartDt": "2027-01-13T00:00:00",
+      "planEnd": "2027-01-13",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ005",
+      "cls": "DOZ",
+      "woNumber": "WO-026567",
+      "maintType": "4000 Hours service Planned",
+      "hours": 4000,
+      "cmLabel": "Filter Cut / General Inspection / Undercarriage",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "UC"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-22",
+      "planStartDt": "2027-01-22T00:00:00",
+      "planEnd": "2027-01-23",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

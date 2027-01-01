@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T23:37:56+00:00",
+  "generated": "2027-01-01T23:52:48+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -99,6 +99,32 @@
           "UC"
         ],
         "plan": "2027-01-04",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "DZ003": [
+      {
+        "wo": "WO-026563",
+        "hours": 2000,
+        "types": [
+          "FC",
+          "INSP",
+          "UC"
+        ],
+        "plan": "2027-01-21",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "DZ005": [
+      {
+        "wo": "WO-026567",
+        "hours": 4000,
+        "types": [
+          "FC",
+          "INSP",
+          "UC"
+        ],
+        "plan": "2027-01-22",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1129,6 +1155,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026560",
+      "equip": "DZ002",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-23",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2027-01-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-026475",
       "equip": "TK154",
       "cls": "HT",
@@ -1139,6 +1183,42 @@
       "type": "500 Hours service Planned",
       "hours": 500,
       "plan": "2027-01-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026567",
+      "equip": "DZ005",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-22",
+      "type": "4000 Hours service Planned",
+      "hours": 4000,
+      "plan": "2027-01-22",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026563",
+      "equip": "DZ003",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-21",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
+      "plan": "2027-01-21",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -1228,6 +1308,24 @@
       "raised": "2027-01-17",
       "type": "250 Hours service Planned",
       "hours": 250,
+      "plan": "2027-01-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026564",
+      "equip": "DZ004",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-17",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2027-01-17",
       "status": "Elimination scheduled",
       "request": "",
@@ -1345,6 +1443,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026566",
+      "equip": "DZ005",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-13",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-13",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-025872",
       "equip": "EX021",
       "cls": "EXC",
@@ -1409,6 +1525,24 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2027-01-12",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026561",
+      "equip": "DZ002",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-11",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-11",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -11495,6 +11629,14 @@
       "x": "Ремонт головного освещения"
     },
     {
+      "d": "DD-00000054",
+      "u": "EX008",
+      "s": "EX008.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "p": "P2",
+      "r": "2027-01-01",
+      "x": "Ремонт головного освещения"
+    },
+    {
       "d": "DD-00000057",
       "u": "TK023",
       "s": "TK023.OC (Operator Cab / Кабина оператора)",
@@ -11533,14 +11675,6 @@
       "p": "P2",
       "r": "2027-01-01",
       "x": "Монтаж магистрали системы впуска"
-    },
-    {
-      "d": "DD-00000054",
-      "u": "EX008",
-      "s": "EX008.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "p": "P2",
-      "r": "2027-01-01",
-      "x": "Ремонт головного освещения"
     },
     {
       "d": "DD-00000055",
@@ -11941,6 +12075,14 @@
       "p": "P2",
       "r": "2026-12-31",
       "x": "не работает генератор"
+    },
+    {
+      "d": "DD-00019763",
+      "u": "PU009",
+      "s": "PU009.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-31",
+      "x": "Замена ДВС"
     },
     {
       "d": "DD-00019826",
