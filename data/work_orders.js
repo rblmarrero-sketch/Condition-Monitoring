@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T23:02:56+00:00",
+  "generated": "2027-01-01T23:22:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7056,6 +7056,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026554"
     },
     {
+      "asset": "EX009",
+      "defect": "DD-00000097",
+      "raised": "2027-01-02",
+      "system": "EX009.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Смазка рабочего оборудования",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026557"
+    },
+    {
+      "asset": "DZ022",
+      "defect": "DD-00000100",
+      "raised": "2027-01-02",
+      "system": "DZ022.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Низкий уровень О/Ж",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026558"
+    },
+    {
       "asset": "GE020",
       "defect": "DD-00000095",
       "raised": "2027-01-02",
@@ -7066,19 +7092,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Dobrikov",
       "regBy": "Добриков Алексей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "TK018",
-      "defect": "DD-00000093",
-      "raised": "2027-01-02",
-      "system": "TK018.OC.HE (Heating / Отопление)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Не исправен автономный отопитель кабины",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
       "wo": null
     },
     {
@@ -7095,17 +7108,43 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX009",
-      "defect": "DD-00000097",
+      "asset": "LV001",
+      "defect": "DD-00000101",
       "raised": "2027-01-02",
-      "system": "EX009.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Смазка рабочего оборудования",
+      "system": "LV001.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Замена РКПП, заклинивание вала переключения 4 wd",
       "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Dobrikov",
+      "regBy": "Добриков Алексей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "LV066",
+      "defect": "DD-00000099",
+      "raised": "2027-01-02",
+      "system": "LV066.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена нижней шаровой опоры, рулевых наконечников, рулевой тяги, амортизаторов задних, сайленблоков и втулок рессор",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Dobrikov",
+      "regBy": "Добриков Алексей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK018",
+      "defect": "DD-00000093",
+      "raised": "2027-01-02",
+      "system": "TK018.OC.HE (Heating / Отопление)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Не исправен автономный отопитель кабины",
+      "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
-      "wo": null
+      "wo": "WO-026553"
     },
     {
       "asset": "TK023",
@@ -7771,6 +7810,45 @@ window.CM_WO_DATA = {
       "wo": "WO-026515"
     },
     {
+      "asset": "TK123",
+      "defect": "DD-00000024",
+      "raised": "2027-01-01",
+      "system": "TK123.CH.BY (Dump Body / Самосвальный кузов)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Обломился болт крепления стопорного пальца шарнира подъёма кузов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026485"
+    },
+    {
+      "asset": "EX020",
+      "defect": "DD-00000053",
+      "raised": "2027-01-01",
+      "system": "EX020.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.02 Open circuit / Разрыв цепи",
+      "descr": "Ремонт головного освещения",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026517"
+    },
+    {
+      "asset": "TK023",
+      "defect": "DD-00000057",
+      "raised": "2027-01-01",
+      "system": "TK023.OC (Operator Cab / Кабина оператора)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт кабины, замена болтов траверсы",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026522"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00000018",
       "raised": "2027-01-01",
@@ -7794,19 +7872,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "TK123",
-      "defect": "DD-00000024",
-      "raised": "2027-01-01",
-      "system": "TK123.CH.BY (Dump Body / Самосвальный кузов)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Обломился болт крепления стопорного пальца шарнира подъёма кузов",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -8005,19 +8070,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026516"
     },
     {
-      "asset": "TK023",
-      "defect": "DD-00000057",
-      "raised": "2027-01-01",
-      "system": "TK023.OC (Operator Cab / Кабина оператора)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт кабины, замена болтов траверсы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026522"
-    },
-    {
       "asset": "CR007",
       "defect": "DD-00000052",
       "raised": "2027-01-01",
@@ -8068,19 +8120,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Dobrikov",
       "regBy": "Добриков Алексей Владимирович",
       "wo": "WO-026504"
-    },
-    {
-      "asset": "EX020",
-      "defect": "DD-00000053",
-      "raised": "2027-01-01",
-      "system": "EX020.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.02 Open circuit / Разрыв цепи",
-      "descr": "Ремонт головного освещения",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026517"
     },
     {
       "asset": "LD002",
@@ -8720,6 +8759,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026435"
     },
     {
+      "asset": "BS009",
+      "defect": "DD-00019792",
+      "raised": "2026-12-31",
+      "system": "BS009.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
+      "descr": "не работает генератор",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026414"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019775",
       "raised": "2026-12-31",
@@ -9134,19 +9186,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-026420"
-    },
-    {
-      "asset": "BS009",
-      "defect": "DD-00019792",
-      "raised": "2026-12-31",
-      "system": "BS009.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
-      "descr": "не работает генератор",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-026414"
     },
     {
       "asset": "LV092",
@@ -11957,6 +11996,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026156"
     },
     {
+      "asset": "CD010",
+      "defect": "DD-00019550",
+      "raised": "2026-12-27",
+      "system": "CD010.ELS (Electrical System / Электросистема)",
+      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
+      "descr": "нет зарядки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026127"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -12137,19 +12189,6 @@ window.CM_WO_DATA = {
       "by": "Sychev Anton",
       "regBy": "Сычев Антон Александрович",
       "wo": "WO-026168"
-    },
-    {
-      "asset": "CD010",
-      "defect": "DD-00019550",
-      "raised": "2026-12-27",
-      "system": "CD010.ELS (Electrical System / Электросистема)",
-      "defectType": "1.25 Reduced capacity / output / Снижение производительности / выхода",
-      "descr": "нет зарядки",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-026127"
     },
     {
       "asset": "HX038",
@@ -22318,6 +22357,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025115"
     },
     {
+      "asset": "BS020",
+      "defect": "DD-00018772",
+      "raised": "2026-12-16",
+      "system": "BS020.DRS (Drive System / Система передачи)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется устранение замечаний",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Taran",
+      "regBy": "Таран Андрей Андреевич",
+      "wo": "WO-025137"
+    },
+    {
       "asset": "FL003",
       "defect": "DD-00018759",
       "raised": "2026-12-16",
@@ -22368,19 +22420,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
-    },
-    {
-      "asset": "BS020",
-      "defect": "DD-00018772",
-      "raised": "2026-12-16",
-      "system": "BS020.DRS (Drive System / Система передачи)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется устранение замечаний",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Taran",
-      "regBy": "Таран Андрей Андреевич",
-      "wo": "WO-025137"
     },
     {
       "asset": "BS016",
@@ -23852,6 +23891,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025672"
     },
     {
+      "asset": "LV030",
+      "defect": "DD-00018623",
+      "raised": "2026-12-14",
+      "system": "LV030.ELS.ALT (Alternator / Генератор)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "не запускается ДВС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-024899"
+    },
+    {
       "asset": "DR007",
       "defect": "DD-00018626",
       "raised": "2026-12-14",
@@ -23954,19 +24006,6 @@ window.CM_WO_DATA = {
       "by": "Viktor Nizhebovskiy",
       "regBy": "Нижебовский Виктор Петрович",
       "wo": "WO-025972"
-    },
-    {
-      "asset": "LV030",
-      "defect": "DD-00018623",
-      "raised": "2026-12-14",
-      "system": "LV030.ELS.ALT (Alternator / Генератор)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "не запускается ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-024899"
     },
     {
       "asset": "EX010",
@@ -24736,6 +24775,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025258"
     },
     {
+      "asset": "GR012",
+      "defect": "DD-00018576",
+      "raised": "2026-12-13",
+      "system": "GR012.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Требуется замена ножей отвала",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-024902"
+    },
+    {
       "asset": "CN009",
       "defect": "DD-00018541",
       "raised": "2026-12-13",
@@ -24864,19 +24916,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024835"
-    },
-    {
-      "asset": "GR012",
-      "defect": "DD-00018576",
-      "raised": "2026-12-13",
-      "system": "GR012.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Требуется замена ножей отвала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Valentin Trapilo",
-      "regBy": "Трапило Валентин Святославович",
-      "wo": "WO-024902"
     },
     {
       "asset": "LV014",
@@ -30365,19 +30404,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX010",
-      "defect": "DD-00018104",
-      "raised": "2026-12-06",
-      "system": "EX010.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Неисправность смазчика",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-025542"
-    },
-    {
       "asset": "GR004",
       "defect": "DD-00018118",
       "raised": "2026-12-06",
@@ -30389,6 +30415,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024326"
+    },
+    {
+      "asset": "EX010",
+      "defect": "DD-00018104",
+      "raised": "2026-12-06",
+      "system": "EX010.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Неисправность смазчика",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-025542"
     },
     {
       "asset": "DR007",
@@ -32406,19 +32445,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
-      "wo": null
-    },
-    {
       "asset": "FL001",
       "defect": "DD-00017968",
       "raised": "2026-12-03",
@@ -32442,6 +32468,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -40765,6 +40804,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024444"
     },
     {
+      "asset": "TK006",
+      "defect": "DD-00017251",
+      "raised": "2026-11-21",
+      "system": "TK006.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Передняя левая тупица периодический хруст",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-023433"
+    },
+    {
       "asset": "TK167",
       "defect": "DD-00017278",
       "raised": "2026-11-21",
@@ -40919,19 +40971,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025254"
-    },
-    {
-      "asset": "TK006",
-      "defect": "DD-00017251",
-      "raised": "2026-11-21",
-      "system": "TK006.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Передняя левая тупица периодический хруст",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-023433"
     },
     {
       "asset": "GR004",
@@ -47694,6 +47733,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023639"
     },
     {
+      "asset": "TK006",
+      "defect": "DD-00016696",
+      "raised": "2026-11-11",
+      "system": "TK006.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Замена сцепления (буксует)",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-022399"
+    },
+    {
       "asset": "EX022",
       "defect": "DD-00016692",
       "raised": "2026-11-11",
@@ -47835,19 +47887,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": "WO-025272"
-    },
-    {
-      "asset": "TK006",
-      "defect": "DD-00016696",
-      "raised": "2026-11-11",
-      "system": "TK006.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
-      "descr": "Замена сцепления (буксует)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-022399"
     },
     {
       "asset": "TK111",
@@ -105105,15 +105144,15 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-31",
       "planStartDt": "2026-12-31T00:00:00",
       "planEnd": "2026-12-31",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-31",
+      "actualStartDt": "2026-12-31T09:30:00",
+      "actualEnd": "2026-12-31"
     },
     {
       "equip": "DZ016",
@@ -141102,15 +141141,15 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
-      "cmmsStatus": "Elimination scheduled",
-      "open": true,
+      "woStatus": "CNF",
+      "cmmsStatus": "Completed",
+      "open": false,
       "planStart": "2026-12-31",
       "planStartDt": "2026-12-31T00:00:00",
       "planEnd": "2026-12-31",
-      "actualStart": null,
-      "actualStartDt": null,
-      "actualEnd": null
+      "actualStart": "2026-12-31",
+      "actualStartDt": "2026-12-31T07:00:00",
+      "actualEnd": "2026-12-31"
     },
     {
       "equip": "HX039",
@@ -206358,7 +206397,7 @@ window.CM_WO_DATA = {
         "TB"
       ],
       "priority": "P3 Planned (PM)",
-      "woStatus": "REL",
+      "woStatus": "CNF",
       "cmmsStatus": "Completed",
       "open": false,
       "planStart": "2026-12-31",
