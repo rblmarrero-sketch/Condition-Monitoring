@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T02:42:53+00:00",
+  "generated": "2027-01-01T02:57:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7160,6 +7160,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK121",
+      "defect": "DD-00000043",
+      "raised": "2027-01-01",
+      "system": "TK121.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Разрушение крестовины карданного вала",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": null
+    },
+    {
       "asset": "TK123",
       "defect": "DD-00000024",
       "raised": "2027-01-01",
@@ -7168,6 +7181,19 @@ window.CM_WO_DATA = {
       "descr": "Обломился болт крепления стопорного пальца шарнира подъёма кузов",
       "status": "Registered",
       "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "TK123",
+      "defect": "DD-00000042",
+      "raised": "2027-01-01",
+      "system": "TK123.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.04 Abnormal noise / vibration Аномальный шум / вибрация",
+      "descr": "Посторонние шумы в передних стойках подвески. Требуется диагностика передних стоек подвески",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -7183,6 +7209,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK123",
+      "defect": "DD-00000041",
+      "raised": "2027-01-01",
+      "system": "TK123.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Ремонт предпускового подогревателя",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7222,6 +7261,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "LV155",
+      "defect": "DD-00000040",
+      "raised": "2027-01-01",
+      "system": "LV155.CH (Structure & Chassis / Рама и конструкция)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Разрушение при инциденте 1160_261206.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -7875,6 +7927,45 @@ window.CM_WO_DATA = {
       "wo": "WO-026374"
     },
     {
+      "asset": "LD003",
+      "defect": "DD-00019774",
+      "raised": "2026-12-31",
+      "system": "Bucket / Ковш",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ коронок",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026405"
+    },
+    {
+      "asset": "TK170",
+      "defect": "DD-00019795",
+      "raised": "2026-12-31",
+      "system": "TRUCK, WATER URAL 4672M1-20, TK170 TRANSMISSION",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Ремонт / замена ПГУ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026429"
+    },
+    {
+      "asset": "EX008",
+      "defect": "DD-00019790",
+      "raised": "2026-12-31",
+      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД г/ц ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026411"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019775",
       "raised": "2026-12-31",
@@ -8265,19 +8356,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026431"
     },
     {
-      "asset": "TK170",
-      "defect": "DD-00019795",
-      "raised": "2026-12-31",
-      "system": "TRUCK, WATER URAL 4672M1-20, TK170 TRANSMISSION",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Ремонт / замена ПГУ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026429"
-    },
-    {
       "asset": "LV095",
       "defect": "DD-00019794",
       "raised": "2026-12-31",
@@ -8369,19 +8447,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026418"
     },
     {
-      "asset": "EX008",
-      "defect": "DD-00019790",
-      "raised": "2026-12-31",
-      "system": "EX008.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД г/ц ковша",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026411"
-    },
-    {
       "asset": "GE065",
       "defect": "DD-00019789",
       "raised": "2026-12-31",
@@ -8393,19 +8458,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026410"
-    },
-    {
-      "asset": "LD003",
-      "defect": "DD-00019774",
-      "raised": "2026-12-31",
-      "system": "Bucket / Ковш",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ коронок",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-026405"
     },
     {
       "asset": "LV045",
@@ -110759,7 +110811,7 @@ window.CM_WO_DATA = {
       "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "MACH",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-04",
