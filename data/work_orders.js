@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T10:07:43+00:00",
+  "generated": "2027-01-01T10:23:10+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7433,6 +7433,32 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK004",
+      "defect": "DD-00000065",
+      "raised": "2027-01-01",
+      "system": "TK004.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "P2 Кран воздушный подъема кузова утечка воздуха. Износ пружины борта кузова (не закрываются крюки)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026527"
+    },
+    {
+      "asset": "CD003",
+      "defect": "DD-00000021",
+      "raised": "2027-01-01",
+      "system": "CD003.SS (Steering System / Рулевая система)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Диагностика и ремонт отказа рулевого управления",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026482"
+    },
+    {
       "asset": "BS006",
       "defect": "DD-00000051",
       "raised": "2027-01-01",
@@ -7691,19 +7717,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026488"
-    },
-    {
-      "asset": "CD003",
-      "defect": "DD-00000021",
-      "raised": "2027-01-01",
-      "system": "CD003.SS (Steering System / Рулевая система)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Диагностика и ремонт отказа рулевого управления",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026482"
     },
     {
       "asset": "GE033",
@@ -10280,19 +10293,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "BS001",
-      "defect": "DD-00019668",
-      "raised": "2026-12-29",
-      "system": "BS001.BS (Braking System / Тормозная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка воздуха в раме (средний-задний мост)",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": "WO-026419"
-    },
-    {
       "asset": "BS010",
       "defect": "DD-00019666",
       "raised": "2026-12-29",
@@ -10304,6 +10304,19 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": "WO-026417"
+    },
+    {
+      "asset": "BS001",
+      "defect": "DD-00019668",
+      "raised": "2026-12-29",
+      "system": "BS001.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка воздуха в раме (средний-задний мост)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": "WO-026419"
     },
     {
       "asset": "BS008",
