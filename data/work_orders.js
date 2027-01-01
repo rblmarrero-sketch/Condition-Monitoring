@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T11:12:55+00:00",
+  "generated": "2027-01-01T11:27:59+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 693,
+  "duplicateRowsCollapsed": 694,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -7147,6 +7147,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026500"
     },
     {
+      "asset": "CR006",
+      "defect": "DD-00000068",
+      "raised": "2027-01-01",
+      "system": "CR006.CRS.JAW (Jaw Crusher / Щековая дробилка)",
+      "defectType": "6.05 Loose/missing structural fasteners / Ослабленные/отсутствующие крепежи конструкции",
+      "descr": "ослабли болты крепления дробящих плит",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Oleg Dymbrylov",
+      "regBy": "Дымбрылов Олег Дамдинович",
+      "wo": "WO-026530"
+    },
+    {
       "asset": "DZ001",
       "defect": "DD-00000039",
       "raised": "2027-01-01",
@@ -7158,6 +7171,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026501"
+    },
+    {
+      "asset": "EX009",
+      "defect": "DD-00000069",
+      "raised": "2027-01-01",
+      "system": "EX009.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Замена замка коронки ковша",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026531"
     },
     {
       "asset": "CR005",
@@ -7355,6 +7381,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "DZ007",
+      "defect": "DD-00000070",
+      "raised": "2027-01-01",
+      "system": "DZ007.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.23 Excessive play / backlash / Люфт / увеличенный зазор",
+      "descr": "Износ втулок навесного оборудования рыхлителя",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": null
+    },
+    {
       "asset": "DZ014",
       "defect": "DD-00000015",
       "raised": "2027-01-01",
@@ -7378,19 +7417,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
-      "asset": "EX009",
-      "defect": "DD-00000069",
-      "raised": "2027-01-01",
-      "system": "EX009.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "Замена замка коронки ковша",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
       "wo": null
     },
     {
@@ -7470,19 +7496,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
-    },
-    {
-      "asset": "CR006",
-      "defect": "DD-00000068",
-      "raised": "2027-01-01",
-      "system": "CR006.CRS.JAW (Jaw Crusher / Щековая дробилка)",
-      "defectType": "6.05 Loose/missing structural fasteners / Ослабленные/отсутствующие крепежи конструкции",
-      "descr": "ослабли болты крепления дробящих плит",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": "WO-026530"
     },
     {
       "asset": "TK004",
@@ -7602,6 +7615,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026519"
     },
     {
+      "asset": "LV069",
+      "defect": "DD-00000046",
+      "raised": "2027-01-01",
+      "system": "LV069.ELS.TC (Transmission Control / Управление трансмиссией)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Неисправность сцепления",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Dobrikov",
+      "regBy": "Добриков Алексей Владимирович",
+      "wo": "WO-026504"
+    },
+    {
       "asset": "EX020",
       "defect": "DD-00000053",
       "raised": "2027-01-01",
@@ -7639,19 +7665,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026481"
-    },
-    {
-      "asset": "LV069",
-      "defect": "DD-00000046",
-      "raised": "2027-01-01",
-      "system": "LV069.ELS.TC (Transmission Control / Управление трансмиссией)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Неисправность сцепления",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Dobrikov",
-      "regBy": "Добриков Алексей Владимирович",
-      "wo": "WO-026504"
     },
     {
       "asset": "TK119",
@@ -32003,6 +32016,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "FL001",
       "defect": "DD-00017968",
       "raised": "2026-12-03",
@@ -32026,19 +32052,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
