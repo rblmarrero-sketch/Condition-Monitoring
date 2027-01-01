@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-01T01:13:35+00:00",
+  "generated": "2027-01-01T01:23:36+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7223,6 +7223,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "LV056",
+      "defect": "DD-00000036",
+      "raised": "2027-01-01",
+      "system": "LV056.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.03 No power/voltage / Нет напряжения в сети",
+      "descr": "Нет зарядки АКБ",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Artem Katanaev",
+      "regBy": "Катанаев Артем Сергеевич",
+      "wo": "WO-026498"
     },
     {
       "asset": "EX022",
