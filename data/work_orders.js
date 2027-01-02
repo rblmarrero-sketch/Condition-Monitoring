@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T08:47:48+00:00",
+  "generated": "2027-01-02T09:02:52+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -20953,6 +20953,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00018888",
+      "raised": "2026-12-18",
+      "system": "CR004.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт главного конвейера",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025364"
+    },
+    {
       "asset": "EX002",
       "defect": "DD-00018933",
       "raised": "2026-12-18",
@@ -21029,19 +21042,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-026186"
-    },
-    {
-      "asset": "CR004",
-      "defect": "DD-00018888",
-      "raised": "2026-12-18",
-      "system": "CR004.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт главного конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-025364"
     },
     {
       "asset": "CN020",
@@ -21694,6 +21694,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025288"
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00018840",
+      "raised": "2026-12-17",
+      "system": "CR004.CONV (Conveyors / Конвейеры)",
+      "defectType": "8.01 Conveyor belt cut / tear / Порез / разрыв конвейерной ленты",
+      "descr": "Предельный износ ленты питающего конвейера, продольный разрез",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025322"
+    },
+    {
       "asset": "GE109",
       "defect": "DD-00018807",
       "raised": "2026-12-17",
@@ -21874,19 +21887,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-025349"
-    },
-    {
-      "asset": "CR004",
-      "defect": "DD-00018840",
-      "raised": "2026-12-17",
-      "system": "CR004.CONV (Conveyors / Конвейеры)",
-      "defectType": "8.01 Conveyor belt cut / tear / Порез / разрыв конвейерной ленты",
-      "descr": "Предельный износ ленты питающего конвейера, продольный разрез",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025322"
     },
     {
       "asset": "EX001",
@@ -29910,19 +29910,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "GR004",
-      "defect": "DD-00018162",
-      "raised": "2026-12-07",
-      "system": "GR004.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла с лобовины ДВС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024262"
-    },
-    {
       "asset": "LD005",
       "defect": "DD-00018159",
       "raised": "2026-12-07",
@@ -29934,6 +29921,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-024905"
+    },
+    {
+      "asset": "GR004",
+      "defect": "DD-00018162",
+      "raised": "2026-12-07",
+      "system": "GR004.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла с лобовины ДВС",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024262"
     },
     {
       "asset": "CR006",
