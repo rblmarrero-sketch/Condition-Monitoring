@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T01:32:54+00:00",
+  "generated": "2027-01-02T01:52:49+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -203,6 +203,19 @@
           "UC"
         ],
         "plan": "2027-01-07",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "DZ020": [
+      {
+        "wo": "WO-026589",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP",
+          "UC"
+        ],
+        "plan": "2027-01-21",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1320,6 +1333,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026589",
+      "equip": "DZ020",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-21",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2027-01-21",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-026496",
       "equip": "TK153",
       "cls": "HT",
@@ -1356,6 +1387,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026580",
+      "equip": "DZ012",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-20",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2027-01-20",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-017397",
       "equip": "CN005",
       "cls": "CRN",
@@ -1374,6 +1423,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026587",
+      "equip": "DZ019",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-19",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-19",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-026573",
       "equip": "DZ009",
       "cls": "DOZ",
@@ -1383,6 +1450,24 @@
       "raised": "2027-01-18",
       "type": "1000 Hours service Planned",
       "hours": 1000,
+      "plan": "2027-01-18",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026586",
+      "equip": "DZ018",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-18",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2027-01-18",
       "status": "Elimination scheduled",
       "request": "",
@@ -1464,6 +1549,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026603",
+      "equip": "EX010",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-17",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-17",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-024729",
       "equip": "GR002",
       "cls": "GRD",
@@ -1536,6 +1639,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026592",
+      "equip": "DZ021",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "1500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-15",
+      "type": "1500 Hours service Planned",
+      "hours": 1500,
+      "plan": "2027-01-15",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-026476",
       "equip": "TK157",
       "cls": "HT",
@@ -1563,6 +1684,24 @@
       "raised": "2027-01-14",
       "type": "1000 Hours service Planned",
       "hours": 1000,
+      "plan": "2027-01-14",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026596",
+      "equip": "EX009",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-14",
+      "type": "250 Hours service Planned",
+      "hours": 250,
       "plan": "2027-01-14",
       "status": "Elimination scheduled",
       "request": "",
@@ -1636,6 +1775,24 @@
       "type": "2000 Hours service Planned",
       "hours": 2000,
       "plan": "2027-01-13",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026594",
+      "equip": "DZ022",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "1500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-12",
+      "type": "1500 Hours service Planned",
+      "hours": 1500,
+      "plan": "2027-01-12",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -11146,12 +11303,36 @@
       "x": "Низкий уровень О/Ж"
     },
     {
+      "d": "DD-00000107",
+      "u": "EX015",
+      "s": "EX015.CH.BUC (Bucket / Ковш)",
+      "p": "P2",
+      "r": "2027-01-02",
+      "x": "Утеря межзубъевой защиты"
+    },
+    {
       "d": "DD-00000098",
       "u": "DZ005",
       "s": "DZ005.CH.RP (Ripper/Рыхлитель)",
       "p": "P2",
       "r": "2027-01-02",
       "x": "Поломка крепление пальца стойки рыхлителя/Замена -Изготовление РВД бруса отвала"
+    },
+    {
+      "d": "DD-00000081",
+      "u": "BS003",
+      "s": "BS003.OC.HE (Heating / Отопление)",
+      "p": "P2",
+      "r": "2027-01-02",
+      "x": "Отопитель воздушный ремонт (салона и кунга)"
+    },
+    {
+      "d": "DD-00000106",
+      "u": "CD003",
+      "s": "CD003.ELS.ALT (Alternator / Генератор)",
+      "p": "P2",
+      "r": "2027-01-02",
+      "x": "Отказ зарядки АКБ, диагностика и ремонт"
     },
     {
       "d": "DD-00000093",
@@ -11208,14 +11389,6 @@
       "p": "P2",
       "r": "2027-01-02",
       "x": "Отказ запуска, работа с перебоями"
-    },
-    {
-      "d": "DD-00000081",
-      "u": "BS003",
-      "s": "BS003.OC.HE (Heating / Отопление)",
-      "p": "P2",
-      "r": "2027-01-02",
-      "x": "Отопитель воздушный ремонт (салона и кунга)"
     },
     {
       "d": "DD-00000003",
@@ -31194,20 +31367,20 @@
       "x": "Течь масла на соеденении компрессора с насосом ГУР"
     },
     {
-      "d": "DD-00019640",
-      "u": "LD004",
-      "s": "LD004.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "p": "P4",
-      "r": "2026-12-29",
-      "x": "Требуется замена повторителей поворота"
-    },
-    {
       "d": "DD-00019646",
       "u": "CD005",
       "s": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
       "p": "P4",
       "r": "2026-12-29",
       "x": "Течь масла"
+    },
+    {
+      "d": "DD-00019640",
+      "u": "LD004",
+      "s": "LD004.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "p": "P4",
+      "r": "2026-12-29",
+      "x": "Требуется замена повторителей поворота"
     },
     {
       "d": "DD-00019661",

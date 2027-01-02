@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T01:32:54+00:00",
+  "generated": "2027-01-02T01:52:49+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7095,6 +7095,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX015",
+      "defect": "DD-00000107",
+      "raised": "2027-01-02",
+      "system": "EX015.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Утеря межзубъевой защиты",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": null
+    },
+    {
       "asset": "DZ005",
       "defect": "DD-00000098",
       "raised": "2027-01-02",
@@ -7145,6 +7158,32 @@ window.CM_WO_DATA = {
       "by": "Aleksey Dobrikov",
       "regBy": "Добриков Алексей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "BS003",
+      "defect": "DD-00000081",
+      "raised": "2027-01-02",
+      "system": "BS003.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Отопитель воздушный ремонт (салона и кунга)",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026542"
+    },
+    {
+      "asset": "CD003",
+      "defect": "DD-00000106",
+      "raised": "2027-01-02",
+      "system": "CD003.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
+      "descr": "Отказ зарядки АКБ, диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026591"
     },
     {
       "asset": "TK018",
@@ -7249,19 +7288,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Dobrikov",
       "regBy": "Добриков Алексей Владимирович",
       "wo": "WO-026547"
-    },
-    {
-      "asset": "BS003",
-      "defect": "DD-00000081",
-      "raised": "2027-01-02",
-      "system": "BS003.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Отопитель воздушный ремонт (салона и кунга)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026542"
     },
     {
       "asset": "DZ004",
@@ -10761,19 +10787,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LD004",
-      "defect": "DD-00019640",
-      "raised": "2026-12-29",
-      "system": "LD004.ELS.LIG (Head Lighting System / Система головного освещения)",
-      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
-      "descr": "Требуется замена повторителей поворота",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": null
-    },
-    {
       "asset": "CD005",
       "defect": "DD-00019646",
       "raised": "2026-12-29",
@@ -10784,6 +10797,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "LD004",
+      "defect": "DD-00019640",
+      "raised": "2026-12-29",
+      "system": "LD004.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Требуется замена повторителей поворота",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -57224,11 +57250,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00014009",
+      "defect": "DD-00014008",
       "raised": "2026-10-04",
-      "system": "EX009.DRS.PD (Pump Drive / Привод насоса)",
+      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Самопроизвольное увеличение уровня масла в РПН",
+      "descr": "Самопоизвольное опускание стрелы",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
@@ -57237,11 +57263,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00014008",
+      "defect": "DD-00014009",
       "raised": "2026-10-04",
-      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
+      "system": "EX009.DRS.PD (Pump Drive / Привод насоса)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Самопоизвольное опускание стрелы",
+      "descr": "Самопроизвольное увеличение уровня масла в РПН",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
@@ -104514,6 +104540,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-17"
     },
     {
+      "equip": "DZ012",
+      "cls": "DOZ",
+      "woNumber": "WO-026580",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-20",
+      "planStartDt": "2027-01-20T00:00:00",
+      "planEnd": "2027-01-20",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ014",
       "cls": "DOZ",
       "woNumber": null,
@@ -105418,6 +105463,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ018",
+      "cls": "DOZ",
+      "woNumber": "WO-026586",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-18",
+      "planStartDt": "2027-01-18T00:00:00",
+      "planEnd": "2027-01-18",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ019",
       "cls": "DOZ",
       "woNumber": null,
@@ -105695,6 +105759,25 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-07",
       "planStartDt": "2027-01-07T00:00:00",
       "planEnd": "2027-01-08",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ019",
+      "cls": "DOZ",
+      "woNumber": "WO-026587",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-19",
+      "planStartDt": "2027-01-19T00:00:00",
+      "planEnd": "2027-01-19",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -106020,6 +106103,29 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ020",
+      "cls": "DOZ",
+      "woNumber": "WO-026589",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection / Undercarriage",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "UC"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-21",
+      "planStartDt": "2027-01-21T00:00:00",
+      "planEnd": "2027-01-21",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ021",
       "cls": "DOZ",
       "woNumber": null,
@@ -106138,6 +106244,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ021",
+      "cls": "DOZ",
+      "woNumber": "WO-026592",
+      "maintType": "1500 Hours service Planned",
+      "hours": 1500,
+      "cmLabel": "1500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-15",
+      "planStartDt": "2027-01-15T00:00:00",
+      "planEnd": "2027-01-15",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ022",
       "cls": "DOZ",
       "woNumber": null,
@@ -106251,6 +106376,25 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-06",
       "planStartDt": "2027-01-06T09:00:00",
       "planEnd": "2027-01-06",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ022",
+      "cls": "DOZ",
+      "woNumber": "WO-026594",
+      "maintType": "1500 Hours service Planned",
+      "hours": 1500,
+      "cmLabel": "1500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-12",
+      "planStartDt": "2027-01-12T00:00:00",
+      "planEnd": "2027-01-12",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -112389,6 +112533,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-29"
     },
     {
+      "equip": "EX009",
+      "cls": "EXC",
+      "woNumber": "WO-026596",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-14",
+      "planStartDt": "2027-01-14T00:00:00",
+      "planEnd": "2027-01-14",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "EX010",
       "cls": "EXC",
       "woNumber": null,
@@ -113512,6 +113675,25 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-05",
       "planStartDt": "2027-01-05T00:00:00",
       "planEnd": "2027-01-05",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "EX010",
+      "cls": "EXC",
+      "woNumber": "WO-026603",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-17",
+      "planStartDt": "2027-01-17T00:00:00",
+      "planEnd": "2027-01-17",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
