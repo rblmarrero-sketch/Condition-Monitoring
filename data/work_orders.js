@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T03:17:48+00:00",
+  "generated": "2027-01-02T03:23:34+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7121,6 +7121,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026553"
     },
     {
+      "asset": "EX011",
+      "defect": "DD-00000110",
+      "raised": "2027-01-02",
+      "system": "EX011.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Ремонт крепления фар на стреле",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026620"
+    },
+    {
       "asset": "GE020",
       "defect": "DD-00000095",
       "raised": "2027-01-02",
@@ -7147,12 +7160,12 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX015",
-      "defect": "DD-00000107",
+      "asset": "DZ007",
+      "defect": "DD-00000113",
       "raised": "2027-01-02",
-      "system": "EX015.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Утеря межзубъевой защиты",
+      "system": "DZ007.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ режущей кромки",
       "status": "Registered",
       "priority": "P2 Urgent",
       "by": "Aleksandr Golovko",
@@ -7197,6 +7210,45 @@ window.CM_WO_DATA = {
       "by": "Aleksey Dobrikov",
       "regBy": "Добриков Алексей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "EX015",
+      "defect": "DD-00000107",
+      "raised": "2027-01-02",
+      "system": "EX015.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Утеря межзубъевой защиты",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026621"
+    },
+    {
+      "asset": "PU004",
+      "defect": "DD-00000111",
+      "raised": "2027-01-02",
+      "system": "PU004.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "стартер не крутит",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026622"
+    },
+    {
+      "asset": "TK114",
+      "defect": "DD-00000112",
+      "raised": "2027-01-02",
+      "system": "TK114.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Отопитель кабины не работает",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026623"
     },
     {
       "asset": "TK042",
@@ -45666,6 +45718,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024442"
     },
     {
+      "asset": "EX006",
+      "defect": "DD-00016868",
+      "raised": "2026-11-14",
+      "system": "EX006.OC.GL (Glass / Стекла)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "замена правого зеркала",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Gulin",
+      "regBy": "Гулин Сергей Григорьевич",
+      "wo": "WO-025514"
+    },
+    {
       "asset": "EX024",
       "defect": "DD-00016883",
       "raised": "2026-11-14",
@@ -45755,19 +45820,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "EX006",
-      "defect": "DD-00016868",
-      "raised": "2026-11-14",
-      "system": "EX006.OC.GL (Glass / Стекла)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "замена правого зеркала",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025514"
     },
     {
       "asset": "TK003",
