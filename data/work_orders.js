@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T03:47:56+00:00",
+  "generated": "2027-01-02T04:03:16+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7161,19 +7161,6 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "DZ007",
-      "defect": "DD-00000113",
-      "raised": "2027-01-02",
-      "system": "DZ007.CH.BL (Blade / Отвал)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Износ режущей кромки",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ007",
       "defect": "DD-00000105",
       "raised": "2027-01-02",
       "system": "DZ007.CH.RP (Ripper/Рыхлитель)",
@@ -7210,6 +7197,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Dobrikov",
       "regBy": "Добриков Алексей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "DZ007",
+      "defect": "DD-00000113",
+      "raised": "2027-01-02",
+      "system": "DZ007.CH.BL (Blade / Отвал)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Износ режущей кромки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026635"
     },
     {
       "asset": "EX015",
@@ -9227,6 +9227,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026439"
     },
     {
+      "asset": "FL002",
+      "defect": "DD-00019799",
+      "raised": "2026-12-31",
+      "system": "FL002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Замена РВД гидросистемы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026433"
+    },
+    {
       "asset": "CR005",
       "defect": "DD-00019802",
       "raised": "2026-12-31",
@@ -9251,19 +9264,6 @@ window.CM_WO_DATA = {
       "by": "Evgeniy Frolin",
       "regBy": "Фролин Евгений Владимирович",
       "wo": "WO-026437"
-    },
-    {
-      "asset": "FL002",
-      "defect": "DD-00019799",
-      "raised": "2026-12-31",
-      "system": "FL002.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Замена РВД гидросистемы",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026433"
     },
     {
       "asset": "LV095",
@@ -29169,6 +29169,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "GR004",
+      "defect": "DD-00018216",
+      "raised": "2026-12-08",
+      "system": "GR004.DRS.AXL (Axles / Мосты)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла со средней-левой бортовой передачи",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-024327"
+    },
+    {
       "asset": "CR007",
       "defect": "DD-00018249",
       "raised": "2026-12-08",
@@ -29232,19 +29245,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Kostin",
       "regBy": "Костин Павел Александрович",
       "wo": "WO-024336"
-    },
-    {
-      "asset": "GR004",
-      "defect": "DD-00018216",
-      "raised": "2026-12-08",
-      "system": "GR004.DRS.AXL (Axles / Мосты)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла со средней-левой бортовой передачи",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-024327"
     },
     {
       "asset": "TK146",
@@ -84478,6 +84478,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "CD007",
+      "cls": "GEN",
+      "woNumber": "WO-026651",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-15",
+      "planStartDt": "2027-01-15T00:00:00",
+      "planEnd": "2027-01-15",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "CD008",
       "cls": "GEN",
       "woNumber": null,
@@ -84853,6 +84872,25 @@ window.CM_WO_DATA = {
       "planStart": "2026-12-23",
       "planStartDt": "2026-12-23T00:00:00",
       "planEnd": "2026-12-23",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "CD008",
+      "cls": "GEN",
+      "woNumber": "WO-026649",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "CRTD",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-14",
+      "planStartDt": "2027-01-14T00:00:00",
+      "planEnd": "2027-01-14",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -117307,6 +117345,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "EX015",
+      "cls": "EXC",
+      "woNumber": "WO-026633",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-19",
+      "planStartDt": "2027-01-19T00:00:00",
+      "planEnd": "2027-01-19",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "EX016",
       "cls": "EXC",
       "woNumber": null,
@@ -119676,6 +119733,25 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-13",
       "planStartDt": "2027-01-13T00:00:00",
       "planEnd": "2027-01-13",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "EX021",
+      "cls": "EXC",
+      "woNumber": "WO-026648",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-24",
+      "planStartDt": "2027-01-24T00:00:00",
+      "planEnd": "2027-01-24",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

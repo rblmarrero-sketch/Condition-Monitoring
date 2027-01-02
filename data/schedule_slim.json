@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T03:47:56+00:00",
+  "generated": "2027-01-02T04:03:16+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -1201,6 +1201,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026648",
+      "equip": "EX021",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-24",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-24",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-026497",
       "equip": "TK151",
       "cls": "HT",
@@ -1471,6 +1489,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026633",
+      "equip": "EX015",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-19",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-19",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-026573",
       "equip": "DZ009",
       "cls": "DOZ",
@@ -1687,6 +1723,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026651",
+      "equip": "CD007",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-15",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-15",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-026592",
       "equip": "DZ021",
       "cls": "DOZ",
@@ -1715,6 +1769,24 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2027-01-15",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026649",
+      "equip": "CD008",
+      "cls": "GEN",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-14",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-14",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
@@ -35199,6 +35271,14 @@
       "x": "Утечка масла с левой передней бортовой"
     },
     {
+      "d": "DD-00018216",
+      "u": "GR004",
+      "s": "GR004.DRS.AXL (Axles / Мосты)",
+      "p": "P4",
+      "r": "2026-12-08",
+      "x": "Утечка масла со средней-левой бортовой передачи"
+    },
+    {
       "d": "DD-00018249",
       "u": "CR007",
       "s": "CR007.CONV (Conveyors / Конвейеры)",
@@ -35237,14 +35317,6 @@
       "p": "P4",
       "r": "2026-12-08",
       "x": "Ремонт передних бортовых редукторов (правый/левый)"
-    },
-    {
-      "d": "DD-00018216",
-      "u": "GR004",
-      "s": "GR004.DRS.AXL (Axles / Мосты)",
-      "p": "P4",
-      "r": "2026-12-08",
-      "x": "Утечка масла со средней-левой бортовой передачи"
     },
     {
       "d": "DD-00018221",
