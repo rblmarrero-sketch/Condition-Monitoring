@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T01:17:52+00:00",
+  "generated": "2027-01-02T01:32:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 702,
+  "duplicateRowsCollapsed": 703,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -7103,6 +7103,19 @@ window.CM_WO_DATA = {
       "descr": "Поломка крепление пальца стойки рыхлителя/Замена -Изготовление РВД бруса отвала",
       "status": "Registered",
       "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "DZ007",
+      "defect": "DD-00000105",
+      "raised": "2027-01-02",
+      "system": "DZ007.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена рыхлителя ,замена коронки ,адаптера рыхлителя",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": null
@@ -101494,6 +101507,29 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ008",
+      "cls": "DOZ",
+      "woNumber": "WO-026571",
+      "maintType": "2000 Hours service Planned",
+      "hours": 2000,
+      "cmLabel": "Filter Cut / General Inspection / Undercarriage",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "UC"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-16",
+      "planStartDt": "2027-01-16T00:00:00",
+      "planEnd": "2027-01-16",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ009",
       "cls": "DOZ",
       "woNumber": null,
@@ -102656,12 +102692,35 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ009",
+      "cls": "DOZ",
+      "woNumber": "WO-026573",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection / Undercarriage",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "UC"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-18",
+      "planStartDt": "2027-01-18T00:00:00",
+      "planEnd": "2027-01-18",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ010",
       "cls": "DOZ",
       "woNumber": null,
-      "maintType": "250 Hours service Planned",
-      "hours": 250,
-      "cmLabel": "250h service",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
       "woStatus": null,
@@ -102678,9 +102737,9 @@ window.CM_WO_DATA = {
       "equip": "DZ010",
       "cls": "DOZ",
       "woNumber": null,
-      "maintType": "500 Hours service Planned",
-      "hours": 500,
-      "cmLabel": "500h service",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
       "woStatus": null,
@@ -103172,6 +103231,25 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-18",
       "actualStartDt": "2026-12-18T13:00:00",
       "actualEnd": "2026-12-18"
+    },
+    {
+      "equip": "DZ010",
+      "cls": "DOZ",
+      "woNumber": "WO-026575",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-17",
+      "planStartDt": "2027-01-17T00:00:00",
+      "planEnd": "2027-01-17",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "DZ011",
@@ -104034,6 +104112,25 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-09",
       "planStartDt": "2027-01-09T00:00:00",
       "planEnd": "2027-01-09",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ011",
+      "cls": "DOZ",
+      "woNumber": "WO-026577",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-24",
+      "planStartDt": "2027-01-24T00:00:00",
+      "planEnd": "2027-01-24",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
