@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T09:17:47+00:00",
+  "generated": "2027-01-02T09:32:48+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -13829,6 +13829,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026041"
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00019457",
+      "raised": "2026-12-25",
+      "system": "CR004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
+      "defectType": "3.06 Sensor failure / Отказ датчика",
+      "descr": "Замена датчика давления",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026060"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -14009,19 +14022,6 @@ window.CM_WO_DATA = {
       "by": "Aydar Akhmetzyanov",
       "regBy": "Ахметзянов Айдар Иршатович",
       "wo": "WO-026030"
-    },
-    {
-      "asset": "CR004",
-      "defect": "DD-00019457",
-      "raised": "2026-12-25",
-      "system": "CR004.DRS.ELE (High Voltage Electrical Control / Высоковольтная система управления)",
-      "defectType": "3.06 Sensor failure / Отказ датчика",
-      "descr": "Замена датчика давления",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-026060"
     },
     {
       "asset": "GE054",
@@ -16728,6 +16728,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026178"
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00019254",
+      "raised": "2026-12-22",
+      "system": "CR004.ELS.PH (Preheater / Предпусковой подогреватель)",
+      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
+      "descr": "Неисправен циркуляционный насос охлаждеющей жидкости",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-025685"
+    },
+    {
       "asset": "DZ005",
       "defect": "DD-00015026",
       "raised": "2026-12-22",
@@ -16778,19 +16791,6 @@ window.CM_WO_DATA = {
       "by": "Aybar Tazhiev",
       "regBy": "Тажиев Айбар",
       "wo": "WO-025646"
-    },
-    {
-      "asset": "CR004",
-      "defect": "DD-00019254",
-      "raised": "2026-12-22",
-      "system": "CR004.ELS.PH (Preheater / Предпусковой подогреватель)",
-      "defectType": "4.10 Motor electrical fault (winding/insulation) / Эл. отказ двигателя (обмотка/изоляция)",
-      "descr": "Неисправен циркуляционный насос охлаждеющей жидкости",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-025685"
     },
     {
       "asset": "TK152",
@@ -20823,6 +20823,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025360"
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00018888",
+      "raised": "2026-12-18",
+      "system": "CR004.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт главного конвейера",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-025364"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00018884",
       "raised": "2026-12-18",
@@ -20951,19 +20964,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": null
-    },
-    {
-      "asset": "CR004",
-      "defect": "DD-00018888",
-      "raised": "2026-12-18",
-      "system": "CR004.CONV.MDC (Main Discharge Conveyor / Главный разгрузочный конвейер)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт главного конвейера",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-025364"
     },
     {
       "asset": "EX002",
