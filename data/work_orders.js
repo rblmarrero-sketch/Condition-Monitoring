@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T09:32:48+00:00",
+  "generated": "2027-01-02T09:52:55+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7251,6 +7251,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026709"
     },
     {
+      "asset": "DZ002",
+      "defect": "DD-00000133",
+      "raised": "2027-01-02",
+      "system": "DZ002.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Изготовление и замена РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026712"
+    },
+    {
+      "asset": "DZ003",
+      "defect": "DD-00000134",
+      "raised": "2027-01-02",
+      "system": "DZ003.ELS.LIG (Head Lighting System / Система головного освещения)",
+      "defectType": "4.19 The light bulb has burned out / Лампочка вышла из строя",
+      "descr": "Замена 2 фар",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026713"
+    },
+    {
       "asset": "GE020",
       "defect": "DD-00000095",
       "raised": "2027-01-02",
@@ -7347,7 +7373,7 @@ window.CM_WO_DATA = {
       "raised": "2027-01-02",
       "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
       "defectType": "2.01 Wear / Износ",
-      "descr": "Замена поддерживающего ролика бокового конвейера",
+      "descr": "Замена центрального ролика бокового конвейера",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Aleksey Perevozchikov",
@@ -57549,11 +57575,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00014009",
+      "defect": "DD-00014008",
       "raised": "2026-10-04",
-      "system": "EX009.DRS.PD (Pump Drive / Привод насоса)",
+      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Самопроизвольное увеличение уровня масла в РПН",
+      "descr": "Самопоизвольное опускание стрелы",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
@@ -57562,11 +57588,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "EX009",
-      "defect": "DD-00014008",
+      "defect": "DD-00014009",
       "raised": "2026-10-04",
-      "system": "EX009.HS.CYL (Cylinders / Гидроцилиндры)",
+      "system": "EX009.DRS.PD (Pump Drive / Привод насоса)",
       "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Самопоизвольное опускание стрелы",
+      "descr": "Самопроизвольное увеличение уровня масла в РПН",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Evgeniy Frolin",
