@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T07:47:57+00:00",
+  "generated": "2027-01-02T08:02:54+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -11034,6 +11034,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026236"
     },
     {
+      "asset": "DZ021",
+      "defect": "DD-00019663",
+      "raised": "2026-12-29",
+      "system": "DZ021.CH.BL (Blade / Отвал)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "износ ножей отвала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026239"
+    },
+    {
       "asset": "CN013",
       "defect": "DD-00019657",
       "raised": "2026-12-29",
@@ -11227,19 +11240,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tatarkin",
       "regBy": "Sergey Burik",
       "wo": "WO-026230"
-    },
-    {
-      "asset": "DZ021",
-      "defect": "DD-00019663",
-      "raised": "2026-12-29",
-      "system": "DZ021.CH.BL (Blade / Отвал)",
-      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
-      "descr": "износ ножей отвала",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026239"
     },
     {
       "asset": "LD006",
@@ -28376,6 +28376,19 @@ window.CM_WO_DATA = {
       "wo": "WO-024437"
     },
     {
+      "asset": "CR004",
+      "defect": "DD-00018317",
+      "raised": "2026-12-09",
+      "system": "CR004.HS.HOS (Hoses & Piping / Шланги и трубки)",
+      "defectType": "1.10 Rupture / Burst / Разрыв",
+      "descr": "Нарушение герметичности РВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-024546"
+    },
+    {
       "asset": "LV086",
       "defect": "DD-00018295",
       "raised": "2026-12-09",
@@ -28660,19 +28673,6 @@ window.CM_WO_DATA = {
       "by": "Ilshat Sabitov",
       "regBy": "Сабитов Ильшат Рашидович",
       "wo": "WO-024468"
-    },
-    {
-      "asset": "CR004",
-      "defect": "DD-00018317",
-      "raised": "2026-12-09",
-      "system": "CR004.HS.HOS (Hoses & Piping / Шланги и трубки)",
-      "defectType": "1.10 Rupture / Burst / Разрыв",
-      "descr": "Нарушение герметичности РВД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-024546"
     },
     {
       "asset": "EX001",
