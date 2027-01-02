@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T10:07:49+00:00",
+  "generated": "2027-01-02T10:27:45+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7316,6 +7316,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "LD003",
+      "defect": "DD-00000137",
+      "raised": "2027-01-02",
+      "system": "LD003.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": null
+    },
+    {
       "asset": "DZ007",
       "defect": "DD-00000105",
       "raised": "2027-01-02",
@@ -7366,6 +7379,19 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "DZ008",
+      "defect": "DD-00000135",
+      "raised": "2027-01-02",
+      "system": "DZ008.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронки",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026715"
     },
     {
       "asset": "SN001",
@@ -8315,6 +8341,19 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026481"
+    },
+    {
+      "asset": "TK087",
+      "defect": "DD-00000136",
+      "raised": "2027-01-01",
+      "system": "TK087.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "КОМ, вал КОМ демонтаж для ТК038",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026714"
     },
     {
       "asset": "DZ018",
@@ -12399,6 +12438,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026127"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00019556",
+      "raised": "2026-12-27",
+      "system": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена поддерживающих роликов",
+      "status": "Completed",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026134"
+    },
+    {
       "asset": "LV090",
       "defect": "DD-00019569",
       "raised": "2026-12-27",
@@ -12553,19 +12605,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-026385"
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00019556",
-      "raised": "2026-12-27",
-      "system": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Замена поддерживающих роликов",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-026134"
     },
     {
       "asset": "TK060",
@@ -13868,6 +13907,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026060"
     },
     {
+      "asset": "CR002",
+      "defect": "DD-00019425",
+      "raised": "2026-12-25",
+      "system": "CR002.HS.CV (Control Valves / Гидрораспределители)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Перепускает распределитель",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aydar Akhmetzyanov",
+      "regBy": "Ахметзянов Айдар Иршатович",
+      "wo": "WO-026030"
+    },
+    {
       "asset": "LV077",
       "defect": "DD-00019418",
       "raised": "2026-12-25",
@@ -14035,19 +14087,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": "WO-026383"
-    },
-    {
-      "asset": "CR002",
-      "defect": "DD-00019425",
-      "raised": "2026-12-25",
-      "system": "CR002.HS.CV (Control Valves / Гидрораспределители)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Перепускает распределитель",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aydar Akhmetzyanov",
-      "regBy": "Ахметзянов Айдар Иршатович",
-      "wo": "WO-026030"
     },
     {
       "asset": "GE054",
