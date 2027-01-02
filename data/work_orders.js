@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T04:18:10+00:00",
+  "generated": "2027-01-02T04:33:05+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7134,6 +7134,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026620"
     },
     {
+      "asset": "DZ001",
+      "defect": "DD-00000114",
+      "raised": "2027-01-02",
+      "system": "DZ001.DRS.COO.RAD (Radiator / Радиатор)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Долив антифриза",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Konev",
+      "regBy": "Конев Александр Иванович",
+      "wo": "WO-026658"
+    },
+    {
       "asset": "GE020",
       "defect": "DD-00000095",
       "raised": "2027-01-02",
@@ -7197,6 +7210,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Dobrikov",
       "regBy": "Добриков Алексей Владимирович",
       "wo": null
+    },
+    {
+      "asset": "CR002",
+      "defect": "DD-00000116",
+      "raised": "2027-01-02",
+      "system": "CR002.CRS.DRV (Crusher Drive / Привод дробилки)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Дефектовка/замена элементов приводного механизма,дефектовка кольцевой шестерни эксцентрика",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026659"
     },
     {
       "asset": "DZ007",
