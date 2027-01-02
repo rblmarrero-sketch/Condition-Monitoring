@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T05:38:16+00:00",
+  "generated": "2027-01-02T05:52:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 705,
+  "duplicateRowsCollapsed": 706,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -7173,6 +7173,58 @@ window.CM_WO_DATA = {
       "wo": "WO-026696"
     },
     {
+      "asset": "DZ019",
+      "defect": "DD-00000125",
+      "raised": "2027-01-02",
+      "system": "DZ019.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь РВД ГЦ рыхлителя/Замена коронки",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026702"
+    },
+    {
+      "asset": "BS003",
+      "defect": "DD-00000081",
+      "raised": "2027-01-02",
+      "system": "BS003.OC.HE (Heating / Отопление)",
+      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
+      "descr": "Отопитель воздушный ремонт (салона и кунга)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026542"
+    },
+    {
+      "asset": "TK106",
+      "defect": "DD-00000109",
+      "raised": "2027-01-02",
+      "system": "TK106.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности ДВС/Ошибка L03",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026619"
+    },
+    {
+      "asset": "GR009",
+      "defect": "DD-00000089",
+      "raised": "2027-01-02",
+      "system": "GR009.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь со шланга подачи топлива",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026549"
+    },
+    {
       "asset": "GE020",
       "defect": "DD-00000095",
       "raised": "2027-01-02",
@@ -7186,16 +7238,42 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK106",
-      "defect": "DD-00000109",
+      "asset": "GE033",
+      "defect": "DD-00000128",
       "raised": "2027-01-02",
-      "system": "TK106.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Потеря мощности ДВС/Ошибка L03",
+      "system": "GE033.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Нет запуска ДВС",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "TK108",
+      "defect": "DD-00000123",
+      "raised": "2027-01-02",
+      "system": "TK108.BS (Braking System / Тормозная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Низкое давление тормозной системы",
       "status": "Registered",
       "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00000126",
+      "raised": "2027-01-02",
+      "system": "CR003.CH.CV (Conveyor / Конвейер)",
+      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
+      "descr": "Замена подшипников приводного барабана",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
       "wo": null
     },
     {
@@ -7238,6 +7316,45 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "SN001",
+      "defect": "DD-00000129",
+      "raised": "2027-01-02",
+      "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена поддерживающего ролика бокового конвейера",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": null
+    },
+    {
+      "asset": "CR007",
+      "defect": "DD-00000127",
+      "raised": "2027-01-02",
+      "system": "CR007.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "Ремонт ДВС (разборка/дефектовка/ремонт/сборка)",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Rinat Musaferov",
+      "regBy": "Мусаферов Ринат Искакович",
+      "wo": "WO-026703"
+    },
+    {
+      "asset": "EX012",
+      "defect": "DD-00000124",
+      "raised": "2027-01-02",
+      "system": "EX012.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка топлива в поддон ДВС, диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026698"
+    },
+    {
       "asset": "CR002",
       "defect": "DD-00000116",
       "raised": "2027-01-02",
@@ -7249,6 +7366,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026659"
+    },
+    {
+      "asset": "PU004",
+      "defect": "DD-00000111",
+      "raised": "2027-01-02",
+      "system": "PU004.ELS.STM (Starter Motor / Стартер)",
+      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
+      "descr": "стартер не крутит",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Yuriy Novikov",
+      "regBy": "Новиков Юрий Александрович",
+      "wo": "WO-026622"
     },
     {
       "asset": "BS016",
@@ -7329,19 +7459,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026621"
     },
     {
-      "asset": "PU004",
-      "defect": "DD-00000111",
-      "raised": "2027-01-02",
-      "system": "PU004.ELS.STM (Starter Motor / Стартер)",
-      "defectType": "1.18 No start / fails to start / Не запускается / отказ запуска",
-      "descr": "стартер не крутит",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Yuriy Novikov",
-      "regBy": "Новиков Юрий Александрович",
-      "wo": "WO-026622"
-    },
-    {
       "asset": "TK114",
       "defect": "DD-00000112",
       "raised": "2027-01-02",
@@ -7366,19 +7483,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026618"
-    },
-    {
-      "asset": "BS003",
-      "defect": "DD-00000081",
-      "raised": "2027-01-02",
-      "system": "BS003.OC.HE (Heating / Отопление)",
-      "defectType": "4.21 Cab HVAC/heater/blower electrical fault / Неисправность электрики отопителя/вентилятора кабины",
-      "descr": "Отопитель воздушный ремонт (салона и кунга)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026542"
     },
     {
       "asset": "CD003",
@@ -7418,19 +7522,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-026551"
-    },
-    {
-      "asset": "GR009",
-      "defect": "DD-00000089",
-      "raised": "2027-01-02",
-      "system": "GR009.DRS.FUE (Fuel System / Топливная система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь со шланга подачи топлива",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026549"
     },
     {
       "asset": "HX048",
@@ -8109,6 +8200,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026486"
     },
     {
+      "asset": "TK004",
+      "defect": "DD-00000065",
+      "raised": "2027-01-01",
+      "system": "TK004.BS.PU (Pneumatic Control / Пневмоуправление)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "P2 Кран воздушный подъема кузова утечка воздуха. Износ пружины борта кузова (не закрываются крюки)",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026527"
+    },
+    {
+      "asset": "DZ011",
+      "defect": "DD-00000026",
+      "raised": "2027-01-01",
+      "system": "DZ011.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Замена масла в ДВС после ремонтатопливной сист.",
+      "status": "In progress",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026487"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00000018",
       "raised": "2027-01-01",
@@ -8304,19 +8421,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK004",
-      "defect": "DD-00000065",
-      "raised": "2027-01-01",
-      "system": "TK004.BS.PU (Pneumatic Control / Пневмоуправление)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "P2 Кран воздушный подъема кузова утечка воздуха. Износ пружины борта кузова (не закрываются крюки)",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026527"
-    },
-    {
       "asset": "BS006",
       "defect": "DD-00000051",
       "raised": "2027-01-01",
@@ -8380,19 +8484,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026514"
-    },
-    {
-      "asset": "DZ011",
-      "defect": "DD-00000026",
-      "raised": "2027-01-01",
-      "system": "DZ011.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
-      "descr": "Замена масла в ДВС после ремонтатопливной сист.",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026487"
     },
     {
       "asset": "EX001",
@@ -17859,6 +17950,19 @@ window.CM_WO_DATA = {
       "wo": "WO-025992"
     },
     {
+      "asset": "TK165",
+      "defect": "DD-00019170",
+      "raised": "2026-12-21",
+      "system": "TK165.DRS.PD (Pump Drive / Привод насоса)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с гидромотора.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
+      "wo": null
+    },
+    {
       "asset": "GR016",
       "defect": "DD-00019066",
       "raised": "2026-12-21",
@@ -17921,19 +18025,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
-      "wo": null
-    },
-    {
-      "asset": "TK165",
-      "defect": "DD-00019170",
-      "raised": "2026-12-21",
-      "system": "TK165.DRS.PD (Pump Drive / Привод насоса)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с гидромотора.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -29224,9 +29315,9 @@ window.CM_WO_DATA = {
       "asset": "TK019",
       "defect": "DD-00018206",
       "raised": "2026-12-08",
-      "system": "TK019.AU.CS (Control System / Система управления)",
-      "defectType": "1.06 Deformation / bending / buckling Деформация / изгиб / коробление",
-      "descr": "Погнута поперечная рулевая тяга",
+      "system": "TK019.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла ГУР",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Artem Yakovlev",
@@ -32705,6 +32796,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "EX016",
       "defect": "DD-00017962",
       "raised": "2026-12-03",
@@ -32819,19 +32923,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -140365,6 +140456,28 @@ window.CM_WO_DATA = {
       "actualEnd": "2027-01-01"
     },
     {
+      "equip": "GR012",
+      "cls": "GRD",
+      "woNumber": "WO-026697",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection",
+      "cmTypes": [
+        "FC",
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-22",
+      "planStartDt": "2027-01-22T00:00:00",
+      "planEnd": "2027-01-22",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GR013",
       "cls": "GRD",
       "woNumber": "WO-010044",
@@ -140877,6 +140990,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "GR014",
+      "cls": "GRD",
+      "woNumber": "WO-026699",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-21",
+      "planStartDt": "2027-01-21T00:00:00",
+      "planEnd": "2027-01-21",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GR015",
       "cls": "GRD",
       "woNumber": null,
@@ -141109,6 +141241,25 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-09",
       "planStartDt": "2027-01-09T00:00:00",
       "planEnd": "2027-01-09",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "GR015",
+      "cls": "GRD",
+      "woNumber": "WO-026700",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-22",
+      "planStartDt": "2027-01-22T00:00:00",
+      "planEnd": "2027-01-22",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -141450,6 +141601,28 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-31",
       "actualStartDt": "2026-12-31T07:00:00",
       "actualEnd": "2026-12-31"
+    },
+    {
+      "equip": "GR016",
+      "cls": "GRD",
+      "woNumber": "WO-026701",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection",
+      "cmTypes": [
+        "FC",
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-14",
+      "planStartDt": "2027-01-14T00:00:00",
+      "planEnd": "2027-01-15",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "HX039",
