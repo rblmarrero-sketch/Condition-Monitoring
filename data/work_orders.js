@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T07:12:41+00:00",
+  "generated": "2027-01-02T07:32:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7238,6 +7238,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026705"
     },
     {
+      "asset": "CR003",
+      "defect": "DD-00000126",
+      "raised": "2027-01-02",
+      "system": "CR003.CH.CV (Conveyor / Конвейер)",
+      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
+      "descr": "Замена подшипников приводного барабана",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026709"
+    },
+    {
       "asset": "GE020",
       "defect": "DD-00000095",
       "raised": "2027-01-02",
@@ -7340,19 +7353,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": null
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00000126",
-      "raised": "2027-01-02",
-      "system": "CR003.CH.CV (Conveyor / Конвейер)",
-      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
-      "descr": "Замена подшипников приводного барабана",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-026709"
     },
     {
       "asset": "CR007",
