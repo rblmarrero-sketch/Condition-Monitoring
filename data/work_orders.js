@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T10:42:48+00:00",
+  "generated": "2027-01-02T11:12:32+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7316,19 +7316,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "LD003",
-      "defect": "DD-00000137",
-      "raised": "2027-01-02",
-      "system": "LD003.DRS.FS (Fuel System / Топливная система)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Потеря мощности",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": null
-    },
-    {
       "asset": "DZ007",
       "defect": "DD-00000105",
       "raised": "2027-01-02",
@@ -7379,6 +7366,32 @@ window.CM_WO_DATA = {
       "by": "Andrey Shcherbina",
       "regBy": "Щербина Андрей Николаевич",
       "wo": null
+    },
+    {
+      "asset": "LD003",
+      "defect": "DD-00000137",
+      "raised": "2027-01-02",
+      "system": "LD003.DRS.FS (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026716"
+    },
+    {
+      "asset": "TK153",
+      "defect": "DD-00000138",
+      "raised": "2027-01-02",
+      "system": "TK153.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Низкий уровень антифриза",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026717"
     },
     {
       "asset": "DZ008",
