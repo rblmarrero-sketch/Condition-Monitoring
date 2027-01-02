@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T08:18:22+00:00",
+  "generated": "2027-01-02T08:32:47+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7348,11 +7348,24 @@ window.CM_WO_DATA = {
       "system": "SN001.CONV.SDC (Side Discharge Conveyor / Боковой разгрузочный конвейер)",
       "defectType": "2.01 Wear / Износ",
       "descr": "Замена поддерживающего ролика бокового конвейера",
-      "status": "Registered",
+      "status": "Elimination scheduled",
       "priority": "P2 Urgent",
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
+      "wo": "WO-026706"
+    },
+    {
+      "asset": "DZ009",
+      "defect": "DD-00000132",
+      "raised": "2027-01-02",
+      "system": "DZ009.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Замена коронки рыхлителя",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Valentin Trapilo",
+      "regBy": "Трапило Валентин Святославович",
+      "wo": "WO-026710"
     },
     {
       "asset": "CR007",
