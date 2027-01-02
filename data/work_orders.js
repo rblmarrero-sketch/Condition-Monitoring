@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T00:12:58+00:00",
+  "generated": "2027-01-02T00:27:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 701,
+  "duplicateRowsCollapsed": 702,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -99318,6 +99318,48 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "DZ006",
+      "cls": "DOZ",
+      "woNumber": "WO-026569",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection / Undercarriage",
+      "cmTypes": [
+        "FC",
+        "INSP",
+        "UC"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-14",
+      "planStartDt": "2027-01-14T00:00:00",
+      "planEnd": "2027-01-14",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ006",
+      "cls": "DOZ",
+      "woNumber": "WO-026568",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-23",
+      "planStartDt": "2027-01-23T00:00:00",
+      "planEnd": "2027-01-23",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "DZ007",
       "cls": "DOZ",
       "woNumber": null,
@@ -100319,6 +100361,25 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-10",
       "planStartDt": "2027-01-10T00:00:00",
       "planEnd": "2027-01-10",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "DZ007",
+      "cls": "DOZ",
+      "woNumber": "WO-026570",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-22",
+      "planStartDt": "2027-01-22T00:00:00",
+      "planEnd": "2027-01-22",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null

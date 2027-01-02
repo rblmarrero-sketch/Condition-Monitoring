@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T00:12:58+00:00",
+  "generated": "2027-01-02T00:27:50+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -125,6 +125,19 @@
           "UC"
         ],
         "plan": "2027-01-22",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "DZ006": [
+      {
+        "wo": "WO-026569",
+        "hours": 1000,
+        "types": [
+          "FC",
+          "INSP",
+          "UC"
+        ],
+        "plan": "2027-01-14",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1173,6 +1186,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026568",
+      "equip": "DZ006",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-23",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-026475",
       "equip": "TK154",
       "cls": "HT",
@@ -1200,6 +1231,24 @@
       "raised": "2027-01-22",
       "type": "4000 Hours service Planned",
       "hours": 4000,
+      "plan": "2027-01-22",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026570",
+      "equip": "DZ007",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-22",
+      "type": "500 Hours service Planned",
+      "hours": 500,
       "plan": "2027-01-22",
       "status": "Elimination scheduled",
       "request": "",
@@ -1399,6 +1448,24 @@
       "type": "250 Hours service Planned",
       "hours": 250,
       "plan": "2027-01-15",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026569",
+      "equip": "DZ006",
+      "cls": "DOZ",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection / Undercarriage",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-14",
+      "type": "1000 Hours service Planned",
+      "hours": 1000,
+      "plan": "2027-01-14",
       "status": "Elimination scheduled",
       "request": "",
       "defType": "",
