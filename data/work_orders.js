@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T06:07:54+00:00",
+  "generated": "2027-01-02T06:28:05+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7225,6 +7225,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026549"
     },
     {
+      "asset": "GR016",
+      "defect": "DD-00000130",
+      "raised": "2027-01-02",
+      "system": "GR016.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Долив гидравлического масла/Осмотр течи",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026705"
+    },
+    {
       "asset": "GE020",
       "defect": "DD-00000095",
       "raised": "2027-01-02",
@@ -7261,6 +7274,19 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
+      "wo": null
+    },
+    {
+      "asset": "CD003",
+      "defect": "DD-00000106",
+      "raised": "2027-01-02",
+      "system": "CD003.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
+      "descr": "Отказ зарядки АКБ, диагностика и ремонт",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
       "wo": null
     },
     {
@@ -7313,6 +7339,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Aleksey Dobrikov",
       "regBy": "Добриков Алексей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "LV071",
+      "defect": "DD-00000131",
+      "raised": "2027-01-02",
+      "system": "LV071.OC.HE (Heating / Отопление)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Неисправность заслонок воздухозабора.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -7483,19 +7522,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026618"
-    },
-    {
-      "asset": "CD003",
-      "defect": "DD-00000106",
-      "raised": "2027-01-02",
-      "system": "CD003.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
-      "descr": "Отказ зарядки АКБ, диагностика и ремонт",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026591"
     },
     {
       "asset": "TK023",
@@ -8226,6 +8252,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026487"
     },
     {
+      "asset": "LV058",
+      "defect": "DD-00000055",
+      "raised": "2027-01-01",
+      "system": "LV058.CH.SU (Suspension / Подвеска)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Ремонт стойки амортизатора",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026519"
+    },
+    {
+      "asset": "LD002",
+      "defect": "DD-00000020",
+      "raised": "2027-01-01",
+      "system": "Undercarriage / Ходовая часть",
+      "defectType": "2.01 Wear / Износ",
+      "descr": "Изготовление брызговиков",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026481"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00000018",
       "raised": "2027-01-01",
@@ -8445,32 +8497,6 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": "WO-026518"
-    },
-    {
-      "asset": "LV058",
-      "defect": "DD-00000055",
-      "raised": "2027-01-01",
-      "system": "LV058.CH.SU (Suspension / Подвеска)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Ремонт стойки амортизатора",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026519"
-    },
-    {
-      "asset": "LD002",
-      "defect": "DD-00000020",
-      "raised": "2027-01-01",
-      "system": "Undercarriage / Ходовая часть",
-      "defectType": "2.01 Wear / Износ",
-      "descr": "Изготовление брызговиков",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026481"
     },
     {
       "asset": "TK119",
@@ -10176,6 +10202,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026286"
     },
     {
+      "asset": "TK088",
+      "defect": "DD-00019818",
+      "raised": "2026-12-30",
+      "system": "TK088.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Система охлаждения. ДВС ошибка. Очистка пробки расширительно бака. Установка шестерни ГРМ",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026442"
+    },
+    {
       "asset": "DZ020",
       "defect": "DD-00019707",
       "raised": "2026-12-30",
@@ -10382,19 +10421,6 @@ window.CM_WO_DATA = {
       "by": "Roman Kochetov",
       "regBy": "Кочетов Роман Иванович",
       "wo": null
-    },
-    {
-      "asset": "TK088",
-      "defect": "DD-00019818",
-      "raised": "2026-12-30",
-      "system": "TK088.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Система охлаждения. ДВС ошибка. Очистка пробки расширительно бака. Установка шестерни ГРМ",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Ilya Borzunov",
-      "regBy": "Борзунов Илья Николаевич",
-      "wo": "WO-026442"
     },
     {
       "asset": "LV045",
@@ -17950,19 +17976,6 @@ window.CM_WO_DATA = {
       "wo": "WO-025992"
     },
     {
-      "asset": "TK165",
-      "defect": "DD-00019170",
-      "raised": "2026-12-21",
-      "system": "TK165.DRS.PD (Pump Drive / Привод насоса)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Утечка масла с гидромотора.",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "GR016",
       "defect": "DD-00019066",
       "raised": "2026-12-21",
@@ -18025,6 +18038,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Valentin Trapilo",
       "regBy": "Трапило Валентин Святославович",
+      "wo": null
+    },
+    {
+      "asset": "TK165",
+      "defect": "DD-00019170",
+      "raised": "2026-12-21",
+      "system": "TK165.DRS.PD (Pump Drive / Привод насоса)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла с гидромотора.",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -84681,7 +84707,7 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-15",
@@ -85080,7 +85106,7 @@ window.CM_WO_DATA = {
       "cmLabel": "250h service",
       "cmTypes": null,
       "priority": "P3 Planned (PM)",
-      "woStatus": "CRTD",
+      "woStatus": "REL",
       "cmmsStatus": "Elimination scheduled",
       "open": true,
       "planStart": "2027-01-14",
@@ -144874,6 +144900,25 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "LD004",
+      "cls": "LDR",
+      "woNumber": "WO-026704",
+      "maintType": "2000 Hours service Planned",
+      "hours": 2000,
+      "cmLabel": "2000h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-15",
+      "planStartDt": "2027-01-15T00:00:00",
+      "planEnd": "2027-01-15",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "LD005",
       "cls": "LDR",
       "woNumber": null,
@@ -145876,6 +145921,44 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-02",
       "planStartDt": "2027-01-02T00:00:00",
       "planEnd": "2027-01-02",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "LD005",
+      "cls": "LDR",
+      "woNumber": "WO-026707",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-11",
+      "planStartDt": "2027-01-11T00:00:00",
+      "planEnd": "2027-01-11",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "LD005",
+      "cls": "LDR",
+      "woNumber": "WO-026708",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-24",
+      "planStartDt": "2027-01-24T00:00:00",
+      "planEnd": "2027-01-24",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
