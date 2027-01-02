@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T05:08:03+00:00",
+  "generated": "2027-01-02T05:22:57+00:00",
   "byUnit": {
     "CN002": [
       {
@@ -350,6 +350,30 @@
         "priority": "P3 Planned (PM)"
       }
     ],
+    "GR003": [
+      {
+        "wo": "WO-026690",
+        "hours": 2000,
+        "types": [
+          "FC",
+          "INSP"
+        ],
+        "plan": "2027-01-20",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "GR004": [
+      {
+        "wo": "WO-026691",
+        "hours": 2000,
+        "types": [
+          "FC",
+          "INSP"
+        ],
+        "plan": "2027-01-16",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
     "GR005": [
       {
         "wo": "WO-022126",
@@ -359,6 +383,18 @@
           "INSP"
         ],
         "plan": "2026-12-07",
+        "priority": "P3 Planned (PM)"
+      }
+    ],
+    "GR008": [
+      {
+        "wo": "WO-026692",
+        "hours": 4000,
+        "types": [
+          "FC",
+          "INSP"
+        ],
+        "plan": "2027-01-23",
         "priority": "P3 Planned (PM)"
       }
     ],
@@ -1231,6 +1267,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026694",
+      "equip": "GR009",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "500h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-24",
+      "type": "500 Hours service Planned",
+      "hours": 500,
+      "plan": "2027-01-24",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-026497",
       "equip": "TK151",
       "cls": "HT",
@@ -1312,6 +1366,24 @@
       "raised": "2027-01-23",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2027-01-23",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026692",
+      "equip": "GR008",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-23",
+      "type": "4000 Hours service Planned",
+      "hours": 4000,
       "plan": "2027-01-23",
       "status": "Elimination scheduled",
       "request": "",
@@ -1474,6 +1546,42 @@
       "raised": "2027-01-20",
       "type": "500 Hours service Planned",
       "hours": 500,
+      "plan": "2027-01-20",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026687",
+      "equip": "EX024",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-20",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-20",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026690",
+      "equip": "GR003",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-20",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
       "plan": "2027-01-20",
       "status": "Elimination scheduled",
       "request": "",
@@ -1735,6 +1843,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026691",
+      "equip": "GR004",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "Filter Cut / General Inspection",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-16",
+      "type": "2000 Hours service Planned",
+      "hours": 2000,
+      "plan": "2027-01-16",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-025687",
       "equip": "TK146",
       "cls": "HT",
@@ -1933,6 +2059,24 @@
       "completed": ""
     },
     {
+      "wo": "WO-026693",
+      "equip": "GR008",
+      "cls": "GRD",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-13",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-13",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
       "wo": "WO-026594",
       "equip": "DZ022",
       "cls": "DOZ",
@@ -1953,6 +2097,24 @@
     {
       "wo": "WO-025889",
       "equip": "EX012",
+      "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-12",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-12",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026684",
+      "equip": "EX023",
       "cls": "EXC",
       "comp": "",
       "desc": "250h service",
@@ -2026,6 +2188,24 @@
       "wo": "WO-026669",
       "equip": "EX022",
       "cls": "EXC",
+      "comp": "",
+      "desc": "250h service",
+      "priority": "P3 Planned (PM)",
+      "raised": "2027-01-11",
+      "type": "250 Hours service Planned",
+      "hours": 250,
+      "plan": "2027-01-11",
+      "status": "Elimination scheduled",
+      "request": "",
+      "defType": "",
+      "cause": "",
+      "pmStatus": "open",
+      "completed": ""
+    },
+    {
+      "wo": "WO-026695",
+      "equip": "GR009",
+      "cls": "GRD",
       "comp": "",
       "desc": "250h service",
       "priority": "P3 Planned (PM)",
@@ -11367,6 +11547,14 @@
   ],
   "firDefects": [
     {
+      "d": "DD-00000120",
+      "u": "TK106",
+      "s": "TK106.BS (Braking System / Тормозная система)",
+      "p": "P2",
+      "r": "2027-01-02",
+      "x": "Низкое давление тормозной системы"
+    },
+    {
       "d": "DD-00000071",
       "u": "CR003",
       "s": "CR003.CONV.MAIN (Main Conveyor / Главный конвейер)",
@@ -11511,12 +11699,12 @@
       "x": "Долив антифриза"
     },
     {
-      "d": "DD-00000121",
-      "u": "BS016",
-      "s": "BS016.DRS.TRA (Transmission / Трансмиссия)",
+      "d": "DD-00000122",
+      "u": "EX011",
+      "s": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
       "p": "P2",
       "r": "2027-01-02",
-      "x": "Диагностика и ремонт отказа сцепления"
+      "x": "Утечка масла стрелового РВД"
     },
     {
       "d": "DD-00000109",
@@ -11527,12 +11715,12 @@
       "x": "Потеря мощности ДВС/Ошибка L03"
     },
     {
-      "d": "DD-00000120",
-      "u": "TK106",
-      "s": "TK106.BS (Braking System / Тормозная система)",
+      "d": "DD-00000121",
+      "u": "BS016",
+      "s": "BS016.DRS.TRA (Transmission / Трансмиссия)",
       "p": "P2",
       "r": "2027-01-02",
-      "x": "Низкое давление тормозной системы"
+      "x": "Диагностика и ремонт отказа сцепления"
     },
     {
       "d": "DD-00000119",
@@ -11557,6 +11745,14 @@
       "p": "P2",
       "r": "2027-01-02",
       "x": "Износ режущей кромки"
+    },
+    {
+      "d": "DD-00000103",
+      "u": "GR004",
+      "s": "GR004.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
+      "p": "P2",
+      "r": "2027-01-02",
+      "x": "Утечка рулевых цилиндров/Течь РВД цилиндров/Течь цилиндров поворота рамы"
     },
     {
       "d": "DD-00000107",
@@ -12023,6 +12219,22 @@
       "x": "Ремонт кабины, замена болтов траверсы"
     },
     {
+      "d": "DD-00000046",
+      "u": "LV069",
+      "s": "LV069.ELS.TC (Transmission Control / Управление трансмиссией)",
+      "p": "P2",
+      "r": "2027-01-01",
+      "x": "Неисправность сцепления"
+    },
+    {
+      "d": "DD-00000025",
+      "u": "EX005",
+      "s": "EX005.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "p": "P2",
+      "r": "2027-01-01",
+      "x": "Диагностика и ремонт ЦСС"
+    },
+    {
       "d": "DD-00000022",
       "u": "DZ014",
       "s": "DZ014.OC.HE (Heating / Отопление)",
@@ -12063,14 +12275,6 @@
       "x": "Ремонт стойки амортизатора"
     },
     {
-      "d": "DD-00000046",
-      "u": "LV069",
-      "s": "LV069.ELS.TC (Transmission Control / Управление трансмиссией)",
-      "p": "P2",
-      "r": "2027-01-01",
-      "x": "Неисправность сцепления"
-    },
-    {
       "d": "DD-00000020",
       "u": "LD002",
       "s": "Undercarriage / Ходовая часть",
@@ -12101,14 +12305,6 @@
       "p": "P2",
       "r": "2027-01-01",
       "x": "Замена РВД г/ц рукояти"
-    },
-    {
-      "d": "DD-00000025",
-      "u": "EX005",
-      "s": "EX005.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "p": "P2",
-      "r": "2027-01-01",
-      "x": "Диагностика и ремонт ЦСС"
     },
     {
       "d": "DD-00000027",
@@ -12463,6 +12659,14 @@
       "x": "не работает генератор"
     },
     {
+      "d": "DD-00019789",
+      "u": "GE065",
+      "s": "GE065.DRS.ENG (Engine / Двигатель)",
+      "p": "P2",
+      "r": "2026-12-31",
+      "x": "Замена ТНВД"
+    },
+    {
       "d": "DD-00019826",
       "u": "TK019",
       "s": "TK019.DRS.ENG (Engine / Двигатель)",
@@ -12501,14 +12705,6 @@
       "p": "P2",
       "r": "2026-12-31",
       "x": "Замена РВД гидросистемы"
-    },
-    {
-      "d": "DD-00019789",
-      "u": "GE065",
-      "s": "GE065.DRS.ENG (Engine / Двигатель)",
-      "p": "P2",
-      "r": "2026-12-31",
-      "x": "Замена ТНВД"
     },
     {
       "d": "DD-00019753",
@@ -35959,14 +36155,6 @@
       "x": "Утечка бортовых редукторов"
     },
     {
-      "d": "EB-00000111",
-      "u": "EX003.CH",
-      "s": null,
-      "p": "P4",
-      "r": "2026-12-03",
-      "x": null
-    },
-    {
       "d": "DD-00017968",
       "u": "FL001",
       "s": "FL001.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
@@ -36053,6 +36241,14 @@
       "p": "P4",
       "r": "2026-12-03",
       "x": "Проверка/замена опорных катков"
+    },
+    {
+      "d": "EB-00000111",
+      "u": "EX003.CH",
+      "s": null,
+      "p": "P4",
+      "r": "2026-12-03",
+      "x": null
     },
     {
       "d": "DD-00017934",

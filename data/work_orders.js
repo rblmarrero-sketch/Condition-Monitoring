@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T05:08:03+00:00",
+  "generated": "2027-01-02T05:22:57+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -357,7 +357,7 @@ window.CM_WO_DATA = {
     "WE010",
     "WE011"
   ],
-  "duplicateRowsCollapsed": 704,
+  "duplicateRowsCollapsed": 705,
   "roundsDedupedWithinVisit": 2,
   "columns": [
     "Asset description",
@@ -6913,6 +6913,19 @@ window.CM_WO_DATA = {
   ],
   "otherDefects": [
     {
+      "asset": "TK106",
+      "defect": "DD-00000120",
+      "raised": "2027-01-02",
+      "system": "TK106.BS (Braking System / Тормозная система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Низкое давление тормозной системы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026680"
+    },
+    {
       "asset": "CR003",
       "defect": "DD-00000071",
       "raised": "2027-01-02",
@@ -7147,17 +7160,17 @@ window.CM_WO_DATA = {
       "wo": "WO-026658"
     },
     {
-      "asset": "BS016",
-      "defect": "DD-00000121",
+      "asset": "EX011",
+      "defect": "DD-00000122",
       "raised": "2027-01-02",
-      "system": "BS016.DRS.TRA (Transmission / Трансмиссия)",
-      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
-      "descr": "Диагностика и ремонт отказа сцепления",
-      "status": "Registered",
+      "system": "EX011.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка масла стрелового РВД",
+      "status": "Completed",
       "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026696"
     },
     {
       "asset": "GE020",
@@ -7225,17 +7238,30 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "TK106",
-      "defect": "DD-00000120",
+      "asset": "CR002",
+      "defect": "DD-00000116",
       "raised": "2027-01-02",
-      "system": "TK106.BS (Braking System / Тормозная система)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Низкое давление тормозной системы",
+      "system": "CR002.CRS.DRV (Crusher Drive / Привод дробилки)",
+      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
+      "descr": "Дефектовка/замена элементов приводного механизма,дефектовка кольцевой шестерни эксцентрика",
+      "status": "Elimination scheduled",
+      "priority": "P4 Planned (Repair)",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026659"
+    },
+    {
+      "asset": "BS016",
+      "defect": "DD-00000121",
+      "raised": "2027-01-02",
+      "system": "BS016.DRS.TRA (Transmission / Трансмиссия)",
+      "defectType": "1.19 No movement / no drive / Нет движения / нет привода",
+      "descr": "Диагностика и ремонт отказа сцепления",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-026680"
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026686"
     },
     {
       "asset": "TK037",
@@ -7264,19 +7290,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026660"
     },
     {
-      "asset": "CR002",
-      "defect": "DD-00000116",
-      "raised": "2027-01-02",
-      "system": "CR002.CRS.DRV (Crusher Drive / Привод дробилки)",
-      "defectType": "1.09 Sticking / seizure / jamming Заклинивание / заедание",
-      "descr": "Дефектовка/замена элементов приводного механизма,дефектовка кольцевой шестерни эксцентрика",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": "WO-026659"
-    },
-    {
       "asset": "DZ007",
       "defect": "DD-00000113",
       "raised": "2027-01-02",
@@ -7288,6 +7301,19 @@ window.CM_WO_DATA = {
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
       "wo": "WO-026635"
+    },
+    {
+      "asset": "GR004",
+      "defect": "DD-00000103",
+      "raised": "2027-01-02",
+      "system": "GR004.SS.CYL (Steering Cylinders / Рулевые цилиндры)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Утечка рулевых цилиндров/Течь РВД цилиндров/Течь цилиндров поворота рамы",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026559"
     },
     {
       "asset": "EX015",
@@ -8057,6 +8083,32 @@ window.CM_WO_DATA = {
       "wo": "WO-026522"
     },
     {
+      "asset": "LV069",
+      "defect": "DD-00000046",
+      "raised": "2027-01-01",
+      "system": "LV069.ELS.TC (Transmission Control / Управление трансмиссией)",
+      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
+      "descr": "Неисправность сцепления",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Dobrikov",
+      "regBy": "Добриков Алексей Владимирович",
+      "wo": "WO-026504"
+    },
+    {
+      "asset": "EX005",
+      "defect": "DD-00000025",
+      "raised": "2027-01-01",
+      "system": "EX005.CH.AL (Central Lubrication System / Централизованная система смазки)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Диагностика и ремонт ЦСС",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026486"
+    },
+    {
       "asset": "DZ018",
       "defect": "DD-00000018",
       "raised": "2027-01-01",
@@ -8304,19 +8356,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026519"
     },
     {
-      "asset": "LV069",
-      "defect": "DD-00000046",
-      "raised": "2027-01-01",
-      "system": "LV069.ELS.TC (Transmission Control / Управление трансмиссией)",
-      "defectType": "1.08 Crack / fracture / breakage / Трещина / разрушение / поломка",
-      "descr": "Неисправность сцепления",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Dobrikov",
-      "regBy": "Добриков Алексей Владимирович",
-      "wo": "WO-026504"
-    },
-    {
       "asset": "LD002",
       "defect": "DD-00000020",
       "raised": "2027-01-01",
@@ -8367,19 +8406,6 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026491"
-    },
-    {
-      "asset": "EX005",
-      "defect": "DD-00000025",
-      "raised": "2027-01-01",
-      "system": "EX005.CH.AL (Central Lubrication System / Централизованная система смазки)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Диагностика и ремонт ЦСС",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026486"
     },
     {
       "asset": "LS057",
@@ -8980,6 +9006,19 @@ window.CM_WO_DATA = {
       "wo": "WO-026414"
     },
     {
+      "asset": "GE065",
+      "defect": "DD-00019789",
+      "raised": "2026-12-31",
+      "system": "GE065.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Замена ТНВД",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026410"
+    },
+    {
       "asset": "TK153",
       "defect": "DD-00019775",
       "raised": "2026-12-31",
@@ -9420,19 +9459,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Taran",
       "regBy": "Таран Андрей Андреевич",
       "wo": "WO-026418"
-    },
-    {
-      "asset": "GE065",
-      "defect": "DD-00019789",
-      "raised": "2026-12-31",
-      "system": "GE065.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
-      "descr": "Замена ТНВД",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": "WO-026410"
     },
     {
       "asset": "LV045",
@@ -32653,19 +32679,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
-      "wo": null
-    },
-    {
       "asset": "FL001",
       "defect": "DD-00017968",
       "raised": "2026-12-03",
@@ -32806,6 +32819,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
+      "wo": null
+    },
+    {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -55794,11 +55820,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LS048",
-      "defect": "DD-00014962",
+      "defect": "DD-00014963",
       "raised": "2026-10-17",
-      "system": "LS048.ELS.MW (Machine Wiring / Электропроводка машины)",
-      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
-      "descr": "Замена АКБ",
+      "system": "LS048.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Замена ФОВ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -55807,11 +55833,11 @@ window.CM_WO_DATA = {
     },
     {
       "asset": "LS048",
-      "defect": "DD-00014963",
+      "defect": "DD-00014962",
       "raised": "2026-10-17",
-      "system": "LS048.DRS.ENG (Engine / Двигатель)",
-      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
-      "descr": "Замена ФОВ",
+      "system": "LS048.ELS.MW (Machine Wiring / Электропроводка машины)",
+      "defectType": "4.14 Battery / starting circuit fault / Неисправность аккумулятора / цепи пуска",
+      "descr": "Замена АКБ",
       "status": "Registered",
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Gulin",
@@ -120807,6 +120833,25 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-25"
     },
     {
+      "equip": "EX023",
+      "cls": "EXC",
+      "woNumber": "WO-026684",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-12",
+      "planStartDt": "2027-01-12T00:00:00",
+      "planEnd": "2027-01-12",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "EX024",
       "cls": "EXC",
       "woNumber": null,
@@ -121220,6 +121265,25 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-04",
       "planStartDt": "2027-01-04T00:00:00",
       "planEnd": "2027-01-04",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "EX024",
+      "cls": "EXC",
+      "woNumber": "WO-026687",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-20",
+      "planStartDt": "2027-01-20T00:00:00",
+      "planEnd": "2027-01-20",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
@@ -136557,6 +136621,28 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-30"
     },
     {
+      "equip": "GR003",
+      "cls": "GRD",
+      "woNumber": "WO-026690",
+      "maintType": "2000 Hours service Planned",
+      "hours": 2000,
+      "cmLabel": "Filter Cut / General Inspection",
+      "cmTypes": [
+        "FC",
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-20",
+      "planStartDt": "2027-01-20T00:00:00",
+      "planEnd": "2027-01-20",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GR004",
       "cls": "GRD",
       "woNumber": null,
@@ -137009,6 +137095,28 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-21",
       "actualStartDt": "2026-12-21T01:00:00",
       "actualEnd": "2026-12-21"
+    },
+    {
+      "equip": "GR004",
+      "cls": "GRD",
+      "woNumber": "WO-026691",
+      "maintType": "2000 Hours service Planned",
+      "hours": 2000,
+      "cmLabel": "Filter Cut / General Inspection",
+      "cmTypes": [
+        "FC",
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-16",
+      "planStartDt": "2027-01-16T00:00:00",
+      "planEnd": "2027-01-16",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "GR005",
@@ -138287,6 +138395,47 @@ window.CM_WO_DATA = {
       "actualEnd": "2026-12-31"
     },
     {
+      "equip": "GR008",
+      "cls": "GRD",
+      "woNumber": "WO-026693",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-13",
+      "planStartDt": "2027-01-13T00:00:00",
+      "planEnd": "2027-01-13",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "GR008",
+      "cls": "GRD",
+      "woNumber": "WO-026692",
+      "maintType": "4000 Hours service Planned",
+      "hours": 4000,
+      "cmLabel": "Filter Cut / General Inspection",
+      "cmTypes": [
+        "FC",
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-23",
+      "planStartDt": "2027-01-23T00:00:00",
+      "planEnd": "2027-01-23",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "GR009",
       "cls": "GRD",
       "woNumber": null,
@@ -139356,6 +139505,44 @@ window.CM_WO_DATA = {
       "actualStart": "2026-12-28",
       "actualStartDt": "2026-12-28T18:30:00",
       "actualEnd": "2026-12-29"
+    },
+    {
+      "equip": "GR009",
+      "cls": "GRD",
+      "woNumber": "WO-026695",
+      "maintType": "250 Hours service Planned",
+      "hours": 250,
+      "cmLabel": "250h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-11",
+      "planStartDt": "2027-01-11T00:00:00",
+      "planEnd": "2027-01-11",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "GR009",
+      "cls": "GRD",
+      "woNumber": "WO-026694",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-24",
+      "planStartDt": "2027-01-24T00:00:00",
+      "planEnd": "2027-01-24",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
     },
     {
       "equip": "GR010",
