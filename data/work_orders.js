@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T01:52:49+00:00",
+  "generated": "2027-01-02T02:55:08+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -805,8 +805,8 @@ window.CM_WO_DATA = {
       "dateFrom": "raised",
       "raised": "2026-11-30",
       "detected": "2026-11-30",
-      "planStart": "2026-12-25",
-      "closed": null,
+      "planStart": "2026-12-26",
+      "closed": "2026-12-26",
       "asset": "EX007",
       "defect": "DD-00017771",
       "requestNo": "DD-00017771",
@@ -817,7 +817,7 @@ window.CM_WO_DATA = {
       "cause": "Износ уплотнения",
       "causeFrom": "wo",
       "descr": "Течь тех. жидкостей в зоне топливной трубки четвертого цилиндра.",
-      "status": "Elimination scheduled",
+      "status": "Completed",
       "by": "Slam",
       "byFull": "Slam Taganov",
       "regBy": "Таганов Слам Джумамуратович",
@@ -7082,6 +7082,45 @@ window.CM_WO_DATA = {
       "wo": "WO-026558"
     },
     {
+      "asset": "EX010",
+      "defect": "DD-00000096",
+      "raised": "2027-01-02",
+      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь ковшевого РВД      ¶Требуется долив антифриза, низкий уровень      ¶Требуется смазка узлов",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026555"
+    },
+    {
+      "asset": "DZ005",
+      "defect": "DD-00000098",
+      "raised": "2027-01-02",
+      "system": "DZ005.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Поломка крепление пальца стойки рыхлителя/Замена -Изготовление РВД бруса отвала",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": "WO-026556"
+    },
+    {
+      "asset": "TK018",
+      "defect": "DD-00000093",
+      "raised": "2027-01-02",
+      "system": "TK018.OC.HE (Heating / Отопление)",
+      "defectType": "3.01 Control failure / Ошибка управления",
+      "descr": "Не исправен автономный отопитель кабины",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026553"
+    },
+    {
       "asset": "GE020",
       "defect": "DD-00000095",
       "raised": "2027-01-02",
@@ -7095,6 +7134,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK106",
+      "defect": "DD-00000109",
+      "raised": "2027-01-02",
+      "system": "TK106.DRS.FUE (Fuel System / Топливная система)",
+      "defectType": "1.17 Loss of power / reduced power / Потеря мощности / снижение мощности",
+      "descr": "Потеря мощности ДВС/Ошибка L03",
+      "status": "Registered",
+      "priority": "P2 Urgent",
+      "by": "Sergey Tomilov",
+      "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
       "asset": "EX015",
       "defect": "DD-00000107",
       "raised": "2027-01-02",
@@ -7105,19 +7157,6 @@ window.CM_WO_DATA = {
       "priority": "P2 Urgent",
       "by": "Aleksandr Golovko",
       "regBy": "Головко Александр Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "DZ005",
-      "defect": "DD-00000098",
-      "raised": "2027-01-02",
-      "system": "DZ005.CH.RP (Ripper/Рыхлитель)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Поломка крепление пальца стойки рыхлителя/Замена -Изготовление РВД бруса отвала",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
       "wo": null
     },
     {
@@ -7160,6 +7199,19 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
+      "asset": "TK042",
+      "defect": "DD-00000108",
+      "raised": "2027-01-02",
+      "system": "TK042.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.03 Low pressure / low flow / Низкое давление/расход",
+      "descr": "Отказ подъема кузова",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026618"
+    },
+    {
       "asset": "BS003",
       "defect": "DD-00000081",
       "raised": "2027-01-02",
@@ -7186,19 +7238,6 @@ window.CM_WO_DATA = {
       "wo": "WO-026591"
     },
     {
-      "asset": "TK018",
-      "defect": "DD-00000093",
-      "raised": "2027-01-02",
-      "system": "TK018.OC.HE (Heating / Отопление)",
-      "defectType": "3.01 Control failure / Ошибка управления",
-      "descr": "Не исправен автономный отопитель кабины",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-026553"
-    },
-    {
       "asset": "TK023",
       "defect": "DD-00000092",
       "raised": "2027-01-02",
@@ -7210,19 +7249,6 @@ window.CM_WO_DATA = {
       "by": "Yuriy Novikov",
       "regBy": "Новиков Юрий Александрович",
       "wo": "WO-026552"
-    },
-    {
-      "asset": "EX010",
-      "defect": "DD-00000096",
-      "raised": "2027-01-02",
-      "system": "EX010.HS.DL (Hydraulic Lines / Гидролинии)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь ковшевого РВД      ¶Требуется долив антифриза, низкий уровень      ¶Требуется смазка узлов",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Sergey Tomilov",
-      "regBy": "Томилов Сергей Владимирович",
-      "wo": "WO-026555"
     },
     {
       "asset": "LV015",
@@ -10787,19 +10813,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD005",
-      "defect": "DD-00019646",
-      "raised": "2026-12-29",
-      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь масла",
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Щербина Андрей Николаевич",
-      "wo": null
-    },
-    {
       "asset": "LD004",
       "defect": "DD-00019640",
       "raised": "2026-12-29",
@@ -10810,6 +10823,19 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
+      "wo": null
+    },
+    {
+      "asset": "CD005",
+      "defect": "DD-00019646",
+      "raised": "2026-12-29",
+      "system": "CD005.HS.PD (Hydraulic Motors / Гидромоторы)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь масла",
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Щербина Андрей Николаевич",
       "wo": null
     },
     {
@@ -34746,6 +34772,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023706"
     },
     {
+      "asset": "CN013",
+      "defect": "DD-00017753",
+      "raised": "2026-11-30",
+      "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
+      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
+      "descr": "Течь сальника аутригера",
+      "status": "In progress",
+      "priority": "P4 Planned (Repair)",
+      "by": "Artem Yakovlev",
+      "regBy": "Яковлев Артем Сергеевич",
+      "wo": "WO-025971"
+    },
+    {
       "asset": "DZ019",
       "defect": "DD-00017775",
       "raised": "2026-11-30",
@@ -34770,19 +34809,6 @@ window.CM_WO_DATA = {
       "by": "Artem Yakovlev",
       "regBy": "Яковлев Артем Сергеевич",
       "wo": null
-    },
-    {
-      "asset": "CN013",
-      "defect": "DD-00017753",
-      "raised": "2026-11-30",
-      "system": "CN013.CH.HS (Hydraulic System / Гидравлическая система)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "Течь сальника аутригера",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Artem Yakovlev",
-      "regBy": "Яковлев Артем Сергеевич",
-      "wo": "WO-025971"
     },
     {
       "asset": "TK154",
@@ -55661,19 +55687,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Gulin",
       "regBy": "Гулин Сергей Григорьевич",
       "wo": null
-    },
-    {
-      "asset": "EX006",
-      "defect": "DD-00014971",
-      "raised": "2026-10-17",
-      "system": "EX006.HS.MP (Hydraulic Pumps / Гидронасосы)",
-      "defectType": "1.01 Leakage (external/internal) Утечка (внешняя/внутренняя)",
-      "descr": "каплевидная утечка по гидронасосу",
-      "status": "Elimination scheduled",
-      "priority": "P4 Planned (Repair)",
-      "by": "Sergey Gulin",
-      "regBy": "Гулин Сергей Григорьевич",
-      "wo": "WO-025513"
     },
     {
       "asset": "DZ021",
@@ -114850,6 +114863,28 @@ window.CM_WO_DATA = {
       "actualEnd": null
     },
     {
+      "equip": "EX011",
+      "cls": "EXC",
+      "woNumber": "WO-026611",
+      "maintType": "1000 Hours service Planned",
+      "hours": 1000,
+      "cmLabel": "Filter Cut / General Inspection",
+      "cmTypes": [
+        "FC",
+        "INSP"
+      ],
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-18",
+      "planStartDt": "2027-01-18T00:00:00",
+      "planEnd": "2027-01-18",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
       "equip": "EX012",
       "cls": "EXC",
       "woNumber": null,
@@ -115773,6 +115808,25 @@ window.CM_WO_DATA = {
       "planStart": "2027-01-12",
       "planStartDt": "2027-01-12T00:00:00",
       "planEnd": "2027-01-12",
+      "actualStart": null,
+      "actualStartDt": null,
+      "actualEnd": null
+    },
+    {
+      "equip": "EX012",
+      "cls": "EXC",
+      "woNumber": "WO-026612",
+      "maintType": "500 Hours service Planned",
+      "hours": 500,
+      "cmLabel": "500h service",
+      "cmTypes": null,
+      "priority": "P3 Planned (PM)",
+      "woStatus": "REL",
+      "cmmsStatus": "Elimination scheduled",
+      "open": true,
+      "planStart": "2027-01-23",
+      "planStartDt": "2027-01-23T00:00:00",
+      "planEnd": "2027-01-23",
       "actualStart": null,
       "actualStartDt": null,
       "actualEnd": null
