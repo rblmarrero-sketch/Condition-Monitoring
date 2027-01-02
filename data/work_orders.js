@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T11:12:32+00:00",
+  "generated": "2027-01-02T12:34:15+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7277,6 +7277,45 @@ window.CM_WO_DATA = {
       "wo": "WO-026713"
     },
     {
+      "asset": "TK153",
+      "defect": "DD-00000138",
+      "raised": "2027-01-02",
+      "system": "TK153.DRS.COO (Cooling System / Система охлаждения)",
+      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
+      "descr": "Низкий уровень антифриза",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026717"
+    },
+    {
+      "asset": "DZ022",
+      "defect": "DD-00000140",
+      "raised": "2027-01-02",
+      "system": "DZ022.CH.RP (Ripper/Рыхлитель)",
+      "defectType": "1.26 Abnormal wear (rapid wear) / Быстрый износ",
+      "descr": "Износ коронки рыхлителя",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Roman Kochetov",
+      "regBy": "Кочетов Роман Иванович",
+      "wo": "WO-026719"
+    },
+    {
+      "asset": "EX015",
+      "defect": "DD-00000107",
+      "raised": "2027-01-02",
+      "system": "EX015.CH.BUC (Bucket / Ковш)",
+      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
+      "descr": "Утеря межзубъевой защиты",
+      "status": "Completed",
+      "priority": "P2 Urgent",
+      "by": "Aleksandr Golovko",
+      "regBy": "Головко Александр Николаевич",
+      "wo": "WO-026621"
+    },
+    {
       "asset": "GE020",
       "defect": "DD-00000095",
       "raised": "2027-01-02",
@@ -7381,17 +7420,17 @@ window.CM_WO_DATA = {
       "wo": "WO-026716"
     },
     {
-      "asset": "TK153",
-      "defect": "DD-00000138",
+      "asset": "LV051",
+      "defect": "DD-00000139",
       "raised": "2027-01-02",
-      "system": "TK153.DRS.COO (Cooling System / Система охлаждения)",
-      "defectType": "1.12 Low fluid level / Низкий уровень жидкости",
-      "descr": "Низкий уровень антифриза",
+      "system": "LV051.DRS.ENG (Engine / Двигатель)",
+      "defectType": "1.02 Overheating / high temperature Перегрев / высокая температура",
+      "descr": "P2 Ошибка ДВС Chek. Отопитель салона неисправность",
       "status": "Elimination scheduled",
       "priority": "P2 Urgent",
-      "by": "Roman Kochetov",
-      "regBy": "Кочетов Роман Иванович",
-      "wo": "WO-026717"
+      "by": "Ilya Borzunov",
+      "regBy": "Борзунов Илья Николаевич",
+      "wo": "WO-026718"
     },
     {
       "asset": "DZ008",
@@ -7548,19 +7587,6 @@ window.CM_WO_DATA = {
       "by": "Sergey Tomilov",
       "regBy": "Томилов Сергей Владимирович",
       "wo": "WO-026559"
-    },
-    {
-      "asset": "EX015",
-      "defect": "DD-00000107",
-      "raised": "2027-01-02",
-      "system": "EX015.CH.BUC (Bucket / Ковш)",
-      "defectType": "1.07 Looseness / missing fasteners Ослабление / отсутствуют крепежи",
-      "descr": "Утеря межзубъевой защиты",
-      "status": "Elimination scheduled",
-      "priority": "P2 Urgent",
-      "by": "Aleksandr Golovko",
-      "regBy": "Головко Александр Николаевич",
-      "wo": "WO-026621"
     },
     {
       "asset": "TK114",
@@ -32835,6 +32861,19 @@ window.CM_WO_DATA = {
       "wo": "WO-023917"
     },
     {
+      "asset": "EX003.CH",
+      "defect": "EB-00000111",
+      "raised": "2026-12-03",
+      "system": null,
+      "defectType": null,
+      "descr": null,
+      "status": "Registered",
+      "priority": "P4 Planned (Repair)",
+      "by": "Andrey Shcherbina",
+      "regBy": "Pavel Lefrank",
+      "wo": null
+    },
+    {
       "asset": "TK159",
       "defect": "DD-00017931",
       "raised": "2026-12-03",
@@ -32910,19 +32949,6 @@ window.CM_WO_DATA = {
       "priority": "P4 Planned (Repair)",
       "by": "Ilya Borzunov",
       "regBy": "Борзунов Илья Николаевич",
-      "wo": null
-    },
-    {
-      "asset": "EX003.CH",
-      "defect": "EB-00000111",
-      "raised": "2026-12-03",
-      "system": null,
-      "defectType": null,
-      "descr": null,
-      "status": "Registered",
-      "priority": "P4 Planned (Repair)",
-      "by": "Andrey Shcherbina",
-      "regBy": "Pavel Lefrank",
       "wo": null
     },
     {
@@ -66672,19 +66698,6 @@ window.CM_WO_DATA = {
       "by": "Andrey Shipelov",
       "regBy": "Шипелов Андрей Анатольевич",
       "wo": "WO-000306"
-    },
-    {
-      "asset": "CR007",
-      "defect": "DD-00000139",
-      "raised": "2026-03-01",
-      "system": "CR007.ELS (Electrical System / Электросистема)",
-      "defectType": "4.11 VFD / drive fault / Сбой частотного привода / преобразователя",
-      "descr": "отказ частотного преобразователя",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Oleg Dymbrylov",
-      "regBy": "Дымбрылов Олег Дамдинович",
-      "wo": null
     },
     {
       "asset": "CD010",
