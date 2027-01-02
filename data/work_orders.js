@@ -2,7 +2,7 @@
 // Re-run the ingester (against a fresh WO.xlsx) to refresh.
 // Loaded by dashboard/index.html for the Plan vs Actual tab.
 window.CM_WO_DATA = {
-  "generated": "2027-01-02T06:42:58+00:00",
+  "generated": "2027-01-02T06:57:50+00:00",
   "source": "/opt/askpi-auto/pub/WO.xlsx",
   "filter": "Maintenence type matches /^\\d+ Hours service Planned$/, equip prefix in [\"<all>\"]",
   "unitsInWorkbook": 821,
@@ -7277,32 +7277,6 @@ window.CM_WO_DATA = {
       "wo": null
     },
     {
-      "asset": "CD003",
-      "defect": "DD-00000106",
-      "raised": "2027-01-02",
-      "system": "CD003.ELS.ALT (Alternator / Генератор)",
-      "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
-      "descr": "Отказ зарядки АКБ, диагностика и ремонт",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Pavel Lefrank",
-      "regBy": "Лефранк Павел Петрович",
-      "wo": null
-    },
-    {
-      "asset": "CR003",
-      "defect": "DD-00000126",
-      "raised": "2027-01-02",
-      "system": "CR003.CH.CV (Conveyor / Конвейер)",
-      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
-      "descr": "Замена подшипников приводного барабана",
-      "status": "Registered",
-      "priority": "P2 Urgent",
-      "by": "Aleksey Perevozchikov",
-      "regBy": "Перевозчиков Алексей Витальевич",
-      "wo": null
-    },
-    {
       "asset": "DZ007",
       "defect": "DD-00000105",
       "raised": "2027-01-02",
@@ -7366,6 +7340,19 @@ window.CM_WO_DATA = {
       "by": "Aleksey Perevozchikov",
       "regBy": "Перевозчиков Алексей Витальевич",
       "wo": null
+    },
+    {
+      "asset": "CR003",
+      "defect": "DD-00000126",
+      "raised": "2027-01-02",
+      "system": "CR003.CH.CV (Conveyor / Конвейер)",
+      "defectType": "8.12 Wear of the drive drum bearings / Износ подшипников приводного барабана",
+      "descr": "Замена подшипников приводного барабана",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Aleksey Perevozchikov",
+      "regBy": "Перевозчиков Алексей Витальевич",
+      "wo": "WO-026709"
     },
     {
       "asset": "CR007",
@@ -7522,6 +7509,19 @@ window.CM_WO_DATA = {
       "by": "Pavel Lefrank",
       "regBy": "Лефранк Павел Петрович",
       "wo": "WO-026618"
+    },
+    {
+      "asset": "CD010",
+      "defect": "DD-00000106",
+      "raised": "2027-01-02",
+      "system": "CD010.ELS.ALT (Alternator / Генератор)",
+      "defectType": "4.23 Charging system fault (alternator/regulator) / Неисправность системы зарядки (генератор/регулят",
+      "descr": "Отказ зарядки АКБ, диагностика и ремонт",
+      "status": "Elimination scheduled",
+      "priority": "P2 Urgent",
+      "by": "Pavel Lefrank",
+      "regBy": "Лефранк Павел Петрович",
+      "wo": "WO-026591"
     },
     {
       "asset": "TK023",
